@@ -129,6 +129,40 @@ export const CLINIC_PROFILE: ClinicProfile = {
       "aspect": "portrait"
     }
   ],
+  "additionalMedicalCare": [
+    {
+      "id": "co2-laser",
+      "name": "CO2 Laser Lesion Removal",
+      "koreanName": "CO2 레이저 — 점·사마귀·비립종 등",
+      "category": "Laser Dermatology",
+      "summary": "Targeted CO2 laser ablation for selected superficial skin lesions.",
+      "clinicalScope": "A dermatologist evaluates lesions with dermoscopy when indicated and determines whether laser removal is appropriate for selected moles, warts, milia or other benign lesions."
+    },
+    {
+      "id": "botox",
+      "name": "Precision Neuromodulator",
+      "koreanName": "보톡스",
+      "category": "Injectable Treatment",
+      "summary": "Individualized botulinum toxin treatment for expression lines, jawline contour or excessive sweating.",
+      "clinicalScope": "Dr. Kwon assesses facial movement, jaw muscle anatomy or the area affected by excessive sweating and selects the injection sites and dose accordingly."
+    },
+    {
+      "id": "inflammation-care",
+      "name": "Targeted Acne & Inflammation Care",
+      "koreanName": "염증주사",
+      "category": "Acne Care",
+      "summary": "A localized intralesional injection for selected acutely inflamed acne nodules or cysts.",
+      "clinicalScope": "The dermatologist assesses whether an injection is appropriate to reduce local inflammation, which can contribute to scarring."
+    },
+    {
+      "id": "medical-skincare",
+      "name": "Medical-Grade Barrier Skincare",
+      "koreanName": "피부관리",
+      "category": "Skin Barrier Care",
+      "summary": "Dermatologist-directed skincare for hydration, comfort and recovery after a procedure.",
+      "clinicalScope": "The dermatologist tailors hydration and soothing care to skin sensitivity, barrier condition and the stage of recovery."
+    }
+  ],
   "faqs": [
     {
       "question": "Which subway exit is closest?",

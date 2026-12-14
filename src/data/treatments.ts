@@ -592,6 +592,38 @@ export const TREATMENT_DEVICES: TreatmentDevice[] = details.map((device) => {
   };
 });
 
+export const TREATMENT_MENU_GROUPS: {
+  category: TreatmentCategory;
+  slugAnchor: string;
+  summary: string;
+  devices: { slug: string; name: string; koreanName: string; shortNote: string }[];
+}[] = ([
+  {
+    category: contour,
+    slugAnchor: 'lifting-contour',
+    summary: 'Device options for skin laxity, firmness and facial contour.',
+  },
+  {
+    category: tone,
+    slugAnchor: 'skin-quality-tone',
+    summary: 'Device options for uneven tone, redness and skin quality concerns.',
+  },
+  {
+    category: regenerative,
+    slugAnchor: 'regenerative-stem-cell',
+    summary: 'Equipment for autologous platelet preparation and selected skin care protocols.',
+  },
+  {
+    category: recovery,
+    slugAnchor: 'diagnostics-recovery',
+    summary: '3D photography and supportive care for sensitive or recovering skin.',
+  },
+] as const).map((group) => ({
+  ...group,
+  devices: TREATMENT_DEVICES.filter((device) => device.category === group.category)
+    .map(({ slug, name, koreanName, shortTagline }) => ({ slug, name, koreanName, shortNote: shortTagline })),
+}));
+
 export function getTreatmentBySlug(slug: string): TreatmentDevice | undefined {
   return TREATMENT_DEVICES.find((device) => device.slug === slug);
 }

@@ -26,7 +26,7 @@ const FILTERS: ('All' | TreatmentCategory)[] = [
 ];
 
 /** Small set of vertical offsets so the specimen wall reads as placed, not tiled. */
-const OFFSETS = ['', 'lg:mt-24', 'lg:mt-10', '', 'lg:mt-16', 'lg:mt-4'];
+const OFFSETS = ['', 'lg:mt-10', 'lg:mt-4', '', 'lg:mt-8', 'lg:mt-2'];
 
 export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devices: CatalogueDevice[]; headingLevel?: 'h2' | 'h3' }) {
   const [filter, setFilter] = useState<(typeof FILTERS)[number]>('All');
@@ -70,14 +70,13 @@ export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devi
       <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-14 md:mt-16 md:grid-cols-3 md:gap-x-8 lg:gap-y-20">
         {visible.map((d, i) => (
           <li key={d.slug} className={OFFSETS[i % OFFSETS.length]}>
-            <Link href={`/treatments/${d.slug}/`} className="group block">
+            <Link href={`/treatments/${d.slug}/`} className="specimen group block">
               <div className="studio-stage">
                 <img
                   src={withBasePath(d.image)}
                   alt={`${d.name} by ${d.manufacturer}`}
                   loading="lazy"
                   decoding="async"
-                  className="group-hover:scale-[1.035]"
                 />
               </div>
               <Heading className="mt-5 font-serif text-[clamp(1.35rem,1.1rem+0.8vw,1.85rem)] leading-tight text-ink group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
@@ -87,6 +86,12 @@ export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devi
                 {d.manufacturer} · {d.category}
               </p>
               <p className="mt-3 hidden max-w-[36ch] text-[15px] leading-relaxed text-muted sm:block">{d.shortTagline}</p>
+              <p className="mt-3 flex items-center justify-between gap-3 text-label text-muted transition-colors duration-300 ease-quiet group-hover:text-ink">
+                <span className="truncate">{d.sessionTime}</span>
+                <span aria-hidden className="link-quiet hidden shrink-0 text-ink sm:inline">
+                  View protocol
+                </span>
+              </p>
             </Link>
           </li>
         ))}

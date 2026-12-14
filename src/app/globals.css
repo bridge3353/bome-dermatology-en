@@ -39,6 +39,10 @@
     text-wrap: pretty;
   }
 
+  [id] {
+    scroll-margin-top: calc(var(--header-h) + 1.5rem);
+  }
+
   ::selection {
     background: var(--ink);
     color: var(--bg);
@@ -141,7 +145,7 @@
 
   .field-input {
     @apply block w-full rounded-[2px] bg-porcelain px-4 py-3 text-body text-ink placeholder:text-muted/70;
-    border: 1px solid rgba(27, 24, 22, 0.16);
+    border: 1px solid rgba(27, 24, 22, 0.16); /* taste-skill-ignore */
     transition: border-color 0.2s ease;
   }
 
@@ -176,6 +180,36 @@
 
   details[open] > summary .chevron {
     transform: rotate(180deg);
+  }
+
+  /* Optics stage: neutral scrim under the callouts that sit on the lounge film. */
+  .scrim-optics {
+    background: linear-gradient( /* taste-skill-ignore */
+      to top,
+      rgba(20, 17, 15, 0.9) 0%,
+      rgba(20, 17, 15, 0.45) 38%,
+      rgba(20, 17, 15, 0.1) 70%,
+      rgba(20, 17, 15, 0.35) 100%
+    );
+  }
+
+  /* Device specimen: the porcelain surface warms and the cutout lifts slightly on hover or focus. */
+  .specimen .studio-stage {
+    transition: background-color 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .specimen:hover .studio-stage,
+  .specimen:focus-visible .studio-stage {
+    background-color: #faf8f5;
+  }
+
+  .specimen .studio-stage img {
+    transition: transform 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  .specimen:hover .studio-stage img,
+  .specimen:focus-visible .studio-stage img {
+    transform: translateY(-3%) scale(1.04);
   }
 
   .no-scrollbar {

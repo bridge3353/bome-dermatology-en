@@ -1,6 +1,7 @@
 import Link from 'next/link';
 import HomeHero from '@/components/home/HomeHero';
-import PhilosophySection from '@/components/home/PhilosophySection';
+import PhilosophySection, { DepthExplorerSection } from '@/components/home/PhilosophySection';
+import CinematicOpticsStage from '@/components/home/CinematicOpticsStage';
 import SpecialistSpotlight from '@/components/SpecialistSpotlight';
 import DeviceCatalogue from '@/components/DeviceCatalogue';
 import SignatureProtocols from '@/components/SignatureProtocols';
@@ -20,9 +21,11 @@ export default function HomePage() {
       <JsonLd data={buildPhysicianJsonLd()} />
       <HomeHero />
       <PhilosophySection />
+      <CinematicOpticsStage />
+      <DepthExplorerSection />
       <SpecialistSpotlight />
 
-      <section className="py-section" aria-labelledby="devices-title">
+      <section id="devices" className="py-section" aria-labelledby="devices-title">
         <div className="page-x mx-auto max-w-page">
           <MotionReveal className="mb-12 grid gap-6 md:mb-16 md:grid-cols-12">
             <h2 id="devices-title" className="text-h2 md:col-span-7">
@@ -44,7 +47,9 @@ export default function HomePage() {
 
       <SignatureProtocols />
       <ArchitecturalGallery />
-      <JournalPreview />
+      <div id="journal">
+        <JournalPreview />
+      </div>
       <VisitFaq />
       <ConciergeRow />
     </>

@@ -24,7 +24,7 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
               decoding="async"
               className="mx-auto w-full max-w-[26rem]"
             />
-            <figcaption className="mt-8 flex flex-col items-start justify-between gap-4 sm:flex-row sm:items-end sm:gap-6">
+            <figcaption className="mt-8 flex flex-col items-start justify-between gap-4 lg:flex-row lg:items-end lg:gap-6">
               <div>
                 <p className="font-serif text-[1.45rem] leading-tight">{d.name}</p>
                 <p className="mt-1 text-small text-muted">{d.credentials}</p>
@@ -36,7 +36,7 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
                 src={withBasePath(d.signatureImage)}
                 alt={`Signature of ${d.name}`}
                 loading="lazy"
-                className="h-10 w-auto max-w-[9.5rem] shrink-0 sm:h-12"
+                className="h-10 w-auto max-w-[9.5rem] shrink-0 lg:h-12"
               />
             </figcaption>
           </figure>

@@ -16,6 +16,15 @@ export interface ClinicHoursEntry {
   note?: string;
 }
 
+export interface AdditionalMedicalCareItem {
+  id: string;
+  name: string;
+  koreanName: string;
+  category: string;
+  summary: string;
+  clinicalScope: string;
+}
+
 export interface ClinicProfile {
   brandName: string;
   legalName: string;
@@ -51,6 +60,7 @@ export interface ClinicProfile {
     image: string;
     aspect: 'landscape' | 'portrait';
   }[];
+  additionalMedicalCare?: AdditionalMedicalCareItem[];
   faqs: {
     question: string;
     answer: string;
