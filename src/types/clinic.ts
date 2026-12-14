@@ -1,0 +1,182 @@
+export type TreatmentCategory =
+  | 'Lifting & Contour'
+  | 'Skin Quality & Tone'
+  | 'Regenerative & Stem Cell'
+  | 'Diagnostics & Recovery';
+
+export type JournalCategory =
+  | 'medical-column'
+  | 'device-science'
+  | 'barrier-recovery'
+  | 'clinic-updates';
+
+export interface ClinicHoursEntry {
+  days: string;
+  hours: string;
+  note?: string;
+}
+
+export interface ClinicProfile {
+  brandName: string;
+  legalName: string;
+  tagline: string;
+  acronymPillars: {
+    letter: 'B' | 'O' | 'M' | 'E';
+    word: string;
+    summary: string;
+  }[];
+  addressEnglish: string;
+  addressKorean: string;
+  subway: string;
+  parking: string;
+  phoneDisplay: string;
+  phoneHref: string;
+  businessNumber: string;
+  kakaoUrl: string;
+  naverBookingUrl: string;
+  naverMapUrl: string;
+  kakaoMapUrl: string;
+  koreanSiteUrl: string;
+  hours: ClinicHoursEntry[];
+  hoursNotes: string[];
+  specialistHighlight: {
+    statLabel: string;
+    headline: string;
+    description: string;
+    guarantees: string[];
+  };
+  interiorSpaces: {
+    title: string;
+    caption: string;
+    image: string;
+    aspect: 'landscape' | 'portrait';
+  }[];
+  faqs: {
+    question: string;
+    answer: string;
+  }[];
+}
+
+export interface DoctorProfile {
+  name: string;
+  koreanName: string;
+  credentials: string;
+  role: string;
+  portraitImage: string;
+  signatureImage: string;
+  headline: string;
+  philosophyLead: string;
+  greetingParagraphs: string[];
+  highlights: string[];
+  societies: string[];
+  consultationPrinciples: {
+    title: string;
+    description: string;
+  }[];
+}
+
+export interface TreatmentDepthSpec {
+  label: string;
+  targetLayer: string;
+  spec: string;
+  purpose: string;
+}
+
+export interface TreatmentDevice {
+  slug: string;
+  name: string;
+  koreanName: string;
+  manufacturer: string;
+  category: TreatmentCategory;
+  shortTagline: string;
+  headlineSummary: string;
+  image: string;
+  badgeText?: string;
+  sessionTime: string;
+  downtime: string;
+  anesthesia: string;
+  recommendedCycle: string;
+  overview: string[];
+  targetIndications: {
+    title: string;
+    description: string;
+  }[];
+  mechanismTitle: string;
+  mechanismSubtitle: string;
+  mechanismDescription: string;
+  depthOrTipSpecs: TreatmentDepthSpec[];
+  advantages: {
+    title: string;
+    description: string;
+  }[];
+  protocolSteps: {
+    title: string;
+    description: string;
+  }[];
+  specialistNote: string;
+  synergySlugs: string[];
+  postCare: {
+    title: string;
+    guidance: string;
+  }[];
+  faqs: {
+    question: string;
+    answer: string;
+  }[];
+}
+
+export interface SignatureProtocol {
+  slug: string;
+  name: string;
+  subtitle: string;
+  focusArea: string;
+  summary: string;
+  duration: string;
+  downtime: string;
+  includedDeviceSlugs: string[];
+  idealFor: string[];
+  clinicalRationale: string;
+}
+
+export interface JournalSection {
+  heading: string;
+  paragraphs: string[];
+}
+
+export interface JournalArticle {
+  slug: string;
+  title: string;
+  koreanTitle: string;
+  category: JournalCategory;
+  categoryLabel: string;
+  publishedAt: string;
+  syncedAt: string;
+  readTime: string;
+  author: string;
+  reviewedBy: string;
+  sourceType: 'naver-blog' | 'wordpress' | 'clinical-desk';
+  sourceLabel: string;
+  sourceUrl: string;
+  excerpt: string;
+  heroImage: string;
+  keyTakeaways: string[];
+  sections: JournalSection[];
+  relatedTreatmentSlugs: string[];
+  tags: string[];
+}
+
+export interface JournalDataBundle {
+  manifest: {
+    lastSyncedAt: string;
+    pipelineVersion: string;
+    sourcesConfigured: {
+      id: string;
+      name: string;
+      type: 'naver-blog' | 'wordpress' | 'local-inbox';
+      endpoint: string;
+      status: string;
+    }[];
+    syncCommand: string;
+  };
+  articles: JournalArticle[];
+}

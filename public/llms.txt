@@ -1,0 +1,19 @@
+# BOMÉ Dermatologic Clinic
+
+> Board-certified dermatology clinic led by Dr. Hyun-jung Kwon, M.D., in Apgujeong, Seoul.
+
+## Clinical resources
+
+- [Specialist profile](./specialist/): Dermatology credentials and consultation approach.
+- [Treatment directory](./treatments/): Twelve devices for contour, tone, assessment and supportive care.
+- [Clinical journal](./journal/): English dermatology articles and Korean source references.
+- [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
+- [Visit information](./visit/): Address, reception hours, parking and booking channels.
+
+## Korean sources
+
+- [Official Korean website](https://bomeskin.co.kr/)
+- [Equipment listing](https://bomeskin.co.kr/facility/)
+- [Naver booking](https://map.naver.com/p/entry/place/2012861659)
+
+5F, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seoul. Apgujeong Station, Line 3, Exit 4. Call +82-2-514-1019.

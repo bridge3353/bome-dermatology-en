@@ -1,0 +1,89 @@
+import { CLINIC_PROFILE, DOCTOR_PROFILE } from '../data/clinic';
+import type { JournalArticle, TreatmentDevice } from '../types/clinic';
+
+const context = 'https://schema.org';
+const origin = process.env.NEXT_PUBLIC_SITE_URL;
+const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/$/, '');
+
+function siteUrl(path: string): string | undefined {
+  return origin ? new URL(`${basePath}${path}`, origin).href : undefined;
+}
+
+const clinicId = `${CLINIC_PROFILE.koreanSiteUrl}#clinic`;
+const physicianId = `${CLINIC_PROFILE.koreanSiteUrl}aboutus/#hyun-jung-kwon`;
+const dermatology = 'https://schema.org/Dermatology';
+
+export function buildClinicJsonLd() {
+  return {
+    '@context': context,
+    '@type': 'MedicalClinic',
+    '@id': clinicId,
+    name: CLINIC_PROFILE.brandName,
+    alternateName: CLINIC_PROFILE.legalName,
+    url: siteUrl('/') ?? CLINIC_PROFILE.koreanSiteUrl,
+    telephone: CLINIC_PROFILE.phoneDisplay,
+    image: siteUrl('/images/clinic/reception-wide.png'),
+    medicalSpecialty: dermatology,
+    address: {
+      '@type': 'PostalAddress',
+      streetAddress: '5F, A857 Tower, 857 Nonhyeon-ro',
+      addressLocality: 'Gangnam-gu',
+      addressRegion: 'Seoul',
+      addressCountry: 'KR',
+    },
+    openingHours: ['Mo,Tu,Th,Fr 10:00-13:00', 'Mo,Th,Fr 14:00-19:00', 'Tu 14:00-20:00', 'Sa 10:00-15:00'],
+    hasMap: [CLINIC_PROFILE.naverMapUrl, CLINIC_PROFILE.kakaoMapUrl],
+    employee: { '@id': physicianId },
+  };
+}
+
+export function buildPhysicianJsonLd() {
+  return {
+    '@context': context,
+    '@type': ['Person', 'IndividualPhysician'],
+    '@id': physicianId,
+    name: 'Hyun-jung Kwon',
+    alternateName: '권현정',
+    honorificPrefix: 'Dr.',
+    honorificSuffix: 'M.D.',
+    jobTitle: DOCTOR_PROFILE.credentials,
+    url: siteUrl('/specialist/') ?? `${CLINIC_PROFILE.koreanSiteUrl}aboutus/`,
+    image: siteUrl(DOCTOR_PROFILE.portraitImage),
+    medicalSpecialty: dermatology,
+    worksFor: { '@id': clinicId },
+    memberOf: DOCTOR_PROFILE.societies.map((name) => ({ '@type': 'Organization', name })),
+  };
+}
+
+export function buildProcedureJsonLd(device: TreatmentDevice) {
+  const url = siteUrl(`/treatments/${device.slug}/`);
+  return {
+    '@context': context,
+    '@type': device.slug === 'vectra-h2' ? 'MedicalTest' : 'MedicalProcedure',
+    ...(url && { '@id': `${url}#procedure`, url }),
+    name: device.name,
+    alternateName: device.koreanName,
+    description: device.headlineSummary,
+    image: siteUrl(device.image),
+    relevantSpecialty: dermatology,
+  };
+}
+
+export function buildJournalJsonLd(article: JournalArticle) {
+  const url = siteUrl(`/journal/${article.slug}/`);
+  return {
+    '@context': context,
+    '@type': 'BlogPosting',
+    ...(url && { '@id': `${url}#article`, url, mainEntityOfPage: url }),
+    headline: article.title,
+    description: article.excerpt,
+    inLanguage: 'en',
+    datePublished: article.publishedAt,
+    dateModified: article.syncedAt,
+    image: siteUrl(article.heroImage),
+    citation: article.sourceUrl,
+    articleSection: article.categoryLabel,
+    author: { '@type': 'Organization', name: article.author },
+    publisher: { '@id': clinicId, '@type': 'MedicalClinic', name: CLINIC_PROFILE.brandName },
+  };
+}

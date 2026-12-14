@@ -1,0 +1,27 @@
+{
+  "sample": true,
+  "slug": "sample-barrier-recovery",
+  "koreanTitle": "시술 전 피부 장벽 확인",
+  "body": "시술 전에 사용 중인 화장품과 최근 피부 자극 경험을 의료진에게 알려주세요.",
+  "sourceUrl": "https://bomeskin.co.kr/facility/",
+  "category": "barrier-recovery",
+  "heroImage": "/images/clinic/suite-detail.png",
+  "relatedTreatmentSlugs": [
+    "ldm-med"
+  ],
+  "english": {
+    "title": "Checking the skin barrier before a procedure",
+    "excerpt": "Discuss recent irritation during the consultation.",
+    "keyTakeaways": [
+      "Tell the clinician about skincare products and recent irritation."
+    ],
+    "sections": [
+      {
+        "heading": "Preparing for a consultation",
+        "paragraphs": [
+          "Bring a list of the products you use and mention recent changes in how your skin feels."
+        ]
+      }
+    ]
+  }
+}

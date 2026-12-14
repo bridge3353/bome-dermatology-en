@@ -1,0 +1,217 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg: #f5f2ee;
+  --surface: #eae3da;
+  --porcelain: #ffffff;
+  --ink: #1b1816;
+  --muted: #59504a;
+  --bronze: #8c7261;
+  --field: #1a1816;
+  --field-ink: #f5f2ee;
+  --header-h: 4.75rem;
+  color-scheme: light;
+}
+
+@layer base {
+  html {
+    background: var(--bg);
+    color: var(--ink);
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    @apply bg-bg font-sans text-body text-ink antialiased;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+
+  h1,
+  h2,
+  h3 {
+    @apply font-serif font-normal;
+    text-wrap: balance;
+  }
+
+  p {
+    text-wrap: pretty;
+  }
+
+  ::selection {
+    background: var(--ink);
+    color: var(--bg);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--bronze);
+    outline-offset: 3px;
+  }
+
+  img {
+    max-width: 100%;
+    height: auto;
+  }
+
+  pre,
+  code {
+    font-family: ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;
+  }
+
+  details > summary {
+    list-style: none;
+  }
+
+  details > summary::-webkit-details-marker {
+    display: none;
+  }
+}
+
+@layer components {
+  .page-x {
+    padding-left: theme('spacing.gutter');
+    padding-right: theme('spacing.gutter');
+  }
+
+  .page-grid {
+    @apply mx-auto grid max-w-page grid-cols-4 gap-x-5 md:grid-cols-12 md:gap-x-6;
+    padding-left: theme('spacing.gutter');
+    padding-right: theme('spacing.gutter');
+  }
+
+  .tabular {
+    font-variant-numeric: tabular-nums lining-nums;
+  }
+
+  /* Decisive filled action: espresso ink, square-ish corners, flat surface at rest. */
+  .btn-ink {
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-3 rounded-[2px] bg-ink px-6 text-small font-medium text-bg transition-colors duration-200 ease-quiet hover:bg-bronze;
+  }
+
+  .btn-paper {
+    @apply inline-flex min-h-[3rem] items-center justify-center gap-3 rounded-[2px] bg-bg px-6 text-small font-medium text-ink transition-colors duration-200 ease-quiet hover:bg-surface;
+  }
+
+  .link-quiet {
+    @apply underline decoration-[1.5px] underline-offset-[6px] transition-colors duration-200 ease-quiet;
+    text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+  }
+
+  .link-quiet:hover {
+    text-decoration-color: currentColor;
+  }
+
+  /* Studio stage for device cutouts: the PNGs carry dark printed text, so they always sit on porcelain. */
+  .studio-stage {
+    @apply relative flex aspect-studio items-center justify-center overflow-hidden bg-porcelain;
+  }
+
+  .studio-stage img {
+    @apply h-full w-full object-contain p-[9%] transition-transform duration-700 ease-quiet;
+  }
+
+  /* Neutral scrims: the only gradients on the site, used solely under type on photographs. */
+  .scrim-bottom {
+    background: linear-gradient( /* taste-skill-ignore */
+      to top,
+      rgba(20, 17, 15, 0.86) 0%,
+      rgba(20, 17, 15, 0.72) 34%,
+      rgba(20, 17, 15, 0.18) 68%,
+      rgba(20, 17, 15, 0) 100%
+    );
+  }
+
+  .scrim-top {
+    background: linear-gradient(to bottom, rgba(20, 17, 15, 0.55) 0%, rgba(20, 17, 15, 0) 100%); /* taste-skill-ignore */
+  }
+
+  /* data-ui tables are the one place subtle dividers are allowed. */
+  [data-ui='spec-table'] th,
+  [data-ui='spec-table'] td {
+    @apply py-4 pr-6 text-left align-top;
+    border-bottom: 1px solid rgba(27, 24, 22, 0.12);
+  }
+
+  [data-ui='hours-table'] th,
+  [data-ui='hours-table'] td {
+    @apply py-3 pr-6 text-left align-top;
+    border-bottom: 1px solid rgba(27, 24, 22, 0.12);
+  }
+
+  .field-input {
+    @apply block w-full rounded-[2px] bg-porcelain px-4 py-3 text-body text-ink placeholder:text-muted/70;
+    border: 1px solid rgba(27, 24, 22, 0.16);
+    transition: border-color 0.2s ease;
+  }
+
+  .field-input:focus {
+    outline: none;
+    border-color: var(--bronze);
+  }
+
+  .field-input[aria-invalid='true'] {
+    border-color: #8a2f22;
+  }
+
+  .chevron {
+    @apply relative inline-block h-3 w-3 shrink-0 transition-transform duration-300 ease-quiet;
+  }
+
+  .chevron::before,
+  .chevron::after {
+    content: '';
+    @apply absolute top-1/2 h-[2px] w-[9px] bg-current;
+  }
+
+  .chevron::before {
+    left: -1px;
+    transform: rotate(45deg);
+  }
+
+  .chevron::after {
+    right: -1px;
+    transform: rotate(-45deg);
+  }
+
+  details[open] > summary .chevron {
+    transform: rotate(180deg);
+  }
+
+  .no-scrollbar {
+    scrollbar-width: none;
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

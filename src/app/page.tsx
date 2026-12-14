@@ -1,0 +1,52 @@
+import Link from 'next/link';
+import HomeHero from '@/components/home/HomeHero';
+import PhilosophySection from '@/components/home/PhilosophySection';
+import SpecialistSpotlight from '@/components/SpecialistSpotlight';
+import DeviceCatalogue from '@/components/DeviceCatalogue';
+import SignatureProtocols from '@/components/SignatureProtocols';
+import ArchitecturalGallery from '@/components/ArchitecturalGallery';
+import JournalPreview from '@/components/journal/JournalPreview';
+import VisitFaq from '@/components/VisitFaq';
+import ConciergeRow from '@/components/ConciergeRow';
+import MotionReveal from '@/components/MotionReveal';
+import JsonLd from '@/components/JsonLd';
+import { toCatalogueDevices } from '@/components/catalogueDevices';
+import { buildPhysicianJsonLd } from '@/lib/seo';
+
+export default function HomePage() {
+  const devices = toCatalogueDevices();
+  return (
+    <>
+      <JsonLd data={buildPhysicianJsonLd()} />
+      <HomeHero />
+      <PhilosophySection />
+      <SpecialistSpotlight />
+
+      <section className="py-section" aria-labelledby="devices-title">
+        <div className="page-x mx-auto max-w-page">
+          <MotionReveal className="mb-12 grid gap-6 md:mb-16 md:grid-cols-12">
+            <h2 id="devices-title" className="text-h2 md:col-span-7">
+              Twelve medical devices, one diagnosis
+            </h2>
+            <div className="self-end md:col-span-4 md:col-start-9">
+              <p className="max-w-[40ch] text-body text-muted">
+                Each system is chosen for the depth it reaches. Open any device for its parameters, protocol and
+                aftercare.
+              </p>
+              <Link href="/treatments/" className="link-quiet mt-5 inline-block text-body font-medium">
+                The full treatment directory
+              </Link>
+            </div>
+          </MotionReveal>
+          <DeviceCatalogue devices={devices} />
+        </div>
+      </section>
+
+      <SignatureProtocols />
+      <ArchitecturalGallery />
+      <JournalPreview />
+      <VisitFaq />
+      <ConciergeRow />
+    </>
+  );
+}
