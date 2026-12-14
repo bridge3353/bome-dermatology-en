@@ -132,7 +132,7 @@ export default function JournalArticlePage({ params }: Params) {
               </MotionReveal>
             ))}
 
-            <div className="mt-16 flex items-center gap-6 bg-porcelain p-6">
+            <div className="mt-16 flex items-center gap-6 bg-surface p-6">
               <img src={withBasePath(DOCTOR_PROFILE.signatureImage)} alt={`Signature of ${DOCTOR_PROFILE.name}`} className="h-12 w-auto" loading="lazy" />
               <p className="text-small text-muted">
                 Medically reviewed by {DOCTOR_PROFILE.name}, {DOCTOR_PROFILE.credentials}. This column is general

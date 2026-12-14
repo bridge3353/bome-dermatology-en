@@ -36,7 +36,7 @@ export default function SpecialistPage() {
               <BookButton>Book a consultation with Dr. Kwon</BookButton>
             </div>
           </div>
-          <figure className="col-span-4 bg-porcelain px-6 pt-8 md:col-span-5 md:col-start-8">
+          <figure className="col-span-4 px-2 pt-6 md:col-span-5 md:col-start-8">
             <img
               src={withBasePath(d.portraitImage)}
               alt={`Portrait of ${d.name}`}

@@ -106,9 +106,14 @@
     text-decoration-color: currentColor;
   }
 
-  /* Studio stage for device cutouts: the PNGs carry dark printed text, so they always sit on porcelain. */
+  /* Studio stage for device cutouts: warm stone tones keep dark device typography legible without stark white glare. */
   .studio-stage {
-    @apply relative flex aspect-studio items-center justify-center overflow-hidden bg-porcelain;
+    @apply relative flex aspect-studio items-center justify-center overflow-hidden;
+    background-color: var(--surface);
+  }
+
+  .bg-surface .studio-stage {
+    background-color: var(--bg);
   }
 
   .studio-stage img {
@@ -193,14 +198,19 @@
     );
   }
 
-  /* Device specimen: the porcelain surface warms and the cutout lifts slightly on hover or focus. */
+  /* Device specimen: the stone surface deepens one tonal step and the cutout lifts slightly on hover or focus. */
   .specimen .studio-stage {
     transition: background-color 0.5s cubic-bezier(0.22, 1, 0.36, 1);
   }
 
   .specimen:hover .studio-stage,
   .specimen:focus-visible .studio-stage {
-    background-color: #faf8f5;
+    background-color: #e1d8cd;
+  }
+
+  .bg-surface .specimen:hover .studio-stage,
+  .bg-surface .specimen:focus-visible .studio-stage {
+    background-color: #ece6dd;
   }
 
   .specimen .studio-stage img {

@@ -162,29 +162,29 @@ export default function CinematicOpticsStage() {
               </p>
             </div>
 
-            {/* Floating porcelain device card */}
+            {/* Compact dark architectural device plate matching the stage obsidian palette */}
             {lead ? (
               <Link
                 href={`/treatments/${lead.slug}/`}
-                className="absolute bottom-4 right-4 flex w-auto max-w-[14.5rem] items-center gap-3 bg-porcelain p-2 text-ink transition-transform duration-500 ease-quiet hover:-translate-y-1 md:bottom-8 md:right-8 md:w-[15rem] md:max-w-none md:flex-col md:items-stretch md:gap-0 md:p-0"
+                className="absolute bottom-4 right-4 flex w-auto max-w-[15rem] items-center gap-3 bg-[#1B1715]/90 p-2.5 text-field-ink transition-transform duration-500 ease-quiet hover:-translate-y-1 md:bottom-8 md:right-8 md:w-[20.5rem] md:max-w-none md:gap-4 md:p-3.5"
               >
-                <span className="relative block h-12 w-12 shrink-0 overflow-hidden bg-porcelain md:aspect-[4/3] md:h-auto md:w-full">
+                <span className="relative block h-12 w-12 shrink-0 overflow-hidden bg-surface md:h-20 md:w-16">
                   <img
                     key={lead.slug}
                     src={withBasePath(lead.image)}
                     alt={`${lead.name} by ${lead.manufacturer}`}
                     loading="lazy"
                     decoding="async"
-                    className="h-full w-full object-contain p-1 md:p-4"
+                    className="h-full w-full object-contain p-1 md:p-1.5"
                   />
                 </span>
-                <span className="min-w-0 pr-1 md:px-4 md:pb-4 md:pt-1">
-                  <span className="block truncate font-serif text-[1.05rem] leading-tight md:whitespace-normal md:text-[1.25rem]">
+                <span className="min-w-0 pr-1">
+                  <span className="block truncate font-serif text-[1.05rem] leading-tight text-field-ink md:text-[1.25rem]">
                     {lead.name}
                   </span>
-                  <span className="mt-0.5 block truncate text-label text-muted">{lead.manufacturer}</span>
+                  <span className="mt-0.5 block truncate text-label text-field-muted">{lead.manufacturer}</span>
                   {devices.length > 1 ? (
-                    <span className="mt-1 hidden text-label text-muted md:block">
+                    <span className="mt-1 hidden truncate text-label text-field-ink/75 md:block">
                       with {devices.slice(1).map((d) => d.name).join(' & ')}
                     </span>
                   ) : null}

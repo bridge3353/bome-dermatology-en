@@ -190,7 +190,7 @@ export default function TreatmentDetailPage({ params }: Params) {
       {/* Specialist note */}
       <section className="py-section" aria-labelledby="note-title">
         <div className="page-grid items-center gap-y-10">
-          <figure className="col-span-2 bg-porcelain md:col-span-3">
+          <figure className="col-span-2 md:col-span-3">
             <img src={withBasePath(DOCTOR_PROFILE.portraitImage)} alt={`Portrait of ${DOCTOR_PROFILE.name}`} loading="lazy" className="w-full" />
           </figure>
           <MotionReveal className="col-span-4 md:col-span-7 md:col-start-5">

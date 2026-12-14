@@ -4,8 +4,8 @@ import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from './MotionReveal';
 
 /**
- * Dark specialist chapter. The portrait and the ink signature are both light-ground assets,
- * so they sit together on a limestone plate: the only bright object in the room.
+ * Dark specialist chapter. Dr. Kwon's contoured transparent portrait sits directly on the warm
+ * obsidian field without a heavy bright box, paired with an ivory-inverted calligraphic signature.
  */
 export default function SpecialistSpotlight({ showLink = true }: { showLink?: boolean }) {
   const d = DOCTOR_PROFILE;
@@ -16,19 +16,19 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
     <section className="bg-field py-section text-field-ink" aria-labelledby="specialist-title">
       <div className="page-grid gap-y-16">
         <MotionReveal className="col-span-4 md:col-span-5">
-          <figure className="bg-bg px-6 pb-8 pt-10 text-ink md:px-10">
+          <figure className="text-field-ink">
             <img
               src={withBasePath(d.portraitImage)}
               alt={`Portrait of ${d.name}, ${d.credentials}`}
               loading="lazy"
               decoding="async"
-              className="mx-auto w-full max-w-[26rem]"
+              className="mx-auto w-full max-w-[27rem]"
             />
             <figcaption className="mt-8 flex flex-col items-start justify-between gap-4 lg:flex-row lg:items-end lg:gap-6">
               <div>
-                <p className="font-serif text-[1.45rem] leading-tight">{d.name}</p>
-                <p className="mt-1 text-small text-muted">{d.credentials}</p>
-                <p lang="ko" className="mt-1 text-label text-muted">
+                <p className="font-serif text-[1.45rem] leading-tight text-field-ink">{d.name}</p>
+                <p className="mt-1 text-small text-field-muted">{d.credentials}</p>
+                <p lang="ko" className="mt-1 text-label text-field-muted">
                   {d.koreanName}
                 </p>
               </div>
@@ -36,7 +36,7 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
                 src={withBasePath(d.signatureImage)}
                 alt={`Signature of ${d.name}`}
                 loading="lazy"
-                className="h-10 w-auto max-w-[9.5rem] shrink-0 lg:h-12"
+                className="h-10 w-auto max-w-[9.5rem] shrink-0 brightness-0 invert opacity-90 lg:h-12"
               />
             </figcaption>
           </figure>
