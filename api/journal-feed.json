@@ -1,0 +1,362 @@
+{
+  "manifest": {
+    "lastSyncedAt": "2026-12-14",
+    "pipelineVersion": "1.0.0",
+    "sourcesConfigured": [
+      {
+        "id": "naver",
+        "name": "Naver Blog",
+        "type": "naver-blog",
+        "endpoint": "https://blog.naver.com/PostView.naver",
+        "status": "manual"
+      },
+      {
+        "id": "wordpress",
+        "name": "BOMÉ WordPress",
+        "type": "wordpress",
+        "endpoint": "https://bomeskin.co.kr/wp-json/wp/v2/posts",
+        "status": "manual"
+      },
+      {
+        "id": "inbox",
+        "name": "Korean Editorial Inbox",
+        "type": "local-inbox",
+        "endpoint": "content/ko-inbox/",
+        "status": "available"
+      }
+    ],
+    "syncCommand": "python scripts/sync_journal.py --check --export-public"
+  },
+  "articles": [
+    {
+      "slug": "facial-laxity-assessment",
+      "title": "What changes the shape of the lower face?",
+      "koreanTitle": "하안면 윤곽을 바꾸는 요인",
+      "category": "medical-column",
+      "categoryLabel": "Medical Columns",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "The same contour change can reflect skin laxity, volume distribution or underlying structure.",
+      "heroImage": "/images/journal/journal-lower-face.jpg",
+      "heroVideo": "/video/journal/journal-lower-face.mp4",
+      "keyTakeaways": [
+        "A softer jawline may reflect skin recoil, a change in superficial fat distribution or the underlying shape of the jaw. Examining the face from several angles and in motion helps distinguish these contributors.",
+        "Focused ultrasound and monopolar RF distribute energy differently. The treatment discussion starts with the target tissue and the amount of change a device can realistically address.",
+        "Bring the dates and locations of prior fillers, threads, surgery and energy treatments. Sharing previous reactions helps the dermatologist plan both treatment and follow-up."
+      ],
+      "sections": [
+        {
+          "heading": "What the examination looks for",
+          "paragraphs": [
+            "A softer jawline may reflect skin recoil, a change in superficial fat distribution or the underlying shape of the jaw. Examining the face from several angles and in motion helps distinguish these contributors.",
+            "A photo taken from below can make the tissue beneath the chin look fuller. Consistent photography gives the clinician a baseline for comparing changes."
+          ]
+        },
+        {
+          "heading": "How the finding guides treatment",
+          "paragraphs": [
+            "Focused ultrasound and monopolar RF distribute energy differently. The treatment discussion starts with the target tissue and the amount of change a device can realistically address.",
+            "A clinician may defer energy treatment when loss of volume or another structural factor explains the concern. Ask which finding the proposed treatment is intended to address."
+          ]
+        },
+        {
+          "heading": "What to record before a decision",
+          "paragraphs": [
+            "Bring the dates and locations of prior fillers, threads, surgery and energy treatments. Sharing previous reactions helps the dermatologist plan both treatment and follow-up.",
+            "Set a follow-up point that allows for initial swelling to settle and gives a meaningful interval for comparison."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ],
+      "tags": [
+        "Medical Columns",
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ]
+    },
+    {
+      "slug": "focused-ultrasound-depth",
+      "title": "How imaging guides focused ultrasound",
+      "koreanTitle": "영상으로 확인하는 집속초음파 치료 깊이",
+      "category": "device-science",
+      "categoryLabel": "Device Science",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A transducer’s nominal focal depth is one input in a treatment plan guided by local anatomy.",
+      "heroImage": "/images/journal/journal-ultrasound.jpg",
+      "heroVideo": "/video/journal/journal-ultrasound.mp4",
+      "keyTakeaways": [
+        "A transducer’s depth describes the distance from the skin interface to the beam focus under specified conditions. Tissue thickness varies across facial regions and between patients.",
+        "A 3D photograph records visible contours. Real-time ultrasound displays structures below the skin at a particular location.",
+        "Tell the clinician about implants and previous procedures in or near the treatment area. Describe any baseline altered sensation and the areas most important to you."
+      ],
+      "sections": [
+        {
+          "heading": "Focal depth in context",
+          "paragraphs": [
+            "A transducer’s depth describes the distance from the skin interface to the beam focus under specified conditions. Tissue thickness varies across facial regions and between patients.",
+            "Live ultrasound lets the clinician see relevant planes and assess coupling before delivering an energy line."
+          ]
+        },
+        {
+          "heading": "Two different kinds of images",
+          "paragraphs": [
+            "A 3D photograph records visible contours. Real-time ultrasound displays structures below the skin at a particular location.",
+            "A consultation may use the photograph as a baseline and ultrasound during the procedure to guide the selected placement."
+          ]
+        },
+        {
+          "heading": "What to discuss before treatment",
+          "paragraphs": [
+            "Tell the clinician about implants and previous procedures in or near the treatment area. Describe any baseline altered sensation and the areas most important to you.",
+            "Ask how the plan accounts for thinner areas, how discomfort will be handled and when you should call with a change in symptoms."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ultherapy-prime",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Device Science",
+        "ultherapy-prime",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "pigment-and-redness",
+      "title": "Why brown spots and redness need different assessments",
+      "koreanTitle": "색소와 홍조를 구별하는 진료",
+      "category": "device-science",
+      "categoryLabel": "Device Science",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "The color you see can reflect different processes, each with its own treatment considerations.",
+      "heroImage": "/images/journal/journal-pigment.jpg",
+      "heroVideo": "/video/journal/journal-pigment.mp4",
+      "keyTakeaways": [
+        "Pigment and vascular redness may overlap in the same area. Some brown patches are associated with sun exposure, while others follow acne, irritation or a pigment disorder.",
+        "Broadband light filters shape which wavelengths reach the skin. The clinician weighs the intended target against baseline pigmentation and any recent tan.",
+        "Recent irritation and tanning can change the plan. Bring a list of skincare products and note when the discoloration began."
+      ],
+      "sections": [
+        {
+          "heading": "Start with the diagnosis",
+          "paragraphs": [
+            "Pigment and vascular redness may overlap in the same area. Some brown patches are associated with sun exposure, while others follow acne, irritation or a pigment disorder.",
+            "A new, changing or atypical spot should be assessed medically before cosmetic light treatment is considered."
+          ]
+        },
+        {
+          "heading": "Light interacts with pigment and blood",
+          "paragraphs": [
+            "Broadband light filters shape which wavelengths reach the skin. The clinician weighs the intended target against baseline pigmentation and any recent tan.",
+            "Background pigmentation competes for light absorption, so filter choice alone cannot determine whether the treatment is appropriate."
+          ]
+        },
+        {
+          "heading": "Timing and follow-up",
+          "paragraphs": [
+            "Recent irritation and tanning can change the plan. Bring a list of skincare products and note when the discoloration began.",
+            "Keep track of new darkening or blistering and follow the clinic’s instructions for reporting changes after treatment."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "bbl-hero",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Device Science",
+        "bbl-hero",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "barrier-first-recovery",
+      "title": "Preparing reactive skin for a procedure",
+      "koreanTitle": "민감한 피부의 시술 전 장벽 관리",
+      "category": "barrier-recovery",
+      "categoryLabel": "Skin Barrier & Recovery",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A history of stinging, scaling or redness can help guide the timing of a procedure.",
+      "heroImage": "/images/journal/journal-barrier.jpg",
+      "heroVideo": "/video/journal/journal-barrier.mp4",
+      "keyTakeaways": [
+        "Tell the clinician when symptoms started and whether they follow a particular product, shaving, sun exposure or earlier treatment.",
+        "Bring the names of retinoids, exfoliating acids and prescriptions. The right timing for a pause or restart depends on both the product and the procedure.",
+        "Mild transient redness may be expected after some procedures. Increasing pain, spreading redness, blistering or new discharge merit prompt contact with the clinic."
+      ],
+      "sections": [
+        {
+          "heading": "Describe the pattern",
+          "paragraphs": [
+            "Tell the clinician when symptoms started and whether they follow a particular product, shaving, sun exposure or earlier treatment.",
+            "Reactive skin is a description with several possible causes. A dermatologist can assess for dermatitis, rosacea or an impaired barrier before selecting a plan."
+          ]
+        },
+        {
+          "heading": "Review the routine",
+          "paragraphs": [
+            "Bring the names of retinoids, exfoliating acids and prescriptions. The right timing for a pause or restart depends on both the product and the procedure.",
+            "A simple recovery plan can help identify which product or step causes new stinging. Ask the clinic which products to use and when."
+          ]
+        },
+        {
+          "heading": "Recognize a change in recovery",
+          "paragraphs": [
+            "Mild transient redness may be expected after some procedures. Increasing pain, spreading redness, blistering or new discharge merit prompt contact with the clinic.",
+            "An adjunctive comfort treatment is a separate decision after the skin and symptoms have been assessed."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ldm-med",
+        "astrodom-oxygen"
+      ],
+      "tags": [
+        "Skin Barrier & Recovery",
+        "ldm-med",
+        "astrodom-oxygen"
+      ]
+    },
+    {
+      "slug": "prp-preparation",
+      "title": "What a platelet concentrate contains",
+      "koreanTitle": "자가혈 혈소판 농축액의 구성",
+      "category": "medical-column",
+      "categoryLabel": "Medical Columns",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "Preparation, proposed use and clinical evidence are separate parts of a PRP consultation.",
+      "heroImage": "/images/journal/journal-prp.jpg",
+      "heroVideo": "/video/journal/journal-prp.mp4",
+      "keyTakeaways": [
+        "A centrifuge separates blood components by density. The resulting fraction contains plasma and platelets, and its composition depends on the collection and preparation system.",
+        "Ask how the concentrate would be delivered and what evidence supports that use. Results from one tissue, preparation system or injection protocol do not automatically transfer to another.",
+        "Discuss medications, bleeding history and prior reactions to blood draws or injections. Decisions about prescribed medications belong with the treating clinician."
+      ],
+      "sections": [
+        {
+          "heading": "From whole blood to a concentrate",
+          "paragraphs": [
+            "A centrifuge separates blood components by density. The resulting fraction contains plasma and platelets, and its composition depends on the collection and preparation system.",
+            "Platelets carry signaling molecules. The presence of those molecules alone does not establish a clinical outcome for a specific application."
+          ]
+        },
+        {
+          "heading": "Evidence follows the application",
+          "paragraphs": [
+            "Ask how the concentrate would be delivered and what evidence supports that use. Results from one tissue, preparation system or injection protocol do not automatically transfer to another.",
+            "PRP uses a fraction of the patient’s own blood. Stem cell preparations have a different composition and require their own evidence and oversight."
+          ]
+        },
+        {
+          "heading": "Clinical screening and recovery",
+          "paragraphs": [
+            "Discuss medications, bleeding history and prior reactions to blood draws or injections. Decisions about prescribed medications belong with the treating clinician.",
+            "Ask what swelling or bruising may be expected, which symptoms require contact and how follow-up will be scheduled."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "zimmer-gps3",
+        "dermashine-pro"
+      ],
+      "tags": [
+        "Medical Columns",
+        "zimmer-gps3",
+        "dermashine-pro"
+      ]
+    },
+    {
+      "slug": "first-visit-apgujeong",
+      "title": "Planning your first visit in Apgujeong",
+      "koreanTitle": "압구정 보메피부과 첫 방문 안내",
+      "category": "clinic-updates",
+      "categoryLabel": "Clinic Updates",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "2 min read",
+      "author": "BOMÉ Clinical Desk",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
+      "sourceUrl": "https://bomeskin.co.kr/map/",
+      "excerpt": "Bring your skincare and treatment history and check reception hours before leaving.",
+      "heroImage": "/images/clinic/entrance-signage.png",
+      "heroVideo": "/video/bome-hero.mp4",
+      "keyTakeaways": [
+        "BOMÉ is on the fifth floor of A857 Tower at 857 Nonhyeon-ro. Exit 4 at Apgujeong Station serves the location.",
+        "List the concerns you want to address in order of priority. Bring the names of current medications, skincare products and any previous cosmetic procedures.",
+        "The clinic closes at 19:00 on Monday, Thursday and Friday, at 20:00 on Tuesday and at 15:00 on Saturday. Reception ends 30 minutes before closing."
+      ],
+      "sections": [
+        {
+          "heading": "Getting to the clinic",
+          "paragraphs": [
+            "BOMÉ is on the fifth floor of A857 Tower at 857 Nonhyeon-ro. Exit 4 at Apgujeong Station serves the location.",
+            "Valet parking costs KRW 4,000 and is complimentary for procedure patients."
+          ]
+        },
+        {
+          "heading": "Getting ready for consultation",
+          "paragraphs": [
+            "List the concerns you want to address in order of priority. Bring the names of current medications, skincare products and any previous cosmetic procedures.",
+            "Mention travel dates, plans for public appearances and how much recovery time you can accommodate."
+          ]
+        },
+        {
+          "heading": "Checking reception hours",
+          "paragraphs": [
+            "The clinic closes at 19:00 on Monday, Thursday and Friday, at 20:00 on Tuesday and at 15:00 on Saturday. Reception ends 30 minutes before closing.",
+            "Weekday lunch is from 13:00 to 14:00. The clinic is closed on Wednesday, Sunday and public holidays."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2"
+      ],
+      "tags": [
+        "Clinic Updates",
+        "vectra-h2"
+      ]
+    }
+  ]
+}
