@@ -8,7 +8,6 @@ import { TREATMENT_DEVICES } from '@/data/treatments';
 import { withBasePath } from '@/lib/assetPath';
 import { useSmoothScroll } from '../SmoothScrollProvider';
 import OpticalLaserCanvas from './OpticalLaserCanvas';
-import SkinDepthOpticsCanvas from './SkinDepthOpticsCanvas';
 
 type Beat = {
   id: string;
@@ -18,6 +17,8 @@ type Beat = {
   body: string;
   slugs: string[];
   beamX: number;
+  image: string;
+  imageAlt: string;
 };
 
 const BEATS: Beat[] = [
@@ -28,7 +29,9 @@ const BEATS: Beat[] = [
     layer: 'Surface geometry, melanin and vascular map',
     body: 'Standardized 3D photography records contour, pigment and redness before any energy is chosen, so every later session is measured against the same baseline.',
     slugs: ['vectra-h2'],
-    beamX: 0.5,
+    beamX: 0.34,
+    image: '/images/optics/depth-mapping.jpg',
+    imageAlt: 'Sculptural anatomical illustration of 3D facial surface contour and topographical mapping lines',
   },
   {
     id: 'lift',
@@ -37,7 +40,9 @@ const BEATS: Beat[] = [
     layer: 'Dermis to the SMAS layer',
     body: 'Real-time ultrasound imaging places focused points at 1.5, 3.0 and 4.5 mm, while monopolar radiofrequency warms the dermis evenly across the face.',
     slugs: ['ultherapy-prime', 'thermage-flx'],
-    beamX: 0.42,
+    beamX: 0.64,
+    image: '/images/optics/depth-lift.jpg',
+    imageAlt: 'Cross-section illustration of skin layers showing the epidermis, woven dermal collagen, and SMAS fascia',
   },
   {
     id: 'muscle',
@@ -47,6 +52,8 @@ const BEATS: Beat[] = [
     body: 'Needle-free synchronized muscle stimulation with radiofrequency, paired with acoustic shockwave for contour that the surface alone cannot reach.',
     slugs: ['emface', 'ole-wave'],
     beamX: 0.58,
+    image: '/images/optics/depth-muscle.jpg',
+    imageAlt: 'Anatomical cheek and jawline illustration showing underlying facial muscles and upward lifting vectors',
   },
   {
     id: 'revival',
@@ -56,14 +63,16 @@ const BEATS: Beat[] = [
     body: 'Broadband light for tone, an autologous concentrate prepared with the GPS III system, and ultrasound soothing to settle the skin after deeper work.',
     slugs: ['bbl-hero', 'zimmer-gps3', 'ldm-med'],
     beamX: 0.5,
+    image: '/images/optics/depth-recovery.jpg',
+    imageAlt: 'Macro illustration of intact skin barrier cells calming over gentle ultrasound wave ripples',
   },
 ];
 
 const deviceBySlug = (slug: string) => TREATMENT_DEVICES.find((d) => d.slug === slug);
 
 /**
- * Dark optics chapter. A sticky skin-depth histological canvas, champagne optical beam,
- * depth readout and active device plate follow four clinical beats on scroll or click.
+ * Dark optics chapter. A sticky anatomical illustration stage with subtle champagne beam motion,
+ * depth readout and active device plate follows four clinical beats on scroll or click.
  */
 export default function CinematicOpticsStage() {
   const [active, setActive] = useState(0);
@@ -121,14 +130,26 @@ export default function CinematicOpticsStage() {
       </div>
 
       <div className="page-x mx-auto flex max-w-page flex-col gap-x-10 pb-section pt-14 lg:grid lg:grid-cols-12 lg:items-start lg:pt-20">
-        {/* Cinema + skin-depth anatomical optics stage */}
+        {/* Illustrated skin-depth optics stage */}
         <div className="h-[46svh] bg-[#14110F] lg:sticky lg:top-[var(--header-h)] lg:col-span-7 lg:h-[calc(100svh-var(--header-h)-3rem)]">
           <div className="relative isolate h-full overflow-hidden bg-[#14110F]">
-            <div aria-hidden className="absolute inset-0 -z-20">
-              <SkinDepthOpticsCanvas beatIndex={active} />
-            </div>
+            {BEATS.map((b, i) => {
+              const on = i === active;
+              return (
+                <img
+                  key={b.id}
+                  src={withBasePath(b.image)}
+                  alt={b.imageAlt}
+                  loading={i === 0 ? 'eager' : 'lazy'}
+                  decoding="async"
+                  className={`absolute inset-0 -z-20 h-full w-full object-cover object-center transition-[opacity,transform] duration-700 ease-quiet ${
+                    on ? 'scale-100 opacity-100' : 'scale-[1.03] opacity-0'
+                  }`}
+                />
+              );
+            })}
             <div aria-hidden className="absolute inset-0 -z-10">
-              <OpticalLaserCanvas intensity={0.42 + active * 0.08} x={beat.beamX} />
+              <OpticalLaserCanvas intensity={0.26 + active * 0.04} x={beat.beamX} />
             </div>
 
             {/* Depth callout */}
