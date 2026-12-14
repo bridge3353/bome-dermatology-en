@@ -3,8 +3,8 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import type { JournalCategory } from '@/types/clinic';
-import { withBasePath } from '@/lib/assetPath';
 import { JOURNAL_FILTERS, formatDate } from './journalMeta';
+import JournalMedia from './JournalMedia';
 
 export type JournalCard = {
   slug: string;
@@ -16,6 +16,7 @@ export type JournalCard = {
   readTime: string;
   excerpt: string;
   heroImage: string;
+  heroVideo?: string;
   reviewedBy: string;
 };
 
@@ -62,11 +63,9 @@ export default function JournalIndex({ articles }: { articles: JournalCard[] }) 
             <li key={a.slug} className={i % 2 === 1 ? 'md:mt-32' : ''}>
               <article>
                 <Link href={`/journal/${a.slug}/`} className="group block">
-                  <img
-                    src={withBasePath(a.heroImage)}
-                    alt=""
-                    loading="lazy"
-                    decoding="async"
+                  <JournalMedia
+                    heroImage={a.heroImage}
+                    heroVideo={a.heroVideo}
                     className={`w-full object-cover ${i % 3 === 0 ? 'aspect-[16/10]' : 'aspect-[4/3]'}`}
                   />
                   <p className="mt-6 text-label text-muted">

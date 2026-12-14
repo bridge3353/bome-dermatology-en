@@ -10,6 +10,7 @@ import JsonLd from '@/components/JsonLd';
 import MotionReveal from '@/components/MotionReveal';
 import BookButton from '@/components/BookButton';
 import { formatDate } from '@/components/journal/journalMeta';
+import JournalMedia from '@/components/journal/JournalMedia';
 
 type Params = { params: { slug: string } };
 
@@ -82,7 +83,12 @@ export default function JournalArticlePage({ params }: Params) {
             </dl>
           </div>
           <div className="mt-12 md:mt-16 md:pl-[8.333vw]">
-            <img src={withBasePath(a.heroImage)} alt="" loading="eager" className="aspect-[4/3] w-full object-cover md:aspect-[21/9]" />
+            <JournalMedia
+              heroImage={a.heroImage}
+              heroVideo={a.heroVideo}
+              eager
+              className="aspect-[3/2] w-full object-cover md:aspect-[16/10]"
+            />
           </div>
         </header>
 
@@ -178,7 +184,11 @@ export default function JournalArticlePage({ params }: Params) {
             {others.map((o, i) => (
               <article key={o.slug} className={`col-span-4 ${i === 0 ? 'md:col-span-4 md:col-start-5' : 'md:col-span-3 md:col-start-10 md:mt-24'}`}>
                 <Link href={`/journal/${o.slug}/`} className="group block">
-                  <img src={withBasePath(o.heroImage)} alt="" loading="lazy" className="aspect-[4/3] w-full object-cover" />
+                  <JournalMedia
+                    heroImage={o.heroImage}
+                    heroVideo={o.heroVideo}
+                    className="aspect-[4/3] w-full object-cover"
+                  />
                   <p className="mt-5 text-label text-muted">{o.categoryLabel}</p>
                   <h3 className="mt-2 font-serif text-[1.55rem] leading-tight group-hover:underline">{o.title}</h3>
                   <p lang="ko" className="mt-1 text-label text-muted">

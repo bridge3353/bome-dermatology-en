@@ -43,7 +43,8 @@
       "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
       "sourceUrl": "https://bomeskin.co.kr/facility/",
       "excerpt": "The same contour change can reflect skin laxity, volume distribution or underlying structure.",
-      "heroImage": "/images/clinic/lounge-wide.png",
+      "heroImage": "/images/journal/journal-lower-face.jpg",
+      "heroVideo": "/video/journal/journal-lower-face.mp4",
       "keyTakeaways": [
         "A softer jawline may reflect skin recoil, a change in superficial fat distribution or the underlying shape of the jaw. Examining the face from several angles and in motion helps distinguish these contributors.",
         "Focused ultrasound and monopolar RF distribute energy differently. The treatment discussion starts with the target tissue and the amount of change a device can realistically address.",
@@ -99,7 +100,8 @@
       "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
       "sourceUrl": "https://bomeskin.co.kr/facility/",
       "excerpt": "A transducer’s nominal focal depth is one input in a treatment plan guided by local anatomy.",
-      "heroImage": "/images/clinic/wall-relief.png",
+      "heroImage": "/images/journal/journal-ultrasound.jpg",
+      "heroVideo": "/video/journal/journal-ultrasound.mp4",
       "keyTakeaways": [
         "A transducer’s depth describes the distance from the skin interface to the beam focus under specified conditions. Tissue thickness varies across facial regions and between patients.",
         "A 3D photograph records visible contours. Real-time ultrasound displays structures below the skin at a particular location.",
@@ -153,7 +155,8 @@
       "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
       "sourceUrl": "https://bomeskin.co.kr/facility/",
       "excerpt": "The color you see can reflect different processes, each with its own treatment considerations.",
-      "heroImage": "/images/clinic/reception-wide.png",
+      "heroImage": "/images/journal/journal-pigment.jpg",
+      "heroVideo": "/video/journal/journal-pigment.mp4",
       "keyTakeaways": [
         "Pigment and vascular redness may overlap in the same area. Some brown patches are associated with sun exposure, while others follow acne, irritation or a pigment disorder.",
         "Broadband light filters shape which wavelengths reach the skin. The clinician weighs the intended target against baseline pigmentation and any recent tan.",
@@ -207,7 +210,8 @@
       "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
       "sourceUrl": "https://bomeskin.co.kr/facility/",
       "excerpt": "A history of stinging, scaling or redness can help guide the timing of a procedure.",
-      "heroImage": "/images/clinic/suite-detail.png",
+      "heroImage": "/images/journal/journal-barrier.jpg",
+      "heroVideo": "/video/journal/journal-barrier.mp4",
       "keyTakeaways": [
         "Tell the clinician when symptoms started and whether they follow a particular product, shaving, sun exposure or earlier treatment.",
         "Bring the names of retinoids, exfoliating acids and prescriptions. The right timing for a pause or restart depends on both the product and the procedure.",
@@ -261,7 +265,8 @@
       "sourceLabel": "BOMÉ Clinical Desk · Medical Column",
       "sourceUrl": "https://bomeskin.co.kr/facility/",
       "excerpt": "Preparation, proposed use and clinical evidence are separate parts of a PRP consultation.",
-      "heroImage": "/images/clinic/corridor.png",
+      "heroImage": "/images/journal/journal-prp.jpg",
+      "heroVideo": "/video/journal/journal-prp.mp4",
       "keyTakeaways": [
         "A centrifuge separates blood components by density. The resulting fraction contains plasma and platelets, and its composition depends on the collection and preparation system.",
         "Ask how the concentrate would be delivered and what evidence supports that use. Results from one tissue, preparation system or injection protocol do not automatically transfer to another.",
@@ -316,6 +321,7 @@
       "sourceUrl": "https://bomeskin.co.kr/map/",
       "excerpt": "Bring your skincare and treatment history and check reception hours before leaving.",
       "heroImage": "/images/clinic/entrance-signage.png",
+      "heroVideo": "/video/bome-hero.mp4",
       "keyTakeaways": [
         "BOMÉ is on the fifth floor of A857 Tower at 857 Nonhyeon-ro. Exit 4 at Apgujeong Station serves the location.",
         "List the concerns you want to address in order of priority. Bring the names of current medications, skincare products and any previous cosmetic procedures.",

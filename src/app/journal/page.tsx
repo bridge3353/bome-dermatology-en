@@ -25,6 +25,7 @@ export default function JournalPage() {
       readTime: a.readTime,
       excerpt: a.excerpt,
       heroImage: a.heroImage,
+      heroVideo: a.heroVideo,
       reviewedBy: a.reviewedBy,
     }));
 

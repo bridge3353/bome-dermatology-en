@@ -1,8 +1,8 @@
 import Link from 'next/link';
 import { getAllJournalArticles } from '@/lib/journal';
-import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from '../MotionReveal';
 import { formatDate } from './journalMeta';
+import JournalMedia from './JournalMedia';
 
 /** Latest columns: one lead piece large, two smaller ones set lower and to the right. */
 export default function JournalPreview() {
@@ -32,11 +32,9 @@ export default function JournalPreview() {
 
         <MotionReveal as="article" className="col-span-4 md:col-span-7">
           <Link href={`/journal/${lead.slug}/`} className="group block">
-            <img
-              src={withBasePath(lead.heroImage)}
-              alt=""
-              loading="lazy"
-              decoding="async"
+            <JournalMedia
+              heroImage={lead.heroImage}
+              heroVideo={lead.heroVideo}
               className="aspect-[16/10] w-full object-cover"
             />
             <p className="mt-6 text-label text-muted">
@@ -56,11 +54,9 @@ export default function JournalPreview() {
           {rest.map((a) => (
             <MotionReveal key={a.slug} as="article">
               <Link href={`/journal/${a.slug}/`} className="group block">
-                <img
-                  src={withBasePath(a.heroImage)}
-                  alt=""
-                  loading="lazy"
-                  decoding="async"
+                <JournalMedia
+                  heroImage={a.heroImage}
+                  heroVideo={a.heroVideo}
                   className="aspect-[4/3] w-full object-cover"
                 />
                 <p className="mt-5 text-label text-muted">

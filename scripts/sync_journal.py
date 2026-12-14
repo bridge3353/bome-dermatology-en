@@ -157,7 +157,7 @@ def normalize(source, today, allow_translation):
         }
     slug = source.get("slug") or "inbox-" + sha256(korean_title.encode()).hexdigest()[:12]
     word_count = sum(len(p.split()) for section in english["sections"] for p in section["paragraphs"])
-    return {
+    item = {
         "slug": slug,
         "title": english["title"], "koreanTitle": korean_title,
         "category": category, "categoryLabel": CATEGORIES[category],
@@ -173,6 +173,9 @@ def normalize(source, today, allow_translation):
         "relatedTreatmentSlugs": source.get("relatedTreatmentSlugs", []),
         "tags": source.get("tags", [CATEGORIES[category]]),
     }
+    if source.get("heroVideo"):
+        item["heroVideo"] = source["heroVideo"]
+    return item
 
 
 def string_list(value):
@@ -202,8 +205,12 @@ def validate(bundle):
         if source.scheme != "https" or not source.hostname:
             raise ValueError(f"{slug}: source must use an absolute HTTPS URL")
         image = article["heroImage"]
-        if not re.fullmatch(r"/images/(clinic|editorial)/[a-z0-9-]+\.png", image) or not (ROOT / "public" / image[1:]).is_file():
+        if not re.fullmatch(r"/images/(clinic|editorial|journal)/[a-z0-9-]+\.(png|jpg)", image) or not (ROOT / "public" / image[1:]).is_file():
             raise ValueError(f"{slug}: missing or invalid hero image {image}")
+        video = article.get("heroVideo")
+        if video is not None:
+            if not isinstance(video, str) or not re.fullmatch(r"/video/(?:[a-z0-9-]+/)*[a-z0-9-]+\.mp4", video) or not (ROOT / "public" / video[1:]).is_file():
+                raise ValueError(f"{slug}: missing or invalid hero video {video}")
         for field in ("keyTakeaways", "tags", "relatedTreatmentSlugs"):
             if not string_list(article[field]):
                 raise ValueError(f"{slug}: invalid {field}")

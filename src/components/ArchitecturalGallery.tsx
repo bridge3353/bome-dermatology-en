@@ -54,13 +54,27 @@ export default function ArchitecturalGallery({
               as="figure"
               className={`col-span-4 ${MOBILE[i % MOBILE.length]} md:ml-0 md:w-auto ${placement}`}
             >
-              <img
-                src={withBasePath(s.image)}
-                alt={s.caption || s.title}
-                loading="lazy"
-                decoding="async"
-                className={`w-full object-cover ${s.aspect === 'portrait' ? 'aspect-[3/4]' : 'aspect-[16/10]'}`}
-              />
+              {i === 0 ? (
+                <video
+                  src={withBasePath('/video/bome-lounge.mp4')}
+                  poster={withBasePath(s.image)}
+                  autoPlay
+                  muted
+                  loop
+                  playsInline
+                  preload="metadata"
+                  aria-label={s.caption || s.title}
+                  className={`w-full object-cover ${s.aspect === 'portrait' ? 'aspect-[3/4]' : 'aspect-[16/10]'}`}
+                />
+              ) : (
+                <img
+                  src={withBasePath(s.image)}
+                  alt={s.caption || s.title}
+                  loading="lazy"
+                  decoding="async"
+                  className={`w-full object-cover ${s.aspect === 'portrait' ? 'aspect-[3/4]' : 'aspect-[16/10]'}`}
+                />
+              )}
               <figcaption className="mt-3 max-w-[44ch] text-label text-muted">
                 <span className="font-medium text-ink">{s.title}</span>
                 {s.caption ? <span>. {s.caption}</span> : null}

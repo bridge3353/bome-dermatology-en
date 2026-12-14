@@ -8,6 +8,7 @@ import { TREATMENT_DEVICES } from '@/data/treatments';
 import { withBasePath } from '@/lib/assetPath';
 import { useSmoothScroll } from '../SmoothScrollProvider';
 import OpticalLaserCanvas from './OpticalLaserCanvas';
+import SkinDepthOpticsCanvas from './SkinDepthOpticsCanvas';
 
 type Beat = {
   id: string;
@@ -61,12 +62,11 @@ const BEATS: Beat[] = [
 const deviceBySlug = (slug: string) => TREATMENT_DEVICES.find((d) => d.slug === slug);
 
 /**
- * Dark optics chapter. A sticky stage (lounge film, optical beam, depth callout, active device card)
- * follows four narrative beats; each beat can be chosen by click or simply by scrolling past it.
+ * Dark optics chapter. A sticky skin-depth histological canvas, champagne optical beam,
+ * depth readout and active device plate follow four clinical beats on scroll or click.
  */
 export default function CinematicOpticsStage() {
   const [active, setActive] = useState(0);
-  const [filmFailed, setFilmFailed] = useState(false);
   const rootRef = useRef<HTMLElement | null>(null);
   const beatRefs = useRef<(HTMLElement | null)[]>([]);
   const lenis = useSmoothScroll();
@@ -121,34 +121,14 @@ export default function CinematicOpticsStage() {
       </div>
 
       <div className="page-x mx-auto flex max-w-page flex-col gap-x-10 pb-section pt-14 lg:grid lg:grid-cols-12 lg:items-start lg:pt-20">
-        {/* Cinema + optical laser stage: sticky beside the column on desktop, flows cleanly above on smaller screens */}
+        {/* Cinema + skin-depth anatomical optics stage */}
         <div className="h-[46svh] bg-[#14110F] lg:sticky lg:top-[var(--header-h)] lg:col-span-7 lg:h-[calc(100svh-var(--header-h)-3rem)]">
-          <div className="relative isolate h-full overflow-hidden">
-            <img
-              src={withBasePath('/images/clinic/lounge-wide.png')}
-              alt=""
-              aria-hidden
-              loading="lazy"
-              decoding="async"
-              className="absolute inset-0 -z-30 h-full w-full object-cover"
-            />
-            {!filmFailed ? (
-              <video
-                className="absolute inset-0 -z-20 h-full w-full object-cover"
-                src={withBasePath('/video/bome-lounge.mp4')}
-                poster={withBasePath('/images/clinic/lounge-wide.png')}
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-hidden
-                onError={() => setFilmFailed(true)}
-              />
-            ) : null}
-            <div aria-hidden className="scrim-optics absolute inset-0 -z-10" />
+          <div className="relative isolate h-full overflow-hidden bg-[#14110F]">
+            <div aria-hidden className="absolute inset-0 -z-20">
+              <SkinDepthOpticsCanvas beatIndex={active} />
+            </div>
             <div aria-hidden className="absolute inset-0 -z-10">
-              <OpticalLaserCanvas intensity={0.75 + active * 0.08} x={beat.beamX} />
+              <OpticalLaserCanvas intensity={0.42 + active * 0.08} x={beat.beamX} />
             </div>
 
             {/* Depth callout */}

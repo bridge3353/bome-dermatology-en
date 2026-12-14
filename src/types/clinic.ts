@@ -169,6 +169,7 @@ export interface JournalArticle {
   sourceUrl: string;
   excerpt: string;
   heroImage: string;
+  heroVideo?: string;
   keyTakeaways: string[];
   sections: JournalSection[];
   relatedTreatmentSlugs: string[];
