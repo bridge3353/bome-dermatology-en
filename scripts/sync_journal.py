@@ -17,6 +17,7 @@ WP = "https://bomeskin.co.kr/wp-json/wp/v2/posts"
 NAVER = "https://blog.naver.com/PostView.naver"
 REVIEWER = "Dr. Hyun-jung Kwon, M.D."
 CATEGORIES = {
+    "doctor-column": "Doctor's Column",
     "medical-column": "Medical Columns",
     "device-science": "Device Science",
     "barrier-recovery": "Skin Barrier & Recovery",
@@ -83,7 +84,11 @@ def naver_source(url):
     if not title or not body:
         raise ValueError(f"Could not identify the Naver post title and body at {direct_url}")
     paragraphs = body.select(".se-text-paragraph, p") or [body]
+    timestamp = document.select_one(".se_publishDate, ._postAddDate")
+    match = re.search(r"(\d{4})\.\s*(\d{1,2})\.\s*(\d{1,2})", timestamp.get_text(" ", strip=True)) if timestamp else None
     return {
+        **({"publishedAt": date(*map(int, match.groups())).isoformat()} if match else {}),
+        "naverLogNo": log_no,
         "slug": f"naver-{blog_id.lower().replace('_', '-')}-{log_no}",
         "koreanTitle": title.get_text(" ", strip=True),
         "body": "\n\n".join(p.get_text(" ", strip=True) for p in paragraphs),
@@ -173,6 +178,11 @@ def normalize(source, today, allow_translation):
         "relatedTreatmentSlugs": source.get("relatedTreatmentSlugs", []),
         "tags": source.get("tags", [CATEGORIES[category]]),
     }
+    for field in ("summaryHighlights", "faqs"):
+        if field in english:
+            item[field] = english[field]
+    if source.get("naverLogNo"):
+        item["naverLogNo"] = source["naverLogNo"]
     if source.get("heroVideo"):
         item["heroVideo"] = source["heroVideo"]
     return item
@@ -184,7 +194,9 @@ def string_list(value):
 
 def validate(bundle):
     required = "slug title koreanTitle category categoryLabel publishedAt syncedAt readTime author reviewedBy sourceType sourceLabel sourceUrl excerpt heroImage".split()
-    known = {path.stem for path in (ROOT / "public/images/devices").glob("*.png")}
+    treatment_source = (ROOT / "src/data/treatments.ts").read_text(encoding="utf-8")
+    known = set(re.findall(r"""(?:slug|"slug"):\s*['"]([a-z0-9-]+)['"]""", treatment_source))
+    seen_naver = set()
     seen = set()
     date.fromisoformat(bundle["manifest"]["lastSyncedAt"])
     for article in bundle["articles"]:
@@ -204,6 +216,24 @@ def validate(bundle):
         source = urlparse(article["sourceUrl"])
         if source.scheme != "https" or not source.hostname:
             raise ValueError(f"{slug}: source must use an absolute HTTPS URL")
+        log_no = article.get("naverLogNo")
+        if article["category"] == "doctor-column" and log_no is None:
+            raise ValueError(f"{slug}: doctor columns require a Naver post number")
+        if log_no is not None:
+            if (not isinstance(log_no, str) or not log_no.isascii() or not log_no.isdigit()
+                    or log_no in seen_naver or article["sourceType"] != "naver-blog"
+                    or source.hostname not in {"blog.naver.com", "m.blog.naver.com"}
+                    or log_no not in (parse_qs(source.query).get("logNo", []) + source.path.strip("/").split("/")[-1:])):
+                raise ValueError(f"{slug}: invalid or duplicate Naver post number")
+            seen_naver.add(log_no)
+        for field, keys in (("summaryHighlights", ("label", "text")), ("faqs", ("question", "answer"))):
+            if field in article:
+                entries = article[field]
+                if not isinstance(entries, list) or not entries or any(
+                    not isinstance(entry, dict) or not string_list([entry.get(key) for key in keys])
+                    for entry in entries
+                ):
+                    raise ValueError(f"{slug}: invalid {field}")
         image = article["heroImage"]
         if not re.fullmatch(r"/images/(clinic|editorial|journal)/[a-z0-9-]+\.(png|jpg)", image) or not (ROOT / "public" / image[1:]).is_file():
             raise ValueError(f"{slug}: missing or invalid hero image {image}")
@@ -221,6 +251,15 @@ def validate(bundle):
         for section in article["sections"]:
             if not isinstance(section.get("heading"), str) or not section["heading"].strip() or not string_list(section["paragraphs"]) or not section["paragraphs"]:
                 raise ValueError(f"{slug}: invalid journal section")
+            if "comparisonTable" in section:
+                table = section["comparisonTable"]
+                if (not isinstance(table, dict) or not string_list(table.get("headers"))
+                        or len(table["headers"]) < 2 or not isinstance(table.get("rows"), list)
+                        or not table["rows"] or any(
+                            not string_list(row) or len(row) != len(table["headers"])
+                            for row in table["rows"]
+                        ) or ("caption" in table and not string_list([table["caption"]]))):
+                    raise ValueError(f"{slug}: invalid comparison table")
 
 
 def main():

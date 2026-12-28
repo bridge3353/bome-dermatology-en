@@ -12,7 +12,7 @@ import { useSmoothScroll } from './SmoothScrollProvider';
 
 const NAV = [
   { href: '/about/', label: 'Clinic' },
-  { href: '/specialist/', label: 'Specialist' },
+  { href: '/specialist/', label: 'Dermatologists' },
   { href: '/treatments/', label: 'Treatments' },
   { href: '/journal/', label: 'Journal' },
   { href: '/visit/', label: 'Visit' },
@@ -27,23 +27,32 @@ const CATEGORIES: TreatmentCategory[] = [
 
 const DEVICE_GROUPS = CATEGORIES.map((category) => ({
   category,
-  devices: TREATMENT_DEVICES.filter((d) => d.category === category).map(({ slug, name, manufacturer }) => ({
+  devices: TREATMENT_DEVICES.filter((d) => d.category === category).map(({ slug, name, manufacturer, modality, isNew }) => ({
     slug,
     name,
     manufacturer,
+    // Non-device modalities carry a quiet italic note so boosters read apart from the hardware.
+    note: isNew ? 'New' : modality && modality !== 'Medical Device' ? modality : undefined,
   })),
 }));
 
 const CARE_LABELS: Record<string, string> = {
   'co2-laser': 'CO2 Laser',
   botox: 'Botox',
-  'inflammation-care': 'Inflammation Care',
-  'medical-skincare': 'Skincare',
+  'inflammation-care': 'Targeted Acne & Inflammation Care',
+  hydrafacial: 'HydraFacial MD',
+  'medical-skincare': 'Medical-Grade Barrier Skincare',
 };
-const CARE_ITEMS = (CLINIC_PROFILE.additionalMedicalCare ?? []).map((c) => ({ id: c.id, label: CARE_LABELS[c.id] ?? c.name }));
-const MEDICAL_CARE = CARE_ITEMS.length
-  ? CARE_ITEMS
-  : Object.entries(CARE_LABELS).map(([id, label]) => ({ id, label }));
+const MEDICAL_CARE = (CLINIC_PROFILE.additionalMedicalCare ?? []).map((c) => ({
+  id: c.id,
+  label: CARE_LABELS[c.id] ?? c.name,
+  href: c.id === 'hydrafacial' ? '/treatments/hydrafacial/' : '/treatments/#medical-care',
+  isNew: c.id === 'hydrafacial' || /newly introduced/i.test(c.category),
+}));
+
+function ModalityNote({ children }: { children: string }) {
+  return <span className="ml-1.5 whitespace-nowrap font-serif text-label italic text-bronze">{children}</span>;
+}
 
 function isActive(pathname: string, href: string) {
   const clean = href.replace(/\/$/, '');
@@ -248,7 +257,7 @@ export default function SiteHeader() {
           }`}
           data-lenis-prevent
         >
-          <div className="page-x mx-auto grid max-w-page grid-cols-12 gap-x-8 pb-12 pt-10">
+          <div className="page-x mx-auto grid max-h-[calc(100vh-var(--header-h))] max-w-page grid-cols-12 gap-x-8 overflow-y-auto pb-12 pt-10">
             <nav aria-label="Medical devices" className="col-span-8 grid grid-cols-4 gap-x-8">
               {DEVICE_GROUPS.map((g) => (
                 <div key={g.category}>
@@ -256,14 +265,15 @@ export default function SiteHeader() {
                     {g.category}
                     <span className="tabular font-sans text-label text-muted">{g.devices.length}</span>
                   </p>
-                  <ul className="mt-5 flex flex-col gap-3.5">
+                  <ul className={`mt-5 flex flex-col ${g.devices.length > 6 ? 'gap-2' : 'gap-3.5'}`}>
                     {g.devices.map((d) => (
                       <li key={d.slug}>
-                        <Link href={`/treatments/${d.slug}/`} onClick={closeMega} className="group block">
-                          <span className="block text-[15px] font-medium leading-snug group-hover:underline group-hover:underline-offset-4">
+                        <Link href={`/treatments/${d.slug}/`} onClick={closeMega} className="group block leading-snug">
+                          <span className="line-clamp-2 text-[15px] font-medium group-hover:underline group-hover:underline-offset-4">
                             {d.name}
+                            {d.note ? <ModalityNote>{d.note}</ModalityNote> : null}
                           </span>
-                          <span className="block text-label text-muted">{d.manufacturer}</span>
+                          <span className="block truncate text-label text-muted">{d.manufacturer}</span>
                         </Link>
                       </li>
                     ))}
@@ -286,19 +296,20 @@ export default function SiteHeader() {
                 </ul>
               </div>
               <div>
-                <p className="font-serif text-[1.35rem] leading-tight">Medical Dermatology</p>
+                <p className="font-serif text-[1.35rem] leading-tight">Medical Dermatology &amp; Skincare</p>
                 <ul className="mt-5 flex flex-col gap-3">
                   {MEDICAL_CARE.map((c) => (
-                    <li key={c.id}>
-                      <Link href="/treatments/#medical-care" onClick={closeMega} className="text-[15px] leading-snug hover:underline hover:underline-offset-4">
+                    <li key={c.id} className="leading-snug">
+                      <Link href={c.href} onClick={closeMega} className="text-[15px] hover:underline hover:underline-offset-4">
                         {c.label}
                       </Link>
+                      {c.isNew ? <ModalityNote>New</ModalityNote> : null}
                     </li>
                   ))}
                 </ul>
               </div>
               <Link href="/treatments/" onClick={closeMega} className="btn-ink col-span-2 mt-8">
-                View all {TREATMENT_DEVICES.length} systems
+                View all {TREATMENT_DEVICES.length} treatments
               </Link>
             </div>
           </div>
@@ -355,23 +366,34 @@ export default function SiteHeader() {
                               <Link
                                 href={`/treatments/${d.slug}/`}
                                 onClick={() => setMenuOpen(false)}
-                                className="block py-1.5 text-body font-medium text-ink"
+                                className="block py-1.5 text-body font-medium leading-snug text-ink"
                               >
                                 {d.name}
+                                {d.note ? <ModalityNote>{d.note}</ModalityNote> : null}
                               </Link>
                             </li>
                           ))}
                         </ul>
                       </div>
                     ))}
-                    <div className="flex flex-col gap-1 text-body">
-                      <Link href="/treatments/#signature" onClick={() => setMenuOpen(false)} className="link-quiet py-1.5 text-ink">
-                        Signature protocols
-                      </Link>
-                      <Link href="/treatments/#medical-care" onClick={() => setMenuOpen(false)} className="link-quiet py-1.5 text-ink">
-                        Medical dermatology
-                      </Link>
+                    <div className="mb-6">
+                      <p className="text-label text-muted">
+                        Medical Dermatology &amp; Skincare · <span className="tabular">{MEDICAL_CARE.length}</span>
+                      </p>
+                      <ul className="mt-2 flex flex-col">
+                        {MEDICAL_CARE.map((c) => (
+                          <li key={c.id}>
+                            <Link href={c.href} onClick={() => setMenuOpen(false)} className="block py-1.5 text-body font-medium leading-snug text-ink">
+                              {c.label}
+                              {c.isNew ? <ModalityNote>New</ModalityNote> : null}
+                            </Link>
+                          </li>
+                        ))}
+                      </ul>
                     </div>
+                    <Link href="/treatments/#signature" onClick={() => setMenuOpen(false)} className="link-quiet py-1.5 text-body text-ink">
+                      Signature protocols
+                    </Link>
                   </div>
                 </li>
               ) : (

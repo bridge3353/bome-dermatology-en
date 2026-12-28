@@ -5,7 +5,7 @@ import { useId, useRef, useState, type KeyboardEvent } from 'react';
 import { withBasePath } from '@/lib/assetPath';
 import { SKIN_LAYERS, type SkinLayerId } from './layers';
 
-export type LayerDevice = { slug: string; name: string; image: string; shortTagline: string };
+export type LayerDevice = { slug: string; name: string; image: string; shortTagline: string; modality?: string; isNew?: boolean };
 
 type Props = { deviceMap: Record<SkinLayerId, LayerDevice[]> };
 
@@ -114,11 +114,18 @@ export default function LayerExplorer({ deviceMap }: Props) {
 
         {devices.length > 0 ? (
           <div className="mt-9 grid gap-6 sm:grid-cols-12 sm:items-start">
+            {devices.length > 1 ? (
+              <p className="tabular text-small text-muted sm:col-span-12">
+                {devices.length} treatments planned around this depth
+              </p>
+            ) : null}
             <ul
-              className={`grid gap-4 ${
+              className={`grid ${
                 devices.length === 1
-                  ? 'grid-cols-1 sm:col-span-5'
-                  : 'grid-cols-2 sm:col-span-12 sm:grid-cols-4'
+                  ? 'grid-cols-1 gap-4 sm:col-span-5'
+                  : `gap-x-4 sm:col-span-12 ${
+                      devices.length > 4 ? 'grid-cols-3 gap-y-5 lg:grid-cols-4' : 'grid-cols-2 gap-y-4 sm:grid-cols-4'
+                    }`
               }`}
             >
               {devices.map((d) => (
@@ -127,13 +134,16 @@ export default function LayerExplorer({ deviceMap }: Props) {
                     <div className="studio-stage">
                       <img
                         src={withBasePath(d.image)}
-                        alt={`${d.name} device`}
+                        alt={`${d.name}${d.modality ? `, ${d.modality.toLowerCase()}` : ' device'}`}
                         loading="lazy"
                         decoding="async"
                         className="group-hover:scale-[1.04]"
                       />
                     </div>
-                    <p className="mt-3 text-[15px] font-medium leading-snug text-ink group-hover:underline">{d.name}</p>
+                    <p className="mt-3 line-clamp-2 text-[15px] font-medium leading-snug text-ink group-hover:underline">{d.name}</p>
+                    {d.isNew || d.modality ? (
+                      <p className="mt-0.5 font-serif text-label italic leading-snug text-bronze">{d.isNew ? 'New' : d.modality}</p>
+                    ) : null}
                   </Link>
                 </li>
               ))}

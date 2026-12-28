@@ -9,6 +9,8 @@ export function toCatalogueDevices(): CatalogueDevice[] {
     koreanName: d.koreanName,
     manufacturer: d.manufacturer,
     category: d.category,
+    modality: d.modality,
+    ...(d.isNew ? { isNew: true } : {}),
     shortTagline: d.shortTagline,
     image: d.image,
     sessionTime: d.sessionTime,

@@ -2,7 +2,7 @@
 
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
-import type { TreatmentCategory } from '@/types/clinic';
+import type { TreatmentCategory, TreatmentModality } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 
 export type CatalogueDevice = {
@@ -11,6 +11,8 @@ export type CatalogueDevice = {
   koreanName: string;
   manufacturer: string;
   category: TreatmentCategory;
+  modality?: TreatmentModality;
+  isNew?: boolean;
   shortTagline: string;
   image: string;
   sessionTime: string;
@@ -43,7 +45,7 @@ export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devi
 
   return (
     <div>
-      <div role="group" aria-label="Filter devices by category" className="flex flex-wrap gap-2">
+      <div role="group" aria-label="Filter treatments by category" className="flex flex-wrap gap-2">
         {FILTERS.map((f) => {
           const on = f === filter;
           return (
@@ -64,7 +66,7 @@ export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devi
       </div>
 
       <p className="sr-only" aria-live="polite">
-        Showing {visible.length} {visible.length === 1 ? 'device' : 'devices'}
+        Showing {visible.length} {visible.length === 1 ? 'treatment' : 'treatments'}
       </p>
 
       <ul className="mt-12 grid grid-cols-2 gap-x-5 gap-y-14 md:mt-16 md:grid-cols-3 md:gap-x-8 lg:gap-y-20">
@@ -83,7 +85,8 @@ export default function DeviceCatalogue({ devices, headingLevel = 'h3' }: { devi
                 {d.name}
               </Heading>
               <p className="mt-1 text-label text-muted">
-                {d.manufacturer} · {d.category}
+                {d.manufacturer} · {d.modality ?? d.category}
+                {d.isNew ? <span className="font-serif italic text-bronze"> · Newly Introduced</span> : null}
               </p>
               <p className="mt-3 hidden max-w-[36ch] text-[15px] leading-relaxed text-muted sm:block">{d.shortTagline}</p>
               <p className="mt-3 flex items-center justify-between gap-3 text-label text-muted transition-colors duration-300 ease-quiet group-hover:text-ink">

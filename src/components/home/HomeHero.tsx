@@ -4,7 +4,8 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { CLINIC_PROFILE } from '@/data/clinic';
+import { CLINIC_PROFILE, DOCTOR_PROFILES } from '@/data/clinic';
+import { TREATMENT_DEVICES } from '@/data/treatments';
 import { withBasePath } from '@/lib/assetPath';
 import BookButton from '../BookButton';
 
@@ -101,7 +102,10 @@ export default function HomeHero() {
       <div className="absolute inset-x-0 top-[var(--header-h)] hidden h-[3.25rem] bg-[#14110F]/65 lg:block">
         <div className="page-x mx-auto grid h-full max-w-page grid-cols-3 items-center text-small text-field-ink">
           <p>Apgujeong Exit 4 · Seoul</p>
-          <p className="pl-6">Board-certified dermatologist{pct ? ` · Top ${pct}` : ''}</p>
+          <p className="pl-6">
+            {DOCTOR_PROFILES.length === 2 ? 'Two board-certified dermatologists' : 'Board-certified dermatologists'}
+            {pct ? ` · Top ${pct}` : ''}
+          </p>
           <nav aria-label="Home chapters" className="pl-6">
             <ul className="flex justify-end gap-6">
               {CHAPTERS.map((c) => (
@@ -124,13 +128,13 @@ export default function HomeHero() {
           </h1>
           <div className="flex flex-col items-start gap-6 lg:self-center lg:pl-6">
             <p className="max-w-[36ch] text-body text-field-ink">
-              Every plan begins with a diagnosis by Dr. Hyun-jung Kwon, a board-certified dermatologist, then a
-              system matched to the depth it reaches.
+              Every plan begins with a diagnosis by one of our two board-certified dermatologists, Dr. Hyun-jung Kwon
+              or Dr. Soo-yi Choi, then a treatment matched to the depth it reaches.
             </p>
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
               <BookButton variant="paper" />
               <Link href="/treatments/" className="link-quiet text-small font-medium text-field-ink">
-                Explore 12 devices
+                Explore <span className="tabular">{TREATMENT_DEVICES.length}</span> treatments
               </Link>
             </div>
           </div>

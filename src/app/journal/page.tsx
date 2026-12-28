@@ -8,7 +8,7 @@ import ConciergeRow from '@/components/ConciergeRow';
 export const metadata: Metadata = {
   title: 'Journal: dermatology columns from Seoul',
   description:
-    'Medical columns, device science, skin barrier care and clinic updates from BOMÉ Dermatologic Clinic, translated from Korean and reviewed by Dr. Hyun-jung Kwon, M.D.',
+    'Medical columns, device science, skin barrier care and clinic updates from BOMÉ Dermatologic Clinic, translated from Korean and reviewed by our board-certified dermatologists.',
 };
 
 export default function JournalPage() {
@@ -33,7 +33,7 @@ export default function JournalPage() {
     <>
       <PageIntro
         title="Journal from the consulting room"
-        lead="Columns Dr. Kwon writes for her Korean patients, brought into English with the original title kept beside each one."
+        lead="Columns written by BOMÉ's board-certified dermatologists for Korean patients, brought into English with the original title kept beside each one."
       />
       <section className="pb-section pt-16 md:pt-24" aria-label="Journal entries">
         <div className="page-x mx-auto max-w-page">

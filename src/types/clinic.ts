@@ -4,7 +4,13 @@ export type TreatmentCategory =
   | 'Regenerative & Stem Cell'
   | 'Diagnostics & Recovery';
 
+export type TreatmentModality =
+  | 'Medical Device'
+  | 'Skin Booster'
+  | 'Medical Skincare';
+
 export type JournalCategory =
+  | 'doctor-column'
   | 'medical-column'
   | 'device-science'
   | 'barrier-recovery'
@@ -73,12 +79,14 @@ export interface DoctorProfile {
   credentials: string;
   role: string;
   portraitImage: string;
-  signatureImage: string;
+  signatureImage?: string;
+  specialtyFocus?: string;
   headline: string;
   philosophyLead: string;
   greetingParagraphs: string[];
   highlights: string[];
   societies: string[];
+  formerRoles?: string[];
   consultationPrinciples: {
     title: string;
     description: string;
@@ -98,6 +106,8 @@ export interface TreatmentDevice {
   koreanName: string;
   manufacturer: string;
   category: TreatmentCategory;
+  modality?: TreatmentModality;
+  isNew?: boolean;
   shortTagline: string;
   headlineSummary: string;
   image: string;
@@ -148,9 +158,16 @@ export interface SignatureProtocol {
   clinicalRationale: string;
 }
 
+export interface JournalComparisonTable {
+  caption?: string;
+  headers: string[];
+  rows: string[][];
+}
+
 export interface JournalSection {
   heading: string;
   paragraphs: string[];
+  comparisonTable?: JournalComparisonTable;
 }
 
 export interface JournalArticle {
@@ -167,11 +184,20 @@ export interface JournalArticle {
   sourceType: 'naver-blog' | 'wordpress' | 'clinical-desk';
   sourceLabel: string;
   sourceUrl: string;
+  naverLogNo?: string;
   excerpt: string;
   heroImage: string;
   heroVideo?: string;
+  summaryHighlights?: {
+    label: string;
+    text: string;
+  }[];
   keyTakeaways: string[];
   sections: JournalSection[];
+  faqs?: {
+    question: string;
+    answer: string;
+  }[];
   relatedTreatmentSlugs: string[];
   tags: string[];
 }

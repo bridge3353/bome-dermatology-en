@@ -150,7 +150,7 @@ export default function BookingDrawer({ open, presetSlug, onClose }: Props) {
       >
         <div className="flex items-start justify-between gap-6 px-6 pb-2 pt-7 md:px-10 md:pt-10">
           <h2 id={titleId} className="text-h3 leading-tight">
-            Request a consultation with Dr. Kwon
+            Request a consultation
           </h2>
           <button type="button" onClick={onClose} className="-mr-2 -mt-1 p-2 text-ink hover:text-bronze" aria-label="Close">
             <X size={22} strokeWidth={1.5} />

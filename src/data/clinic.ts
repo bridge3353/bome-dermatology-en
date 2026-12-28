@@ -65,8 +65,8 @@ export const CLINIC_PROFILE: ClinicProfile = {
   ],
   "specialistHighlight": {
     "statLabel": "About 2% of physicians in Korea are board-certified dermatologists",
-    "headline": "Board-certified care at every step",
-    "description": "Dr. Hyun-jung Kwon oversees 3D assessment where appropriate, energy calibration, treatment and recovery.",
+    "headline": "Dr. Hyun-jung Kwon & Dr. Soo-yi Choi — Two Board-Certified Dermatologists",
+    "description": "A board-certified dermatologist personally assesses your skin, plans and performs physician procedures, and guides your recovery.",
     "guarantees": [
       "Specialist-led assessment",
       "Individualized treatment planning",
@@ -144,7 +144,7 @@ export const CLINIC_PROFILE: ClinicProfile = {
       "koreanName": "보톡스",
       "category": "Injectable Treatment",
       "summary": "Individualized botulinum toxin treatment for expression lines, jawline contour or excessive sweating.",
-      "clinicalScope": "Dr. Kwon assesses facial movement, jaw muscle anatomy or the area affected by excessive sweating and selects the injection sites and dose accordingly."
+      "clinicalScope": "Your dermatologist assesses facial movement, jaw muscle anatomy or the area affected by excessive sweating and selects the injection sites and dose accordingly."
     },
     {
       "id": "inflammation-care",
@@ -153,6 +153,14 @@ export const CLINIC_PROFILE: ClinicProfile = {
       "category": "Acne Care",
       "summary": "A localized intralesional injection for selected acutely inflamed acne nodules or cysts.",
       "clinicalScope": "The dermatologist assesses whether an injection is appropriate to reduce local inflammation, which can contribute to scarring."
+    },
+    {
+      "id": "hydrafacial",
+      "name": "HydraFacial MD",
+      "koreanName": "하이드라페이셜",
+      "category": "Newly Introduced Medical Skincare",
+      "summary": "Vortex-Fusion skincare for gentle pore cleansing, hydration and antioxidant care.",
+      "clinicalScope": "The dermatologist selects a three-step sequence around compatible procedures or a five-step standalone protocol based on skin sensitivity and barrier condition."
     },
     {
       "id": "medical-skincare",
@@ -183,7 +191,7 @@ export const DOCTOR_PROFILE: DoctorProfile = {
   "name": "Dr. Hyun-jung Kwon, M.D.",
   "koreanName": "권현정 대표원장",
   "credentials": "Board-Certified Dermatologist",
-  "role": "Medical Director",
+  "role": "Chief Director & Founder",
   "portraitImage": "/images/doctor/dr-kwon.png",
   "signatureImage": "/images/brand/doctor-sign.svg",
   "headline": "Dermatology guided by skin health and individual anatomy",
@@ -205,6 +213,7 @@ export const DOCTOR_PROFILE: DoctorProfile = {
     "Korean Society of Skin Phenotype Research",
     "Korean Skin Anti-Aging Research Society"
   ],
+  "formerRoles": ["Former Director at Lim Ee-seok Thema Dermatology Sinsa"],
   "consultationPrinciples": [
     {
       "title": "Assess the concern",
@@ -222,6 +231,54 @@ export const DOCTOR_PROFILE: DoctorProfile = {
 };
 
 // Candidate combinations for consultation. Device selection is individualized.
+export const DOCTOR_PROFILES: DoctorProfile[] = [
+  DOCTOR_PROFILE,
+  {
+    "name": "Dr. Soo-yi Choi, M.D.",
+    "koreanName": "최수이 원장",
+    "credentials": "Board-Certified Dermatologist",
+    "role": "Director",
+    "portraitImage": "/images/doctor/dr-choi.png",
+    "signatureImage": "/images/brand/dr-choi-sign.svg",
+    "specialtyFocus": "Anatomical Lifting, Pigment Laser Precision & Clinical Barrier Dermatology",
+    "headline": "Treatment planning grounded in anatomy, pigmentation and skin barrier health",
+    "philosophyLead": "I start by identifying the tissue layer or skin condition that explains your concern. That diagnosis guides the treatment, its intensity and its timing.",
+    "greetingParagraphs": [
+      "I am Soo-yi Choi, a board-certified dermatologist at BOMÉ. I examine facial anatomy before planning lifting and assess pigment depth and skin reactivity before choosing a laser.",
+      "I personally assess and perform physician procedures and review how your skin responds. If inflammation or sensitivity changes the plan, I explain which care to prioritize and when we can reassess."
+    ],
+    "highlights": [
+      "Director at BOMÉ Dermatologic Clinic",
+      "Board-Certified Dermatologist"
+    ],
+    "societies": [
+      "Full Member, The Korean Dermatological Association (대한피부과학회 정회원)",
+      "Full Member, Association of Korean Dermatologists (대한피부과의사회 정회원)",
+      "Full Member, Korean Association for Anti-Aging Dermatology (대한피부항노화학회 정회원)",
+      "Full Member, Korean Society of Dermatologic Laser Surgery (대한피부레이저학회 정회원)",
+      "Full Member, Korean Society for Clinical Therapeutic Dermatology (대한임상피부치료연구회 정회원)"
+    ],
+    "formerRoles": [
+      "Former Director, Yonsei Bombit Dermatology Clinic (전) 연세봄빛피부과 원장)",
+      "Former Director, Galleria Dermatology Clinic — Gangdong-Songpa (전) 갤러리아피부과 강동송파점 원장)"
+    ],
+    "consultationPrinciples": [
+      {
+        "title": "Map the anatomy",
+        "description": "Assess tissue thickness, contour and facial movement before selecting a lifting target."
+      },
+      {
+        "title": "Identify the source of pigment",
+        "description": "Review pigment pattern and skin reactivity before choosing a wavelength or setting."
+      },
+      {
+        "title": "Plan for recovery",
+        "description": "Review barrier condition before treatment and use follow-up findings to guide the next visit."
+      }
+    ]
+  },
+];
+
 export const SIGNATURE_PROTOCOLS: SignatureProtocol[] = [
   {
     "slug": "bome-architecture-lift",

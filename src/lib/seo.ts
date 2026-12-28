@@ -1,4 +1,4 @@
-import { CLINIC_PROFILE, DOCTOR_PROFILE } from '../data/clinic';
+import { CLINIC_PROFILE, DOCTOR_PROFILES } from '../data/clinic';
 import type { JournalArticle, TreatmentDevice } from '../types/clinic';
 
 const context = 'https://schema.org';
@@ -10,7 +10,9 @@ function siteUrl(path: string): string | undefined {
 }
 
 const clinicId = `${CLINIC_PROFILE.koreanSiteUrl}#clinic`;
-const physicianId = `${CLINIC_PROFILE.koreanSiteUrl}aboutus/#hyun-jung-kwon`;
+const physicianIds = ['hyun-jung-kwon', 'soo-yi-choi'].map(
+  (slug) => `${CLINIC_PROFILE.koreanSiteUrl}aboutus/#${slug}`,
+);
 const dermatology = 'https://schema.org/Dermatology';
 
 export function buildClinicJsonLd() {
@@ -33,26 +35,26 @@ export function buildClinicJsonLd() {
     },
     openingHours: ['Mo,Tu,Th,Fr 10:00-13:00', 'Mo,Th,Fr 14:00-19:00', 'Tu 14:00-20:00', 'Sa 10:00-15:00'],
     hasMap: [CLINIC_PROFILE.naverMapUrl, CLINIC_PROFILE.kakaoMapUrl],
-    employee: { '@id': physicianId },
+    employee: physicianIds.map((id) => ({ '@id': id })),
   };
 }
 
 export function buildPhysicianJsonLd() {
-  return {
+  return DOCTOR_PROFILES.map((doctor, index) => ({
     '@context': context,
-    '@type': ['Person', 'IndividualPhysician'],
-    '@id': physicianId,
-    name: 'Hyun-jung Kwon',
-    alternateName: '권현정',
+    '@type': ['Person', 'Physician'],
+    '@id': physicianIds[index],
+    name: doctor.name,
+    alternateName: doctor.koreanName,
     honorificPrefix: 'Dr.',
     honorificSuffix: 'M.D.',
-    jobTitle: DOCTOR_PROFILE.credentials,
+    jobTitle: `${doctor.role}, ${doctor.credentials}`,
     url: siteUrl('/specialist/') ?? `${CLINIC_PROFILE.koreanSiteUrl}aboutus/`,
-    image: siteUrl(DOCTOR_PROFILE.portraitImage),
+    image: siteUrl(doctor.portraitImage),
     medicalSpecialty: dermatology,
     worksFor: { '@id': clinicId },
-    memberOf: DOCTOR_PROFILE.societies.map((name) => ({ '@type': 'Organization', name })),
-  };
+    memberOf: doctor.societies.map((name) => ({ '@type': 'Organization', name })),
+  }));
 }
 
 export function buildProcedureJsonLd(device: TreatmentDevice) {
@@ -66,6 +68,7 @@ export function buildProcedureJsonLd(device: TreatmentDevice) {
     description: device.headlineSummary,
     image: siteUrl(device.image),
     relevantSpecialty: dermatology,
+    ...(device.slug === 'hydrafacial' && { procedureType: 'https://schema.org/NoninvasiveProcedure' }),
   };
 }
 
@@ -83,7 +86,19 @@ export function buildJournalJsonLd(article: JournalArticle) {
     image: siteUrl(article.heroImage),
     citation: article.sourceUrl,
     articleSection: article.categoryLabel,
-    author: { '@type': 'Organization', name: article.author },
+    author: article.category === 'doctor-column' && article.author === DOCTOR_PROFILES[0].name
+      ? { '@type': 'Person', '@id': physicianIds[0], name: article.author }
+      : { '@type': 'Organization', name: article.author },
+    ...(article.category === 'doctor-column' && {
+      identifier: article.naverLogNo
+        ? { '@type': 'PropertyValue', propertyID: 'Naver Blog logNo', value: article.naverLogNo }
+        : undefined,
+      keywords: article.tags,
+      about: article.relatedTreatmentSlugs.flatMap((slug) => {
+        const treatmentUrl = siteUrl(`/treatments/${slug}/`);
+        return treatmentUrl ? [{ '@id': `${treatmentUrl}#procedure` }] : [];
+      }),
+    }),
     publisher: { '@id': clinicId, '@type': 'MedicalClinic', name: CLINIC_PROFILE.brandName },
   };
 }

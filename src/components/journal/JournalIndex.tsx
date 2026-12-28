@@ -24,7 +24,10 @@ export type JournalCard = {
 export default function JournalIndex({ articles }: { articles: JournalCard[] }) {
   const [filter, setFilter] = useState<JournalCategory | 'all'>('all');
   const visible = useMemo(
-    () => (filter === 'all' ? articles : articles.filter((a) => a.category === filter)),
+    () =>
+      (filter === 'all' ? articles : articles.filter((a) => a.category === filter))
+        .slice()
+        .sort((x, y) => y.publishedAt.localeCompare(x.publishedAt)),
     [articles, filter],
   );
 
@@ -69,7 +72,8 @@ export default function JournalIndex({ articles }: { articles: JournalCard[] }) 
                     className={`w-full object-cover ${i % 3 === 0 ? 'aspect-[16/10]' : 'aspect-[4/3]'}`}
                   />
                   <p className="mt-6 text-label text-muted">
-                    {a.categoryLabel} · {formatDate(a.publishedAt)} · {a.readTime}
+                    {a.category === 'doctor-column' ? <span className="font-serif italic text-bronze">Doctor&apos;s Column · </span> : `${a.categoryLabel} · `}
+                    {formatDate(a.publishedAt)} · {a.readTime}
                   </p>
                   <h2 className="mt-3 max-w-[26ch] text-h3 group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
                     {a.title}

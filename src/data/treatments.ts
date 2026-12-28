@@ -6,6 +6,11 @@ interface DeviceDetails {
   koreanName: string;
   manufacturer: string;
   category: TreatmentCategory;
+  modality?: TreatmentDevice['modality'];
+  isNew?: boolean;
+  sessionTime?: string;
+  anesthesia?: string;
+  recommendedCycle?: string;
   mechanism: string;
   concerns: [string, string][];
   components: [string, string, string, string][];
@@ -543,6 +548,345 @@ const details: DeviceDetails[] = [
       "The clinic describes Ole Wave as using mechanical shock waves. Focused ultrasound lifting creates localized thermal effects."
     ],
     category: contour },
+    {
+      "slug": "coolsoniq",
+      "name": "CoolSoniq",
+      "koreanName": "쿨소닉",
+      "manufacturer": "ASTERASYS",
+      "category": contour,
+      "modality": "Medical Device",
+      "mechanism": "Pen-type HIFU with Active Contact Cooling delivers focused ultrasound through a small round contact tip.",
+      "concerns": [
+        [
+          "Narrow cheek contours",
+          "Assess isolated lower-cheek pockets and tissue above the nasolabial folds."
+        ]
+      ],
+      "components": [
+        [
+          "ACC pen tip",
+          "Selected focal plane",
+          "Small round HIFU tip",
+          "Place focal ultrasound in mapped pockets while cooling the skin contact surface."
+        ]
+      ],
+      "note": "Dr. Kwon uses Ultherapy PRIME for broad, imaging-guided passes and considers CoolSoniq for small contours that are difficult to approach with a larger handpiece.",
+      "links": [
+        "ultherapy-prime",
+        "vectra-h2"
+      ],
+      "recovery": "Temporary redness, tenderness or swelling may occur.",
+      "faq": [
+        "Does cooling eliminate discomfort?",
+        "Contact cooling can improve comfort. Sensation still varies by treatment area and settings."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Discuss comfort measures before treatment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
+    {
+      "slug": "exion",
+      "name": "BTL EXION",
+      "koreanName": "엑시온",
+      "manufacturer": "BTL Aesthetics",
+      "category": contour,
+      "modality": "Medical Device",
+      "mechanism": "EXION combines AI-controlled fractional monopolar RF microneedling with a separate non-invasive RF and targeted ultrasound applicator.",
+      "concerns": [
+        [
+          "Laxity with enlarged pores or acne scars",
+          "Assess skin thickness, fat distribution and whether pore enlargement accompanies lower-face laxity."
+        ]
+      ],
+      "components": [
+        [
+          "EXION Fractional RF",
+          "Dermis and selected deeper thermal targets",
+          "Gold-coated needles with optional extended mode",
+          "Adjust needle depth and energy by region. Extended mode extends the thermal effect for selected tightening targets."
+        ],
+        [
+          "Non-invasive handpiece",
+          "Cutaneous and subcutaneous targets",
+          "RF and targeted ultrasound",
+          "Offer a surface-applied option when microneedling is unsuitable."
+        ]
+      ],
+      "note": "In Dr. Kwon’s small clinical series, patients with enlarged pores and mild laxity reported the highest satisfaction. Thin skin and predominantly oil-related pores required a different assessment.",
+      "links": [
+        "thermage-flx",
+        "ultherapy-prime",
+        "ldm-med"
+      ],
+      "recovery": "Fractional RF can cause micro-crusting for roughly 7–14 days. Recovery varies with settings and area.",
+      "faq": [
+        "Is every EXION treatment microneedling?",
+        "No. EXION also offers a non-invasive applicator that combines RF and targeted ultrasound."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
+    {
+      "slug": "hydrafacial",
+      "name": "HydraFacial MD",
+      "koreanName": "하이드라페이셜",
+      "manufacturer": "HydraFacial",
+      "category": recovery,
+      "modality": "Medical Skincare",
+      "isNew": true,
+      "mechanism": "Vortex-Fusion hydradermabrasion combines fluid-assisted cleansing, suction and topical solution delivery.",
+      "concerns": [
+        [
+          "Congestion or dullness with sensitivity",
+          "Assess barrier condition and tailor exfoliation to reactivity and recent procedures."
+        ]
+      ],
+      "components": [
+        [
+          "Three-step pairing",
+          "Skin surface and pore openings",
+          "Hydration, gentle extraction and antioxidant infusion",
+          "Prepare the skin before a compatible procedure and apply antioxidant care afterward when appropriate."
+        ],
+        [
+          "Five-step standalone",
+          "Skin surface",
+          "Sensitive peel and bespoke booster",
+          "Add gentle exfoliation before antioxidants and finish with a concern-specific topical booster."
+        ]
+      ],
+      "note": "Dr. Kwon pairs the three-step sequence with compatible procedures and considers the five-step protocol when the goal is standalone care with minimal interruption.",
+      "links": [
+        "bbl-hero",
+        "ldm-med"
+      ],
+      "recovery": "Generally no planned downtime for standalone care. Temporary sensitivity or redness is possible.",
+      "faq": [
+        "What does the five-step protocol add?",
+        "It adds a sensitive peel and a topical booster selected for hydration, tone, firmness or radiance."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "None routinely",
+      "recommendedCycle": "Single paired visit or an individualized standalone series"
+    },
+    {
+      "slug": "hilowave",
+      "name": "Hilowave",
+      "koreanName": "힐로웨이브",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
+      "category": regenerative,
+      "modality": "Skin Booster",
+      "mechanism": "Dual-molecular hyaluronic acid (HA) with about 0.7% cross-linking and 48 mg per 2 mL offers soft structural support and hydration.",
+      "concerns": [
+        [
+          "Subtle mid-cheek or hollow correction",
+          "Assess broad hollows and transitions where a soft, diffuse effect is preferable."
+        ]
+      ],
+      "components": [
+        [
+          "Cannula placement",
+          "Selected soft-tissue plane",
+          "Minimally cross-linked dual-molecular HA",
+          "Spread the soft gel across mapped cheek or hollow transitions for subtle support."
+        ]
+      ],
+      "note": "Dr. Kwon favors cannula placement for soft volume and hydration. In her clinic she discusses an observed duration of about three to four months.",
+      "links": [
+        "hilowave-id",
+        "vectra-h2"
+      ],
+      "recovery": "Temporary swelling, tenderness or bruising can occur.",
+      "faq": [
+        "How much volume should I expect?",
+        "The effect is subtle and depends on anatomy and the treated area."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review hydration and contour at about three to four months"
+    },
+    {
+      "slug": "hilowave-id",
+      "name": "Hilowave ID",
+      "koreanName": "힐로웨이브id",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
+      "category": tone,
+      "modality": "Skin Booster",
+      "mechanism": "Intradermal HA with about one-tenth the molecular weight of original Hilowave spreads in the upper dermis. Dr. Kwon describes its HA content as more than double that of conventional hydration injections.",
+      "concerns": [
+        [
+          "Dryness and dull texture",
+          "Assess dehydrated skin and makeup that settles unevenly on a rough surface."
+        ]
+      ],
+      "components": [
+        [
+          "Calibrated injector",
+          "Upper dermis",
+          "Small, evenly distributed HA deposits",
+          "Distribute HA superficially to support hydration and limit persistent visible bumps."
+        ]
+      ],
+      "note": "Dr. Kwon selects ID when the priority is superficial hydration and quick recovery. She considers original Hilowave when a hollow also needs soft support.",
+      "links": [
+        "hilowave",
+        "emboless-rejuran"
+      ],
+      "recovery": "Small marks, temporary redness or bruising may occur.",
+      "faq": [
+        "Does ID add cheek volume?",
+        "It is designed for diffuse intradermal hydration. Ask about original Hilowave if soft contour support is also a goal."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
+    {
+      "slug": "re2o",
+      "name": "Elravie Re2O",
+      "koreanName": "리투오",
+      "manufacturer": "L&C Bio",
+      "category": regenerative,
+      "modality": "Skin Booster",
+      "mechanism": "AlloClean® decellularized human acellular dermal matrix (hADM) supplies extracellular matrix components including Type I and III collagen, elastin, glycosaminoglycans and proteoglycans.",
+      "concerns": [
+        [
+          "Thin skin, fine lines and enlarged pores",
+          "Assess whether reduced dermal density contributes to texture changes, fine creasing or scars."
+        ]
+      ],
+      "components": [
+        [
+          "Cannula delivery",
+          "Selected dermal support plane",
+          "Hydrated hADM matrix",
+          "Distribute the matrix broadly with fewer entry points to help limit visible bruising and raised deposits."
+        ]
+      ],
+      "note": "Dr. Kwon balances delivery and recovery by region. Her clinic favors cannula placement for many patients and discusses donor-tissue considerations and possible immune reactions.",
+      "links": [
+        "re2o-fine",
+        "vectra-h2"
+      ],
+      "recovery": "Bruising, swelling or raised areas may occur, with recovery dependent on approach.",
+      "faq": [
+        "Is Re2O intended to add facial volume?",
+        "The primary goal is dermal quality and density. Discuss separate options if volume replacement is the goal."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
+    {
+      "slug": "re2o-fine",
+      "name": "Elravie Re2O Fine",
+      "koreanName": "리투오파인",
+      "manufacturer": "L&C Bio / Humedix",
+      "category": regenerative,
+      "modality": "Skin Booster",
+      "mechanism": "A micronized hADM formulation of approximately 50 μm is designed for delicate areas such as thin peri-orbital skin.",
+      "concerns": [
+        [
+          "Fine eye lines and structural shadows",
+          "Assess skin thinness and volume-related shadowing and distinguish these from pigment and vascular discoloration."
+        ]
+      ],
+      "components": [
+        [
+          "Fine hADM preparation",
+          "Delicate peri-orbital tissue",
+          "Approximately 50 μm matrix particles",
+          "Use the finer matrix formulation when local anatomy warrants an eye-area treatment."
+        ]
+      ],
+      "note": "Dr. Kwon describes encouraging early observations for thin eye-area skin and fine lines. The cause of a dark circle determines whether it is a suitable target.",
+      "links": [
+        "re2o",
+        "vectra-h2"
+      ],
+      "recovery": "Temporary swelling or bruising around the eyes may be visible.",
+      "faq": [
+        "Can it treat every type of dark circle?",
+        "Suitability depends on the cause. Pigment, visible vessels and structural shadows each need their own assessment."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
+    {
+      "slug": "emboless-rejuran",
+      "name": "Emboless Rejuran",
+      "koreanName": "엠보리스리쥬란",
+      "manufacturer": "PharmaResearch",
+      "category": regenerative,
+      "modality": "Skin Booster",
+      "mechanism": "Salmon-derived DNA polynucleotide (PN) is delivered in small doses with a negative-pressure micro-injector calibrated to regional dermal thickness.",
+      "concerns": [
+        [
+          "Barrier support with shorter visible recovery",
+          "Review dryness, reactivity and whether discomfort or prolonged bumps have prevented regular treatment."
+        ]
+      ],
+      "components": [
+        [
+          "Negative-pressure micro-injector",
+          "Upper dermis",
+          "Approximately 2 mL distributed across the face in BOMÉ’s protocol",
+          "Calibrate depth, pressure and speed for the forehead, cheeks, chin and eye area to limit visible deposits."
+        ]
+      ],
+      "note": "Dr. Kwon developed this technique to make regular treatment easier to tolerate. Her protocol aims to reduce discomfort and prolonged visible embossing.",
+      "links": [
+        "hilowave-id",
+        "dermashine-pro"
+      ],
+      "recovery": "Temporary redness or injection marks can still occur.",
+      "faq": [
+        "How is this different from hand injection?",
+        "It uses many small, evenly spaced deposits rather than concentrating larger amounts at fewer points."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and whether a one- to two-month interval is appropriate"
+    },
+    {
+      "slug": "juvelook",
+      "name": "Juvelook",
+      "koreanName": "쥬베룩",
+      "manufacturer": "VAIM Global",
+      "category": regenerative,
+      "modality": "Skin Booster",
+      "mechanism": "Porous PDLLA microparticles with non-crosslinked HA are used as an injectable collagen biostimulator.",
+      "concerns": [
+        [
+          "Atrophic acne scars, enlarged pores and fine lines",
+          "Assess scar type, texture and dermal thickness before deciding which areas may benefit."
+        ]
+      ],
+      "components": [
+        [
+          "PDLLA and HA formulation",
+          "Selected dermal targets",
+          "Porous poly-D,L-lactic acid microparticles in an HA carrier",
+          "Place the preparation in mapped areas to support gradual remodeling and autologous collagen formation."
+        ]
+      ],
+      "note": "Dr. Kwon discusses the different roles of Juvelook and Juvelook Volume when counseling patients about skin texture and contour. Review delayed nodules and the gradual course of change at consultation.",
+      "links": [
+        "exion",
+        "re2o",
+        "vectra-h2"
+      ],
+      "recovery": "Injection marks, swelling or bruising may occur. Discuss delayed lumps at follow-up.",
+      "faq": [
+        "When are changes assessed?",
+        "Collagen remodeling takes time. Follow-up timing and any repeat sessions depend on the concern and response."
+      ],
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating"
+    },
 ];
 
 export const TREATMENT_DEVICES: TreatmentDevice[] = details.map((device) => {
@@ -551,13 +895,15 @@ export const TREATMENT_DEVICES: TreatmentDevice[] = details.map((device) => {
   const depthOrTipSpecs = components.map(([label, targetLayer, spec, purpose]) => ({ label, targetLayer, spec, purpose }));
   return {
     slug, name, koreanName, manufacturer, category,
+    modality: device.modality ?? (slug === 'astrodom-oxygen' ? 'Medical Skincare' : 'Medical Device'),
+    ...(device.isNew && { isNew: true }),
     image: `/images/devices/${slug}.png`,
     shortTagline: components[0][2],
     headlineSummary: mechanism,
-    sessionTime: imaging ? '10–15 min imaging' : '15–45 min (region-dependent)',
+    sessionTime: device.sessionTime ?? (imaging ? '10–15 min imaging' : '15–45 min (region-dependent)'),
     downtime: recovery,
-    anesthesia: imaging ? 'None for photography' : 'Comfort measures depend on the application',
-    recommendedCycle: imaging ? 'Baseline and scheduled follow-up' : 'Review response before repeating',
+    anesthesia: device.anesthesia ?? (imaging ? 'None for photography' : 'Comfort measures depend on the application'),
+    recommendedCycle: device.recommendedCycle ?? (imaging ? 'Baseline and scheduled follow-up' : 'Review response before repeating'),
     overview: [mechanism, note],
     targetIndications: concerns.map(([title, description]) => ({ title, description })),
     mechanismTitle: `How ${name} works`,
@@ -606,12 +952,12 @@ export const TREATMENT_MENU_GROUPS: {
   {
     category: tone,
     slugAnchor: 'skin-quality-tone',
-    summary: 'Device options for uneven tone, redness and skin quality concerns.',
+    summary: 'Light-based treatment and intradermal options for uneven tone, redness and skin quality.',
   },
   {
     category: regenerative,
     slugAnchor: 'regenerative-stem-cell',
-    summary: 'Equipment for autologous platelet preparation and selected skin care protocols.',
+    summary: 'Autologous platelet preparation, dermal matrix and injectable skin boosters.',
   },
   {
     category: recovery,

@@ -2,6 +2,7 @@ import type { JournalCategory } from '@/types/clinic';
 
 export const JOURNAL_FILTERS: { id: JournalCategory | 'all'; label: string }[] = [
   { id: 'all', label: 'All' },
+  { id: 'doctor-column', label: "Doctor's Column" },
   { id: 'medical-column', label: 'Medical Columns' },
   { id: 'device-science', label: 'Device Science' },
   { id: 'barrier-recovery', label: 'Skin Barrier & Recovery' },
@@ -13,3 +14,7 @@ export function formatDate(iso: string): string {
   if (Number.isNaN(d.getTime())) return iso;
   return d.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'Asia/Seoul' });
 }
+
+/** The clinic's Korean Naver Blog, curated into one English Doctor's Column per day. */
+export const NAVER_BLOG_URL = 'https://blog.naver.com/bomeskin';
+export const NAVER_SYNC_CADENCE = '1 post/day';

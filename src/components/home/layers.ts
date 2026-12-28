@@ -23,7 +23,7 @@ export const SKIN_LAYERS: SkinLayer[] = [
     depth: 'Surface, whole face',
     target: '3D facial surface mapping',
     rationale:
-      'Dr. Kwon reads the face as a map first. Three-dimensional imaging separates pigment from redness and shows where volume has shifted, so the energy, depth and number of passes are decided from evidence rather than habit.',
+      'BOMÉ dermatologists read the face as a map first. Three-dimensional imaging separates pigment from redness and shows where volume has shifted, so the energy, depth and number of passes are decided from evidence rather than habit.',
     question: 'What does the skin actually need?',
     pattern: /\b(3d|imaging|mapping|analy[sz]|diagnos)/i,
     keys: ['vectra', 'mapping'],

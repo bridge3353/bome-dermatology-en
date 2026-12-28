@@ -3,7 +3,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { getAllJournalArticles, getJournalBySlug } from '@/lib/journal';
 import { TREATMENT_DEVICES } from '@/data/treatments';
-import { DOCTOR_PROFILE } from '@/data/clinic';
+import { DOCTOR_PROFILE, DOCTOR_PROFILES } from '@/data/clinic';
 import { buildJournalJsonLd } from '@/lib/seo';
 import { withBasePath } from '@/lib/assetPath';
 import JsonLd from '@/components/JsonLd';
@@ -37,6 +37,17 @@ export default function JournalArticlePage({ params }: Params) {
   const related = a.relatedTreatmentSlugs
     .map((s) => TREATMENT_DEVICES.find((d) => d.slug === s))
     .filter((d): d is NonNullable<typeof d> => Boolean(d));
+
+  // Match the reviewer by name (e.g. "Dr. Soo-yi Choi, M.D."), falling back to the chief director.
+  const reviewerKey = a.reviewedBy.toLowerCase();
+  const reviewer =
+    DOCTOR_PROFILES.find((d) => {
+      const core = d.name.replace(/,.*$/, '').replace(/^Dr\.\s*/, '').toLowerCase();
+      return reviewerKey.includes(core) || reviewerKey.includes(core.split(' ').pop() ?? core);
+    }) ?? DOCTOR_PROFILE;
+  const summary = a.summaryHighlights ?? [];
+  const faqs = a.faqs ?? [];
+  const showJumpLinks = a.sections.length >= 3 && (summary.length > 0 || faqs.length > 0);
 
   const others = getAllJournalArticles()
     .filter((x) => x.slug !== a.slug)
@@ -93,7 +104,7 @@ export default function JournalArticlePage({ params }: Params) {
         </header>
 
         <div className="page-grid gap-y-14 py-section">
-          <aside className="col-span-4 md:sticky md:top-[calc(var(--header-h)+2rem)] md:col-span-4 md:self-start">
+          <aside className="col-span-4 min-w-0 md:sticky md:top-[calc(var(--header-h)+2rem)] md:col-span-4 md:self-start">
             {a.keyTakeaways.length > 0 ? (
               <div className="bg-surface p-7">
                 <h2 className="text-[1.25rem] font-medium">In short</h2>
@@ -119,23 +130,118 @@ export default function JournalArticlePage({ params }: Params) {
             </div>
           </aside>
 
-          <div className="col-span-4 md:col-span-7 md:col-start-6">
+          <div className="col-span-4 min-w-0 md:col-span-7 md:col-start-6">
             <p className="text-lead text-ink">{a.excerpt}</p>
-            {a.sections.map((s) => (
-              <MotionReveal key={s.heading} as="section" className="mt-14">
-                <h2 className="text-h3">{s.heading}</h2>
-                {s.paragraphs.map((p) => (
+
+            {summary.length > 0 ? (
+              <section aria-labelledby="summary-title" className="mt-12 bg-surface p-7 md:p-9">
+                <h2 id="summary-title" className="font-serif text-[1.5rem] leading-tight">
+                  30-second clinical summary
+                </h2>
+                <dl className="mt-6 flex flex-col gap-5">
+                  {summary.map((item) => (
+                    <div key={item.label} className="grid gap-1 sm:grid-cols-[11rem_1fr] sm:gap-6">
+                      <dt className="text-small font-medium text-bronze">{item.label}</dt>
+                      <dd className="text-body text-ink">{item.text}</dd>
+                    </div>
+                  ))}
+                </dl>
+              </section>
+            ) : null}
+
+            {showJumpLinks ? (
+              <nav aria-labelledby="questions-title" className="mt-12">
+                <h2 id="questions-title" className="text-small font-medium text-muted">
+                  Questions covered
+                </h2>
+                <ol className="mt-4 flex flex-col gap-1">
+                  {a.sections.map((sec, i) => (
+                    <li key={sec.heading}>
+                      <a href={`#section-${i + 1}`} className="group flex items-baseline gap-5 py-2 text-body text-ink">
+                        <span className="tabular w-6 shrink-0 font-serif text-bronze">{i + 1}</span>
+                        <span className="group-hover:underline group-hover:underline-offset-4">{sec.heading}</span>
+                      </a>
+                    </li>
+                  ))}
+                </ol>
+              </nav>
+            ) : null}
+
+            {a.sections.map((sec, i) => (
+              <MotionReveal key={sec.heading} as="section" className="mt-14 min-w-0">
+                <h2 id={`section-${i + 1}`} className="scroll-mt-[calc(var(--header-h)+1.5rem)] text-h3">
+                  {sec.heading}
+                </h2>
+                {sec.paragraphs.map((p) => (
                   <p key={p.slice(0, 48)} className="mt-5 max-w-prose text-[1.125rem] leading-[1.75] text-ink/90">
                     {p}
                   </p>
                 ))}
+                {sec.comparisonTable ? (
+                  <div data-ui="spec-table" className="mt-8 w-full min-w-0 overflow-x-auto">
+                    <table className="w-full table-fixed border-collapse text-left text-small sm:min-w-[32rem] sm:table-auto">
+                      {sec.comparisonTable.caption ? (
+                        <caption className="mb-3 caption-top text-left font-serif text-[1.2rem] text-ink">
+                          {sec.comparisonTable.caption}
+                        </caption>
+                      ) : null}
+                      <thead>
+                        <tr className="bg-surface">
+                          {sec.comparisonTable.headers.map((head) => (
+                            <th key={head} scope="col" className="break-words px-2.5 py-3 align-bottom font-medium text-ink sm:px-4">
+                              {head}
+                            </th>
+                          ))}
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {sec.comparisonTable.rows.map((row) => (
+                          <tr key={row.join('|')} className="even:bg-surface/50">
+                            {row.map((cell, ci) =>
+                              ci === 0 ? (
+                                <th key={ci} scope="row" className="break-words px-2.5 py-3.5 align-top font-medium text-ink sm:px-4">
+                                  {cell}
+                                </th>
+                              ) : (
+                                <td key={ci} className="break-words px-2.5 py-3.5 align-top leading-snug text-muted sm:px-4">
+                                  {cell}
+                                </td>
+                              ),
+                            )}
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                ) : null}
               </MotionReveal>
             ))}
 
-            <div className="mt-16 flex items-center gap-6 bg-surface p-6">
-              <img src={withBasePath(DOCTOR_PROFILE.signatureImage)} alt={`Signature of ${DOCTOR_PROFILE.name}`} className="h-12 w-auto" loading="lazy" />
-              <p className="text-small text-muted">
-                Medically reviewed by {DOCTOR_PROFILE.name}, {DOCTOR_PROFILE.credentials}. This column is general
+            {faqs.length > 0 ? (
+              <section aria-labelledby="faq-title" className="mt-16">
+                <h2 id="faq-title" className="text-h3">
+                  Frequently asked questions
+                </h2>
+                <div className="mt-6 flex flex-col gap-2">
+                  {faqs.map((f) => (
+                    <details key={f.question} className="group bg-surface px-6">
+                      <summary className="flex cursor-pointer list-none items-start justify-between gap-6 py-5 text-[1.0625rem] font-medium text-ink [&::-webkit-details-marker]:hidden">
+                        {f.question}
+                        <span aria-hidden className="chevron mt-2 shrink-0 transition-transform duration-300 ease-quiet group-open:rotate-180" />
+                      </summary>
+                      <p className="max-w-prose pb-6 text-body text-muted">{f.answer}</p>
+                    </details>
+                  ))}
+                </div>
+              </section>
+            ) : null}
+
+            <div className="mt-16 flex flex-col items-start gap-4 bg-surface p-6 sm:flex-row sm:items-center sm:gap-6">
+              {reviewer.signatureImage ? (
+                <img src={withBasePath(reviewer.signatureImage)} alt={`Signature of ${reviewer.name}`} className="h-10 w-auto max-w-[13rem] shrink-0 sm:h-12" loading="lazy" />
+              ) : null}
+              <p className="min-w-0 text-small text-muted">
+                Medically reviewed by {reviewer.name}, {reviewer.credentials}. This column is general
                 information and does not replace an in-person diagnosis.
               </p>
             </div>

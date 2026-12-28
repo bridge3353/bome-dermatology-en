@@ -1,16 +1,19 @@
 import Link from 'next/link';
 import { getAllJournalArticles } from '@/lib/journal';
 import MotionReveal from '../MotionReveal';
-import { formatDate } from './journalMeta';
+import { NAVER_BLOG_URL, NAVER_SYNC_CADENCE, formatDate } from './journalMeta';
 import JournalMedia from './JournalMedia';
 
-/** Latest columns: one lead piece large, two smaller ones set lower and to the right. */
+/**
+ * Latest columns: the newest Doctor's Column leads large, two recent journal pieces sit lower
+ * and to the right. Falls back to the newest entry when no Doctor's Column exists yet.
+ */
 export default function JournalPreview() {
-  const articles = [...getAllJournalArticles()]
-    .sort((a, b) => b.publishedAt.localeCompare(a.publishedAt))
-    .slice(0, 3);
-  if (articles.length === 0) return null;
-  const [lead, ...rest] = articles;
+  const sorted = [...getAllJournalArticles()].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
+  if (sorted.length === 0) return null;
+  const lead = sorted.find((a) => a.category === 'doctor-column') ?? sorted[0];
+  const rest = sorted.filter((a) => a.slug !== lead.slug).slice(0, 2);
+  const leadIsColumn = lead.category === 'doctor-column';
 
   return (
     <section className="bg-surface py-section" aria-labelledby="journal-title">
@@ -20,8 +23,12 @@ export default function JournalPreview() {
             From the Korean consulting room
           </h2>
           <p className="mt-6 max-w-[44ch] text-body text-muted">
-            Dr. Kwon&apos;s columns, first written for patients in Korean, translated and reviewed by her before they
-            appear here.
+            Columns by our dermatologists, first written for patients in Korean on the clinic&apos;s{' '}
+            <a href={NAVER_BLOG_URL} target="_blank" rel="noopener noreferrer" className="link-quiet text-ink">
+              Naver Blog
+            </a>
+            , then synced into English at <span className="tabular">{NAVER_SYNC_CADENCE}</span> and medically reviewed
+            before they appear here.
           </p>
         </MotionReveal>
         <div className="col-span-4 self-end md:col-span-3 md:col-start-10 md:text-right">
@@ -38,7 +45,12 @@ export default function JournalPreview() {
               className="aspect-[16/10] w-full object-cover"
             />
             <p className="mt-6 text-label text-muted">
-              {lead.categoryLabel} · {formatDate(lead.publishedAt)} · {lead.readTime}
+              {leadIsColumn ? (
+                <span className="font-serif italic text-bronze">Featured Doctor&apos;s Column · Naver Blog English Sync · </span>
+              ) : (
+                `${lead.categoryLabel} · `
+              )}
+              {formatDate(lead.publishedAt)} · {lead.readTime}
             </p>
             <h3 className="mt-3 max-w-[24ch] text-h3 group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">
               {lead.title}

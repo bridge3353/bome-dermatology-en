@@ -5,6 +5,10 @@ export function getJournalBundle(): JournalDataBundle {
   return bundle as JournalDataBundle;
 }
 
+export function getJournalManifest(): JournalDataBundle['manifest'] {
+  return getJournalBundle().manifest;
+}
+
 export function getAllJournalArticles() {
   return [...getJournalBundle().articles].sort((a, b) => b.publishedAt.localeCompare(a.publishedAt));
 }

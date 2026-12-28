@@ -1,14 +1,14 @@
 {
   "manifest": {
-    "lastSyncedAt": "2026-12-14",
-    "pipelineVersion": "1.0.0",
+    "lastSyncedAt": "2026-12-28",
+    "pipelineVersion": "1.1.0",
     "sourcesConfigured": [
       {
         "id": "naver",
         "name": "Naver Blog",
         "type": "naver-blog",
-        "endpoint": "https://blog.naver.com/PostView.naver",
-        "status": "manual"
+        "endpoint": "https://rss.blog.naver.com/bomeskin.xml",
+        "status": "daily"
       },
       {
         "id": "wordpress",
@@ -356,6 +356,161 @@
       "tags": [
         "Clinic Updates",
         "vectra-h2"
+      ]
+    },
+    {
+      "slug": "hydrafacial-md-vs-aqua-peel",
+      "title": "HydraFacial MD vs. Aqua Peel",
+      "koreanTitle": "피부과전문의가 푹 빠진 하이드라페이셜, 아쿠아필과 차이점은?",
+      "category": "doctor-column",
+      "categoryLabel": "Doctor's Column",
+      "publishedAt": "2026-12-24",
+      "syncedAt": "2026-12-28",
+      "readTime": "2 min read",
+      "author": "Dr. Hyun-jung Kwon, M.D.",
+      "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
+      "sourceType": "naver-blog",
+      "sourceLabel": "Naver Blog · English Clinical Edition",
+      "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224529176335",
+      "naverLogNo": "224529176335",
+      "excerpt": "Dr. Kwon explains why BOMÉ introduced HydraFacial MD and how she adapts the steps for sensitive skin, paired procedures and standalone care.",
+      "heroImage": "/images/journal/journal-hydrafacial.jpg",
+      "summaryHighlights": [
+        {
+          "label": "Core Finding",
+          "text": "HydraFacial MD lets the clinic adjust cleansing, exfoliation and topical care to skin sensitivity."
+        },
+        {
+          "label": "Aqua Peel vs. HydraFacial",
+          "text": "Both cleanse with solutions. Dr. Kwon observed more irritation with conventional Aqua Peel in reactive skin."
+        },
+        {
+          "label": "Clinical Protocol",
+          "text": "Use three steps around a compatible procedure or five steps for standalone care."
+        }
+      ],
+      "keyTakeaways": [
+        "Dr. Kwon introduced HydraFacial MD to offer pore cleansing and antioxidant care to patients whose skin reddens easily.",
+        "Both approaches use solutions to help remove oil and surface debris.",
+        "A HydraFacial begins with surface hydration and gentle pore cleansing.",
+        "The paired sequence uses hydration and gentle cleansing before a compatible procedure, then antioxidant care afterward when appropriate.",
+        "The five-step session is a standalone option for patients seeking smoother texture and a brighter appearance with little interruption to their routine.",
+        "Dr. Kwon describes a series of about five to six visits timed to the patient’s skin turnover."
+      ],
+      "sections": [
+        {
+          "heading": "Why did BOMÉ introduce HydraFacial MD?",
+          "paragraphs": [
+            "Dr. Kwon introduced HydraFacial MD to offer pore cleansing and antioxidant care to patients whose skin reddens easily. She had followed the platform for years. After trying alternatives, she chose it for the flexibility of its steps and topical solutions. Disposable tips, boosters and staff time also factored into the decision."
+          ]
+        },
+        {
+          "heading": "How does it compare with conventional Aqua Peel?",
+          "paragraphs": [
+            "Both approaches use solutions to help remove oil and surface debris. In Dr. Kwon’s experience, conventional Aqua Peel could leave reactive or barrier-impaired skin feeling irritated and looking red. Her comparison reflects clinical experience with the systems she tried."
+          ],
+          "comparisonTable": {
+            "caption": "HydraFacial MD vs. Conventional Aqua Peel",
+            "headers": [
+              "Consideration",
+              "HydraFacial MD",
+              "Conventional Aqua Peel"
+            ],
+            "rows": [
+              [
+                "Purpose",
+                "Fluid-assisted cleansing with configurable topical care",
+                "Solution-assisted removal of sebum and surface debris"
+              ],
+              [
+                "Sensitive skin",
+                "Steps are adjusted to the skin’s condition",
+                "Dr. Kwon observed redness and irritation in some reactive skin"
+              ],
+              [
+                "Session design",
+                "Antioxidant step and optional peel and booster",
+                "The system and solutions depend on the device and clinic"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "What happens during a session?",
+          "paragraphs": [
+            "A HydraFacial begins with surface hydration and gentle pore cleansing. The full sequence adds a sensitive peel before applying an antioxidant solution. A final booster can address tone, firmness, radiance or hydration according to the patient’s priorities."
+          ]
+        },
+        {
+          "heading": "What are the three steps around a procedure?",
+          "paragraphs": [
+            "The paired sequence uses hydration and gentle cleansing before a compatible procedure, then antioxidant care afterward when appropriate. The sensitive peel and bespoke booster are omitted in the three-step sequence described in the source."
+          ],
+          "comparisonTable": {
+            "caption": "3-Step Pre/Post Pairing vs. 5-Step Standalone Full Recovery",
+            "headers": [
+              "Stage",
+              "3-step pre/post pairing",
+              "5-step standalone care"
+            ],
+            "rows": [
+              [
+                "Start",
+                "Hydration and gentle extraction before a compatible procedure",
+                "Hydration and gentle extraction"
+              ],
+              [
+                "Exfoliation",
+                "Omitted",
+                "Sensitive peel, when appropriate"
+              ],
+              [
+                "Finish",
+                "Antioxidant solution after the procedure, when appropriate",
+                "Antioxidant solution and individualized booster"
+              ]
+            ]
+          }
+        },
+        {
+          "heading": "When does the five-step session make sense?",
+          "paragraphs": [
+            "The five-step session is a standalone option for patients seeking smoother texture and a brighter appearance with little interruption to their routine. Dr. Kwon describes a smoother feel and easier makeup application after treatment. Individual skin response can vary."
+          ]
+        },
+        {
+          "heading": "How often might treatment be repeated?",
+          "paragraphs": [
+            "Dr. Kwon describes a series of about five to six visits timed to the patient’s skin turnover. She adjusts the steps and schedule to the barrier condition, sensitivity and other care the patient is receiving."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "question": "Can sensitive skin be assessed for HydraFacial?",
+          "answer": "Yes. The dermatologist evaluates active irritation and decides whether to adjust, omit or postpone exfoliation."
+        },
+        {
+          "question": "What are the three steps?",
+          "answer": "Surface hydration, gentle pore cleansing and antioxidant application."
+        },
+        {
+          "question": "What does a standalone session add?",
+          "answer": "A sensitive peel and an individualized topical booster."
+        },
+        {
+          "question": "Will I need to take time off?",
+          "answer": "Standalone care generally has no planned downtime. Temporary redness or sensitivity is possible, and any paired procedure has its own recovery."
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "hydrafacial",
+        "bbl-hero",
+        "ldm-med"
+      ],
+      "tags": [
+        "Doctor’s Column",
+        "hydrafacial"
       ]
     }
   ]

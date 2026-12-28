@@ -1,5 +1,5 @@
 import type { JournalDataBundle } from '@/types/clinic';
-import { formatDate } from './journalMeta';
+import { NAVER_BLOG_URL, NAVER_SYNC_CADENCE, formatDate } from './journalMeta';
 
 /**
  * Plain account of where the journal comes from: the Korean sources the sync pipeline reads,
@@ -14,9 +14,21 @@ export default function SyncPanel({ manifest }: { manifest: JournalDataBundle['m
             How Korean columns reach this page
           </h2>
           <p className="mt-4 max-w-[40ch] text-body text-muted">
-            Dr. Kwon writes for patients in Korean first. A sync pipeline collects new columns, an English edition is
-            prepared, and each one is published only after her medical review.
+            Our dermatologists write for patients in Korean first. A sync pipeline collects new columns, an English
+            edition is prepared, and each one is published only after medical review.
           </p>
+          <dl className="mt-8 flex flex-col gap-4 text-small">
+            <div>
+              <dt className="text-muted">Daily Doctor&apos;s Column</dt>
+              <dd className="mt-1 text-ink">
+                An unattended daily run reads{' '}
+                <a href={NAVER_BLOG_URL} target="_blank" rel="noopener noreferrer" className="link-quiet">
+                  blog.naver.com/bomeskin
+                </a>{' '}
+                and queues <span className="tabular">{NAVER_SYNC_CADENCE}</span>: one curated English Doctor&apos;s Column.
+              </dd>
+            </div>
+          </dl>
         </div>
 
         <div className="col-span-4 md:col-span-7 md:col-start-6">

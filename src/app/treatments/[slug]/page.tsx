@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import Link from 'next/link';
 import { notFound } from 'next/navigation';
-import { DOCTOR_PROFILE } from '@/data/clinic';
+import { DOCTOR_PROFILES } from '@/data/clinic';
 import { TREATMENT_DEVICES, getAllTreatmentSlugs, getTreatmentBySlug } from '@/data/treatments';
 import { buildProcedureJsonLd } from '@/lib/seo';
 import { withBasePath } from '@/lib/assetPath';
@@ -61,6 +61,8 @@ export default function TreatmentDetailPage({ params }: Params) {
               </Link>
               <span aria-hidden> / </span>
               {device.category}
+              {device.modality && device.modality !== 'Medical Device' ? <span> · {device.modality}</span> : null}
+              {device.isNew ? <span className="font-serif italic text-bronze"> · Newly Introduced</span> : null}
             </p>
             <h1 className="mt-6 text-h1">{device.name}</h1>
             <p className="mt-3 text-body text-muted">
@@ -190,20 +192,29 @@ export default function TreatmentDetailPage({ params }: Params) {
       {/* Specialist note */}
       <section className="py-section" aria-labelledby="note-title">
         <div className="page-grid items-center gap-y-10">
-          <figure className="col-span-2 md:col-span-3">
-            <img src={withBasePath(DOCTOR_PROFILE.portraitImage)} alt={`Portrait of ${DOCTOR_PROFILE.name}`} loading="lazy" className="w-full" />
-          </figure>
-          <MotionReveal className="col-span-4 md:col-span-7 md:col-start-5">
+          <div className="col-span-4 grid grid-cols-2 gap-4 md:col-span-4">
+            {DOCTOR_PROFILES.map((doc) => (
+              <figure key={doc.name}>
+                <img src={withBasePath(doc.portraitImage)} alt={`Portrait of ${doc.name}`} width={945} height={896} loading="lazy" className="w-full" />
+                <figcaption className="mt-3 text-label leading-snug text-muted">{doc.name}</figcaption>
+              </figure>
+            ))}
+          </div>
+          <MotionReveal className="col-span-4 md:col-span-7 md:col-start-6">
             <h2 id="note-title" className="text-h3">
-              A board-certified note from Dr. Kwon
+              A note from our {DOCTOR_PROFILES.length === 2 ? 'two' : ''} board-certified dermatologists
             </h2>
             <blockquote className="mt-6 font-serif text-[clamp(1.5rem,1.2rem+1.1vw,2.2rem)] leading-[1.25] text-ink">
               {device.specialistNote}
             </blockquote>
-            <div className="mt-8 flex items-center gap-6">
-              <img src={withBasePath(DOCTOR_PROFILE.signatureImage)} alt={`Signature of ${DOCTOR_PROFILE.name}`} className="h-12 w-auto" loading="lazy" />
+            <div className="mt-8 flex flex-wrap items-center gap-x-8 gap-y-4">
+              {DOCTOR_PROFILES.map((doc) =>
+                doc.signatureImage ? (
+                  <img key={doc.name} src={withBasePath(doc.signatureImage)} alt={`Signature of ${doc.name}`} className="h-11 w-auto" loading="lazy" />
+                ) : null,
+              )}
               <p className="text-small text-muted">
-                {DOCTOR_PROFILE.name}, {DOCTOR_PROFILE.credentials}
+                {DOCTOR_PROFILES.map((doc) => doc.name).join(' & ')}, {DOCTOR_PROFILES[0].credentials}s
               </p>
             </div>
           </MotionReveal>

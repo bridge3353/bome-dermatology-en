@@ -13,6 +13,7 @@ import MotionReveal from '@/components/MotionReveal';
 import JsonLd from '@/components/JsonLd';
 import { toCatalogueDevices } from '@/components/catalogueDevices';
 import { buildPhysicianJsonLd } from '@/lib/seo';
+import { TREATMENT_DEVICES } from '@/data/treatments';
 
 export default function HomePage() {
   const devices = toCatalogueDevices();
@@ -29,12 +30,12 @@ export default function HomePage() {
         <div className="page-x mx-auto max-w-page">
           <MotionReveal className="mb-12 grid gap-6 md:mb-16 md:grid-cols-12">
             <h2 id="devices-title" className="text-h2 md:col-span-7">
-              Twelve medical devices, one diagnosis
+              <span className="tabular">{TREATMENT_DEVICES.length}</span> systems &amp; skin boosters, one diagnosis
             </h2>
             <div className="self-end md:col-span-4 md:col-start-9">
               <p className="max-w-[40ch] text-body text-muted">
-                Each system is chosen for the depth it reaches. Open any device for its parameters, protocol and
-                aftercare.
+                Medical devices, injectable skin boosters and medical skincare, each chosen for the depth it reaches.
+                Open any treatment for its parameters, protocol and aftercare.
               </p>
               <Link href="/treatments/" className="link-quiet mt-5 inline-block text-body font-medium">
                 The full treatment directory

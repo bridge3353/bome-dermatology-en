@@ -8,6 +8,7 @@ import SiteFooter from '@/components/SiteFooter';
 import JsonLd from '@/components/JsonLd';
 import { buildClinicJsonLd } from '@/lib/seo';
 import { withBasePath } from '@/lib/assetPath';
+import { TREATMENT_DEVICES } from '@/data/treatments';
 
 const serif = Cormorant_Garamond({
   subsets: ['latin'],
@@ -32,7 +33,7 @@ export const metadata: Metadata = {
     template: '%s | BOMÉ Dermatologic Clinic, Seoul',
   },
   description:
-    'BOMÉ Dermatologic Clinic in Apgujeong, Seoul, led by board-certified dermatologist Dr. Hyun-jung Kwon. Diagnosis-first lifting, skin quality and regenerative care across twelve medical devices.',
+    `BOMÉ Dermatologic Clinic in Apgujeong, Seoul, led by two board-certified dermatologists, Dr. Hyun-jung Kwon and Dr. Soo-yi Choi. Diagnosis-first lifting, skin quality and regenerative care across ${TREATMENT_DEVICES.length} medical systems and skin boosters.`,
   icons: { icon: withBasePath('/images/brand/favicon.png') },
   openGraph: {
     type: 'website',

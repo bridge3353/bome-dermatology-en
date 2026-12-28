@@ -119,8 +119,8 @@ export default function VisitPage() {
               Three ways to book
             </h2>
             <p className="mt-6 max-w-[40ch] text-body text-field-ink/80">
-              Use whichever channel suits you. Treatment plans are confirmed only after Dr. Kwon&apos;s diagnosis in
-              the clinic.
+              Use whichever channel suits you. Treatment plans are confirmed only after an in-clinic diagnosis by our
+              board-certified dermatologists.
             </p>
           </MotionReveal>
           <MotionReveal stagger className="col-span-4 flex flex-col gap-10 md:col-span-6 md:col-start-7">

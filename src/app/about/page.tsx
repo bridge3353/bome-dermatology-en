@@ -63,7 +63,7 @@ export default function AboutPage() {
             <div className="mt-10 flex flex-wrap items-center gap-6">
               <BookButton />
               <Link href="/specialist/" className="link-quiet text-body font-medium">
-                Meet Dr. Kwon
+                Meet our dermatologists
               </Link>
             </div>
           </MotionReveal>

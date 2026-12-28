@@ -18,8 +18,8 @@ export default function SignatureProtocols() {
             Signature protocols, combined by depth
           </h2>
           <p className="max-w-[42ch] self-end text-body text-muted md:col-span-4 md:col-start-9">
-            Devices are rarely enough alone. Each protocol pairs layers that work together, sequenced by Dr. Kwon in a
-            single visit.
+            Devices are rarely enough alone. Each protocol pairs layers that work together, sequenced by a
+            board-certified dermatologist in a single visit.
           </p>
         </MotionReveal>
 
