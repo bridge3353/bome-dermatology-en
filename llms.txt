@@ -1,16 +1,18 @@
 # BOMÉ Dermatologic Clinic
 
-> Board-certified dermatology clinic led by Dr. Hyun-jung Kwon, M.D., in Apgujeong, Seoul.
+> Dermatology clinic in Apgujeong, Seoul, with two board-certified dermatologists, Dr. Hyun-jung Kwon, M.D. and Dr. Soo-yi Choi, M.D.
 
 ## Clinical resources
 
-- [Specialist profile](./specialist/): Dermatology credentials and consultation approach.
-- [Treatment directory](./treatments/): Twelve devices for contour, tone, assessment and supportive care.
-- [Clinical journal](./journal/): English dermatology articles and Korean source references.
+- [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
+- [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care and diagnostics and recovery. New entries include CoolSoniq, BTL EXION, HydraFacial MD, Hilowave, Hilowave ID, Elravie Re2O, Elravie Re2O Fine, Emboless Rejuran and Juvelook.
+- [Clinical journal](./journal/): English dermatology articles, including the Doctor’s Column adapted from the BOMÉ Naver Blog.
 - [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
 - [Visit information](./visit/): Address, reception hours, parking and booking channels.
 
 ## Korean sources
+
+- [BOMÉ Naver Blog](https://blog.naver.com/bomeskin)
 
 - [Official Korean website](https://bomeskin.co.kr/)
 - [Equipment listing](https://bomeskin.co.kr/facility/)
