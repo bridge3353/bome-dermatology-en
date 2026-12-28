@@ -5,6 +5,8 @@ import json
 import os
 import re
 import sys
+from pathlib import Path
+from tempfile import TemporaryDirectory
 from urllib.parse import parse_qs, urlencode, urlparse
 from xml.etree import ElementTree
 
@@ -140,6 +142,17 @@ def main():
         bundle["articles"].append(item)
         bundle["manifest"]["lastSyncedAt"] = today
         validate(bundle)
+        if mode == "translated":
+            from render_column_visuals import render_column_cover
+
+            if args.dry_run:
+                with TemporaryDirectory() as directory:
+                    render_column_cover(item, Path(directory))
+            else:
+                cover = render_column_cover(item)
+                item["heroImage"] = "/" + cover.relative_to(ROOT / "public").as_posix()
+                item.pop("heroVideo", None)
+                validate(bundle)
         if not args.dry_run:
             write_json(BUNDLE, bundle)
         print(f"{'Dry run selected' if args.dry_run else 'Published'} {mode} Naver post {item['naverLogNo']}: {item['slug']}")

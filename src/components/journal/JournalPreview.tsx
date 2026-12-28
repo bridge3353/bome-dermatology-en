@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import { getAllJournalArticles } from '@/lib/journal';
 import MotionReveal from '../MotionReveal';
-import { NAVER_BLOG_URL, NAVER_SYNC_CADENCE, formatDate } from './journalMeta';
+import { NAVER_BLOG_URL, NAVER_SYNC_CADENCE, formatDate, isPortraitCover } from './journalMeta';
 import JournalMedia from './JournalMedia';
 
 /**
@@ -42,7 +42,7 @@ export default function JournalPreview() {
             <JournalMedia
               heroImage={lead.heroImage}
               heroVideo={lead.heroVideo}
-              className="aspect-[16/10] w-full object-cover"
+              className={isPortraitCover(lead) ? 'aspect-[4/5] w-full max-w-[28rem] object-cover' : 'aspect-[16/10] w-full object-cover'}
             />
             <p className="mt-6 text-label text-muted">
               {leadIsColumn ? (
@@ -69,7 +69,7 @@ export default function JournalPreview() {
                 <JournalMedia
                   heroImage={a.heroImage}
                   heroVideo={a.heroVideo}
-                  className="aspect-[4/3] w-full object-cover"
+                  className={isPortraitCover(a) ? 'aspect-[4/5] w-full object-cover' : 'aspect-[4/3] w-full object-cover'}
                 />
                 <p className="mt-5 text-label text-muted">
                   {a.categoryLabel} · {formatDate(a.publishedAt)}

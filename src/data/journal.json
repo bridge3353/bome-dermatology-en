@@ -374,7 +374,7 @@
       "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224529176335",
       "naverLogNo": "224529176335",
       "excerpt": "Dr. Kwon explains why BOMÉ introduced HydraFacial MD and how she adapts the steps for sensitive skin, paired procedures and standalone care.",
-      "heroImage": "/images/journal/journal-hydrafacial.jpg",
+      "heroImage": "/images/journal/hydra/hydra-cover-en.jpg",
       "summaryHighlights": [
         {
           "label": "Core Finding",
@@ -402,7 +402,12 @@
           "heading": "Why did BOMÉ introduce HydraFacial MD?",
           "paragraphs": [
             "Dr. Kwon introduced HydraFacial MD to offer pore cleansing and antioxidant care to patients whose skin reddens easily. She had followed the platform for years. After trying alternatives, she chose it for the flexibility of its steps and topical solutions. Disposable tips, boosters and staff time also factored into the decision."
-          ]
+          ],
+          "image": {
+            "src": "/images/journal/hydra/hydra-device-en.jpg",
+            "alt": "HydraFacial MD tower displayed on a limestone plinth.",
+            "caption": "The HydraFacial MD system used at BOMÉ."
+          }
         },
         {
           "heading": "How does it compare with conventional Aqua Peel?",
@@ -433,13 +438,23 @@
                 "The system and solutions depend on the device and clinic"
               ]
             ]
+          },
+          "image": {
+            "src": "/images/journal/hydra/hydra-compare-en.jpg",
+            "alt": "Close-up comparison of a conventional Aqua Peel tip and a blue HydraFacial MD tip.",
+            "caption": "Aqua Peel and HydraFacial MD tip designs."
           }
         },
         {
           "heading": "What happens during a session?",
           "paragraphs": [
             "A HydraFacial begins with surface hydration and gentle pore cleansing. The full sequence adds a sensitive peel before applying an antioxidant solution. A final booster can address tone, firmness, radiance or hydration according to the patient’s priorities."
-          ]
+          ],
+          "image": {
+            "src": "/images/journal/hydra/hydra-steps-en.jpg",
+            "alt": "Five HydraFacial Vortex tips above a diagram of the five-step session.",
+            "caption": "Five steps that can be adapted to the patient’s skin."
+          }
         },
         {
           "heading": "What are the three steps around a procedure?",
@@ -470,19 +485,34 @@
                 "Antioxidant solution and individualized booster"
               ]
             ]
+          },
+          "image": {
+            "src": "/images/journal/hydra/hydra-ba-pores.jpg",
+            "alt": "Paired close-up photographs of the nose labeled before and after.",
+            "caption": "Manufacturer before-and-after reference for nasal pores, shown alongside Dr. Kwon’s article."
           }
         },
         {
           "heading": "When does the five-step session make sense?",
           "paragraphs": [
             "The five-step session is a standalone option for patients seeking smoother texture and a brighter appearance with little interruption to their routine. Dr. Kwon describes a smoother feel and easier makeup application after treatment. Individual skin response can vary."
-          ]
+          ],
+          "image": {
+            "src": "/images/journal/hydra/hydra-ba-face.jpg",
+            "alt": "Paired photographs of a face labeled before and after.",
+            "caption": "Manufacturer before-and-after reference for facial appearance, shown alongside Dr. Kwon’s article."
+          }
         },
         {
           "heading": "How often might treatment be repeated?",
           "paragraphs": [
             "Dr. Kwon describes a series of about five to six visits timed to the patient’s skin turnover. She adjusts the steps and schedule to the barrier condition, sensitivity and other care the patient is receiving."
-          ]
+          ],
+          "image": {
+            "src": "/images/journal/hydra/hydra-glow-en.jpg",
+            "alt": "Portrait of a woman touching her cheek on a card about the skin barrier and natural glow.",
+            "caption": "Editorial illustration for skin barrier care."
+          }
         }
       ],
       "faqs": [
@@ -511,8 +541,7 @@
       "tags": [
         "Doctor’s Column",
         "hydrafacial"
-      ],
-      "heroVideo": "/video/journal/journal-hydrafacial.mp4"
+      ]
     }
   ]
 }

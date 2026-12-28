@@ -18,3 +18,8 @@ export function formatDate(iso: string): string {
 /** The clinic's Korean Naver Blog, curated into one English Doctor's Column per day. */
 export const NAVER_BLOG_URL = 'https://blog.naver.com/bomeskin';
 export const NAVER_SYNC_CADENCE = '1 post/day';
+
+/** Localized Naver editorial covers are portrait posters with set type; landscape slots would crop the headline. */
+export function isPortraitCover(a: { heroImage: string; heroVideo?: string }): boolean {
+  return !a.heroVideo && (a.heroImage.includes('/hydra/') || a.heroImage.includes('/generated/'));
+}

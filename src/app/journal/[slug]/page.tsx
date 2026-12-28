@@ -9,7 +9,7 @@ import { withBasePath } from '@/lib/assetPath';
 import JsonLd from '@/components/JsonLd';
 import MotionReveal from '@/components/MotionReveal';
 import BookButton from '@/components/BookButton';
-import { formatDate } from '@/components/journal/journalMeta';
+import { formatDate, isPortraitCover } from '@/components/journal/journalMeta';
 import JournalMedia from '@/components/journal/JournalMedia';
 
 type Params = { params: { slug: string } };
@@ -99,7 +99,11 @@ export default function JournalArticlePage({ params }: Params) {
                 heroImage={a.heroImage}
                 heroVideo={a.heroVideo}
                 eager
-                className="aspect-[3/2] w-full max-w-[56rem] object-cover"
+                className={
+                  isPortraitCover(a)
+                    ? 'aspect-[4/5] w-full max-w-[30rem] object-cover'
+                    : 'aspect-[3/2] w-full max-w-[56rem] object-cover'
+                }
               />
             </div>
           </div>
@@ -179,6 +183,20 @@ export default function JournalArticlePage({ params }: Params) {
                     {p}
                   </p>
                 ))}
+                {sec.image ? (
+                  <figure className="mt-8 w-full min-w-0 max-w-[34rem]">
+                    <img
+                      src={withBasePath(sec.image.src)}
+                      alt={sec.image.alt}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-auto w-full"
+                    />
+                    {sec.image.caption ? (
+                      <figcaption className="mt-3 text-label text-muted">{sec.image.caption}</figcaption>
+                    ) : null}
+                  </figure>
+                ) : null}
                 {sec.comparisonTable ? (
                   <div data-ui="spec-table" className="mt-8 w-full min-w-0 overflow-x-auto">
                     <table className="w-full table-fixed border-collapse text-left text-small sm:min-w-[32rem] sm:table-auto">
@@ -295,7 +313,7 @@ export default function JournalArticlePage({ params }: Params) {
                   <JournalMedia
                     heroImage={o.heroImage}
                     heroVideo={o.heroVideo}
-                    className="aspect-[4/3] w-full object-cover"
+                    className={isPortraitCover(o) ? 'aspect-[4/5] w-full object-cover' : 'aspect-[4/3] w-full object-cover'}
                   />
                   <p className="mt-5 text-label text-muted">{o.categoryLabel}</p>
                   <h3 className="mt-2 font-serif text-[1.55rem] leading-tight group-hover:underline">{o.title}</h3>

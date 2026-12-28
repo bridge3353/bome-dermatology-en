@@ -24,6 +24,7 @@ CATEGORIES = {
     "clinic-updates": "Clinic Updates",
 }
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*")
+IMAGE_PATH = re.compile(r"/images/(clinic|editorial|journal)/(?:[a-z0-9-]+/)*[a-z0-9-]+\.(png|jpg)")
 
 
 def read_json(path):
@@ -211,6 +212,10 @@ def string_list(value):
     return isinstance(value, list) and all(isinstance(item, str) and item.strip() for item in value)
 
 
+def valid_image_path(path):
+    return isinstance(path, str) and IMAGE_PATH.fullmatch(path) and (ROOT / "public" / path[1:]).is_file()
+
+
 def validate(bundle):
     required = "slug title koreanTitle category categoryLabel publishedAt syncedAt readTime author reviewedBy sourceType sourceLabel sourceUrl excerpt heroImage".split()
     treatment_source = (ROOT / "src/data/treatments.ts").read_text(encoding="utf-8")
@@ -254,7 +259,7 @@ def validate(bundle):
                 ):
                     raise ValueError(f"{slug}: invalid {field}")
         image = article["heroImage"]
-        if not re.fullmatch(r"/images/(clinic|editorial|journal)/[a-z0-9-]+\.(png|jpg)", image) or not (ROOT / "public" / image[1:]).is_file():
+        if not valid_image_path(image):
             raise ValueError(f"{slug}: missing or invalid hero image {image}")
         video = article.get("heroVideo")
         if video is not None:
@@ -270,6 +275,12 @@ def validate(bundle):
         for section in article["sections"]:
             if not isinstance(section.get("heading"), str) or not section["heading"].strip() or not string_list(section["paragraphs"]) or not section["paragraphs"]:
                 raise ValueError(f"{slug}: invalid journal section")
+            if "image" in section:
+                image = section["image"]
+                if (not isinstance(image, dict) or not valid_image_path(image.get("src"))
+                        or not string_list([image.get("alt")])
+                        or ("caption" in image and not string_list([image["caption"]]))):
+                    raise ValueError(f"{slug}: invalid image in section {section['heading']!r}")
             if "comparisonTable" in section:
                 table = section["comparisonTable"]
                 if (not isinstance(table, dict) or not string_list(table.get("headers"))

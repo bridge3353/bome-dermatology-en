@@ -3,7 +3,7 @@
 import Link from 'next/link';
 import { useMemo, useState } from 'react';
 import type { JournalCategory } from '@/types/clinic';
-import { JOURNAL_FILTERS, formatDate } from './journalMeta';
+import { JOURNAL_FILTERS, formatDate, isPortraitCover } from './journalMeta';
 import JournalMedia from './JournalMedia';
 
 export type JournalCard = {
@@ -69,7 +69,7 @@ export default function JournalIndex({ articles }: { articles: JournalCard[] }) 
                   <JournalMedia
                     heroImage={a.heroImage}
                     heroVideo={a.heroVideo}
-                    className={`w-full object-cover ${i % 3 === 0 ? 'aspect-[16/10]' : 'aspect-[4/3]'}`}
+                    className={`w-full object-cover ${isPortraitCover(a) ? 'aspect-[4/5]' : i % 3 === 0 ? 'aspect-[16/10]' : 'aspect-[4/3]'}`}
                   />
                   <p className="mt-6 text-label text-muted">
                     {a.category === 'doctor-column' ? <span className="font-serif italic text-bronze">Doctor&apos;s Column · </span> : `${a.categoryLabel} · `}

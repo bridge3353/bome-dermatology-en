@@ -164,10 +164,17 @@ export interface JournalComparisonTable {
   rows: string[][];
 }
 
+export interface JournalSectionImage {
+  src: string;
+  alt: string;
+  caption?: string;
+}
+
 export interface JournalSection {
   heading: string;
   paragraphs: string[];
   comparisonTable?: JournalComparisonTable;
+  image?: JournalSectionImage;
 }
 
 export interface JournalArticle {
