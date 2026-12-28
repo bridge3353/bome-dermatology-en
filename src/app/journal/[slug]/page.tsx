@@ -93,13 +93,15 @@ export default function JournalArticlePage({ params }: Params) {
               </div>
             </dl>
           </div>
-          <div className="mt-12 md:mt-16 md:pl-[8.333vw]">
-            <JournalMedia
-              heroImage={a.heroImage}
-              heroVideo={a.heroVideo}
-              eager
-              className="aspect-[3/2] w-full object-cover md:aspect-[16/10]"
-            />
+          <div className="page-grid mt-10 md:mt-14">
+            <div className="col-span-4 md:col-span-12">
+              <JournalMedia
+                heroImage={a.heroImage}
+                heroVideo={a.heroVideo}
+                eager
+                className="aspect-[3/2] w-full max-w-[56rem] object-cover"
+              />
+            </div>
           </div>
         </header>
 

@@ -141,6 +141,23 @@ def translated_draft(title, body):
     return json.loads(result)
 
 
+def infer_clinical_media(korean_title, body, category):
+    haystack = f"{korean_title} {body[:1200]}".lower()
+    if any(k in haystack for k in ("하이드라", "hydrafacial", "아쿠아필", "각질", "모공")):
+        return "/images/journal/journal-hydrafacial.jpg", "/video/journal/journal-hydrafacial.mp4"
+    if any(k in haystack for k in ("울쎄라", "쿨소닉", "집속초음파", "ultherapy", "coolsoniq", "hifu")):
+        return "/images/journal/journal-ultrasound.jpg", "/video/journal/journal-ultrasound.mp4"
+    if any(k in haystack for k in ("써마지", "엑시온", "올타이트", "고주파", "턱선", "리프팅", "thermage", "exion")):
+        return "/images/journal/journal-lower-face.jpg", "/video/journal/journal-lower-face.mp4"
+    if any(k in haystack for k in ("색소", "기미", "홍조", "비비엘", "bbl", "pigment", "redness", "tone")):
+        return "/images/journal/journal-pigment.jpg", "/video/journal/journal-pigment.mp4"
+    if any(k in haystack for k in ("리투오", "콜라겐", "줄기세포", "쥬베룩", "re2o", "juvelook", "prp", "gouri")):
+        return "/images/journal/journal-prp.jpg", "/video/journal/journal-prp.mp4"
+    if category == "clinic-updates":
+        return "/images/clinic/entrance-signage.png", "/video/bome-hero.mp4"
+    return "/images/journal/journal-barrier.jpg", "/video/journal/journal-barrier.mp4"
+
+
 def normalize(source, today, allow_translation):
     korean_title = source["koreanTitle"].strip()
     body = source.get("body", "").strip()
@@ -162,6 +179,8 @@ def normalize(source, today, allow_translation):
         }
     slug = source.get("slug") or "inbox-" + sha256(korean_title.encode()).hexdigest()[:12]
     word_count = sum(len(p.split()) for section in english["sections"] for p in section["paragraphs"])
+    default_img, default_vid = infer_clinical_media(korean_title, body, category)
+    hero_video = source.get("heroVideo") or (None if source.get("heroImage") else default_vid)
     item = {
         "slug": slug,
         "title": english["title"], "koreanTitle": korean_title,
@@ -173,7 +192,7 @@ def normalize(source, today, allow_translation):
         "sourceLabel": source.get("sourceLabel", "Imported source · editorial draft"),
         "sourceUrl": source["sourceUrl"],
         "excerpt": english["excerpt"],
-        "heroImage": source.get("heroImage", "/images/clinic/reception-wide.png"),
+        "heroImage": source.get("heroImage", default_img),
         "keyTakeaways": english["keyTakeaways"], "sections": english["sections"],
         "relatedTreatmentSlugs": source.get("relatedTreatmentSlugs", []),
         "tags": source.get("tags", [CATEGORIES[category]]),
@@ -183,8 +202,8 @@ def normalize(source, today, allow_translation):
             item[field] = english[field]
     if source.get("naverLogNo"):
         item["naverLogNo"] = source["naverLogNo"]
-    if source.get("heroVideo"):
-        item["heroVideo"] = source["heroVideo"]
+    if hero_video:
+        item["heroVideo"] = hero_video
     return item
 
 

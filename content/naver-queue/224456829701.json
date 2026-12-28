@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224456829701",
   "naverLogNo": "224456829701",
   "excerpt": "Dr. Kwon explains how ultrasound handpiece shape affects contour planning.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-ultrasound.jpg",
   "summaryHighlights": [
     {
       "label": "Why use two ultrasound platforms?",
@@ -71,5 +71,6 @@
   "tags": [
     "Doctor’s Column",
     "coolsoniq"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-ultrasound.mp4"
 }

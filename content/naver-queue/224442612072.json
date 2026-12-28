@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224442612072",
   "naverLogNo": "224442612072",
   "excerpt": "Three injectable approaches address different combinations of hollowing, dryness and barrier concerns.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-barrier.jpg",
   "summaryHighlights": [
     {
       "label": "What is original Hilowave used for?",
@@ -72,5 +72,6 @@
   "tags": [
     "Doctor’s Column",
     "hilowave"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-barrier.mp4"
 }

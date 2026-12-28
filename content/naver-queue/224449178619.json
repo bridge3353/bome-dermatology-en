@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224449178619",
   "naverLogNo": "224449178619",
   "excerpt": "Dr. Kwon explains how tissue targets, bruising and visible raised deposits influence Re2O placement.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-prp.jpg",
   "summaryHighlights": [
     {
       "label": "How does hand injection compare?",
@@ -71,5 +71,6 @@
   "tags": [
     "Doctor’s Column",
     "re2o"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-prp.mp4"
 }

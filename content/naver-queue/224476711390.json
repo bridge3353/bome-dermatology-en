@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224476711390",
   "naverLogNo": "224476711390",
   "excerpt": "A small clinic series illustrates how different skin types respond to fractional monopolar RF.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-lower-face.jpg",
   "summaryHighlights": [
     {
       "label": "Who reported the greatest benefit?",
@@ -72,5 +72,6 @@
   "tags": [
     "Doctor’s Column",
     "exion"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-lower-face.mp4"
 }

@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224305925221",
   "naverLogNo": "224305925221",
   "excerpt": "BOMÉ’s protocol distributes small amounts of polynucleotide solution with a negative-pressure injector.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-barrier.jpg",
   "summaryHighlights": [
     {
       "label": "Why change the injection technique?",
@@ -71,5 +71,6 @@
   "tags": [
     "Doctor’s Column",
     "emboless-rejuran"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-barrier.mp4"
 }

@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224509950147",
   "naverLogNo": "224509950147",
   "excerpt": "The two skin boosters have different materials and clinical roles.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-prp.jpg",
   "summaryHighlights": [
     {
       "label": "What does Re2O deliver?",
@@ -71,5 +71,6 @@
   "tags": [
     "Doctor’s Column",
     "re2o"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-prp.mp4"
 }

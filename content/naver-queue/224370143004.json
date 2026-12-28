@@ -14,7 +14,7 @@
   "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224370143004",
   "naverLogNo": "224370143004",
   "excerpt": "Dr. Kwon reviews the evidence she considered and the skin features that inform selection.",
-  "heroImage": "/images/clinic/reception-wide.png",
+  "heroImage": "/images/journal/journal-barrier.jpg",
   "summaryHighlights": [
     {
       "label": "What preceded the introduction?",
@@ -71,5 +71,6 @@
   "tags": [
     "Doctor’s Column",
     "re2o-fine"
-  ]
+  ],
+  "heroVideo": "/video/journal/journal-barrier.mp4"
 }

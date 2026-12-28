@@ -5,7 +5,7 @@ import Wordmark from './Wordmark';
 
 const LINKS = [
   { href: '/about/', label: 'The clinic' },
-  { href: '/specialist/', label: 'Dr. Hyun-jung Kwon' },
+  { href: '/specialist/', label: 'Our dermatologists' },
   { href: '/treatments/', label: 'Treatments and devices' },
   { href: '/journal/', label: 'Journal' },
   { href: '/visit/', label: 'Visit and hours' },
