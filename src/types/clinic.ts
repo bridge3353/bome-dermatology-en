@@ -175,6 +175,7 @@ export interface JournalSection {
   paragraphs: string[];
   comparisonTable?: JournalComparisonTable;
   image?: JournalSectionImage;
+  images?: JournalSectionImage[];
 }
 
 export interface JournalArticle {

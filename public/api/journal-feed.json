@@ -373,7 +373,7 @@
       "sourceLabel": "Naver Blog · English Clinical Edition",
       "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224529176335",
       "naverLogNo": "224529176335",
-      "excerpt": "Dr. Kwon explains why BOMÉ introduced HydraFacial MD and how she adapts the steps for sensitive skin, paired procedures and standalone care.",
+      "excerpt": "Dr. Kwon introduces HydraFacial MD to BOMÉ and explains how its customizable steps compare with conventional Aqua Peel.",
       "heroImage": "/images/journal/hydra/hydra-cover-en.jpg",
       "summaryHighlights": [
         {
@@ -390,30 +390,23 @@
         }
       ],
       "keyTakeaways": [
-        "Dr. Kwon introduced HydraFacial MD to offer pore cleansing and antioxidant care to patients whose skin reddens easily.",
-        "Both approaches use solutions to help remove oil and surface debris.",
-        "A HydraFacial begins with surface hydration and gentle pore cleansing.",
-        "The paired sequence uses hydration and gentle cleansing before a compatible procedure, then antioxidant care afterward when appropriate.",
-        "The five-step session is a standalone option for patients seeking smoother texture and a brighter appearance with little interruption to their routine.",
-        "Dr. Kwon describes a series of about five to six visits timed to the patient’s skin turnover."
+        "Developed in the United States and known as a forerunner to Aqua Peel, HydraFacial MD delivers spiral hydration and pore cleansing.",
+        "Dr. Kwon introduced HydraFacial MD at BOMÉ for patients with reactive or barrier-impaired skin who still need gentle pore care and radiance.",
+        "Sessions follow a modular three- or five-step sequence covering surface hydration, pore clearing, optional peel, antioxidant care and bespoke boosters.",
+        "Paired around another procedure, steps 1 and 2 prepare the skin before treatment and step 4 helps calm redness afterward.",
+        "Standalone five-step sessions require no planned downtime, and Dr. Kwon recommends five to six visits timed to skin turnover."
       ],
       "sections": [
         {
-          "heading": "Why did BOMÉ introduce HydraFacial MD?",
+          "heading": "What is HydraFacial MD and how does it compare with Aqua Peel?",
           "paragraphs": [
-            "Dr. Kwon introduced HydraFacial MD to offer pore cleansing and antioxidant care to patients whose skin reddens easily. She had followed the platform for years. After trying alternatives, she chose it for the flexibility of its steps and topical solutions. Disposable tips, boosters and staff time also factored into the decision."
+            "HydraFacial was developed in the United States more than 30 years ago and is widely regarded as the forerunner to conventional Aqua Peel in Korea. While both use solutions to soften sebum and surface buildup, conventional Aqua Peel can leave sensitive or barrier-impaired skin feeling flushed or stinging, which led Dr. Kwon to compare fluidic delivery and protocol structure closely."
           ],
           "image": {
-            "src": "/images/journal/hydra/hydra-device-en.jpg",
-            "alt": "HydraFacial MD tower displayed on a limestone plinth.",
-            "caption": "The HydraFacial MD system used at BOMÉ."
-          }
-        },
-        {
-          "heading": "How does it compare with conventional Aqua Peel?",
-          "paragraphs": [
-            "Both approaches use solutions to help remove oil and surface debris. In Dr. Kwon’s experience, conventional Aqua Peel could leave reactive or barrier-impaired skin feeling irritated and looking red. Her comparison reflects clinical experience with the systems she tried."
-          ],
+            "src": "/images/journal/hydra/hydra-compare-en.jpg",
+            "alt": "Close-up comparison of a conventional Aqua Peel tip and a blue HydraFacial MD tip with comparison table.",
+            "caption": "Aqua Peel and HydraFacial MD tip and delivery comparison."
+          },
           "comparisonTable": {
             "caption": "HydraFacial MD vs. Conventional Aqua Peel",
             "headers": [
@@ -423,43 +416,79 @@
             ],
             "rows": [
               [
-                "Purpose",
-                "Fluid-assisted cleansing with configurable topical care",
-                "Solution-assisted removal of sebum and surface debris"
+                "Care focus",
+                "Cleansing paired with hydration, antioxidants and tailored boosters",
+                "Focused primarily on clearing sebum and surface debris"
+              ],
+              [
+                "Delivery method",
+                "Patented Vortex-Fusion spiral cleansing and topical infusion",
+                "Solution-assisted exfoliation and pore suction"
               ],
               [
                 "Sensitive skin",
-                "Steps are adjusted to the skin’s condition",
-                "Dr. Kwon observed redness and irritation in some reactive skin"
-              ],
-              [
-                "Session design",
-                "Antioxidant step and optional peel and booster",
-                "The system and solutions depend on the device and clinic"
+                "Step-by-step booster calibration adjusted to barrier state",
+                "Dr. Kwon observed flushing and irritation in some reactive skin"
               ]
             ]
-          },
-          "image": {
-            "src": "/images/journal/hydra/hydra-compare-en.jpg",
-            "alt": "Close-up comparison of a conventional Aqua Peel tip and a blue HydraFacial MD tip.",
-            "caption": "Aqua Peel and HydraFacial MD tip designs."
           }
         },
         {
-          "heading": "What happens during a session?",
+          "heading": "Why did BOMÉ introduce HydraFacial MD?",
           "paragraphs": [
-            "A HydraFacial begins with surface hydration and gentle pore cleansing. The full sequence adds a sensitive peel before applying an antioxidant solution. A final booster can address tone, firmness, radiance or hydration according to the patient’s priorities."
+            "More patients today present with easily flushed, reactive skin and prefer low-downtime care. Even though Dr. Kwon had watched the platform for years, high equipment, booster and single-use tip costs—along with intensive aesthetician hands-on care—kept her hesitant until she tested domestic alternatives and felt a clear difference in gentleness and finish."
+          ],
+          "image": {
+            "src": "/images/journal/hydra/hydra-device-en.jpg",
+            "alt": "HydraFacial MD tower displayed on a limestone plinth at BOMÉ.",
+            "caption": "The HydraFacial MD system introduced at BOMÉ Apgujeong."
+          }
+        },
+        {
+          "heading": "How are the customizable three- and five-step sessions structured?",
+          "paragraphs": [
+            "A session scales between three and five steps depending on skin condition. Step 1 hydrates the surface for gentle skin prep; Step 2 clears pore sebum and smooths texture; optional Step 3 applies a sensitive peel to loosen dead skin cells; Step 4 infuses antioxidant solution to support recovery; and optional Step 5 finishes with bespoke boosters for brightening, firming, glow or hydration."
           ],
           "image": {
             "src": "/images/journal/hydra/hydra-steps-en.jpg",
-            "alt": "Five HydraFacial Vortex tips above a diagram of the five-step session.",
-            "caption": "Five steps that can be adapted to the patient’s skin."
+            "alt": "Five HydraFacial Vortex tips above a diagram of steps 1 through 5 with optional labels on steps 3 and 5.",
+            "caption": "Five Vortex tips and the customizable step 1–5 treatment flow."
           }
         },
         {
-          "heading": "What are the three steps around a procedure?",
+          "heading": "Observed skin tone and texture response after standalone care",
           "paragraphs": [
-            "The paired sequence uses hydration and gentle cleansing before a compatible procedure, then antioxidant care afterward when appropriate. The sensitive peel and bespoke booster are omitted in the three-step sequence described in the source."
+            "Across full five-step protocols, clearing surface congestion while saturating the stratum corneum with humectants and antioxidants supports a calmer, more even reflective surface across the cheeks and mid-face."
+          ],
+          "images": [
+            {
+              "src": "/images/journal/hydra/hydra-ba-cheek.jpg",
+              "alt": "Before and after close-up of the cheek and lower eyelid area following HydraFacial care.",
+              "caption": "Cheek & periorbital texture reference (HydraFacial manufacturer case)."
+            },
+            {
+              "src": "/images/journal/hydra/hydra-ba-face.jpg",
+              "alt": "Before and after facial view showing smoother complexion clarity following HydraFacial care.",
+              "caption": "Full-face hydration and clarity reference (HydraFacial manufacturer case)."
+            }
+          ]
+        },
+        {
+          "heading": "How is the three-step sequence paired with other procedures?",
+          "paragraphs": [
+            "When combining HydraFacial MD with energy or injectable procedures, BOMÉ splits the protocol into pre- and post-treatment stages: Steps 1 and 2 clear congestion and prep the skin surface beforehand, and Step 4 follows the main procedure to soothe redness and deliver antioxidants while omitting exfoliation."
+          ],
+          "images": [
+            {
+              "src": "/images/journal/hydra/hydra-ba-nose.jpg",
+              "alt": "Before and after lateral view of the nose showing reduced surface flaking and clearer pores.",
+              "caption": "Nasal wing debris clearing reference (HydraFacial manufacturer case)."
+            },
+            {
+              "src": "/images/journal/hydra/hydra-ba-pores.jpg",
+              "alt": "Paired macro photographs of the nasal tip and cheek pores before and after HydraFacial care.",
+              "caption": "Blackhead and pore-congestion reference (HydraFacial manufacturer case)."
+            }
           ],
           "comparisonTable": {
             "caption": "3-Step Pre/Post Pairing vs. 5-Step Standalone Full Recovery",
@@ -485,33 +514,17 @@
                 "Antioxidant solution and individualized booster"
               ]
             ]
-          },
-          "image": {
-            "src": "/images/journal/hydra/hydra-ba-pores.jpg",
-            "alt": "Paired close-up photographs of the nose labeled before and after.",
-            "caption": "Manufacturer before-and-after reference for nasal pores, shown alongside Dr. Kwon’s article."
           }
         },
         {
-          "heading": "When does the five-step session make sense?",
+          "heading": "When to choose five-step care and treatment cadence",
           "paragraphs": [
-            "The five-step session is a standalone option for patients seeking smoother texture and a brighter appearance with little interruption to their routine. Dr. Kwon describes a smoother feel and easier makeup application after treatment. Individual skin response can vary."
-          ],
-          "image": {
-            "src": "/images/journal/hydra/hydra-ba-face.jpg",
-            "alt": "Paired photographs of a face labeled before and after.",
-            "caption": "Manufacturer before-and-after reference for facial appearance, shown alongside Dr. Kwon’s article."
-          }
-        },
-        {
-          "heading": "How often might treatment be repeated?",
-          "paragraphs": [
-            "Dr. Kwon describes a series of about five to six visits timed to the patient’s skin turnover. She adjusts the steps and schedule to the barrier condition, sensitivity and other care the patient is receiving."
+            "If you cannot afford any downtime or are not pairing another device, the full five-step full-recovery protocol delivers smoother texture, brighter radiance and noticeably smoother makeup application right away. Repeating sessions five to six times along your skin’s natural turnover cycle helps strengthen the skin barrier for a sustained natural glow."
           ],
           "image": {
             "src": "/images/journal/hydra/hydra-glow-en.jpg",
-            "alt": "Portrait of a woman touching her cheek on a card about the skin barrier and natural glow.",
-            "caption": "Editorial illustration for skin barrier care."
+            "alt": "Portrait illustrating healthier skin barrier and natural-glow skin care.",
+            "caption": "Natural-glow skin maintenance through barrier-respecting intervals."
           }
         }
       ],

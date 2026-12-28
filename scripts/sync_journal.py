@@ -216,6 +216,13 @@ def valid_image_path(path):
     return isinstance(path, str) and IMAGE_PATH.fullmatch(path) and (ROOT / "public" / path[1:]).is_file()
 
 
+def validate_section_image(image, slug, heading):
+    if (not isinstance(image, dict) or not valid_image_path(image.get("src"))
+            or not string_list([image.get("alt")])
+            or ("caption" in image and not string_list([image["caption"]]))):
+        raise ValueError(f"{slug}: invalid image in section {heading!r}")
+
+
 def validate(bundle):
     required = "slug title koreanTitle category categoryLabel publishedAt syncedAt readTime author reviewedBy sourceType sourceLabel sourceUrl excerpt heroImage".split()
     treatment_source = (ROOT / "src/data/treatments.ts").read_text(encoding="utf-8")
@@ -276,11 +283,13 @@ def validate(bundle):
             if not isinstance(section.get("heading"), str) or not section["heading"].strip() or not string_list(section["paragraphs"]) or not section["paragraphs"]:
                 raise ValueError(f"{slug}: invalid journal section")
             if "image" in section:
-                image = section["image"]
-                if (not isinstance(image, dict) or not valid_image_path(image.get("src"))
-                        or not string_list([image.get("alt")])
-                        or ("caption" in image and not string_list([image["caption"]]))):
-                    raise ValueError(f"{slug}: invalid image in section {section['heading']!r}")
+                validate_section_image(section["image"], slug, section["heading"])
+            if "images" in section:
+                images = section["images"]
+                if not isinstance(images, list) or not images:
+                    raise ValueError(f"{slug}: invalid images list in section {section['heading']!r}")
+                for entry in images:
+                    validate_section_image(entry, slug, section["heading"])
             if "comparisonTable" in section:
                 table = section["comparisonTable"]
                 if (not isinstance(table, dict) or not string_list(table.get("headers"))

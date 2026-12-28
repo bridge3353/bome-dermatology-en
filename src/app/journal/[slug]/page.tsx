@@ -47,6 +47,7 @@ export default function JournalArticlePage({ params }: Params) {
     }) ?? DOCTOR_PROFILE;
   const summary = a.summaryHighlights ?? [];
   const faqs = a.faqs ?? [];
+  const portrait = isPortraitCover(a);
   const showJumpLinks = a.sections.length >= 3 && (summary.length > 0 || faqs.length > 0);
 
   const others = getAllJournalArticles()
@@ -59,57 +60,108 @@ export default function JournalArticlePage({ params }: Params) {
       <JsonLd data={buildJournalJsonLd(a)} />
 
       <article>
-        <header className="pt-[calc(var(--header-h)+clamp(3rem,6vw,6rem))]">
-          <div className="page-grid gap-y-6">
-            <p className="col-span-4 text-small text-muted md:col-span-8">
-              <Link href="/journal/" className="link-quiet">
-                Journal
-              </Link>
-              <span aria-hidden> / </span>
-              {a.categoryLabel}
-            </p>
-            <h1 className="col-span-4 text-[clamp(2.3rem,1.5rem+3.2vw,4.4rem)] leading-[1.02] tracking-[-0.025em] md:col-span-9">
-              {a.title}
-            </h1>
-            <p lang="ko" className="col-span-4 text-lead text-muted md:col-span-8">
-              {a.koreanTitle}
-            </p>
-            <dl className="col-span-4 mt-4 flex flex-wrap gap-x-10 gap-y-4 text-small md:col-span-12">
-              <div>
-                <dt className="text-muted">Reviewed by</dt>
-                <dd className="mt-1 font-medium">{a.reviewedBy}</dd>
+        <header
+          className={
+            portrait
+              ? 'pt-[calc(var(--header-h)+clamp(2.25rem,4.5vw,4rem))] pb-6 md:pb-8'
+              : 'pt-[calc(var(--header-h)+clamp(3rem,6vw,6rem))]'
+          }
+        >
+          {portrait ? (
+            <div className="page-grid items-start gap-y-10">
+              <div className="col-span-4 md:col-span-6 lg:col-span-7">
+                <nav aria-label="Breadcrumb" className="text-small text-muted">
+                  <Link href="/journal/" className="link-quiet">
+                    Journal
+                  </Link>
+                  <span aria-hidden> / </span>
+                  <span>{a.categoryLabel}</span>
+                </nav>
+                <h1 className="mt-5 text-[clamp(2rem,1.1rem+2.4vw,4.1rem)] leading-[1.03] tracking-[-0.025em]">
+                  {a.title}
+                </h1>
+                <p lang="ko" className="mt-5 text-lead text-muted">
+                  {a.koreanTitle}
+                </p>
+                <dl className="mt-7 flex flex-wrap gap-x-8 gap-y-4 text-small">
+                  <div>
+                    <dt className="text-muted">Reviewed by</dt>
+                    <dd className="mt-1 font-medium">{a.reviewedBy}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Written by</dt>
+                    <dd className="mt-1 font-medium">{a.author}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Published</dt>
+                    <dd className="tabular mt-1 font-medium">{formatDate(a.publishedAt)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Reading time</dt>
+                    <dd className="tabular mt-1 font-medium">{a.readTime}</dd>
+                  </div>
+                </dl>
+                <p className="mt-8 max-w-prose text-lead text-ink">{a.excerpt}</p>
               </div>
-              <div>
-                <dt className="text-muted">Written by</dt>
-                <dd className="mt-1 font-medium">{a.author}</dd>
+              <div className="col-span-4 md:col-span-5 md:col-start-8 lg:col-span-4 lg:col-start-9">
+                <JournalMedia
+                  heroImage={a.heroImage}
+                  heroVideo={a.heroVideo}
+                  eager
+                  className="aspect-[4/5] w-full max-w-[26rem] object-cover md:max-w-none"
+                />
               </div>
-              <div>
-                <dt className="text-muted">Published</dt>
-                <dd className="tabular mt-1 font-medium">{formatDate(a.publishedAt)}</dd>
-              </div>
-              <div>
-                <dt className="text-muted">Reading time</dt>
-                <dd className="tabular mt-1 font-medium">{a.readTime}</dd>
-              </div>
-            </dl>
-          </div>
-          <div className="page-grid mt-10 md:mt-14">
-            <div className="col-span-4 md:col-span-12">
-              <JournalMedia
-                heroImage={a.heroImage}
-                heroVideo={a.heroVideo}
-                eager
-                className={
-                  isPortraitCover(a)
-                    ? 'aspect-[4/5] w-full max-w-[30rem] object-cover'
-                    : 'aspect-[3/2] w-full max-w-[56rem] object-cover'
-                }
-              />
             </div>
-          </div>
+          ) : (
+            <>
+              <div className="page-grid gap-y-6">
+                <nav aria-label="Breadcrumb" className="col-span-4 text-small text-muted md:col-span-8">
+                  <Link href="/journal/" className="link-quiet">
+                    Journal
+                  </Link>
+                  <span aria-hidden> / </span>
+                  <span>{a.categoryLabel}</span>
+                </nav>
+                <h1 className="col-span-4 text-[clamp(2.3rem,1.5rem+3.2vw,4.4rem)] leading-[1.02] tracking-[-0.025em] md:col-span-9">
+                  {a.title}
+                </h1>
+                <p lang="ko" className="col-span-4 text-lead text-muted md:col-span-8">
+                  {a.koreanTitle}
+                </p>
+                <dl className="col-span-4 mt-4 flex flex-wrap gap-x-10 gap-y-4 text-small md:col-span-12">
+                  <div>
+                    <dt className="text-muted">Reviewed by</dt>
+                    <dd className="mt-1 font-medium">{a.reviewedBy}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Written by</dt>
+                    <dd className="mt-1 font-medium">{a.author}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Published</dt>
+                    <dd className="tabular mt-1 font-medium">{formatDate(a.publishedAt)}</dd>
+                  </div>
+                  <div>
+                    <dt className="text-muted">Reading time</dt>
+                    <dd className="tabular mt-1 font-medium">{a.readTime}</dd>
+                  </div>
+                </dl>
+              </div>
+              <div className="page-grid mt-10 md:mt-14">
+                <div className="col-span-4 md:col-span-12">
+                  <JournalMedia
+                    heroImage={a.heroImage}
+                    heroVideo={a.heroVideo}
+                    eager
+                    className="aspect-[3/2] w-full max-w-[56rem] object-cover"
+                  />
+                </div>
+              </div>
+            </>
+          )}
         </header>
 
-        <div className="page-grid gap-y-14 py-section">
+        <div className={portrait ? 'page-grid gap-y-12 pt-8 pb-section md:pt-12' : 'page-grid gap-y-14 py-section'}>
           <aside className="col-span-4 min-w-0 md:sticky md:top-[calc(var(--header-h)+2rem)] md:col-span-4 md:self-start">
             {a.keyTakeaways.length > 0 ? (
               <div className="bg-surface p-7">
@@ -137,18 +189,18 @@ export default function JournalArticlePage({ params }: Params) {
           </aside>
 
           <div className="col-span-4 min-w-0 md:col-span-7 md:col-start-6">
-            <p className="text-lead text-ink">{a.excerpt}</p>
+            {!portrait ? <p className="mb-12 text-lead text-ink">{a.excerpt}</p> : null}
 
             {summary.length > 0 ? (
-              <section aria-labelledby="summary-title" className="mt-12 bg-surface p-7 md:p-9">
+              <section aria-labelledby="summary-title" className="bg-surface p-7 md:p-9">
                 <h2 id="summary-title" className="font-serif text-[1.5rem] leading-tight">
                   30-second clinical summary
                 </h2>
                 <dl className="mt-6 flex flex-col gap-5">
                   {summary.map((item) => (
                     <div key={item.label} className="grid gap-1 sm:grid-cols-[11rem_1fr] sm:gap-6">
-                      <dt className="text-small font-medium text-bronze">{item.label}</dt>
-                      <dd className="text-body text-ink">{item.text}</dd>
+                      <dt className="text-small font-medium text-ink">{item.label}</dt>
+                      <dd className="text-body text-ink/90">{item.text}</dd>
                     </div>
                   ))}
                 </dl>
@@ -156,7 +208,7 @@ export default function JournalArticlePage({ params }: Params) {
             ) : null}
 
             {showJumpLinks ? (
-              <nav aria-labelledby="questions-title" className="mt-12">
+              <nav aria-labelledby="questions-title" className={summary.length > 0 || !portrait ? 'mt-10' : ''}>
                 <h2 id="questions-title" className="text-small font-medium text-muted">
                   Questions covered
                 </h2>
@@ -173,69 +225,89 @@ export default function JournalArticlePage({ params }: Params) {
               </nav>
             ) : null}
 
-            {a.sections.map((sec, i) => (
-              <MotionReveal key={sec.heading} as="section" className="mt-14 min-w-0">
-                <h2 id={`section-${i + 1}`} className="scroll-mt-[calc(var(--header-h)+1.5rem)] text-h3">
-                  {sec.heading}
-                </h2>
-                {sec.paragraphs.map((p) => (
-                  <p key={p.slice(0, 48)} className="mt-5 max-w-prose text-[1.125rem] leading-[1.75] text-ink/90">
-                    {p}
-                  </p>
-                ))}
-                {sec.image ? (
-                  <figure className="mt-8 w-full min-w-0 max-w-[34rem]">
-                    <img
-                      src={withBasePath(sec.image.src)}
-                      alt={sec.image.alt}
-                      loading="lazy"
-                      decoding="async"
-                      className="h-auto w-full"
-                    />
-                    {sec.image.caption ? (
-                      <figcaption className="mt-3 text-label text-muted">{sec.image.caption}</figcaption>
-                    ) : null}
-                  </figure>
-                ) : null}
-                {sec.comparisonTable ? (
-                  <div data-ui="spec-table" className="mt-8 w-full min-w-0 overflow-x-auto">
-                    <table className="w-full table-fixed border-collapse text-left text-small sm:min-w-[32rem] sm:table-auto">
-                      {sec.comparisonTable.caption ? (
-                        <caption className="mb-3 caption-top text-left font-serif text-[1.2rem] text-ink">
-                          {sec.comparisonTable.caption}
-                        </caption>
-                      ) : null}
-                      <thead>
-                        <tr className="bg-surface">
-                          {sec.comparisonTable.headers.map((head) => (
-                            <th key={head} scope="col" className="break-words px-2.5 py-3 align-bottom font-medium text-ink sm:px-4">
-                              {head}
-                            </th>
-                          ))}
-                        </tr>
-                      </thead>
-                      <tbody>
-                        {sec.comparisonTable.rows.map((row) => (
-                          <tr key={row.join('|')} className="even:bg-surface/50">
-                            {row.map((cell, ci) =>
-                              ci === 0 ? (
-                                <th key={ci} scope="row" className="break-words px-2.5 py-3.5 align-top font-medium text-ink sm:px-4">
-                                  {cell}
-                                </th>
-                              ) : (
-                                <td key={ci} className="break-words px-2.5 py-3.5 align-top leading-snug text-muted sm:px-4">
-                                  {cell}
-                                </td>
-                              ),
-                            )}
+            {a.sections.map((sec, i) => {
+              const sectionImages = sec.images ?? (sec.image ? [sec.image] : []);
+              return (
+                <MotionReveal key={sec.heading} as="section" className="mt-12 min-w-0 first:mt-0">
+                  <h2 id={`section-${i + 1}`} className="scroll-mt-[calc(var(--header-h)+1.5rem)] text-h3">
+                    {sec.heading}
+                  </h2>
+                  {sec.paragraphs.map((p) => (
+                    <p key={p.slice(0, 48)} className="mt-5 max-w-prose text-[1.125rem] leading-[1.75] text-ink/90">
+                      {p}
+                    </p>
+                  ))}
+                  {sectionImages.length > 0 ? (
+                    <div
+                      className={
+                        sectionImages.length > 1
+                          ? 'mt-7 grid grid-cols-1 gap-5 sm:grid-cols-2'
+                          : 'mt-7'
+                      }
+                    >
+                      {sectionImages.map((img) => (
+                        <figure
+                          key={img.src}
+                          className={
+                            sectionImages.length > 1
+                              ? 'w-full min-w-0'
+                              : 'w-full min-w-0 max-w-[34rem]'
+                          }
+                        >
+                          <img
+                            src={withBasePath(img.src)}
+                            alt={img.alt}
+                            loading="lazy"
+                            decoding="async"
+                            className="h-auto w-full"
+                          />
+                          {img.caption ? (
+                            <figcaption className="mt-3 text-label text-muted">{img.caption}</figcaption>
+                          ) : null}
+                        </figure>
+                      ))}
+                    </div>
+                  ) : null}
+                  {sec.comparisonTable ? (
+                    <div data-ui="spec-table" className="mt-8 w-full min-w-0 overflow-x-auto">
+                      <table className="w-full table-fixed border-collapse text-left text-small sm:min-w-[32rem] sm:table-auto">
+                        {sec.comparisonTable.caption ? (
+                          <caption className="mb-3 caption-top text-left font-serif text-[1.2rem] text-ink">
+                            {sec.comparisonTable.caption}
+                          </caption>
+                        ) : null}
+                        <thead>
+                          <tr className="bg-surface">
+                            {sec.comparisonTable.headers.map((head) => (
+                              <th key={head} scope="col" className="break-words px-2.5 py-3 align-bottom font-medium text-ink sm:px-4">
+                                {head}
+                              </th>
+                            ))}
                           </tr>
-                        ))}
-                      </tbody>
-                    </table>
-                  </div>
-                ) : null}
-              </MotionReveal>
-            ))}
+                        </thead>
+                        <tbody>
+                          {sec.comparisonTable.rows.map((row) => (
+                            <tr key={row.join('|')} className="even:bg-surface/50">
+                              {row.map((cell, ci) =>
+                                ci === 0 ? (
+                                  <th key={ci} scope="row" className="break-words px-2.5 py-3.5 align-top font-medium text-ink sm:px-4">
+                                    {cell}
+                                  </th>
+                                ) : (
+                                  <td key={ci} className="break-words px-2.5 py-3.5 align-top leading-snug text-muted sm:px-4">
+                                    {cell}
+                                  </td>
+                                ),
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  ) : null}
+                </MotionReveal>
+              );
+            })}
 
             {faqs.length > 0 ? (
               <section aria-labelledby="faq-title" className="mt-16">
