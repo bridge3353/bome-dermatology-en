@@ -6,9 +6,12 @@
 
 - [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
 - [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care and diagnostics and recovery. New entries include CoolSoniq, BTL EXION, HydraFacial MD, Hilowave, Hilowave ID, Elravie Re2O, Elravie Re2O Fine, Emboless Rejuran and Juvelook.
+- [Ultherapy PRIME Deep Clinical Guide](./treatments/ultherapy-prime/) covers ultrasound depth selection, candidacy, modality comparisons and recovery.
+- [How imaging guides focused ultrasound](./journal/focused-ultrasound-depth/) explains what live ultrasound and baseline photography each show.
 - [Clinical journal](./journal/): English dermatology articles, including the Doctor’s Column adapted from the BOMÉ Naver Blog.
 - [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
 - [Visit information](./visit/): Address, reception hours, parking and booking channels.
+- [Sitemap](./sitemap.xml) lists the English pages, treatment guides and journal articles.
 
 ## Korean sources
 

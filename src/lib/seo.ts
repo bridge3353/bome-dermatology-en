@@ -4,9 +4,14 @@ import type { JournalArticle, TreatmentDevice } from '../types/clinic';
 const context = 'https://schema.org';
 const origin = process.env.NEXT_PUBLIC_SITE_URL;
 const basePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '').replace(/\/$/, '');
+const publicBasePath = (process.env.NEXT_PUBLIC_BASE_PATH ?? '/bome-dermatology-en').replace(/\/$/, '');
 
 function siteUrl(path: string): string | undefined {
   return origin ? new URL(`${basePath}${path}`, origin).href : undefined;
+}
+
+export function publicSiteUrl(path: string): string {
+  return new URL(`${publicBasePath}${path}`, origin || 'https://bridge3353.github.io').href;
 }
 
 const clinicId = `${CLINIC_PROFILE.koreanSiteUrl}#clinic`;
@@ -58,17 +63,68 @@ export function buildPhysicianJsonLd() {
 }
 
 export function buildProcedureJsonLd(device: TreatmentDevice) {
-  const url = siteUrl(`/treatments/${device.slug}/`);
+  const url = publicSiteUrl(`/treatments/${device.slug}/`);
+  const procedureId = `${url}#procedure`;
+  const breadcrumbId = `${url}#breadcrumb`;
+  const physicians = physicianIds.map((id) => ({ '@id': id }));
+  const imaging = device.slug === 'vectra-h2';
+  const percutaneous = device.modality === 'Skin Booster' || device.slug === 'dermashine-pro' || device.slug === 'zimmer-gps3';
+  const procedureType = percutaneous ? 'PercutaneousProcedure' : 'NoninvasiveProcedure';
+  const illustrations = device.clinicalIllustrations;
+  const images = [device.image, ...(illustrations ? [illustrations.anatomyImage, illustrations.mechanismImage] : [])];
+
   return {
     '@context': context,
-    '@type': device.slug === 'vectra-h2' ? 'MedicalTest' : 'MedicalProcedure',
-    ...(url && { '@id': `${url}#procedure`, url }),
-    name: device.name,
-    alternateName: device.koreanName,
-    description: device.headlineSummary,
-    image: siteUrl(device.image),
-    relevantSpecialty: dermatology,
-    ...(device.slug === 'hydrafacial' && { procedureType: 'https://schema.org/NoninvasiveProcedure' }),
+    '@graph': [
+      {
+        '@type': 'MedicalWebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: device.name,
+        description: device.headlineSummary,
+        inLanguage: 'en',
+        lastReviewed: device.lastReviewedAt ?? '2026-12-28',
+        reviewedBy: physicians,
+        author: physicians,
+        publisher: { '@id': clinicId },
+        mainEntity: { '@id': procedureId },
+        breadcrumb: { '@id': breadcrumbId },
+      },
+      {
+        '@type': imaging ? 'MedicalTest' : 'MedicalProcedure',
+        '@id': procedureId,
+        url,
+        name: device.name,
+        alternateName: device.koreanName,
+        description: device.headlineSummary,
+        image: images.map(publicSiteUrl),
+        relevantSpecialty: dermatology,
+        ...(!imaging && {
+          howPerformed: device.mechanismDescription,
+          preparation: device.protocolSteps[0]?.description,
+          followup: device.postCare.map(({ guidance }) => guidance).join(' '),
+          // EXION can use either surface applicators or microneedling.
+          ...(device.slug !== 'exion' && { procedureType: `${context}/${procedureType}` }),
+        }),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': breadcrumbId,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Treatments', item: publicSiteUrl('/treatments/') },
+          { '@type': 'ListItem', position: 2, name: device.name, item: url },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        mainEntity: device.faqs.map(({ question, answer }) => ({
+          '@type': 'Question',
+          name: question,
+          acceptedAnswer: { '@type': 'Answer', text: answer },
+        })),
+      },
+    ],
   };
 }
 

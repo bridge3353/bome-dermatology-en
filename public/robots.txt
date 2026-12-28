@@ -1,2 +1,4 @@
 User-agent: *
 Allow: /
+
+Sitemap: https://bridge3353.github.io/bome-dermatology-en/sitemap.xml

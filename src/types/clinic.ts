@@ -110,7 +110,32 @@ export interface TreatmentDevice {
   isNew?: boolean;
   shortTagline: string;
   headlineSummary: string;
+  editorialHeadline?: string;
+  lastReviewedAt?: string;
+  directAnswer?: {
+    question: string;
+    answer: string;
+    quickFacts: { label: string; value: string }[];
+  };
   image: string;
+  clinicalIllustrations?: {
+    anatomyImage: string;
+    anatomyAlt: string;
+    mechanismImage: string;
+    mechanismAlt: string;
+    mechanismCaption: string;
+  };
+  interactiveLayers?: {
+    id: string;
+    depthLabel: string;
+    layerName: string;
+    transducer: string;
+    topPercent: number;
+    targetSummary: string;
+    clinicalRationale: string;
+    sensationNote: string;
+    typicalZone: string;
+  }[];
   badgeText?: string;
   sessionTime: string;
   downtime: string;
@@ -129,6 +154,19 @@ export interface TreatmentDevice {
     title: string;
     description: string;
   }[];
+  comparison?: {
+    title: string;
+    subtitle: string;
+    caption?: string;
+    headers: string[];
+    rows: string[][];
+    bottomLine: string;
+  };
+  candidacy?: {
+    idealFor: { title: string; detail: string }[];
+    cautionOrDefer: { title: string; detail: string }[];
+  };
+  timelineStages?: { phase: string; title: string; description: string }[];
   protocolSteps: {
     title: string;
     description: string;
@@ -139,6 +177,12 @@ export interface TreatmentDevice {
     title: string;
     guidance: string;
   }[];
+  clinicalEvidence?: {
+    reviewedBy: string;
+    safetySummary: string;
+    limitationsNote: string;
+    sources: { label: string; publisher: string; context: string }[];
+  };
   faqs: {
     question: string;
     answer: string;
