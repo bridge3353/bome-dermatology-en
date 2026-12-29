@@ -35,11 +35,23 @@ export default function SpecialistPage() {
       <section className="pt-[calc(var(--header-h)+clamp(3rem,6vw,6rem))]">
         <div className="page-grid gap-y-10">
           <div className="col-span-4 md:col-span-7">
-            <p className="text-small font-medium text-bronze">
-              Two Board-Certified Dermatologists{pct ? ` · Top ${pct}` : ''}
+            <p className="flex items-center gap-2.5 text-small font-medium text-ink">
+              <img
+                src={withBasePath('/images/brand/dermatologist-badge.png')}
+                alt="피부과 전문의 공식 인증 마크"
+                width={24}
+                height={24}
+                className="h-6 w-6 shrink-0 object-contain"
+              />
+              <span>Two Board-Certified Dermatologists{pct ? ` · Top ${pct}` : ''}</span>
             </p>
             <h1 className="mt-5 text-h1">Our dermatologists</h1>
             <p className="mt-7 max-w-[44ch] text-lead text-muted">{h.description}</p>
+            <p className="mt-6">
+              <Link href="/dermatologist/" className="link-quiet text-small font-medium text-ink">
+                Learn how Korean board-certified dermatologists differ from general practitioners
+              </Link>
+            </p>
           </div>
           <div className="col-span-4 md:col-span-4 md:col-start-9 md:self-end">
             <p className="text-small text-muted">{h.statLabel}</p>

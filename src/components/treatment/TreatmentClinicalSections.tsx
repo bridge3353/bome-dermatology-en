@@ -1,6 +1,7 @@
 import type { TreatmentDevice } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from '@/components/MotionReveal';
+import MechanismMotionMedia from './MechanismMotionMedia';
 import { raisedClass, toneClass, uniqueParagraphs, type Tone } from './tone';
 
 type Section = { device: TreatmentDevice; tone: Tone };
@@ -48,18 +49,29 @@ export function MechanismChapter({ device }: { device: TreatmentDevice }) {
 
         {illus ? (
           <figure className="col-span-4 md:col-span-12 lg:col-span-5 lg:col-start-8">
-            <div className="aspect-[4/3] w-full overflow-hidden bg-field">
-              <img
-                src={withBasePath(illus.mechanismImage)}
+            {illus.mechanismVideo ? (
+              <MechanismMotionMedia
+                video={illus.mechanismVideo}
+                image={illus.mechanismImage}
                 alt={illus.mechanismAlt}
-                width={1152}
-                height={864}
-                loading="lazy"
-                decoding="async"
-                className="h-full w-full object-cover"
+                caption={illus.mechanismCaption}
               />
-            </div>
-            <figcaption className="mt-3 text-label text-field-muted">{illus.mechanismCaption}</figcaption>
+            ) : (
+              <>
+                <div className="aspect-[4/3] w-full overflow-hidden bg-field">
+                  <img
+                    src={withBasePath(illus.mechanismImage)}
+                    alt={illus.mechanismAlt}
+                    width={1152}
+                    height={864}
+                    loading="lazy"
+                    decoding="async"
+                    className="h-full w-full object-cover"
+                  />
+                </div>
+                <figcaption className="mt-3 text-label text-field-muted">{illus.mechanismCaption}</figcaption>
+              </>
+            )}
           </figure>
         ) : null}
 

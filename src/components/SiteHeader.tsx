@@ -5,6 +5,7 @@ import { usePathname } from 'next/navigation';
 import { useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { CLINIC_PROFILE, SIGNATURE_PROTOCOLS } from '@/data/clinic';
 import { TREATMENT_DEVICES } from '@/data/treatments';
+import { withBasePath } from '@/lib/assetPath';
 import type { TreatmentCategory } from '@/types/clinic';
 import Wordmark from './Wordmark';
 import BookButton from './BookButton';
@@ -12,6 +13,7 @@ import { useSmoothScroll } from './SmoothScrollProvider';
 
 const NAV = [
   { href: '/about/', label: 'Clinic' },
+  { href: '/dermatologist/', label: 'Board-Certified' },
   { href: '/specialist/', label: 'Dermatologists' },
   { href: '/treatments/', label: 'Treatments' },
   { href: '/journal/', label: 'Journal' },
@@ -173,13 +175,29 @@ export default function SiteHeader() {
           overPhoto ? 'bg-transparent' : 'bg-bg'
         } ${tone}`}
       >
-        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-8">
-          <Link href="/" className={`shrink-0 ${overPhoto ? 'text-field-ink' : 'text-bronze'}`} aria-label="BOMÉ Dermatologic Clinic, home">
-            <Wordmark className="h-9 md:h-10" />
-          </Link>
+        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-6">
+          <div className="flex shrink-0 items-center gap-2.5 md:gap-3">
+            <Link href="/" className={`shrink-0 ${overPhoto ? 'text-field-ink' : 'text-bronze'}`} aria-label="BOMÉ Dermatologic Clinic, home">
+              <Wordmark className="h-9 md:h-10" />
+            </Link>
+            <Link
+              href="/dermatologist/"
+              aria-label="Board-Certified Dermatologist accreditation by the Association of Korean Dermatologists"
+              title="피부과 전문의 · Board-Certified Dermatologist"
+              className="shrink-0 transition-opacity duration-200 hover:opacity-85"
+            >
+              <img
+                src={withBasePath('/images/brand/dermatologist-badge.png')}
+                alt="피부과 전문의 공식 인증 마크"
+                width={36}
+                height={36}
+                className="h-7 w-7 object-contain sm:h-8 sm:w-8 md:h-9 md:w-9"
+              />
+            </Link>
+          </div>
 
           <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-9">
+            <ul className="flex items-center gap-6 xl:gap-8">
               {NAV.map((item) => {
                 const active = isActive(pathname, item.href);
                 if (item.href === '/treatments/') {
@@ -192,7 +210,7 @@ export default function SiteHeader() {
                         aria-controls="treatments-menu"
                         aria-current={active ? 'page' : undefined}
                         onClick={() => (megaOpen ? closeMega() : openMega())}
-                        className={`flex items-center gap-2 text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
+                        className={`flex items-center gap-2 whitespace-nowrap text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
                           active ? 'underline decoration-2' : ''
                         }`}
                       >
@@ -207,7 +225,7 @@ export default function SiteHeader() {
                     <Link
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
-                      className={`text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
+                      className={`whitespace-nowrap text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
                         active ? 'underline decoration-2' : ''
                       }`}
                     >

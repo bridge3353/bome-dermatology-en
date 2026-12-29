@@ -122,6 +122,7 @@ export interface TreatmentDevice {
     anatomyImage: string;
     anatomyAlt: string;
     mechanismImage: string;
+    mechanismVideo?: string;
     mechanismAlt: string;
     mechanismCaption: string;
   };

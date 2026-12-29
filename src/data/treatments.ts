@@ -58,6 +58,7 @@ const ultherapyPrime: TreatmentDevice = {
     anatomyAlt:
       'Facial cross-section showing the epidermis, papillary and reticular dermis, fat lobules divided by fibrous septa, and the deeper SMAS fibromuscular layer.',
     mechanismImage: '/images/treatments/ultherapy-prime-ultrasound.jpg',
+    mechanismVideo: '/video/treatments/ultherapy-prime-ultrasound.mp4',
     mechanismAlt:
       'Ultherapy PRIME handpiece on intact epidermis, with a fan-shaped DeepSEE imaging sector and bright thermal coagulation points in the SMAS fascia.',
     mechanismCaption: 'DeepSEE shows tissue planes. Focused ultrasound deposits energy at discrete points.',

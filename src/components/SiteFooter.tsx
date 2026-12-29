@@ -5,6 +5,7 @@ import Wordmark from './Wordmark';
 
 const LINKS = [
   { href: '/about/', label: 'The clinic' },
+  { href: '/dermatologist/', label: 'Why board-certified' },
   { href: '/specialist/', label: 'Our dermatologists' },
   { href: '/treatments/', label: 'Treatments and devices' },
   { href: '/journal/', label: 'Journal' },

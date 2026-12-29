@@ -27,8 +27,15 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
               {pct}
             </p>
           ) : null}
-          <p className="mt-6 text-small font-medium text-field-ink">
-            {count} Board-Certified Dermatologists{pct ? ` · Top ${pct}` : ''}
+          <p className="mt-6 flex items-center gap-2.5 text-small font-medium text-field-ink">
+            <img
+              src={withBasePath('/images/brand/dermatologist-badge.png')}
+              alt="피부과 전문의 공식 인증 마크"
+              width={24}
+              height={24}
+              className="h-6 w-6 shrink-0 object-contain"
+            />
+            <span>{count} Board-Certified Dermatologists{pct ? ` · Top ${pct}` : ''}</span>
           </p>
           <p className="mt-2 max-w-[34ch] text-small text-field-muted">{h.statLabel}</p>
         </MotionReveal>
@@ -99,9 +106,12 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
         ) : null}
 
         {showLink ? (
-          <div className="col-span-4 md:col-span-12">
+          <div className="col-span-4 flex flex-wrap gap-x-10 gap-y-4 md:col-span-12">
             <Link href="/specialist/" className="link-quiet text-body">
               Meet both dermatologists: full profiles, societies and consultation principles
+            </Link>
+            <Link href="/dermatologist/" className="link-quiet text-body text-field-ink/85">
+              Why the 11-year board-certified credential matters
             </Link>
           </div>
         ) : null}

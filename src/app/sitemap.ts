@@ -9,6 +9,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const paths = [
     '/',
     '/about/',
+    '/dermatologist/',
     '/specialist/',
     '/treatments/',
     ...getAllTreatmentSlugs().map((slug) => `/treatments/${slug}/`),

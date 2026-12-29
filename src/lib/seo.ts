@@ -103,6 +103,16 @@ export function buildProcedureJsonLd(device: TreatmentDevice) {
           howPerformed: device.mechanismDescription,
           preparation: device.protocolSteps[0]?.description,
           followup: device.postCare.map(({ guidance }) => guidance).join(' '),
+          ...(illustrations?.mechanismVideo && {
+            subjectOf: {
+              '@type': 'VideoObject',
+              name: `${device.name}: ${device.mechanismTitle}`,
+              description: illustrations.mechanismAlt,
+              thumbnailUrl: publicSiteUrl(illustrations.mechanismImage),
+              contentUrl: publicSiteUrl(illustrations.mechanismVideo),
+              uploadDate: device.lastReviewedAt ?? '2026-12-28',
+            },
+          }),
           // EXION can use either surface applicators or microneedling.
           ...(device.slug !== 'exion' && { procedureType: `${context}/${procedureType}` }),
         }),
@@ -156,5 +166,47 @@ export function buildJournalJsonLd(article: JournalArticle) {
       }),
     }),
     publisher: { '@id': clinicId, '@type': 'MedicalClinic', name: CLINIC_PROFILE.brandName },
+  };
+}
+
+export function buildDermatologistGuideJsonLd(faqs: { question: string; answer: string }[]) {
+  const url = publicSiteUrl('/dermatologist/');
+  const physicians = physicianIds.map((id) => ({ '@id': id }));
+  return {
+    '@context': context,
+    '@graph': [
+      {
+        '@type': 'MedicalWebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: 'Why a Board-Certified Dermatologist Matters in Korea | BOMÉ Dermatologic Clinic',
+        description:
+          'What defines a Korean board-certified dermatologist: 11 years of medical school, internship and dermatology residency, comparison with general practitioners, and official verification via the Association of Korean Dermatologists (akd.or.kr).',
+        inLanguage: 'en',
+        lastReviewed: '2026-12-29',
+        reviewedBy: physicians,
+        author: physicians,
+        publisher: { '@id': clinicId },
+        specialty: dermatology,
+        citation: 'https://akd.or.kr/dermatologist',
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: publicSiteUrl('/') },
+          { '@type': 'ListItem', position: 2, name: 'Board-Certified', item: url },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        mainEntity: faqs.map(({ question, answer }) => ({
+          '@type': 'Question',
+          name: question,
+          acceptedAnswer: { '@type': 'Answer', text: answer },
+        })),
+      },
+    ],
   };
 }

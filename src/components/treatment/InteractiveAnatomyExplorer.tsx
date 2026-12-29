@@ -1,9 +1,10 @@
 'use client';
 
-import { useId, useRef, useState, type KeyboardEvent } from 'react';
+import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
 import type { TreatmentDevice } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import { toneClass, raisedClass, type Tone } from './tone';
+import AcousticBeamOverlay from './AcousticBeamOverlay';
 
 type Layer = NonNullable<TreatmentDevice['interactiveLayers']>[number];
 type Illustrations = NonNullable<TreatmentDevice['clinicalIllustrations']>;
@@ -19,12 +20,19 @@ type Props = {
 
 /**
  * Depth explorer: a WAI-ARIA tablist of focal depths drives a focal plane drawn over the
- * anatomical cross-section, so each depth is read where it sits in the tissue.
+ * anatomical cross-section, so each depth is read where it sits in the tissue. A moving line illustration
+ * (gliding transducer, focusing beam, pulsing focal points) can be paused; it starts paused under reduced motion.
  */
 export default function InteractiveAnatomyExplorer({ layers, illustrations, tone }: Props) {
   const [active, setActive] = useState(0);
+  const [paused, setPaused] = useState(false);
   const tabRefs = useRef<(HTMLButtonElement | null)[]>([]);
   const baseId = useId();
+
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) setPaused(true);
+  }, []);
+
   if (layers.length === 0) return null;
 
   const layer = layers[Math.min(active, layers.length - 1)];
@@ -82,6 +90,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
               decoding="async"
               className="block h-auto w-full"
             />
+            <AcousticBeamOverlay layerId={layer.id} topPercent={layer.topPercent} paused={paused} />
             <div
               aria-hidden
               className="absolute left-[8%] right-[8%] -translate-y-1/2 transition-[top] duration-300 ease-quiet motion-reduce:transition-none"
@@ -99,7 +108,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
                       cy="6"
                       r="4.5"
                       fill="#8C7261"
-                      className="focal-dot"
+                      className={`focal-dot ${paused ? '[animation-play-state:paused]' : ''}`}
                       style={{ animationDelay: `${idx * 140}ms` }}
                     />
                     <circle cx={`${x}%`} cy="6" r="1.6" fill="#1B1816" />
@@ -108,8 +117,16 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
               </svg>
             </div>
           </div>
-          <figcaption className="mt-3 text-label text-muted">
-            Illustrative cross-section. Tissue thickness varies by person and facial zone.
+          <figcaption className="mt-3 flex items-center justify-between gap-4 text-label text-muted">
+            <span>Illustrative cross-section. Tissue thickness varies by person and facial zone.</span>
+            <button
+              type="button"
+              aria-pressed={paused}
+              onClick={() => setPaused((p) => !p)}
+              className="link-quiet min-h-[2.75rem] shrink-0 text-label text-ink motion-reduce:hidden"
+            >
+              {paused ? 'Play motion' : 'Pause motion'}
+            </button>
           </figcaption>
         </figure>
 

@@ -4,6 +4,7 @@
 
 ## Clinical resources
 
+- [Why Board-Certified Matters](./dermatologist/): Eleven-year training pathway, general practitioner vs. board-certified dermatologist comparison, and how to verify official AKD specialists in Korea.
 - [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
 - [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care and diagnostics and recovery. New entries include CoolSoniq, BTL EXION, HydraFacial MD, Hilowave, Hilowave ID, Elravie Re2O, Elravie Re2O Fine, Emboless Rejuran and Juvelook.
 - [Ultherapy PRIME Deep Clinical Guide](./treatments/ultherapy-prime/) covers ultrasound depth selection, candidacy, modality comparisons and recovery.
