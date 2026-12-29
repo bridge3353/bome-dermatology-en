@@ -99,7 +99,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
       { title: 'Establish contact', description: 'Position the return pad and check that the treatment tip meets the skin evenly.' },
       { title: 'Monitor each pass', description: 'Use patient feedback alongside device readings and examine any persistent hot spot before continuing.' },
     ],
-    specialistNote: 'Dr. Kwon reviews implants, skin thickness and prior energy-based procedures before planning coverage.',
+    specialistNote: 'Dr. Kwon reviews implants, skin thickness and prior heat exposure before planning.',
     synergySlugs: ['ultherapy-prime', 'vectra-h2'],
     postCare: [
       { title: 'Check the treated skin', guidance: 'Follow the visit instructions for each area, especially if the eyelids were treated.' },
@@ -520,7 +520,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
       { title: 'Check pressure tolerance', description: 'Ask about discomfort during delivery and stop for sharp or radiating pain.' },
       { title: 'Document the field', description: 'Record the sites treated and explain when to seek review before any further procedure.' },
     ],
-    specialistNote: 'Dr. Kwon reviews tenderness, previous procedures and regional anatomy before recommending an acoustic application.',
+    specialistNote: 'Dr. Kwon checks tenderness, prior procedures and jaw anatomy before acoustic care.',
     synergySlugs: ['vectra-h2', 'emface'],
     postCare: [
       { title: 'Avoid added pressure', guidance: 'Leave tender areas free of firm massage and follow any combined procedure instructions.' },
@@ -585,7 +585,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Discuss comfort measures before treatment',
     recommendedCycle: 'Review response and recovery before repeating',
     directAnswer: {
-      question: 'What is CoolSoniq and when might a dermatologist choose the pen tip?',
+      question: 'When does BOMÉ choose the CoolSoniq pen?',
       answer:
         'CoolSoniq delivers high-intensity focused ultrasound (HIFU) through a small round pen tip with Active Contact Cooling (ACC). BOMÉ considers it for selected narrow cheek contours, including tissue above the nasolabial folds. The dermatologist checks tissue thickness and contact before treatment. Cooling can improve comfort, although deeper pulses may still be felt.',
       quickFacts: [
@@ -658,7 +658,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
       { title: 'Confirm coupling and cooling', description: 'Recheck the pen’s fit as the curve changes and pause for unexpected pain.' },
       { title: 'Record the treated sites', description: 'Document coverage on each side and check sensation before departure.' },
     ],
-    specialistNote: 'Dr. Kwon uses Ultherapy PRIME for broad, imaging-guided passes and considers CoolSoniq for small contours that are difficult to approach with a larger handpiece.',
+    specialistNote: 'Dr. Kwon reserves CoolSoniq for narrow cheek curves where larger probes lift off.',
     synergySlugs: ['ultherapy-prime', 'vectra-h2'],
     postCare: [
       { title: 'Leave tender pockets alone', guidance: 'Avoid repeated pressing or firm massage while the cheek is sore.' },
@@ -744,7 +744,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
       { title: 'Mild lower-face laxity', description: 'Map areas of reduced recoil against skin thickness and fat distribution.' },
       { title: 'Preference to avoid needles', description: 'Assess whether surface RF and targeted ultrasound suit the clinical goal.' },
     ],
-    mechanismTitle: 'How EXION separates needle depth from thermal reach',
+    mechanismTitle: 'Needle depth vs. thermal reach',
     mechanismSubtitle: 'Fractional monopolar RF, optional extended mode and a separate surface applicator',
     mechanismDescription:
       'EXION Fractional RF uses AI-controlled energy delivery through an array of gold-coated needles. Tissue resistance produces small heated zones around the needles. Extended mode can carry the thermal effect beyond the insertion depth for selected tightening targets. With the non-invasive handpiece, RF and targeted ultrasound deliver energy across the surface without creating needle channels.',
@@ -796,7 +796,7 @@ export const LIFTING_DEVICES: TreatmentDevice[] = [
       { title: 'Choose the delivery method', description: 'Agree on comfort measures. For fractional care, confirm a new sterile needle cartridge and regional settings.' },
       { title: 'Document the application', description: 'Record the handpiece, treatment areas and any use of extended mode, then review the healing plan.' },
     ],
-    specialistNote: 'In Dr. Kwon’s small clinical series, patients with enlarged pores and mild laxity reported the highest satisfaction. Thin skin and predominantly oil-related pores required a different assessment.',
+    specialistNote: 'Dr. Kwon matches the EXION handpiece to pore laxity, scar depth and skin thickness.',
     synergySlugs: ['thermage-flx', 'ultherapy-prime', 'ldm-med'],
     postCare: [
       { title: 'Protect the healing surface', guidance: 'Follow the handpiece-specific cleansing instructions. Allow pinpoint crusts to shed on their own.' },

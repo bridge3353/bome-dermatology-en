@@ -11,7 +11,7 @@ const config: Config = {
         studio: '#FAF8F5',
         ink: '#1B1816',
         muted: '#59504A',
-        bronze: '#8C7261',
+        bronze: '#735C4D',
         field: '#1A1816',
         'field-ink': '#F5F2EE',
         'field-muted': '#B9AEA5',

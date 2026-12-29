@@ -116,10 +116,10 @@ export function PairedDevicesSection({ device, paired, tone }: Section & { paire
       <div className="page-grid items-start gap-y-12">
         <MotionReveal className="col-span-4 md:col-span-12 lg:col-span-5">
           <h2 id="paired-title" className="text-h2">
-            Often paired with {device.name}
+            Complementary modalities
           </h2>
           <p className="mt-5 max-w-prose text-body text-muted">
-            When layered planning is indicated, complementary modalities address separate tissue depths, skin quality, or standardized 3D follow-up.
+            When layered planning is indicated alongside {device.name}, complementary modalities address separate tissue depths, skin quality, or standardized 3D follow-up.
           </p>
           <p className="mt-6">
             <Link href="/treatments/" className="link-quiet text-small font-medium text-ink">

@@ -22,7 +22,7 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
   return (
     <section className="bg-bg pb-section pt-12 md:pt-20" aria-labelledby="treatment-title">
       <div className="page-grid items-start gap-y-12">
-        <div className="col-span-4 md:col-span-6 md:pt-10">
+        <div className="col-span-4 md:col-span-12 lg:col-span-6 lg:pt-10">
           <nav aria-label="Breadcrumb">
             <ol className="flex flex-wrap items-baseline gap-x-2 text-small text-muted">
               <li>
@@ -62,7 +62,7 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
           </div>
         </div>
 
-        <figure className="col-span-4 md:col-span-5 md:col-start-8">
+        <figure className="col-span-4 md:col-span-8 lg:col-span-5 lg:col-start-8">
           {device.hardwareConsole ? (
             <UltherapyPrimeHeroStage device={device} />
           ) : (

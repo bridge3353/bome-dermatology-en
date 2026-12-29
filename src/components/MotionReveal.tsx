@@ -2,7 +2,6 @@
 
 import { useEffect, useRef, type ElementType, type ReactNode } from 'react';
 import { gsap } from 'gsap';
-import { ScrollTrigger } from 'gsap/ScrollTrigger';
 
 type Props = {
   children: ReactNode;
@@ -19,9 +18,10 @@ type Props = {
 
 /**
  * Progressive-enhancement reveal.
- * The server renders content fully visible. Only after mount, and only for elements that
- * start below the fold, does GSAP set a from-state and play it on scroll. Reduced motion,
- * no-JS and above-the-fold content are never hidden.
+ * Server HTML and far-below-the-fold sections remain fully visible (preserving Ctrl+F,
+ * anchor jumps, assistive navigation, and tall-page layout integrity). Sections arm
+ * just off-screen (240px below the viewport) and reveal once on entry, reverting cleanly
+ * if the reader scrolls back up before entry or prints the page.
  */
 export default function MotionReveal({
   children,
@@ -36,40 +36,107 @@ export default function MotionReveal({
 
   useEffect(() => {
     const el = ref.current;
-    if (!el) return;
-    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    if (!el || typeof IntersectionObserver === 'undefined') return;
 
     const rect = el.getBoundingClientRect();
-    if (rect.top < window.innerHeight * 0.92) return; // already in view: leave it alone
+    if (rect.top < window.innerHeight * 0.92) return; // already in view on load: leave untouched
 
-    gsap.registerPlugin(ScrollTrigger);
-    const targets = stagger ? Array.from(el.children) : [el];
+    const targets = (stagger ? Array.from(el.children) : [el]) as HTMLElement[];
     if (targets.length === 0) return;
 
-    const ctx = gsap.context(() => {
-      gsap.fromTo(
-        targets,
-        { autoAlpha: 0, y },
-        {
-          autoAlpha: 1,
-          y: 0,
-          duration: 0.85,
-          delay,
-          ease: 'power3.out',
-          stagger: stagger ? 0.09 : 0,
-          clearProps: 'transform,opacity,visibility',
-          scrollTrigger: { trigger: el, start: 'top 88%', once: true },
-        },
-      );
-    }, el);
+    const reduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const startOpacity = reduced ? 0.35 : 0;
+    const travelY = reduced ? 0 : y;
+    const dur = reduced ? 0.45 : 0.85;
+    const stag = stagger ? (reduced ? 0.06 : 0.09) : 0;
+    const ease = reduced ? 'power2.out' : 'power3.out';
 
-    // Safety net: printing never scrolls, so drop every from-state before print.
-    const reveal = () => ctx.revert();
-    window.addEventListener('beforeprint', reveal);
+    let armed = false;
+    let played = false;
+    let tween: gsap.core.Tween | null = null;
+
+    const arm = () => {
+      if (played || armed) return;
+      armed = true;
+      gsap.set(targets, { opacity: startOpacity, y: travelY });
+    };
+
+    const disarm = () => {
+      if (played || !armed) return;
+      armed = false;
+      gsap.set(targets, { clearProps: 'transform,opacity' });
+    };
+
+    const armObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (played) return;
+        if (entry.isIntersecting) {
+          if (entry.boundingClientRect.top >= window.innerHeight * 0.92) arm();
+        } else if (entry.boundingClientRect.top > window.innerHeight) {
+          disarm();
+        }
+      },
+      { rootMargin: '0px 0px 240px 0px', threshold: 0 },
+    );
+
+    const playObserver = new IntersectionObserver(
+      ([entry]) => {
+        if (played || !entry.isIntersecting) return;
+        played = true;
+        armObserver.disconnect();
+        playObserver.disconnect();
+
+        if (entry.boundingClientRect.bottom < 0) {
+          gsap.set(targets, { clearProps: 'transform,opacity' });
+          return;
+        }
+
+        tween = armed
+          ? gsap.to(targets, {
+              opacity: 1,
+              y: 0,
+              duration: dur,
+              delay,
+              ease,
+              stagger: stag,
+              clearProps: 'transform,opacity',
+            })
+          : gsap.fromTo(
+              targets,
+              { opacity: startOpacity, y: travelY },
+              {
+                opacity: 1,
+                y: 0,
+                duration: dur,
+                delay,
+                ease,
+                stagger: stag,
+                clearProps: 'transform,opacity',
+              },
+            );
+      },
+      { rootMargin: '0px 0px -8% 0px', threshold: 0 },
+    );
+
+    if (rect.top <= window.innerHeight + 240) arm();
+    armObserver.observe(el);
+    playObserver.observe(el);
+
+    const revealAll = () => {
+      played = true;
+      armObserver.disconnect();
+      playObserver.disconnect();
+      tween?.kill();
+      gsap.set(targets, { clearProps: 'transform,opacity' });
+    };
+    window.addEventListener('beforeprint', revealAll);
 
     return () => {
-      window.removeEventListener('beforeprint', reveal);
-      ctx.revert();
+      window.removeEventListener('beforeprint', revealAll);
+      armObserver.disconnect();
+      playObserver.disconnect();
+      tween?.kill();
+      gsap.set(targets, { clearProps: 'transform,opacity' });
     };
   }, [delay, y, stagger]);
 

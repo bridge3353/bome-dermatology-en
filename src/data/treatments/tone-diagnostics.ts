@@ -46,7 +46,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Visible vessels', description: 'Assess vessel size, distribution and proximity to sensitive areas.' },
       { title: 'Mixed photodamage', description: 'Map brown and red areas separately on sun-exposed skin.' },
     ],
-    mechanismTitle: 'How filtered light reaches pigment and blood vessels',
+    mechanismTitle: 'Filtered light for pigment and vessels',
     mechanismSubtitle: 'Spectral cutoffs, pulse timing and surface cooling',
     mechanismDescription:
       'Each Smart Filter blocks part of the light spectrum. A cutoff such as 515, 560 or 590 nm marks the lower edge of a range of wavelengths. Melanin and hemoglobin can both absorb light within that range. Pulse duration and energy influence heating in the target and surrounding skin. The cooled sapphire window helps limit surface heat.',
@@ -62,7 +62,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Contact cooling during each pass', description: 'Cooling helps manage the brief sensation of heat while light reaches the target.' },
     ],
     comparison: {
-      title: 'BBL HERO, HydraFacial MD or LDM MED for uneven-looking skin?',
+      title: 'BBL HERO, HydraFacial MD or LDM MED?',
       subtitle: 'A darker spot, a rough surface and a flushed cheek can each change how skin looks in daylight.',
       headers: ['Clinical question', 'BBL HERO', 'HydraFacial MD', 'LDM MED'],
       rows: [
@@ -99,7 +99,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Select the filter and footprint', description: 'Match the pulse settings and adapter to the target and skin tone.' },
       { title: 'Examine the treated field', description: 'Check for excess heat or swelling and explain expected spot darkening.' },
     ],
-    specialistNote: 'Dr. Kwon may defer BBL HERO entirely when a recent tan, melasma or a history of PIH makes the surrounding skin too vulnerable to heat.',
+    specialistNote: 'Dr. Kwon defers BBL HERO when a recent tan, melasma or past PIH raises heat risk.',
     synergySlugs: ['ldm-med', 'vectra-h2'],
     postCare: [
       { title: 'Protect treated areas', guidance: 'Use shade, a hat and broad-spectrum sunscreen as directed by the clinic.' },
@@ -179,7 +179,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Uneven texture', description: 'Check for inflamed lesions before mapping a field of entry sites.' },
       { title: 'Metered delivery', description: 'Consider repeated small applications of a compatible formulation.' },
     ],
-    mechanismTitle: 'How the cartridge meters each application',
+    mechanismTitle: 'Metered nine-pin delivery',
     mechanismSubtitle: 'Vacuum contact and adjustable needle placement',
     mechanismDescription:
       'Suction draws the surface toward the tip. In automatic mode a pressure sensor detects contact and the powered injector dispenses through the needle array. The clinician selects depth and volume according to the product and site. Curvature and skin movement can still affect placement.',
@@ -232,7 +232,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Prepare the sterile cartridge', description: 'Clean the skin and check compatibility, contact, depth and metered volume.' },
       { title: 'Review the treated sites', description: 'Check skin color and comfort and explain product-specific warning signs.' },
     ],
-    specialistNote: 'Dr. Kwon reviews allergies, previous procedures and the risks of the exact formulation. The injector alone cannot predict the clinical effect.',
+    specialistNote: 'Dr. Kwon reviews allergies and the exact injectable before choosing a metered tip.',
     synergySlugs: ['ldm-med', 'bbl-hero'],
     postCare: [
       { title: 'Protect the entry points', guidance: 'Avoid rubbing or squeezing bumps. Follow the product instructions for cleansing and makeup.' },
@@ -312,7 +312,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Uneven makeup application', description: 'Locate areas where foundation collects on otherwise calm skin.' },
       { title: 'Fine dehydration lines', description: 'Assess shallow creases at rest and with facial movement.' },
     ],
-    mechanismTitle: 'How small HA deposits distribute hydration',
+    mechanismTitle: 'Micro-dosed HA hydration',
     mechanismSubtitle: 'Low-molecular-weight hyaluronic acid in the upper dermis',
     mechanismDescription:
       'Hyaluronic acid binds water. For Hilowave ID, a calibrated injector places small amounts across the upper dermis so the material can spread within the intended plane. The clinician adjusts placement by region to limit prominent deposits. Molecular weight describes the size of HA chains, while concentration describes how much HA a given volume contains.',
@@ -364,7 +364,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Plan superficial distribution', description: 'Map suitable sites, prepare the skin and adjust the injector for small deposits.' },
       { title: 'Check the immediate response', description: 'Examine the entry sites, skin color and discomfort before discharge.' },
     ],
-    specialistNote: 'Dr. Kwon favors ID for superficial hydration and quick recovery. When a shallow hollow also needs soft support, she considers original Hilowave.',
+    specialistNote: 'Dr. Kwon chooses ID for upper-dermal hydration when cheek contour needs no volume.',
     synergySlugs: ['hilowave', 'emboless-rejuran'],
     postCare: [
       { title: 'Leave deposits undisturbed', guidance: 'Avoid pressing or massaging raised points unless the dermatologist advises it.' },
@@ -444,7 +444,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Apparent volume change', description: 'Locate areas where the external surface projects more or less.' },
       { title: 'Interval review', description: 'Revisit the initial concern once early swelling has settled.' },
     ],
-    mechanismTitle: 'How calibrated photographs become a surface mesh',
+    mechanismTitle: 'From stereo views to 3D mesh',
     mechanismSubtitle: 'Stereophotography and alignment across visits',
     mechanismDescription:
       'The camera captures a feature from slightly different viewpoints. Software uses its position in each view to estimate its location in three dimensions. Connecting these surface points creates a mesh. For follow-up, software aligns the models using corresponding landmarks so the clinician can compare the same region from the same angle.',
@@ -496,7 +496,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Acquire standardized views', description: 'Check camera distance, head position and expression between captures.' },
       { title: 'Check alignment', description: 'Review comparable landmarks and repeat views if movement obscures the region.' },
     ],
-    specialistNote: 'Dr. Kwon examines the face alongside the model. A change in surface projection can reflect swelling, posture or underlying tissue changes, each with different implications.',
+    specialistNote: 'Dr. Kwon reads every 3D surface model alongside a direct physical examination.',
     synergySlugs: ['ultherapy-prime', 'emface'],
     postCare: [
       { title: 'Resume normal skincare', guidance: 'Photography alone requires no change to cleansing, makeup or sun protection.' },
@@ -576,7 +576,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Dry, tight skin', description: 'Review cleansing habits, retinoids and other potential barrier irritants.' },
       { title: 'Barrier support', description: 'Decide whether contact ultrasound adds value to the current care plan.' },
     ],
-    mechanismTitle: 'What changes when ultrasound frequencies alternate?',
+    mechanismTitle: 'Alternating ultrasound waves',
     mechanismSubtitle: 'A contact field with a clinician-selected frequency pair',
     mechanismDescription:
       'A coupling medium helps sound pass from the treatment head into the skin. Higher frequencies generally lose energy over a shorter distance in tissue. Alternating frequencies changes how acoustic energy is distributed across the field. The MHz values describe how rapidly the sound oscillates and cannot be read as a treatment depth in millimeters.',
@@ -629,7 +629,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Choose the contact program', description: 'Select the head and frequency pair, apply coupling medium and monitor tolerance.' },
       { title: 'Recheck the skin', description: 'Remove the gel gently, assess redness and agree on a home routine.' },
     ],
-    specialistNote: 'Dr. Kwon checks for active disease, compromised skin and complications before recommending LDM MED. A new or worsening symptom can change the plan even on the day of treatment.',
+    specialistNote: 'Dr. Kwon rules out active skin disease and complications before contact ultrasound.',
     synergySlugs: ['bbl-hero', 'astrodom-oxygen'],
     postCare: [
       { title: 'Follow the primary procedure plan', guidance: 'Keep the original recovery instructions after a combined visit.' },
@@ -688,7 +688,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Comfort measures depend on the application',
     recommendedCycle: 'Review response before repeating',
     directAnswer: {
-      question: 'Is Astrodom Facial Oxygen Therapy the same as hyperbaric oxygen therapy?',
+      question: 'Is Astrodom the same as hyperbaric oxygen?',
       answer:
         'Astrodom Facial Oxygen Therapy is supportive skincare that exposes the facial surface to oxygen. BOMÉ may consider it for comfort after checking how the skin is healing. Hyperbaric oxygen therapy requires breathing oxygen inside a pressurized chamber. A facial application cannot substitute for that medical treatment or for systemic oxygen therapy.',
       quickFacts: [
@@ -761,7 +761,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Select the facial field', description: 'Position the applicator for the agreed area and check tolerance throughout.' },
       { title: 'Set follow-up instructions', description: 'Review what may be applied at home and when a change warrants another examination.' },
     ],
-    specialistNote: 'Dr. Kwon checks persistent pain, a new rash or worsening redness before considering Astrodom. A comfort session should never delay assessment of a complication.',
+    specialistNote: 'Dr. Kwon examines persistent pain or new redness before any recovery comfort visit.',
     synergySlugs: ['ldm-med', 'bbl-hero'],
     postCare: [
       { title: 'Keep the original instructions', guidance: 'Follow the restrictions for the preceding procedure, including any dressings or prescribed care.' },
@@ -821,7 +821,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
     anesthesia: 'None routinely',
     recommendedCycle: 'Single paired visit or an individualized standalone series',
     directAnswer: {
-      question: 'What is the difference between BOMÉ’s three-step and five-step HydraFacial MD?',
+      question: 'Three-step vs. five-step HydraFacial MD?',
       answer:
         'HydraFacial MD uses fluid and suction to loosen surface buildup and deliver topical solutions. At BOMÉ, the three-step sequence hydrates and gently clears pores before a compatible procedure, with antioxidants afterward when appropriate. The five-step standalone visit adds a sensitive peel before antioxidants and finishes with a personalized topical booster.',
       quickFacts: [
@@ -842,7 +842,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Dry patches under makeup', description: 'Review hydration needs and whether an exfoliating step would irritate the area.' },
       { title: 'Sensitivity during combination care', description: 'Check barrier tolerance and compatibility with the main procedure.' },
     ],
-    mechanismTitle: 'How Vortex-Fusion hydradermabrasion works',
+    mechanismTitle: 'How Vortex-Fusion cleanses skin',
     mechanismSubtitle: 'Fluid-assisted cleansing, controlled suction and topical delivery',
     mechanismDescription:
       'Solution flows through the handpiece as the tip moves across the skin. Fluid helps loosen material at the surface and suction removes debris and used solution. Later passes distribute topical ingredients over the outer skin. Exfoliation and booster selection depend on the planned sequence and the skin response.',
@@ -896,7 +896,7 @@ export const TONE_DIAGNOSTICS_DEVICES: TreatmentDevice[] = [
       { title: 'Decide what follows extraction', description: 'Proceed with the agreed compatible treatment or use the sensitive peel in the standalone sequence.' },
       { title: 'Complete topical care', description: 'Check readiness for antioxidants. Finish the five-step plan with a selected topical booster.' },
     ],
-    specialistNote: 'Dr. Kwon uses the three-step sequence around compatible procedures. She considers the five-step standalone visit when surface care is the main goal and minimal interruption is important.',
+    specialistNote: 'Dr. Kwon adapts suction and peel steps to barrier tolerance on the day of care.',
     synergySlugs: ['bbl-hero', 'ldm-med'],
     postCare: [
       { title: 'Respect the combined plan', guidance: 'Follow the main procedure’s instructions for cleansing, makeup and topical products after paired care.' },

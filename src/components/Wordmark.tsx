@@ -57,7 +57,7 @@ export default function Wordmark({
       />
       <span className="flex flex-col leading-none">
         <span className="font-serif text-[1.35rem] tracking-[0.04em]">BOMÉ</span>
-        <span className="mt-0.5 text-[13px] opacity-80">Dermatologic Clinic</span>
+        <span className="mt-0.5 text-[13px] opacity-95">Dermatologic Clinic</span>
       </span>
     </span>
   );

@@ -18,7 +18,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Comfort measures depend on the delivery method',
     recommendedCycle: 'Review the response to the specific application before repeating',
     directAnswer: {
-      question: 'What does the Zimmer Biomet GPS 3 System do during a PRP visit?',
+      question: 'What does Zimmer GPS 3 do at a PRP visit?',
       answer: 'Zimmer Biomet GPS 3 uses a centrifuge and a single-use separation kit to prepare platelet-rich plasma (PRP) from your own blood at the clinic. The system does not inject PRP. A dermatologist separately assesses whether and how to use the concentrate for your skin concern. PRP is not stem cell therapy.',
       quickFacts: [
         { label: 'Source', value: 'Your own whole blood (autologous)' },
@@ -38,7 +38,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Blood draw suitability', description: 'Review bleeding history, medicines and previous collection difficulties.' },
       { title: 'Recovery planning', description: 'Allow for visible marks at both the arm and any treated area.' },
     ],
-    mechanismTitle: 'How GPS 3 separates the platelet-rich fraction',
+    mechanismTitle: 'Point-of-care PRP separation',
     mechanismSubtitle: 'From whole blood to a concentrate at the point of care',
     mechanismDescription: 'During centrifugation, blood components separate according to density. The disposable separator allows the clinician to collect a fraction rich in platelets and white blood cells. Platelets can release signaling proteins, but the concentration alone cannot predict a visible change in facial skin.',
     depthOrTipSpecs: [
@@ -89,7 +89,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Maintain sample identity', description: 'Match the collection kit to the patient and use aseptic technique through separation.' },
       { title: 'Record the application', description: 'Document whether the concentrate was used, where it was applied and what to monitor.' },
     ],
-    specialistNote: 'Dr. Kwon reviews evidence for the proposed application. Preparing platelets successfully tells her little about whether an individual scar or wrinkle will change.',
+    specialistNote: 'Dr. Kwon weighs the evidence for each skin goal before advising a PRP blood draw.',
     synergySlugs: ['dermashine-pro', 'ldm-med'],
     postCare: [
       { title: 'Protect the draw site', guidance: 'Hold pressure as instructed and leave the dressing in place for the advised period.' },
@@ -132,7 +132,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Comfort measures depend on the mode and area',
     recommendedCycle: 'Review tolerance and any benefit before another visit',
     directAnswer: {
-      question: 'Does Tiffany deliver stem cells or promote stem cell regeneration?',
+      question: 'Does Tiffany deliver or activate stem cells?',
       answer: 'BOMÉ lists Tiffany as a 16-resonance cellular system for supportive energy applications. It does not deliver stem cells. The name and number of modes do not establish stem cell regeneration. At consultation, confirm the equipment configuration, applicator and clinical evidence for the specific outcome you want to address.',
       quickFacts: [
         { label: 'Clinic listing', value: '16 resonance energy options' },
@@ -152,7 +152,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Timing between procedures', description: 'Review recent treatments on the same area.' },
       { title: 'Evidence review', description: 'Identify a symptom and ask what supports the proposed use.' },
     ],
-    mechanismTitle: 'What the Tiffany configuration can tell you',
+    mechanismTitle: 'Resonance modes in practice',
     mechanismSubtitle: 'Mode selection, applicator specifications and the treatment field',
     mechanismDescription: 'BOMÉ describes 16 resonance options. To explain how energy reaches a particular area, the clinician needs the installed model, documented applicator specifications and selected settings. The mode count alone gives no reliable treatment depth, tissue temperature or evidence of a cellular effect.',
     depthOrTipSpecs: [
@@ -203,7 +203,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Define the field', description: 'Agree on areas to include or omit and how to signal discomfort.' },
       { title: 'Reassess the skin', description: 'Review the immediate response and give instructions specific to the original procedure.' },
     ],
-    specialistNote: 'Dr. Kwon separates the question of comfort during recovery from claims about cell regeneration. Each proposed biological effect needs evidence for the actual equipment and indication.',
+    specialistNote: 'Dr. Kwon separates post-procedure comfort from unproven claims of cell regeneration.',
     synergySlugs: ['ldm-med', 'vectra-h2'],
     postCare: [
       { title: 'Keep the original care plan', guidance: 'Continue the instructions for your preceding procedure unless your clinician changes them.' },
@@ -265,7 +265,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Dryness with volume change', description: 'Separate a hydration concern from a need for support.' },
       { title: 'Mild asymmetry', description: 'Compare both cheeks at rest and during expression.' },
     ],
-    mechanismTitle: 'How a soft HA gel supports a shallow hollow',
+    mechanismTitle: 'Soft HA support in a hollow',
     mechanismSubtitle: 'Water binding and distribution across a selected tissue plane',
     mechanismDescription: 'Hyaluronic acid attracts water. Links between HA chains help form a gel. BOMÉ describes Hilowave as a blend of two molecular weights with about 0.7% cross-linking. The amount placed, its distribution and the tissue over it all influence the visible contour.',
     depthOrTipSpecs: [
@@ -316,7 +316,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Plan cannula access', description: 'Choose the plane and local comfort measures according to anatomy.' },
       { title: 'Check the skin and contour', description: 'Assess color, discomfort and symmetry and explain urgent warning signs.' },
     ],
-    specialistNote: 'Dr. Kwon describes about three to four months of persistence in her practice. This observation guides the review date. It does not predict when any one patient will need another session.',
+    specialistNote: 'Dr. Kwon reviews hydration and cheek contour around three to four months post-care.',
     synergySlugs: ['hilowave-id', 'vectra-h2'],
     postCare: [
       { title: 'Avoid pressure', guidance: 'Leave the cheek undisturbed and avoid firm massage unless the treating clinician directs it.' },
@@ -379,7 +379,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Prominent pores', description: 'Look for surrounding laxity, oiliness or inflammation.' },
       { title: 'Focal depressions', description: 'Determine whether a scar needs a separate treatment plan.' },
     ],
-    mechanismTitle: 'What remains after donor dermis is decellularized?',
+    mechanismTitle: 'Decellularized dermal matrix',
     mechanismSubtitle: 'Extracellular proteins and water-binding components',
     mechanismDescription: 'AlloClean® processing removes cells from donor dermis. The resulting hADM contains Type I and III collagen, elastin, glycosaminoglycans (GAGs) and proteoglycans. These components contribute to the structure and water balance of skin. How a hydrated matrix affects visible texture after placement varies by site and patient.',
     depthOrTipSpecs: [
@@ -430,7 +430,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Choose a route by region', description: 'Balance focal accuracy against the number of punctures and likely visible recovery.' },
       { title: 'Review the treated field', description: 'Check skin color, entry sites and any raised deposits before discharge.' },
     ],
-    specialistNote: 'Dr. Kwon favors a cannula for many patients seeking broad dermal support. A small scar may justify more focused placement even if individual marks remain visible for longer.',
+    specialistNote: 'Dr. Kwon favors cannula placement for broad dermal support and focal passes for scars.',
     synergySlugs: ['re2o-fine', 'vectra-h2'],
     postCare: [
       { title: 'Leave deposits alone', guidance: 'Avoid squeezing or massaging a raised area without instructions.' },
@@ -494,7 +494,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Structural shadows', description: 'Assess how the lid-to-cheek contour affects light and shade.' },
       { title: 'Mixed dark circles', description: 'Estimate which features would remain after a texture change.' },
     ],
-    mechanismTitle: 'What does the 50 μm measurement describe?',
+    mechanismTitle: 'What 50 μm particle size means',
     mechanismSubtitle: 'Particle size and the anatomy of the lower eyelid',
     mechanismDescription: 'Micronization breaks processed donor matrix into fine particles. Re2O Fine uses particles of approximately 50 micrometers for delicate tissue. The measurement describes the material. Placement depth depends on individual anatomy, and smaller particles alone cannot establish safety or predict a change in under-eye color.',
     depthOrTipSpecs: [
@@ -545,7 +545,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Decide whether to proceed', description: 'Explain donor origin, eye-area risks and the limits of early observations.' },
       { title: 'Confirm the safety plan', description: 'If treated, check the area and explain where to seek emergency care.' },
     ],
-    specialistNote: 'Dr. Kwon first asks which part of the dark circle bothers you. An improvement in fine lines may offer little benefit if your main concern is persistent brown pigmentation.',
+    specialistNote: 'Dr. Kwon separates thin lower-lid creasing from brown pigment or deeper tear troughs.',
     synergySlugs: ['re2o', 'vectra-h2'],
     postCare: [
       { title: 'Avoid rubbing the eyelids', guidance: 'Handle the area gently and leave any palpable material for clinical review.' },
@@ -608,7 +608,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Prolonged visible marks', description: 'Discuss where previous raised deposits were most noticeable.' },
       { title: 'Injection discomfort', description: 'Plan for sensitive regions and pauses during delivery.' },
     ],
-    mechanismTitle: 'How regional settings change PN distribution',
+    mechanismTitle: 'Regional PN micro-dosing',
     mechanismSubtitle: 'Small upper-dermal deposits across areas of different thickness',
     mechanismDescription: 'The injector uses negative pressure to bring the skin into contact with the tip. The clinician adjusts depth, pressure and speed to distribute small amounts of PN. A smaller deposit at each point may make individual bumps less conspicuous. The injection pattern and the biological effects of PN are separate questions.',
     depthOrTipSpecs: [
@@ -660,7 +660,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Distribute the planned amount', description: 'Adjust pressure, depth and speed across the selected upper-dermal sites.' },
       { title: 'Inspect the response', description: 'Check redness and raised marks and agree on follow-up if any persist.' },
     ],
-    specialistNote: 'Dr. Kwon developed this approach to make regular care easier to tolerate. She considers how each patient felt during treatment and how soon visible marks settled when discussing a return visit.',
+    specialistNote: 'Dr. Kwon tunes regional depth and suction to ease pain and shorten visible bumps.',
     synergySlugs: ['hilowave-id', 'dermashine-pro'],
     postCare: [
       { title: 'Leave bumps undisturbed', guidance: 'Avoid pressing or scratching individual deposits.' },
@@ -703,7 +703,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Local comfort measures selected for the mapped sites',
     recommendedCycle: 'Review recovery and gradual texture change before repeating',
     directAnswer: {
-      question: 'What does Juvelook do for depressed acne scars and visible pores?',
+      question: 'How does Juvelook treat scars and pores?',
       answer: 'Juvelook combines porous poly-D,L-lactic acid (PDLLA) microparticles with a non-crosslinked hyaluronic acid carrier. The particles stimulate gradual formation of your own collagen. BOMÉ considers Juvelook for selected atrophic acne scars, prominent pores and fine lines. Scar shape and tethering influence the response, and delayed nodules are a possible complication.',
       quickFacts: [
         { label: 'Biostimulator', value: 'Porous PDLLA microparticles' },
@@ -774,7 +774,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Plan local placement', description: 'Select suitable dermal areas according to thickness and prior treatments.' },
       { title: 'Arrange follow-up', description: 'Explain how to report a late nodule and when to compare photographs.' },
     ],
-    specialistNote: 'Dr. Kwon discusses the distinction between texture and contour before selecting a formulation. A smoother appearance on injection day is too early to judge collagen formation.',
+    specialistNote: 'Dr. Kwon separates scar texture from contour loss before choosing a PDLLA plan.',
     synergySlugs: ['exion', 're2o', 'vectra-h2'],
     postCare: [
       { title: 'Protect puncture sites', guidance: 'Cleanse gently and ask when active products and sunscreen can resume.' },
