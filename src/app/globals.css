@@ -294,6 +294,37 @@
     animation: sonarSweep 2.6s ease-in-out infinite;
   }
 
+  /* DeepSEE echogram: the scan line crosses left to right and each thermal point lights as it passes. */
+  @keyframes scanSweepX {
+    from {
+      transform: translateX(0);
+    }
+    to {
+      transform: translateX(110%);
+    }
+  }
+
+  .scan-sweep {
+    animation: scanSweepX 3.6s linear infinite;
+  }
+
+  @keyframes tcpPoint {
+    0% {
+      opacity: 0.35;
+    }
+    8% {
+      opacity: 1;
+    }
+    70%,
+    100% {
+      opacity: 0.35;
+    }
+  }
+
+  .tcp-point {
+    animation: tcpPoint 3.6s linear infinite;
+  }
+
   @keyframes beamIn {
     from {
       opacity: 0;
@@ -326,8 +357,16 @@ html.lenis body {
   overflow: hidden;
 }
 
+/* The reader's Pause control freezes every loop in a demonstration. The one-shot beam fade still finishes,
+   otherwise a depth chosen while paused would have no beam. */
+[data-living-demo='true'][data-motion-paused='true'] *:not(.beam-in) {
+  animation-play-state: paused !important;
+}
+
+/* Windows reports reduced motion whenever its window animations are off. The clinical demonstrations are
+   content, run slowly without flashing and carry their own Pause control, so they are exempt. */
 @media (prefers-reduced-motion: reduce) {
-  *,
+  *:not([data-living-demo='true'] *),
   *::before,
   *::after {
     animation-duration: 0.01ms !important;

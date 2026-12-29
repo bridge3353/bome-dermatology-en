@@ -126,9 +126,24 @@ export interface TreatmentDevice {
     mechanismAlt: string;
     mechanismCaption: string;
   };
+  hardwareConsole?: {
+    modelName: string;
+    clearanceCode: string;
+    displaySpec: string;
+    imagingDepthMm: number;
+    lineLengthMm: number;
+  };
   interactiveLayers?: {
     id: string;
     depthLabel: string;
+    depthMm?: number;
+    frequencyLabel?: string;
+    indicatorColor?: string;
+    /** Illustrative console value only. Energy and line count vary by treatment plan. */
+    sampleEnergy?: string;
+    lineLengthMm?: number;
+    faceZone?: 'forehead' | 'cheek' | 'submental' | 'full';
+    deepSeeNote?: string;
     layerName: string;
     transducer: string;
     topPercent: number;

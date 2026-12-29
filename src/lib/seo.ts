@@ -107,7 +107,10 @@ export function buildProcedureJsonLd(device: TreatmentDevice) {
             subjectOf: {
               '@type': 'VideoObject',
               name: `${device.name}: ${device.mechanismTitle}`,
-              description: illustrations.mechanismAlt,
+              encodingFormat: 'video/mp4',
+              description: device.slug === 'ultherapy-prime' && device.hardwareConsole
+                ? `This animation shows how the ${device.hardwareConsole.modelName} handpiece uses DeepSEE imaging to visualize tissue up to ${device.hardwareConsole.imagingDepthMm} mm below the skin. Interchangeable DS transducers focus ultrasound at 1.5, 3.0 or 4.5 mm.`
+                : illustrations.mechanismAlt,
               thumbnailUrl: publicSiteUrl(illustrations.mechanismImage),
               contentUrl: publicSiteUrl(illustrations.mechanismVideo),
               uploadDate: device.lastReviewedAt ?? '2026-12-28',

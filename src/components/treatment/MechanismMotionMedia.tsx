@@ -11,31 +11,42 @@ type Props = {
 };
 
 /**
- * Looping mechanism film for the dark chapter. The static illustration is always underneath; the film
- * plays over it unless the reader prefers reduced motion, and the illustration stays if the film fails.
+ * Looping mechanism film for the dark chapter. The static illustration is always underneath and stays if
+ * the film fails. The clinic wants the film to run for every visitor, including under reduced motion, so
+ * it starts by itself and stops only when the reader pauses it with the always-visible control.
  * Render inside a <figure>: the caption row is its <figcaption>.
  */
 export default function MechanismMotionMedia({ video, image, alt, caption }: Props) {
   const videoRef = useRef<HTMLVideoElement | null>(null);
-  const [reducedMotion, setReducedMotion] = useState(true);
-  const [paused, setPaused] = useState(true);
+  const userPausedRef = useRef(false);
+  const [paused, setPaused] = useState(false);
   const [failed, setFailed] = useState(false);
 
+  const start = () => {
+    const v = videoRef.current;
+    if (!v || userPausedRef.current) return;
+    v.muted = true; // React leaves `muted` out of the server HTML, and browsers only autoplay muted video.
+    v.play().catch(() => setPaused(v.paused));
+  };
+
   useEffect(() => {
-    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-    setReducedMotion(reduce);
-    if (!reduce) void videoRef.current?.play().catch(() => undefined);
+    const v = videoRef.current;
+    if (!v) return;
+    start();
+    const observer = new IntersectionObserver(([entry]) => entry.isIntersecting && start(), { threshold: 0.15 });
+    observer.observe(v);
+    return () => observer.disconnect();
   }, []);
 
   const toggle = () => {
     const v = videoRef.current;
     if (!v) return;
     if (v.paused) {
-      void v.play().catch(() => undefined);
-      setPaused(false);
+      userPausedRef.current = false;
+      start();
     } else {
+      userPausedRef.current = true;
       v.pause();
-      setPaused(true);
     }
   };
 
@@ -57,13 +68,14 @@ export default function MechanismMotionMedia({ video, image, alt, caption }: Pro
             className="absolute inset-0 h-full w-full object-cover"
             src={withBasePath(video)}
             poster={withBasePath(image)}
-            autoPlay={!reducedMotion}
+            autoPlay
             muted
             loop
             playsInline
-            preload="metadata"
+            preload="auto"
             aria-hidden
             onError={() => setFailed(true)}
+            onCanPlay={start}
             onPlay={() => setPaused(false)}
             onPause={() => setPaused(true)}
           />
@@ -74,7 +86,6 @@ export default function MechanismMotionMedia({ video, image, alt, caption }: Pro
         {!failed ? (
           <button
             type="button"
-            aria-pressed={paused}
             onClick={toggle}
             className="-mt-3 inline-flex min-h-[2.75rem] shrink-0 items-center gap-2 px-1 text-label font-medium text-field-ink transition-opacity duration-200 ease-quiet hover:opacity-75 motion-reduce:transition-none"
           >

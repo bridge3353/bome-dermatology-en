@@ -4,6 +4,7 @@ import { DOCTOR_PROFILES } from '@/data/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import BookButton from '@/components/BookButton';
 import MotionReveal from '@/components/MotionReveal';
+import UltherapyPrimeHeroStage from './UltherapyPrimeHeroStage';
 import { formatReviewDate, toneClass, type Tone } from './tone';
 
 /** Stage: breadcrumb, name, editorial line and clinical facts left; the device on stone right. */
@@ -62,10 +63,16 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
         </div>
 
         <figure className="col-span-4 md:col-span-5 md:col-start-8">
-          <div className="studio-stage">
-            <img src={withBasePath(device.image)} alt={`${device.name} by ${device.manufacturer}`} loading="eager" />
-          </div>
-          <figcaption className="mt-3 text-label text-muted">{device.shortTagline}</figcaption>
+          {device.hardwareConsole ? (
+            <UltherapyPrimeHeroStage device={device} />
+          ) : (
+            <>
+              <div className="studio-stage">
+                <img src={withBasePath(device.image)} alt={`${device.name} by ${device.manufacturer}`} loading="eager" />
+              </div>
+              <figcaption className="mt-3 text-label text-muted">{device.shortTagline}</figcaption>
+            </>
+          )}
         </figure>
       </div>
     </section>

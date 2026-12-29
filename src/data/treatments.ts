@@ -61,12 +61,22 @@ const ultherapyPrime: TreatmentDevice = {
     mechanismVideo: '/video/treatments/ultherapy-prime-ultrasound.mp4',
     mechanismAlt:
       'Ultherapy PRIME handpiece on intact epidermis, with a fan-shaped DeepSEE imaging sector and bright thermal coagulation points in the SMAS fascia.',
-    mechanismCaption: 'DeepSEE shows tissue planes. Focused ultrasound deposits energy at discrete points.',
+    mechanismCaption: 'DeepSEE shows tissue planes. Focused ultrasound deposits energy at discrete points. Console readings are illustrative. Energy and line count vary by patient and treatment plan.',
+  },
+  hardwareConsole: {
+    modelName: 'Ultherapy PRIME',
+    clearanceCode: 'FDA 510(k) K233996',
+    displaySpec: '19-inch touchscreen · DeepSEE live view',
+    imagingDepthMm: 8,
+    lineLengthMm: 25,
   },
   interactiveLayers: [
     {
       id: 'depth-15', depthLabel: '1.5 mm', layerName: 'Papillary & Shallow Dermis',
       transducer: 'DS 10-1.5', topPercent: 31,
+      depthMm: 1.5, frequencyLabel: '10 MHz', indicatorColor: '#D4883A',
+      sampleEnergy: '0.18 J', lineLengthMm: 25, faceZone: 'forehead',
+      deepSeeNote: 'Bright epidermal entrance echo above a thin upper dermal band; keeps focal energy clear of deeper facial fat.',
       targetSummary: 'Shallow dermal focus.',
       clinicalRationale: 'In thin forehead skin, imaging helps distinguish shallow dermis from nearby fat.',
       sensationNote: 'Brief prickling or warmth.',
@@ -75,6 +85,9 @@ const ultherapyPrime: TreatmentDevice = {
     {
       id: 'depth-30', depthLabel: '3.0 mm', layerName: 'Deep Reticular Dermis & Septa',
       transducer: 'DS 7-3.0', topPercent: 42,
+      depthMm: 3.0, frequencyLabel: '7 MHz', indicatorColor: '#4E8C6F',
+      sampleEnergy: '0.30 J', lineLengthMm: 25, faceZone: 'cheek',
+      deepSeeNote: 'Mid-gray reticular dermis above darker subcutaneous fat lobules; confirms depth stays within fibrous septa.',
       targetSummary: 'Intermediate collagen-rich target.',
       clinicalRationale: 'Cheek thickness varies enough for the focus to shift from fibrous septa into fat.',
       sensationNote: 'A brief, deeper pulse.',
@@ -83,6 +96,9 @@ const ultherapyPrime: TreatmentDevice = {
     {
       id: 'depth-deepsee', depthLabel: 'Up to 8.0 mm', layerName: 'Live DeepSEE Acoustic Window',
       transducer: 'Real-Time Diagnostic Scan', topPercent: 52,
+      depthMm: 8.0, frequencyLabel: 'Up to 8 mm', indicatorColor: '#C99A3B',
+      sampleEnergy: 'Diagnostic', lineLengthMm: 25, faceZone: 'full',
+      deepSeeNote: 'Continuous grayscale echogram from skin surface to deep fascia and periosteal bone echo, checking gel coupling before firing.',
       targetSummary: 'Imaging for tissue and contact checks.',
       clinicalRationale: 'Scanning curved contours reveals bone proximity and gaps in probe contact.',
       sensationNote: 'Light probe pressure during scanning.',
@@ -91,6 +107,9 @@ const ultherapyPrime: TreatmentDevice = {
     {
       id: 'depth-45', depthLabel: '4.5 mm', layerName: 'SMAS Fibromuscular Layer',
       transducer: 'DS 4-4.5', topPercent: 70,
+      depthMm: 4.5, frequencyLabel: '4 MHz', indicatorColor: '#4A7BA7',
+      sampleEnergy: '0.90 J', lineLengthMm: 25, faceZone: 'submental',
+      deepSeeNote: 'Bright linear SMAS fibromuscular echo below subcutaneous fat, with real-time margin above deeper bone reflections.',
       targetSummary: 'Deep structural focus.',
       clinicalRationale: 'Thicker tissue under the chin may accommodate deeper treatment. Thin, bony contours may require omission.',
       sensationNote: 'A brief deep ache is possible.',
