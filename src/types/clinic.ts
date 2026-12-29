@@ -100,6 +100,16 @@ export interface TreatmentDepthSpec {
   purpose: string;
 }
 
+export type TreatmentNavItem = {
+  slug: string;
+  name: string;
+  manufacturer: string;
+  category: TreatmentCategory;
+  modality?: TreatmentModality;
+  isNew?: boolean;
+  image: string;
+};
+
 export interface TreatmentDevice {
   slug: string;
   name: string;
@@ -119,8 +129,8 @@ export interface TreatmentDevice {
   };
   image: string;
   clinicalIllustrations?: {
-    anatomyImage: string;
-    anatomyAlt: string;
+    anatomyImage?: string;
+    anatomyAlt?: string;
     mechanismImage: string;
     mechanismVideo?: string;
     mechanismAlt: string;

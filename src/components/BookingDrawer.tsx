@@ -3,13 +3,14 @@
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { X } from 'lucide-react';
 import { CLINIC_PROFILE } from '@/data/clinic';
-import { TREATMENT_DEVICES } from '@/data/treatments';
+import type { TreatmentNavItem } from '@/types/clinic';
 import { useSmoothScroll } from './SmoothScrollProvider';
 
 type Props = {
   open: boolean;
   presetSlug?: string;
   onClose: () => void;
+  devices: TreatmentNavItem[];
 };
 
 type Fields = {
@@ -29,7 +30,7 @@ const EMPTY: Fields = { name: '', contact: '', channel: 'KakaoTalk', treatment: 
  * Consultation inquiry drawer. There is no form backend on a static export, so nothing is
  * claimed as "booked": the note is composed here and handed to a real channel the visitor picks.
  */
-export default function BookingDrawer({ open, presetSlug, onClose }: Props) {
+export default function BookingDrawer({ open, presetSlug, onClose, devices }: Props) {
   const [fields, setFields] = useState<Fields>(EMPTY);
   const [errors, setErrors] = useState<Errors>({});
   const [composed, setComposed] = useState<string | null>(null);
@@ -108,7 +109,7 @@ export default function BookingDrawer({ open, presetSlug, onClose }: Props) {
       panelRef.current?.querySelector<HTMLElement>(`[name="${firstKey}"]`)?.focus();
       return;
     }
-    const device = TREATMENT_DEVICES.find((d) => d.slug === fields.treatment);
+    const device = devices.find((d) => d.slug === fields.treatment);
     const lines = [
       `Consultation inquiry for ${CLINIC_PROFILE.brandName}`,
       `Name: ${fields.name.trim()}`,
@@ -251,7 +252,7 @@ export default function BookingDrawer({ open, presetSlug, onClose }: Props) {
                 onChange={(e) => update('treatment', e.target.value)}
               >
                 <option value="">Not sure yet, advise after diagnosis</option>
-                {TREATMENT_DEVICES.map((d) => (
+                {devices.map((d) => (
                   <option key={d.slug} value={d.slug}>
                     {d.name}
                   </option>

@@ -45,7 +45,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
     return () => window.clearTimeout(timer);
   }, [active, paused, autoTour, inView, tabFocused, layers.length]);
 
-  if (layers.length === 0) return null;
+  if (layers.length === 0 || !illustrations.anatomyImage) return null;
 
   const layer = layers[Math.min(active, layers.length - 1)];
   const color = layer.indicatorColor ?? BRONZE;
@@ -108,7 +108,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
           <div className="relative w-full overflow-hidden bg-bg">
             <img
               src={withBasePath(illustrations.anatomyImage)}
-              alt={illustrations.anatomyAlt}
+              alt={illustrations.anatomyAlt ?? ''}
               width={1152}
               height={864}
               loading="lazy"

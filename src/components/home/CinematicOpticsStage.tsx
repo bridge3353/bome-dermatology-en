@@ -4,7 +4,7 @@ import Link from 'next/link';
 import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
-import { TREATMENT_DEVICES } from '@/data/treatments';
+import type { TreatmentNavItem } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import { useSmoothScroll } from '../SmoothScrollProvider';
 import OpticalLaserCanvas from './OpticalLaserCanvas';
@@ -68,13 +68,8 @@ const BEATS: Beat[] = [
   },
 ];
 
-const deviceBySlug = (slug: string) => TREATMENT_DEVICES.find((d) => d.slug === slug);
-
-/**
- * Dark optics chapter. A sticky anatomical illustration stage with subtle champagne beam motion,
- * depth readout and active device plate follows four clinical beats on scroll or click.
- */
-export default function CinematicOpticsStage() {
+export default function CinematicOpticsStage({ devices: allDevices }: { devices: TreatmentNavItem[] }) {
+  const deviceBySlug = (slug: string) => allDevices.find((d) => d.slug === slug);
   const [active, setActive] = useState(0);
   const rootRef = useRef<HTMLElement | null>(null);
   const beatRefs = useRef<(HTMLElement | null)[]>([]);

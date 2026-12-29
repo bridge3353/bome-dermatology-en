@@ -9,6 +9,7 @@ import JsonLd from '@/components/JsonLd';
 import { buildClinicJsonLd } from '@/lib/seo';
 import { withBasePath } from '@/lib/assetPath';
 import { TREATMENT_DEVICES } from '@/data/treatments';
+import type { TreatmentNavItem } from '@/types/clinic';
 
 const serif = Cormorant_Garamond({
   subsets: ['latin'],
@@ -50,6 +51,18 @@ export const viewport: Viewport = {
 };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
+  const navDevices: TreatmentNavItem[] = TREATMENT_DEVICES.map(
+    ({ slug, name, manufacturer, category, modality, isNew, image }) => ({
+      slug,
+      name,
+      manufacturer,
+      category,
+      modality,
+      isNew,
+      image,
+    }),
+  );
+
   return (
     <html lang="en" className={`${serif.variable} ${sans.variable}`}>
       <body>
@@ -61,8 +74,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         </a>
         <JsonLd data={buildClinicJsonLd()} />
         <SmoothScrollProvider>
-          <BookingProvider>
-            <SiteHeader />
+          <BookingProvider devices={navDevices}>
+            <SiteHeader devices={navDevices} />
             <main id="main">{children}</main>
             <SiteFooter />
           </BookingProvider>

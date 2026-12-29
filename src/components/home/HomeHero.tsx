@@ -5,7 +5,6 @@ import { useEffect, useRef, useState } from 'react';
 import { gsap } from 'gsap';
 import { ScrollTrigger } from 'gsap/ScrollTrigger';
 import { CLINIC_PROFILE, DOCTOR_PROFILES } from '@/data/clinic';
-import { TREATMENT_DEVICES } from '@/data/treatments';
 import { withBasePath } from '@/lib/assetPath';
 import BookButton from '../BookButton';
 
@@ -23,7 +22,7 @@ const POSTER = '/video/bome-hero-poster.jpg';
  * plays over it once it can, and the photograph stays if the film is missing. A quiet frame of warm
  * lines divides the field on desktop: a top band of place and credentials, a bottom band of copy.
  */
-export default function HomeHero() {
+export default function HomeHero({ treatmentCount }: { treatmentCount: number }) {
   const rootRef = useRef<HTMLElement | null>(null);
   const mediaRef = useRef<HTMLDivElement | null>(null);
   const copyRef = useRef<HTMLDivElement | null>(null);
@@ -134,7 +133,7 @@ export default function HomeHero() {
             <div className="flex flex-wrap items-center gap-x-6 gap-y-4">
               <BookButton variant="paper" />
               <Link href="/treatments/" className="link-quiet text-small font-medium text-field-ink">
-                Explore <span className="tabular">{TREATMENT_DEVICES.length}</span> treatments
+                Explore <span className="tabular">{treatmentCount}</span> treatments
               </Link>
             </div>
           </div>

@@ -25,6 +25,7 @@ export default function MechanismMotionMedia({ video, image, alt, caption }: Pro
   const start = () => {
     const v = videoRef.current;
     if (!v || userPausedRef.current) return;
+    if (v.preload !== 'auto') v.preload = 'auto';
     v.muted = true; // React leaves `muted` out of the server HTML, and browsers only autoplay muted video.
     v.play().catch(() => setPaused(v.paused));
   };
@@ -32,8 +33,10 @@ export default function MechanismMotionMedia({ video, image, alt, caption }: Pro
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
-    start();
-    const observer = new IntersectionObserver(([entry]) => entry.isIntersecting && start(), { threshold: 0.15 });
+    const observer = new IntersectionObserver(([entry]) => entry.isIntersecting && start(), {
+      rootMargin: '250px 0px',
+      threshold: 0.05,
+    });
     observer.observe(v);
     return () => observer.disconnect();
   }, []);
@@ -68,11 +71,10 @@ export default function MechanismMotionMedia({ video, image, alt, caption }: Pro
             className="absolute inset-0 h-full w-full object-cover"
             src={withBasePath(video)}
             poster={withBasePath(image)}
-            autoPlay
             muted
             loop
             playsInline
-            preload="auto"
+            preload="metadata"
             aria-hidden
             onError={() => setFailed(true)}
             onCanPlay={start}

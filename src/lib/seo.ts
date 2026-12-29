@@ -71,7 +71,10 @@ export function buildProcedureJsonLd(device: TreatmentDevice) {
   const percutaneous = device.modality === 'Skin Booster' || device.slug === 'dermashine-pro' || device.slug === 'zimmer-gps3';
   const procedureType = percutaneous ? 'PercutaneousProcedure' : 'NoninvasiveProcedure';
   const illustrations = device.clinicalIllustrations;
-  const images = [device.image, ...(illustrations ? [illustrations.anatomyImage, illustrations.mechanismImage] : [])];
+  const images = [
+    device.image,
+    ...(illustrations ? [illustrations.anatomyImage, illustrations.mechanismImage] : []),
+  ].filter((src): src is string => Boolean(src));
 
   return {
     '@context': context,

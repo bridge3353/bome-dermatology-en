@@ -2,11 +2,10 @@
 
 import Link from 'next/link';
 import { usePathname } from 'next/navigation';
-import { useCallback, useEffect, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type PointerEvent as ReactPointerEvent } from 'react';
 import { CLINIC_PROFILE, SIGNATURE_PROTOCOLS } from '@/data/clinic';
-import { TREATMENT_DEVICES } from '@/data/treatments';
 import { withBasePath } from '@/lib/assetPath';
-import type { TreatmentCategory } from '@/types/clinic';
+import type { TreatmentCategory, TreatmentNavItem } from '@/types/clinic';
 import Wordmark from './Wordmark';
 import BookButton from './BookButton';
 import { useSmoothScroll } from './SmoothScrollProvider';
@@ -27,16 +26,20 @@ const CATEGORIES: TreatmentCategory[] = [
   'Diagnostics & Recovery',
 ];
 
-const DEVICE_GROUPS = CATEGORIES.map((category) => ({
-  category,
-  devices: TREATMENT_DEVICES.filter((d) => d.category === category).map(({ slug, name, manufacturer, modality, isNew }) => ({
-    slug,
-    name,
-    manufacturer,
-    // Non-device modalities carry a quiet italic note so boosters read apart from the hardware.
-    note: isNew ? 'New' : modality && modality !== 'Medical Device' ? modality : undefined,
-  })),
-}));
+function buildDeviceGroups(devices: TreatmentNavItem[]) {
+  return CATEGORIES.map((category) => ({
+    category,
+    devices: devices
+      .filter((d) => d.category === category)
+      .map(({ slug, name, manufacturer, modality, isNew }) => ({
+        slug,
+        name,
+        manufacturer,
+        // Non-device modalities carry a quiet italic note so boosters read apart from the hardware.
+        note: isNew ? 'New' : modality && modality !== 'Medical Device' ? modality : undefined,
+      })),
+  }));
+}
 
 const CARE_LABELS: Record<string, string> = {
   'co2-laser': 'CO2 Laser',
@@ -65,7 +68,8 @@ function isActive(pathname: string, href: string) {
  * A plain bar: wordmark, five links, one action. On the home hero it sits over the photograph
  * in paper colour; anywhere else, or once scrolled, it becomes a solid limestone bar.
  */
-export default function SiteHeader() {
+export default function SiteHeader({ devices }: { devices: TreatmentNavItem[] }) {
+  const deviceGroups = useMemo(() => buildDeviceGroups(devices), [devices]);
   const pathname = usePathname() || '/';
   const isHome = pathname === '/' || pathname === '' || pathname === '/index.html';
   const [scrolled, setScrolled] = useState(false);
@@ -175,10 +179,10 @@ export default function SiteHeader() {
           overPhoto ? 'bg-transparent' : 'bg-bg'
         } ${tone}`}
       >
-        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-6">
-          <div className="flex shrink-0 items-center gap-2.5 md:gap-3">
+        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-4 xl:gap-6">
+          <div className="flex shrink-0 items-center gap-2 xl:gap-3">
             <Link href="/" className={`shrink-0 ${overPhoto ? 'text-field-ink' : 'text-bronze'}`} aria-label="BOMÉ Dermatologic Clinic, home">
-              <Wordmark className="h-9 md:h-10" />
+              <Wordmark className="h-8 xl:h-10" />
             </Link>
             <Link
               href="/dermatologist/"
@@ -191,13 +195,13 @@ export default function SiteHeader() {
                 alt="피부과 전문의 공식 인증 마크"
                 width={36}
                 height={36}
-                className="h-7 w-7 object-contain sm:h-8 sm:w-8 md:h-9 md:w-9"
+                className="h-7 w-7 object-contain sm:h-8 sm:w-8 xl:h-9 xl:w-9"
               />
             </Link>
           </div>
 
           <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-6 xl:gap-8">
+            <ul className="flex items-center gap-4 xl:gap-8">
               {NAV.map((item) => {
                 const active = isActive(pathname, item.href);
                 if (item.href === '/treatments/') {
@@ -210,7 +214,7 @@ export default function SiteHeader() {
                         aria-controls="treatments-menu"
                         aria-current={active ? 'page' : undefined}
                         onClick={() => (megaOpen ? closeMega() : openMega())}
-                        className={`flex items-center gap-2 whitespace-nowrap text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
+                        className={`flex items-center gap-1.5 whitespace-nowrap text-[14px] font-medium underline-offset-[7px] transition-colors hover:underline xl:gap-2 xl:text-[15px] ${
                           active ? 'underline decoration-2' : ''
                         }`}
                       >
@@ -225,7 +229,7 @@ export default function SiteHeader() {
                     <Link
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
-                      className={`whitespace-nowrap text-[15px] font-medium underline-offset-[7px] transition-colors hover:underline ${
+                      className={`whitespace-nowrap text-[14px] font-medium underline-offset-[7px] transition-colors hover:underline xl:text-[15px] ${
                         active ? 'underline decoration-2' : ''
                       }`}
                     >
@@ -237,8 +241,11 @@ export default function SiteHeader() {
             </ul>
           </nav>
 
-          <div className="flex items-center gap-3">
-            <BookButton variant={overPhoto ? 'paper' : 'ink'} className="hidden min-h-[2.75rem] px-5 sm:inline-flex" />
+          <div className="flex shrink-0 items-center gap-3">
+            <BookButton
+              variant={overPhoto ? 'paper' : 'ink'}
+              className="hidden min-h-[2.75rem] whitespace-nowrap px-4 sm:inline-flex xl:px-5"
+            />
             <button
               ref={toggleRef}
               type="button"
@@ -277,7 +284,7 @@ export default function SiteHeader() {
         >
           <div className="page-x mx-auto grid max-h-[calc(100vh-var(--header-h))] max-w-page grid-cols-12 gap-x-8 overflow-y-auto pb-12 pt-10">
             <nav aria-label="Medical devices" className="col-span-8 grid grid-cols-4 gap-x-8">
-              {DEVICE_GROUPS.map((g) => (
+              {deviceGroups.map((g) => (
                 <div key={g.category}>
                   <p className="flex items-baseline gap-2 font-serif text-[1.35rem] leading-tight">
                     {g.category}
@@ -327,7 +334,7 @@ export default function SiteHeader() {
                 </ul>
               </div>
               <Link href="/treatments/" onClick={closeMega} className="btn-ink col-span-2 mt-8">
-                View all {TREATMENT_DEVICES.length} treatments
+                View all {devices.length} treatments
               </Link>
             </div>
           </div>
@@ -373,7 +380,7 @@ export default function SiteHeader() {
                     </button>
                   </div>
                   <div id="mobile-treatments" hidden={!mobileTreatmentsOpen} className="pb-6 pt-3">
-                    {DEVICE_GROUPS.map((g) => (
+                    {deviceGroups.map((g) => (
                       <div key={g.category} className="mb-6">
                         <p className="text-label text-muted">
                           {g.category} · <span className="tabular">{g.devices.length}</span>

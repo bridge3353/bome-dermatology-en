@@ -106,7 +106,11 @@ export function AftercareFaqSection({ device, tone }: Section) {
 /** Complementary devices balanced on the 12-column editorial grid. */
 export function PairedDevicesSection({ device, paired, tone }: Section & { paired: TreatmentDevice[] }) {
   if (paired.length === 0) return null;
-  const cols = paired.length === 1 ? 'grid-cols-1 max-w-[20rem]' : 'grid-cols-2';
+  const trio = paired.length >= 3;
+  const cols = trio ? 'grid-cols-2 sm:grid-cols-3' : paired.length === 2 ? 'grid-cols-2' : 'grid-cols-1 max-w-[20rem]';
+  const offset = trio ? 'sm:mt-10' : 'sm:mt-12';
+  // On phones a lone last item fills its row with a wide stage instead of leaving a gap.
+  const fillsRow = (i: number) => trio && i === paired.length - 1 && i % 2 === 0;
   return (
     <section className={`${toneClass[tone]} py-section`} aria-labelledby="paired-title">
       <div className="page-grid items-start gap-y-12">
@@ -129,9 +133,9 @@ export function PairedDevicesSection({ device, paired, tone }: Section & { paire
           className={`col-span-4 grid ${cols} gap-x-5 gap-y-10 md:col-span-12 lg:col-span-6 lg:col-start-7 lg:gap-x-8`}
         >
           {paired.map((s, i) => (
-            <li key={s.slug} className={i % 2 === 1 ? 'sm:mt-12' : ''}>
+            <li key={s.slug} className={i === 1 ? offset : fillsRow(i) ? 'max-sm:col-span-2' : ''}>
               <Link href={`/treatments/${s.slug}/`} className="group block">
-                <div className="studio-stage">
+                <div className={`studio-stage ${fillsRow(i) ? 'max-sm:aspect-wide' : ''}`}>
                   <img src={withBasePath(s.image)} alt={`${s.name} by ${s.manufacturer}`} loading="lazy" className="group-hover:scale-[1.035]" />
                 </div>
                 <h3 className="mt-4 font-serif text-h3 group-hover:underline group-hover:decoration-1 group-hover:underline-offset-4">{s.name}</h3>

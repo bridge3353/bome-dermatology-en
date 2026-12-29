@@ -6,13 +6,49 @@
 
 - [Why Board-Certified Matters](./dermatologist/): Eleven-year training pathway, general practitioner vs. board-certified dermatologist comparison, and how to verify official AKD specialists in Korea.
 - [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
-- [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care and diagnostics and recovery. New entries include CoolSoniq, BTL EXION, HydraFacial MD, Hilowave, Hilowave ID, Elravie Re2O, Elravie Re2O Fine, Emboless Rejuran and Juvelook.
-- [Ultherapy PRIME Deep Clinical Guide](./treatments/ultherapy-prime/) covers ultrasound depth selection, candidacy, modality comparisons and recovery.
+- [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care, and diagnostics and recovery. Each guide is listed below.
 - [How imaging guides focused ultrasound](./journal/focused-ultrasound-depth/) explains what live ultrasound and baseline photography each show.
 - [Clinical journal](./journal/): English dermatology articles, including the Doctor’s Column adapted from the BOMÉ Naver Blog.
 - [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
 - [Visit information](./visit/): Address, reception hours, parking and booking channels.
 - [Sitemap](./sitemap.xml) lists the English pages, treatment guides and journal articles.
+
+## Treatment guides
+
+Each guide covers how the treatment works, candidacy, comparisons, recovery, evidence and common questions.
+
+### Lifting & Contour
+
+- [Ultherapy PRIME](./treatments/ultherapy-prime/): Microfocused ultrasound lifting guided by live DeepSEE imaging, with focal depths of 1.5, 3.0 and 4.5 mm.
+- [Thermage FLX](./treatments/thermage-flx/): Monopolar radiofrequency with a cooled contact tip for fine wrinkles and reduced skin firmness.
+- [Alltite](./treatments/alltite/): Needle-free contact applicator that uses dielectric heating for fine creasing and lower-face softness.
+- [EMFACE](./treatments/emface/): Synchronized radiofrequency and HIFES facial muscle stimulation through forehead and cheek pads.
+- [Ole Wave](./treatments/ole-wave/): External acoustic shockwave system considered for selected lower-face contours.
+- [CoolSoniq](./treatments/coolsoniq/): High-intensity focused ultrasound through a small, actively cooled pen tip for narrow cheek contours.
+- [BTL EXION](./treatments/exion/): Fractional radiofrequency microneedling, or a separate non-invasive applicator that combines radiofrequency and ultrasound.
+
+### Skin Quality & Tone
+
+- [BBL HERO](./treatments/bbl-hero/): Filtered broadband light for selected benign sun spots, facial redness and visible vessels.
+- [Dermashine Pro](./treatments/dermashine-pro/): Powered multi-needle injector with adjustable depth and metered volume for intradermal products.
+- [Hilowave ID](./treatments/hilowave-id/): Low-molecular-weight hyaluronic acid skin booster placed in the upper dermis for hydration.
+
+### Regenerative & Stem Cell
+
+- [Zimmer Biomet GPS 3 System](./treatments/zimmer-gps3/): Point-of-care preparation of platelet-rich plasma from the patient's own blood. PRP is not stem cell therapy.
+- [Tiffany](./treatments/tiffany/): Supportive energy care with 16 listed resonance options. It does not deliver stem cells.
+- [Hilowave](./treatments/hilowave/): Lightly cross-linked hyaluronic acid gel for shallow mid-cheek hollows and hydration.
+- [Elravie Re2O](./treatments/re2o/): Donor-derived human acellular dermal matrix for thin cheek skin, fine lines and enlarged pores.
+- [Elravie Re2O Fine](./treatments/re2o-fine/): Micronized dermal matrix, with particles around 50 μm, for fine lines and thin skin around the eyes.
+- [Emboless Rejuran](./treatments/emboless-rejuran/): Dr. Kwon's regional micro-injection technique for polynucleotides, aimed at less discomfort and shorter-lived bumps.
+- [Juvelook](./treatments/juvelook/): PDLLA and hyaluronic acid collagen stimulator for selected atrophic acne scars, pores and fine lines.
+
+### Diagnostics & Recovery
+
+- [Vectra H2](./treatments/vectra-h2/): Handheld 3D photography for baseline contour records, asymmetry and follow-up comparison.
+- [LDM MED](./treatments/ldm-med/): Dual-frequency contact ultrasound for reactive skin, barrier support and post-procedure calming.
+- [Astrodom Facial Oxygen Therapy](./treatments/astrodom-oxygen/): Supportive surface oxygen care for facial comfort at recovery visits.
+- [HydraFacial MD](./treatments/hydrafacial/): Fluid-assisted cleansing and topical hydration in a three-step or five-step sequence.
 
 ## Korean sources
 

@@ -14,15 +14,28 @@ import JsonLd from '@/components/JsonLd';
 import { toCatalogueDevices } from '@/components/catalogueDevices';
 import { buildPhysicianJsonLd } from '@/lib/seo';
 import { TREATMENT_DEVICES } from '@/data/treatments';
+import type { TreatmentNavItem } from '@/types/clinic';
 
 export default function HomePage() {
   const devices = toCatalogueDevices();
+  const opticDevices: TreatmentNavItem[] = TREATMENT_DEVICES.map(
+    ({ slug, name, manufacturer, category, modality, isNew, image }) => ({
+      slug,
+      name,
+      manufacturer,
+      category,
+      modality,
+      isNew,
+      image,
+    }),
+  );
+
   return (
     <>
       <JsonLd data={buildPhysicianJsonLd()} />
-      <HomeHero />
+      <HomeHero treatmentCount={TREATMENT_DEVICES.length} />
       <PhilosophySection />
-      <CinematicOpticsStage />
+      <CinematicOpticsStage devices={opticDevices} />
       <DepthExplorerSection />
       <SpecialistSpotlight />
 
