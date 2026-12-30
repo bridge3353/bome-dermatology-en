@@ -280,6 +280,31 @@ export interface JournalArticle {
   tags: string[];
 }
 
+export type PricingCategoryId =
+  | 'botox-filler'
+  | 'laser-lifting'
+  | 'skin-booster'
+  | 'specialized-therapy'
+  | 'medical-skincare';
+
+export interface InternationalFeeItem {
+  id: string;
+  categoryId: PricingCategoryId;
+  name: string;
+  unit: string;
+  priceKrw: number;
+  treatmentSlug?: string;
+  href?: string;
+  isNew?: boolean;
+}
+
+export interface InternationalFeeCategory {
+  id: PricingCategoryId;
+  title: string;
+  summary: string;
+  items: InternationalFeeItem[];
+}
+
 export interface JournalDataBundle {
   manifest: {
     lastSyncedAt: string;

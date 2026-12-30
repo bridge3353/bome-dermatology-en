@@ -1,4 +1,5 @@
 import { CLINIC_PROFILE, DOCTOR_PROFILES } from '../data/clinic';
+import { INTERNATIONAL_FEE_CATEGORIES, INTERNATIONAL_PRICING_UPDATED } from '../data/pricing';
 import type { JournalArticle, TreatmentDevice } from '../types/clinic';
 
 const context = 'https://schema.org';
@@ -202,6 +203,83 @@ export function buildDermatologistGuideJsonLd(faqs: { question: string; answer: 
         itemListElement: [
           { '@type': 'ListItem', position: 1, name: 'Home', item: publicSiteUrl('/') },
           { '@type': 'ListItem', position: 2, name: 'Board-Certified', item: url },
+        ],
+      },
+      {
+        '@type': 'FAQPage',
+        '@id': `${url}#faq`,
+        mainEntity: faqs.map(({ question, answer }) => ({
+          '@type': 'Question',
+          name: question,
+          acceptedAnswer: { '@type': 'Answer', text: answer },
+        })),
+      },
+    ],
+  };
+}
+
+export function buildPricingJsonLd(faqs: { question: string; answer: string }[]) {
+  const url = publicSiteUrl('/pricing/');
+  const catalogId = `${url}#catalog`;
+  const physicians = physicianIds.map((id) => ({ '@id': id }));
+
+  return {
+    '@context': context,
+    '@graph': [
+      {
+        '@type': 'MedicalWebPage',
+        '@id': `${url}#webpage`,
+        url,
+        name: 'International Fee Schedule (KRW, 10% VAT Included) | BOMÉ Dermatologic Clinic',
+        description:
+          'Published KRW fee schedule including 10% VAT for international patients at BOMÉ Dermatologic Clinic in Gangnam, Seoul, covering lifting, skin boosters including Laetigen Eye, Botox, fillers and medical skincare.',
+        inLanguage: 'en',
+        lastReviewed: INTERNATIONAL_PRICING_UPDATED,
+        reviewedBy: physicians,
+        author: physicians,
+        publisher: { '@id': clinicId },
+        mainEntity: { '@id': catalogId },
+        breadcrumb: { '@id': `${url}#breadcrumb` },
+      },
+      {
+        '@type': 'OfferCatalog',
+        '@id': catalogId,
+        name: 'BOMÉ Dermatologic Clinic International Fee Schedule',
+        url,
+        itemListElement: INTERNATIONAL_FEE_CATEGORIES.map((category) => ({
+          '@type': 'OfferCatalog',
+          name: category.title,
+          description: category.summary,
+          itemListElement: category.items.map((item) => ({
+            '@type': 'Offer',
+            name: `${item.name} (${item.unit})`,
+            price: String(item.priceKrw),
+            priceCurrency: 'KRW',
+            availability: 'https://schema.org/InStock',
+            url: item.treatmentSlug ? publicSiteUrl(`/treatments/${item.treatmentSlug}/`) : url,
+            priceSpecification: {
+              '@type': 'UnitPriceSpecification',
+              price: item.priceKrw,
+              priceCurrency: 'KRW',
+              valueAddedTaxIncluded: true,
+              unitText: item.unit,
+            },
+            itemOffered: item.treatmentSlug
+              ? { '@id': `${publicSiteUrl(`/treatments/${item.treatmentSlug}/`)}#procedure` }
+              : {
+                  '@type': 'MedicalProcedure',
+                  name: item.name,
+                  relevantSpecialty: dermatology,
+                },
+          })),
+        })),
+      },
+      {
+        '@type': 'BreadcrumbList',
+        '@id': `${url}#breadcrumb`,
+        itemListElement: [
+          { '@type': 'ListItem', position: 1, name: 'Home', item: publicSiteUrl('/') },
+          { '@type': 'ListItem', position: 2, name: 'International Fees', item: url },
         ],
       },
       {

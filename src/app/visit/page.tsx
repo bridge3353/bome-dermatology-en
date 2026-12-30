@@ -1,4 +1,5 @@
 import type { Metadata } from 'next';
+import Link from 'next/link';
 import { CLINIC_PROFILE } from '@/data/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import PageIntro from '@/components/PageIntro';
@@ -22,7 +23,12 @@ export default function VisitPage() {
         image="/images/clinic/corridor.png"
         imageAlt="The arched plaster corridor inside BOMÉ Dermatologic Clinic"
       >
-        <BookButton />
+        <div className="flex flex-wrap items-center gap-6">
+          <BookButton />
+          <Link href="/pricing/" className="link-quiet text-body font-medium text-ink">
+            International fee schedule (KRW, VAT incl.)
+          </Link>
+        </div>
       </PageIntro>
 
       <section className="py-section" aria-labelledby="where-title">

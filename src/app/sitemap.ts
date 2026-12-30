@@ -12,6 +12,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/dermatologist/',
     '/specialist/',
     '/treatments/',
+    '/pricing/',
     ...getAllTreatmentSlugs().map((slug) => `/treatments/${slug}/`),
     '/journal/',
     ...getAllJournalArticles().map(({ slug }) => `/journal/${slug}/`),

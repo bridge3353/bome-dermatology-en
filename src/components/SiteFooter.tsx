@@ -8,6 +8,7 @@ const LINKS = [
   { href: '/dermatologist/', label: 'Why board-certified' },
   { href: '/specialist/', label: 'Our dermatologists' },
   { href: '/treatments/', label: 'Treatments and devices' },
+  { href: '/pricing/', label: 'International fees' },
   { href: '/journal/', label: 'Journal' },
   { href: '/visit/', label: 'Visit and hours' },
 ];

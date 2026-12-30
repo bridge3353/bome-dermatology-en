@@ -546,7 +546,7 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { title: 'Confirm the safety plan', description: 'If treated, check the area and explain where to seek emergency care.' },
     ],
     specialistNote: 'Dr. Kwon separates thin lower-lid creasing from brown pigment or deeper tear troughs.',
-    synergySlugs: ['re2o', 'vectra-h2'],
+    synergySlugs: ['re2o', 'laetigen-eye', 'vectra-h2'],
     postCare: [
       { title: 'Avoid rubbing the eyelids', guidance: 'Handle the area gently and leave any palpable material for clinical review.' },
       { title: 'Check before using eye products', guidance: 'Ask when makeup, active eye creams and sunscreen can safely resume.' },
@@ -798,6 +798,146 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
       { question: 'When can I assess a change in pore or scar appearance?', answer: 'Wait until early swelling has resolved, then compare photographs over the following weeks and at the agreed review. Match the lighting, angle and expression. Repeat timing depends on the concern and response.' },
       { question: 'What should I do if a firm lump appears weeks later?', answer: 'Contact the treating clinic even if the lump is painless. Provide the product name, date and location. Do not squeeze it or try to dissolve it at home. Pain, redness, drainage or fever warrants prompt medical review.' },
       { question: 'Can I combine Juvelook with EXION for acne scars?', answer: 'The answer depends on which scars need treatment, how the skin heals and which EXION applicator is proposed. Fractional RF can leave temporary crusting. Review recovery and the purpose of each step before scheduling both.' },
+    ],
+  },
+  {
+    slug: 'laetigen-eye',
+    name: 'Laetigen Eye',
+    koreanName: '레티젠 아이',
+    manufacturer: 'Dmed',
+    category: 'Regenerative & Stem Cell',
+    modality: 'Skin Booster',
+    isNew: true,
+    image: '/images/devices/laetigen-eye.png',
+    shortTagline: 'Type I Atelocollagen (1 cc) for Thin Peri-Orbital Skin',
+    editorialHeadline: 'Laetigen Eye Collagen Booster for Fine Under-Eye Lines in Gangnam, Seoul',
+    lastReviewedAt: '2026-12-30',
+    headlineSummary:
+      'At BOMÉ Dermatologic Clinic, thin lower-lid creasing is assessed separately from pigment and deep tear troughs. Laetigen Eye delivers 1.0 mL of purified Type I atelocollagen directly into selected delicate skin.',
+    sessionTime: '15–30 min after regional assessment',
+    downtime: 'Temporary redness, fine needle marks or mild bruising may occur',
+    anesthesia: 'Topical numbing cream chosen for peri-orbital comfort',
+    recommendedCycle: 'Typically reviewed at 4-week intervals before repeating',
+    directAnswer: {
+      question: 'What is Laetigen Eye and how much does it cost?',
+      answer:
+        'Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. At BOMÉ, the standard international fee is KRW 250,000 per 1 cc (10% VAT included).',
+      quickFacts: [
+        { label: 'Active material', value: 'Purified Type I atelocollagen (porcine-derived)' },
+        { label: 'Volume', value: '1.0 mL (1 cc) eye-specific syringe' },
+        { label: 'Published fee', value: 'KRW 250,000 per 1 cc (10% VAT incl.)' },
+        { label: 'Regulatory status', value: 'Korean MFDS Class 4 medical device' },
+      ],
+    },
+    overview: [
+      'Fine lines beneath the lower eyelid behave differently from cheek volume loss or brown pigmentation. Stretching the skin gently and comparing front-facing and angled lighting helps Dr. Kwon separate thin dermal creasing from tear-trough shadows or visible vessels.',
+      'Laetigen Eye contains purified porcine Type I atelocollagen with the immunogenic telopeptide regions removed during processing. It is packaged in a 1.0 mL syringe tailored to narrow, delicate regions such as the lower eyelid or fine perioral creases, distinct from the standard 2.0 mL Laetigen syringe.',
+      'Because collagen replenishment targets dermal quality rather than melanin or fat pads, it cannot remove pigmented dark circles or prominent herniated eye bags. An examination confirms whether dermal supplementation alone matches your goal.',
+    ],
+    targetIndications: [
+      { title: 'Fine under-eye creases', description: 'Check for shallow resting lines where makeup tends to gather.' },
+      { title: 'Thin lower-lid dermis', description: 'Assess skin translucency and texture separately from deep hollows.' },
+      { title: 'Perioral fine lines', description: 'Consider a small 1 cc volume where delicate skin shows early creasing.' },
+      { title: 'Direct collagen option', description: 'Compare immediate Type I collagen placement against delayed biostimulators.' },
+    ],
+    mechanismTitle: 'Direct Type I collagen',
+    mechanismSubtitle: 'Why direct collagen differs from particle-based stimulation',
+    mechanismDescription:
+      'Skin dermis is composed largely of Type I collagen arranged in a triple-helix network. Dmed purifies porcine collagen and removes terminal telopeptides to lower immunogenicity while maintaining the triple-helix structure near neutral pH (around 7.2). Placed in small upper-dermal aliquots, it supplements existing matrix directly instead of waiting months for a particle-induced inflammatory response.',
+    depthOrTipSpecs: [
+      { label: 'Laetigen Eye syringe', targetLayer: 'Superficial to mid-dermis', spec: '1.0 mL (1 cc) pre-filled', purpose: 'Small-volume placement calibrated for thin eye-area skin.' },
+      { label: 'Telopeptide removal', targetLayer: 'Biomaterial purification', spec: 'Atelocollagen (Type I)', purpose: 'Lower immune reactivity relative to unprocessed native collagen.' },
+      { label: 'Neutral pH design', targetLayer: 'Injection interface', spec: 'pH ~7.2 physiological buffer', purpose: 'Support comfortable delivery in delicate peri-orbital tissue.' },
+    ],
+    advantages: [
+      { title: 'Eye-specific 1 cc volume', description: 'Sized for narrow lower-lid and perioral zones without opening a larger full-face syringe.' },
+      { title: 'Direct collagen supply', description: 'Places purified Type I collagen directly rather than relying on delayed polymer breakdown.' },
+      { title: 'Low-stiffness feel', description: 'Formulated for thin tissue where heavier cross-linked fillers risk visible lumps or tinting.' },
+    ],
+    comparison: {
+      title: 'Laetigen Eye, Re2O Fine or Juvelook?',
+      subtitle: 'Source material, mechanism and eye-area behavior differ across dermal boosters.',
+      headers: ['Question', 'Laetigen Eye', 'Elravie Re2O Fine', 'Juvelook'],
+      rows: [
+        ['Material', 'Type I atelocollagen (porcine)', 'Micronized human ADM (~50 μm)', 'Porous PDLLA + HA carrier'],
+        ['Mechanism', 'Direct collagen replenishment', 'Donor dermal matrix scaffold', 'Gradual collagen stimulation'],
+        ['Typical volume', '1.0 mL (1 cc) eye syringe', 'Fine peri-orbital aliquot', 'Mapped dermal texture field'],
+        ['Key discussion point', 'Porcine origin and allergy check', 'Human donor origin preference', 'Risk of delayed nodules'],
+      ],
+      bottomLine: 'Patients prioritizing direct collagen without polymer particles often compare Laetigen Eye with donor-derived Re2O Fine. A pronounced tear trough or prominent eye bag may call for a different clinical plan.',
+    },
+    candidacy: {
+      idealFor: [
+        { title: 'Shallow lower-lid lines', detail: 'Fine creasing persists even when the face is relaxed.' },
+        { title: 'Thin, fragile skin', detail: 'You prefer a soft dermal supplement rather than a volumizing filler.' },
+        { title: 'Staged comfort preference', detail: 'You want to assess response after a single 1 cc session before planning more.' },
+        { title: 'Schedule buffer', detail: 'You can allow a few days for subtle swelling or small needle marks to settle.' },
+      ],
+      cautionOrDefer: [
+        { title: 'Porcine allergy or preference', detail: 'Disclose known allergies to porcine-derived products or religious and personal objections before treatment.' },
+        { title: 'Active eye or lid inflammation', detail: 'Defer injections during conjunctivitis, styes, eczema flares or skin infection.' },
+        { title: 'Persistent morning puffiness', detail: 'Evaluate fluctuating eyelid edema or prominent orbital fat before adding product.' },
+        { title: 'Prior complications or fillers', detail: 'Review past tear-trough filler, surgery or persistent bumps during consultation.' },
+      ],
+    },
+    timelineStages: [
+      { phase: 'Consultation', title: 'Map texture vs. contour', description: 'Compare resting and smiling lower-lid views under consistent light.' },
+      { phase: 'Treatment day', title: 'Metered 1 cc placement', description: 'Topical numbing precedes small superficial deposits in selected zones.' },
+      { phase: 'First 2 to 5 days', title: 'Allow marks to settle', description: 'Mild redness, pinpoint swelling or small bruises can briefly accentuate under-eye folds.' },
+      { phase: 'Around 4 weeks', title: 'Review dermal density', description: 'Evaluate resting lines and elasticity before deciding whether another session is useful.' },
+    ],
+    protocolSteps: [
+      { title: 'Screen source and allergies', description: 'Confirm comfort with porcine Type I collagen, prior reactions and eye history.' },
+      { title: 'Separate cause of darkness', description: 'Assess fine lines, pigmentation, visible vessels and lid-cheek contour.' },
+      { title: 'Deliver 1 cc conservatively', description: 'Distribute small volumes evenly while monitoring tissue response and symmetry.' },
+      { title: 'Confirm aftercare and warning signs', description: 'Review gentle cleansing instructions and emergency visual warning signs.' },
+    ],
+    specialistNote: 'Dr. Kwon checks skin thickness, edema and porcine allergy history before placing 1 cc.',
+    synergySlugs: ['re2o-fine', 'thermage-flx', 'ldm-med'],
+    postCare: [
+      { title: 'Avoid pressing the eye area', guidance: 'Do not rub, massage or apply firm pressure to the lower lids after treatment.' },
+      { title: 'Keep skincare gentle', guidance: 'Use mild cleansing and confirm when eye makeup, retinoids and sunscreen can resume.' },
+      { title: 'Pause intense heat briefly', guidance: 'Ask when saunas, heavy exercise and alcohol are safe to restart.' },
+      { title: 'Report visual or spreading symptoms', guidance: 'Seek immediate emergency care for vision changes, severe eye pain or pale, mottled skin.' },
+    ],
+    clinicalEvidence: {
+      reviewedBy: 'Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.',
+      safetySummary:
+        'Temporary redness, swelling, bruising, itching or small bumps may appear at injection sites. Allergic reactions to porcine collagen and infection are possible. Injections near the orbit carry a rare risk of vascular injury and vision loss.',
+      limitationsNote:
+        'Direct collagen supplements soften fine surface creasing gradually and vary with skin thickness and baseline aging. Laetigen Eye does not remove herniated eye bags, dark pigment or deep skeletal hollows.',
+      sources: [
+        { label: 'Laetigen (Type I atelocollagen) product information', publisher: 'Dmed', context: 'Composition, triple-helix purification and MFDS Class 4 medical device classification.' },
+        { label: 'Periorbital discoloration review, PMID 37169406', publisher: 'Clinics in Plastic Surgery', context: 'Pigmented, vascular, structural and mixed causes of under-eye shadows.' },
+        { label: 'Dermal Fillers (Soft Tissue Fillers)', publisher: 'U.S. FDA', context: 'General vascular warning signs applicable to peri-orbital injections.' },
+      ],
+    },
+    faqs: [
+      {
+        question: 'How much is Laetigen Eye at BOMÉ for international patients?',
+        answer:
+          'The published international fee for Laetigen Eye is KRW 250,000 per 1 cc (1.0 mL syringe), including 10% VAT. Final treatment plans and any combined sessions are confirmed in writing after examination.',
+      },
+      {
+        question: 'How is Laetigen Eye different from regular Laetigen?',
+        answer:
+          'Standard Laetigen comes in a 2.0 mL syringe for broader facial areas. Laetigen Eye is formulated and packaged in a 1.0 mL (1 cc) syringe intended for thin, delicate zones such as the lower eyelid and fine perioral lines.',
+      },
+      {
+        question: 'Is Laetigen Eye vegan or human-derived?',
+        answer:
+          'No. Laetigen Eye contains purified porcine-derived Type I atelocollagen with telopeptides removed to reduce immune reactions. Patients who wish to avoid animal-derived products should disclose this during consultation.',
+      },
+      {
+        question: 'Will Laetigen Eye erase dark circles or under-eye bags?',
+        answer:
+          'No. It targets thin skin texture and fine creasing. Brown pigmentation, blue vascular hue and protruding orbital fat pads require separate evaluation and cannot be corrected by collagen alone.',
+      },
+      {
+        question: 'How many sessions are usually discussed?',
+        answer:
+          'Clinicians commonly review the area about 4 weeks after the first 1 cc session. A series of three visits is sometimes discussed for persistent creasing, but repeating depends on visible response and comfort.',
+      },
     ],
   },
 ];

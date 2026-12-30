@@ -25,6 +25,7 @@ const DISPLAY_ORDER = [
   'hilowave-id',
   're2o',
   're2o-fine',
+  'laetigen-eye',
   'emboless-rejuran',
   'juvelook',
 ];

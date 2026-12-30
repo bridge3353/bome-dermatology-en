@@ -15,6 +15,7 @@ const NAV = [
   { href: '/dermatologist/', label: 'Board-Certified' },
   { href: '/specialist/', label: 'Dermatologists' },
   { href: '/treatments/', label: 'Treatments' },
+  { href: '/pricing/', label: 'Fees' },
   { href: '/journal/', label: 'Journal' },
   { href: '/visit/', label: 'Visit' },
 ];
@@ -201,7 +202,7 @@ export default function SiteHeader({ devices }: { devices: TreatmentNavItem[] })
           </div>
 
           <nav aria-label="Primary" className="hidden lg:block">
-            <ul className="flex items-center gap-4 xl:gap-8">
+            <ul className="flex items-center gap-3.5 xl:gap-7">
               {NAV.map((item) => {
                 const active = isActive(pathname, item.href);
                 if (item.href === '/treatments/') {
@@ -336,6 +337,13 @@ export default function SiteHeader({ devices }: { devices: TreatmentNavItem[] })
               <Link href="/treatments/" onClick={closeMega} className="btn-ink col-span-2 mt-8">
                 View all {devices.length} treatments
               </Link>
+              <Link
+                href="/pricing/"
+                onClick={closeMega}
+                className="link-quiet col-span-2 mt-4 justify-self-center text-small font-medium text-ink"
+              >
+                View international fee schedule
+              </Link>
             </div>
           </div>
         </div>
@@ -418,6 +426,9 @@ export default function SiteHeader({ devices }: { devices: TreatmentNavItem[] })
                     </div>
                     <Link href="/treatments/#signature" onClick={() => setMenuOpen(false)} className="link-quiet py-1.5 text-body text-ink">
                       Signature protocols
+                    </Link>
+                    <Link href="/pricing/" onClick={() => setMenuOpen(false)} className="link-quiet ml-6 py-1.5 text-body text-ink">
+                      International fees
                     </Link>
                   </div>
                 </li>

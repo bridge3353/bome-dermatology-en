@@ -28,7 +28,11 @@ export default function TreatmentsPage() {
       <PageIntro
         title="Treatments chosen by depth, not by trend"
         lead={`${TREATMENT_DEVICES.length} medical systems and skin boosters, each matched to the layer of the face it reaches. Your plan is set only after Dr. Hyun-jung Kwon or Dr. Soo-yi Choi, both board-certified dermatologists, has examined your skin in person.`}
-      />
+      >
+        <Link href="/pricing/" className="link-quiet text-body font-medium text-ink">
+          View international fee schedule (KRW, VAT included)
+        </Link>
+      </PageIntro>
 
       <section className="pb-section pt-16 md:pt-24" aria-label="Treatment directory">
         <div className="page-x mx-auto max-w-page">

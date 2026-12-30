@@ -7,7 +7,7 @@ import { SKIN_LAYERS, devicesForLayer, type SkinLayerId } from './layers';
 export const LAYER_SLUGS: Record<SkinLayerId, string[]> = {
   mapping: ['vectra-h2'],
   epidermis: ['bbl-hero', 'tiffany', 'hydrafacial', 'hilowave-id'],
-  dermis: ['thermage-flx', 'alltite', 'dermashine-pro', 'ole-wave', 'exion', 're2o', 're2o-fine', 'emboless-rejuran', 'juvelook'],
+  dermis: ['thermage-flx', 'alltite', 'dermashine-pro', 'ole-wave', 'exion', 're2o', 're2o-fine', 'laetigen-eye', 'emboless-rejuran', 'juvelook'],
   smas: ['ultherapy-prime', 'coolsoniq', 'hilowave'],
   muscle: ['emface', 'zimmer-gps3', 'ldm-med', 'astrodom-oxygen'],
 };
