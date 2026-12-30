@@ -6,7 +6,9 @@
 
 - [Why Board-Certified Matters](./dermatologist/): Eleven-year training pathway, general practitioner vs. board-certified dermatologist comparison, and how to verify official AKD specialists in Korea.
 - [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
-- [Treatment directory](./treatments/): Twenty-one treatments across contour, skin quality, regenerative care, and diagnostics and recovery. Each guide is listed below.
+- [Treatment directory](./treatments/): Twenty-two treatments across contour, skin quality, regenerative care, and diagnostics and recovery. Each guide is listed below.
+- [International fee schedule](./pricing/): Standard KRW fees (10% VAT included) for international patients across 41 treatments, effective July 2026.
+- [Machine-readable fee schedule](./pricing.md): Plain Markdown fee table listing all 41 international fees in KRW with 10% VAT included.
 - [How imaging guides focused ultrasound](./journal/focused-ultrasound-depth/) explains what live ultrasound and baseline photography each show.
 - [Clinical journal](./journal/): English dermatology articles, including the Doctor’s Column adapted from the BOMÉ Naver Blog.
 - [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
@@ -40,6 +42,7 @@ Each guide covers how the treatment works, candidacy, comparisons, recovery, evi
 - [Hilowave](./treatments/hilowave/): Lightly cross-linked hyaluronic acid gel for shallow mid-cheek hollows and hydration.
 - [Elravie Re2O](./treatments/re2o/): Donor-derived human acellular dermal matrix for thin cheek skin, fine lines and enlarged pores.
 - [Elravie Re2O Fine](./treatments/re2o-fine/): Micronized dermal matrix, with particles around 50 μm, for fine lines and thin skin around the eyes.
+- [Laetigen Eye](./treatments/laetigen-eye/): Dmed Type I atelocollagen (1.0 mL / 1 cc) formulated for thin peri-orbital skin and fine under-eye creases. International fee: KRW 250,000 (10% VAT included).
 - [Emboless Rejuran](./treatments/emboless-rejuran/): Dr. Kwon's regional micro-injection technique for polynucleotides, aimed at less discomfort and shorter-lived bumps.
 - [Juvelook](./treatments/juvelook/): PDLLA and hyaluronic acid collagen stimulator for selected atrophic acne scars, pores and fine lines.
 
