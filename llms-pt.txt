@@ -1,0 +1,54 @@
+# Clínica Dermatológica BOMÉ
+
+> Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul, dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi. Lifting orientado pelo diagnóstico, qualidade da pele e cuidados regenerativos em 22 sistemas médicos e skin boosters.
+
+- **A Clínica:** Clínica Dermatológica BOMÉ · 5.º andar, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seul (Sinsa-dong)
+- **Médicas:** Dra. Hyun-jung Kwon · Dra. Soo-yi Choi
+- **Telefone:** +82-2-514-1019
+
+- [Início](./pt/)
+- [A Clínica](./pt/about/)
+- [Especialista](./pt/dermatologist/)
+- [Médicas](./pt/specialist/)
+- [Tratamentos](./pt/treatments/)
+- [Preços](./pt/pricing/)
+- [Jornal](./pt/journal/)
+- [Visitar](./pt/visit/)
+- [Tabela de preços em texto simples (.md)](./pricing-pt.md): Won sul-coreano (KRW), 10% de IVA incluído
+- [Jornal JSON](./api/journal-feed-pt.json)
+- [Sitemap](./sitemap.xml)
+
+## Tratamentos
+
+- [Ultherapy PRIME](./pt/treatments/ultherapy-prime/): Conheça o Ultherapy PRIME na Clínica Dermatológica BOMÉ em Apgujeong, Seul, para um lifting gradual e não cirúrgico quando a flacidez ligeira a moderada altera o contorno das sobrancelhas ou do pescoço.
+- [Thermage FLX](./pt/treatments/thermage-flx/): Na Clínica Dermatológica BOMÉ, uma bochecha que forma pregas com facilidade e uma bochecha encovada exigem planos diferentes. O Thermage FLX pode ajudar quando a perda de firmeza cutânea explica as pregas finas.
+- [BBL HERO](./pt/treatments/bbl-hero/): Na Clínica Dermatológica BOMÉ, a primeira decisão é confirmar se uma mancha castanha ou um vaso vermelho tem indicação para terapia luminosa. O diagnóstico orienta a escolha do filtro e as áreas a poupar.
+- [Alltite](./pt/treatments/alltite/): A Clínica Dermatológica BOMÉ considera o Alltite para pacientes que preferem uma abordagem sem agulhas para pregas finas e perda de firmeza no terço inferior do rosto. O exame inclui retração cutânea, saúde da barreira e tolerância ao calor.
+- [EMFACE](./pt/treatments/emface/): A Clínica Dermatológica BOMÉ avalia a sobrancelha e a bochecha em repouso e em movimento antes de considerar o EMFACE. A forma como ambos os lados se movem pode ser tão relevante quanto a posição observada numa fotografia estática.
+- [Ole Wave](./pt/treatments/ole-wave/): Na Clínica Dermatológica BOMÉ, pacientes preocupados com a exposição ao calor podem discutir o Ole Wave para contornos selecionados do terço inferior do rosto. A sensibilidade local e a causa da alteração mandibular orientam essa decisão.
+- [CoolSoniq](./pt/treatments/coolsoniq/): Na Clínica Dermatológica BOMÉ, uma pequena bolsa de flacidez na parte inferior da bochecha pode justificar um mapa terapêutico mais circunscrito. O CoolSoniq oferece uma ponteira redonda tipo caneta para áreas curvas onde uma peça de mão maior assenta com dificuldade.
+- [BTL EXION](./pt/treatments/exion/): Na Clínica Dermatológica BOMÉ, uma consulta de EXION começa pela textura da bochecha. Poros dilatados com flacidez ligeira, poros oleosos e cicatrizes de acne deprimidas podem conduzir a planos terapêuticos distintos.
+- [Sistema Zimmer Biomet GPS 3](./pt/treatments/zimmer-gps3/): Na Clínica Dermatológica BOMÉ, uma consulta sobre PRP começa pela avaliação da queixa cutânea. A Dra. Kwon analisa o que uma preparação plaquetária poderá acrescentar antes de o paciente aceitar a colheita de sangue.
+- [Vectra H2](./pt/treatments/vectra-h2/): A Clínica Dermatológica BOMÉ utiliza a fotografia VECTRA H2 para documentar o contorno facial em repouso, comparar assimetrias e acompanhar alterações na projeção das bochechas ou da linha mandibular ao longo do tempo.
+- [Dermashine Pro](./pt/treatments/dermashine-pro/): A Clínica Dermatológica BOMÉ avalia primeiro o produto injetável proposto. A dermatologista analisa depois se uma ponteira motorizada de múltiplas agulhas se adequa à zona a tratar, à formulação e à profundidade pretendida.
+- [LDM MED](./pt/treatments/ldm-med/): A Clínica Dermatológica BOMÉ considera os ultrassons de contacto para pele seca e reativa e para conforto após procedimentos, depois de uma dermatologista avaliar a barreira cutânea e a causa da vermelhidão.
+- [Oxigenoterapia facial Astrodom](./pt/treatments/astrodom-oxygen/): A Clínica Dermatológica BOMÉ disponibiliza o Astrodom como cuidado superficial opcional para conforto facial. Uma consulta de recuperação começa pela avaliação de como a pele respondeu ao procedimento anterior.
+- [Tiffany](./pt/treatments/tiffany/): A Clínica Dermatológica BOMÉ disponibiliza o sistema Tiffany como opção energética de suporte. A sua dermatologista verifica como a pele está a recuperar e explica o que a configuração disponível pode realisticamente oferecer.
+- [HydraFacial MD](./pt/treatments/hydrafacial/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon seleciona uma sequência HydraFacial MD de três etapas em associação a um procedimento compatível ou uma sessão autónoma de cinco etapas, consoante a congestão, a sensibilidade e o estado da barreira cutânea.
+- [Hilowave](./pt/treatments/hilowave/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon considera o Hilowave original quando uma depressão ampla e pouco profunda interrompe o contorno da bochecha e a pele também se sente seca.
+- [Hilowave ID](./pt/treatments/hilowave-id/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon considera o Hilowave ID para pele seca e com rugas finas quando as bochechas já têm projeção suficiente e uma recuperação visível curta é prioritária.
+- [Elravie Re2O](./pt/treatments/re2o/): A Clínica Dermatológica BOMÉ avalia se um menor suporte dérmico contribui para poros visíveis ou linhas finas antes de abordar o Re2O, uma matriz preparada a partir de pele humana doada.
+- [Elravie Re2O Fine](./pt/treatments/re2o-fine/): Na Clínica Dermatológica BOMÉ, o primeiro passo numa consulta para olheiras é identificar quanto do escurecimento provém do contorno, de pele fina, de pigmento ou de vasos visíveis.
+- [Laetigen Eye](./pt/treatments/laetigen-eye/): Na Clínica Dermatológica BOMÉ, as rugas finas da pálpebra inferior são avaliadas separadamente do pigmento e dos sulcos lacrimais profundos. O Laetigen Eye administra 1.0 mL de atelocolagénio purificado de tipo I diretamente na pele delicada selecionada.
+- [Emboless Rejuran](./pt/treatments/emboless-rejuran/): A Dra. Kwon desenvolveu a técnica Emboless Rejuran da BOMÉ para pacientes que adiaram repetir tratamentos com PN por dor nas injeções ou porque as marcas elevadas permaneciam visíveis.
+- [Juvelook](./pt/treatments/juvelook/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon examina a forma, profundidade e mobilidade das cicatrizes de acne antes de discutir o Juvelook, a remodelação gradual do colagénio e a possibilidade de nódulos tardios.
+
+## Jornal
+
+- [O que altera o contorno do terço inferior do rosto?](./pt/journal/facial-laxity-assessment/): A mesma alteração de contorno pode refletir flacidez cutânea, distribuição de volume ou estrutura anatómica subjacente.
+- [Como a ecografia em tempo real orienta os ultrassons focalizados](./pt/journal/focused-ultrasound-depth/): A profundidade focal nominal de um transdutor é apenas um dos parâmetros de um plano guiado pela anatomia local.
+- [Porque é que manchas castanhas e vermelhidão exigem avaliações distintas](./pt/journal/pigment-and-redness/): A cor visível à superfície pode refletir processos biológicos distintos, cada um com considerações terapêuticas próprias.
+- [Preparar a pele reativa antes de um procedimento](./pt/journal/barrier-first-recovery/): Um historial de ardor, descamação ou vermelhidão ajuda a definir o momento mais seguro para realizar um procedimento.
+- [O que contém um concentrado plaquetário](./pt/journal/prp-preparation/): A preparação, a utilização proposta e a evidência clínica são componentes distintos numa consulta de PRP.
+- [Planear a sua primeira visita em Apgujeong](./pt/journal/first-visit-apgujeong/): Traga o seu historial de cosméticos e tratamentos e confirme o horário da receção antes de sair.
+- [HydraFacial MD vs. Aqua Peel](./pt/journal/hydrafacial-md-vs-aqua-peel/): A Dra. Kwon apresenta o HydraFacial MD na BOMÉ e explica como as suas etapas personalizáveis se comparam ao Aqua Peel convencional.

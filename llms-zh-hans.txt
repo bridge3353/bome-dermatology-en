@@ -1,0 +1,54 @@
+# BOMÉ 皮肤科医院
+
+> 位于首尔江南区狎鸥亭站4号出口的 BOMÉ 皮肤科医院，由权贤贞、崔秀伊两位韩国皮肤科专科医生联合主诊。坚持先诊断后治疗，涵盖 22 项医学光电设备与皮肤营养剂（Skin Booster）的分层精准诊疗。
+
+- **关于医院:** BOMÉ 皮肤科医院 · 首尔特别市江南区论岘路 857 A857大厦 5层（新沙洞）
+- **医生团队:** 权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.） · 崔秀伊 医学博士（Dr. Soo-yi Choi, M.D.）
+- **联系电话:** +82-2-514-1019
+
+- [首页](./zh-hans/)
+- [关于医院](./zh-hans/about/)
+- [专科资质](./zh-hans/dermatologist/)
+- [医生团队](./zh-hans/specialist/)
+- [诊疗项目](./zh-hans/treatments/)
+- [价格表](./zh-hans/pricing/)
+- [医学专栏](./zh-hans/journal/)
+- [来院指南](./zh-hans/visit/)
+- [纯文本价格表（.md）](./pricing-zh-hans.md): 韩元（KRW），已含 10% 增值税
+- [医学专栏 JSON](./api/journal-feed-zh-hans.json)
+- [Sitemap](./sitemap.xml)
+
+## 诊疗项目
+
+- [美版超声刀二代 Ultherapy PRIME](./zh-hans/treatments/ultherapy-prime/): 在首尔江南狎鸥亭 BOMÉ 皮肤科医院，当轻中度皮肤松弛改变眉部、下颌缘或颈部轮廓时，由韩国皮肤科专科医生评估后开展美版超声刀二代 Ultherapy PRIME 渐进式非手术提拉。
+- [热玛吉 Thermage FLX](./zh-hans/treatments/thermage-flx/): 在 BOMÉ 皮肤科医院，容易产生细密折痕的面颊与容积凹陷的面颊需要截然不同的方案。当皮肤紧致度下降是细纹形成的主因时，热玛吉 Thermage FLX 往往是更契合的考量。
+- [BBL HERO](./zh-hans/treatments/bbl-hero/): 在 BOMÉ 皮肤科医院，首要步骤是判断褐色色斑或红色血管是否适合光热治疗。明确诊断后，医生才会选定滤光片并标出必须避开的区域。
+- [Alltite](./zh-hans/treatments/alltite/): 在 BOMÉ 皮肤科医院，偏好无针无创改善细纹与下面部松软感的患者可面诊评估 Alltite；评估重点包括皮肤回弹度、屏障健康及对热感的耐受情况。
+- [EMFACE](./zh-hans/treatments/emface/): 在 BOMÉ 皮肤科医院，评估 EMFACE 前会同时观察额部与面颊在静态与动态表情下的状态；两侧肌肉运动模式的差异往往与单张静态照片上的高度同样重要。
+- [Ole Wave](./zh-hans/treatments/ole-wave/): 在 BOMÉ 皮肤科医院，对热能治疗有所顾虑的患者可针对特定下面部轮廓问题面诊咨询 Ole Wave；局部压痛耐受度及下颌线形态改变的实际成因将决定该方案是否合适。
+- [CoolSoniq](./zh-hans/treatments/coolsoniq/): 在 BOMÉ 皮肤科医院，面对下面颊小范围局部松弛时可能需要更精细的分区设计。CoolSoniq 的圆形笔式治疗头能够在常规大探头难以完全贴合的曲线部位保持稳定接触。
+- [BTL EXION](./zh-hans/treatments/exion/): 在 BOMÉ 皮肤科医院，BTL EXION 的面诊始于细致判别面颊肤质：伴随轻度松弛的毛孔粗大、单纯油脂分泌型毛孔以及凹陷性痤疮瘢痕，分别对应完全不同的处理策略。
+- [Zimmer Biomet GPS 3 系统](./zh-hans/treatments/zimmer-gps3/): 在 BOMÉ 皮肤科医院，PRP 面诊始于明确的皮肤诉求。在您同意采血前，权贤贞医生会先行评估血小板浓缩制剂能为当前皮肤状况带来何种合理价值。
+- [Vectra H2](./zh-hans/treatments/vectra-h2/): BOMÉ 皮肤科医院采用 VECTRA H2 立体摄影客观记录静态面部轮廓、比对左右不对称性，并跨周期追踪面颊或下颌线饱满度与坡度的细微变化。
+- [德玛莎 Dermashine Pro](./zh-hans/treatments/dermashine-pro/): 在 BOMÉ 皮肤科医院，医生会先明确拟注射的皮肤营养剂配方，再评估带有负压的电动九针治疗头是否契合治疗部位、药液黏度及预设层次。
+- [LDM MED 水滴超声](./zh-hans/treatments/ldm-med/): 在 BOMÉ 皮肤科医院，面对干燥易敏肌肤或光电术后的舒缓需求，皮肤科专科医生会先检查屏障完整性与泛红成因，再评估是否搭配 LDM MED 接触式超声管理。
+- [Astrodom 面部注氧护理](./zh-hans/treatments/astrodom-oxygen/): 在 BOMÉ 皮肤科医院，Astrodom 被定位为一项注重面部舒适度的可选表层护理。每次恢复期随访均始于医生检查皮肤对前序主治疗的实际恢复反馈。
+- [Tiffany](./zh-hans/treatments/tiffany/): 在 BOMÉ 皮肤科医院，Tiffany 被列为可选的辅助性能量护理项目。专科医生会先评估皮肤实际愈合进度，并客观说明现有设备配置能够提供的合理支持范围。
+- [海菲秀 HydraFacial MD](./zh-hans/treatments/hydrafacial/): 在 BOMÉ 皮肤科医院，权贤贞医生会依据毛孔堵塞程度、肌肤敏感度及屏障状态，灵活决定是在兼容主治疗前后配合 3 步海菲秀 HydraFacial MD，还是单独开展 5 步完整护理。
+- [Hilowave](./zh-hans/treatments/hilowave/): 在 BOMÉ 皮肤科医院，当面颊出现宽浅凹陷打断轮廓流畅度、且皮肤同时伴有干燥感时，权贤贞医生会面诊评估原版 Hilowave 的适用性。
+- [Hilowave ID](./zh-hans/treatments/hilowave-id/): 在 BOMÉ 皮肤科医院，当患者双颊已具备良好立体度、但肌肤干燥伴细纹明显且希望缩短可见恢复期时，权贤贞医生会重点评估 Hilowave ID。
+- [Elravie Re2O](./zh-hans/treatments/re2o/): 在 BOMÉ 皮肤科医院，面对毛孔粗大或细小皱纹时，医生会先评估真皮支撑力是否减弱，再与患者充分探讨采用捐献人源真皮制备的 Re2O 方案。
+- [Elravie Re2O Fine](./zh-hans/treatments/re2o-fine/): 在 BOMÉ 皮肤科医院，眼周与黑眼圈面诊的第一步是准确分辨暗沉究竟有多少来自凹陷阴影、皮肤菲薄、褐色色素还是血管透青。
+- [Laetigen Eye 眼周胶原](./zh-hans/treatments/laetigen-eye/): 在 BOMÉ 皮肤科医院，下眼睑菲薄细纹与色素型黑眼圈、深层泪沟均会分别评估。Laetigen Eye 将 1.0 mL 高纯度 I 型去端肽胶原蛋白直接补充至经筛选的娇嫩眼周真皮。
+- [Emboless 丽珠兰（Emboless Rejuran）](./zh-hans/treatments/emboless-rejuran/): 许多患者曾因丽珠兰注射痛感明显或术后鼓包印记迟迟不退而推迟复诊——权贤贞医生正是为此研发了 BOMÉ 专属的 Emboless 丽珠兰精细注射方案。
+- [乔雅露 Juvelook](./zh-hans/treatments/juvelook/): 在 BOMÉ 皮肤科医院，面诊乔雅露 Juvelook 前，权贤贞医生会先细致评估痤疮瘢痕的形态、深浅及下方粘连活动度，并充分沟通渐进胶原新生规律与迟发性结节的潜在风险。
+
+## 医学专栏
+
+- [是什么改变了下面部轮廓形态？](./zh-hans/journal/facial-laxity-assessment/): 外观相似的轮廓变化，背后可能分别源于皮肤弹性下降、容积分布改变或深层骨相结构。
+- [实时影像如何引导聚焦超声治疗](./zh-hans/journal/focused-ultrasound-depth/): 探头标注的标称聚焦深度只是参考之一，真正决定落点的是局部实时解剖结构。
+- [为什么褐斑与面部泛红需要分别评估](./zh-hans/journal/pigment-and-redness/): 肉眼看到的相近颜色可能源于完全不同的病理机制，对应的治疗考量也各不相同。
+- [易敏高反应性肌肤接受治疗前的准备](./zh-hans/journal/barrier-first-recovery/): 刺痛、脱屑或反复泛红的既往史，是医生判断治疗时机的重要参考依据。
+- [自体富血小板浓缩液（PRP）究竟包含什么](./zh-hans/journal/prp-preparation/): 制备工艺、拟定用途与临床循证依据，是 PRP 面诊咨询中需要分别审视的三个层面。
+- [初次前往狎鸥亭 BOMÉ 就诊的实用规划](./zh-hans/journal/first-visit-apgujeong/): 来院前请整理好护肤及既往医美史，并提前核对当日接诊截止时间。
+- [海菲秀 HydraFacial MD 与传统水氧小气泡（Aqua Peel）对比解析](./zh-hans/journal/hydrafacial-md-vs-aqua-peel/): 权贤贞院长详解 BOMÉ 引进海菲秀 HydraFacial MD 的临床初衷，并对比其可定制步骤与传统小气泡在敏感肌上的差异。

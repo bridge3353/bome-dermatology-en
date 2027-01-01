@@ -1,0 +1,552 @@
+{
+  "manifest": {
+    "lastSyncedAt": "2026-12-28",
+    "pipelineVersion": "1.1.0",
+    "sourcesConfigured": [
+      {
+        "id": "naver",
+        "name": "Naver Blog",
+        "type": "naver-blog",
+        "endpoint": "https://rss.blog.naver.com/bomeskin.xml",
+        "status": "daily"
+      },
+      {
+        "id": "wordpress",
+        "name": "BOMÉ WordPress",
+        "type": "wordpress",
+        "endpoint": "https://bomeskin.co.kr/wp-json/wp/v2/posts",
+        "status": "manual"
+      },
+      {
+        "id": "inbox",
+        "name": "Korean Editorial Inbox",
+        "type": "local-inbox",
+        "endpoint": "content/ko-inbox/",
+        "status": "available"
+      }
+    ],
+    "syncCommand": "python scripts/sync_journal.py --check --export-public"
+  },
+  "articles": [
+    {
+      "slug": "facial-laxity-assessment",
+      "title": "是什么改变了下面部轮廓形态？",
+      "koreanTitle": "하안면 윤곽을 바꾸는 요인",
+      "category": "medical-column",
+      "categoryLabel": "医学科普",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "外观相似的轮廓变化，背后可能分别源于皮肤弹性下降、容积分布改变或深层骨相结构。",
+      "heroImage": "/images/journal/journal-lower-face.jpg",
+      "heroVideo": "/video/journal/journal-lower-face.mp4",
+      "keyTakeaways": [
+        "下颌缘线条趋于模糊，可能由皮肤回弹力下降、浅层脂肪垫分布改变或下颌骨本身形态所致。从多角度及动态表情下检查面部，有助于区分这些成因。",
+        "聚焦超声与单极射频的能量分布机制不同。治疗沟通应从目标组织层出发，客观评估设备能够实现的合理改善幅度。",
+        "就诊时请携带既往玻尿酸填充、线雕、手术及光电治疗的日期与部位记录。了解过往皮肤反应有助于专科医生制定更稳妥的治疗与随访方案。"
+      ],
+      "sections": [
+        {
+          "heading": "面诊检查重点观察什么",
+          "paragraphs": [
+            "下颌缘线条趋于模糊，可能由皮肤回弹力下降、浅层脂肪垫分布改变或下颌骨本身形态所致。从多角度及动态表情下检查面部，有助于区分这些成因。",
+            "仰拍角度的照片往往会让颌下软组织显得更加臃肿。标准化的体位摄影能为医生提供可靠的基线参照，便于对比客观变化。"
+          ]
+        },
+        {
+          "heading": "检查发现如何指导治疗选择",
+          "paragraphs": [
+            "聚焦超声与单极射频的能量分布机制不同。治疗沟通应从目标组织层出发，客观评估设备能够实现的合理改善幅度。",
+            "当容积流失或其他结构性因素才是主因时，医生可能会建议暂缓热能类紧致治疗。面诊时不妨主动询问拟定方案具体针对哪一解剖发现。"
+          ]
+        },
+        {
+          "heading": "做决定前建议整理的记录",
+          "paragraphs": [
+            "就诊时请携带既往玻尿酸填充、线雕、手术及光电治疗的日期与部位记录。了解过往皮肤反应有助于专科医生制定更稳妥的治疗与随访方案。",
+            "请预留充足的随访间隔，待初期轻微肿胀消退后再进行更有临床意义的对比评估。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ],
+      "tags": [
+        "Medical Columns",
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ]
+    },
+    {
+      "slug": "focused-ultrasound-depth",
+      "title": "实时影像如何引导聚焦超声治疗",
+      "koreanTitle": "영상으로 확인하는 집속초음파 치료 깊이",
+      "category": "device-science",
+      "categoryLabel": "设备原理",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "探头标注的标称聚焦深度只是参考之一，真正决定落点的是局部实时解剖结构。",
+      "heroImage": "/images/journal/journal-ultrasound.jpg",
+      "heroVideo": "/video/journal/journal-ultrasound.mp4",
+      "keyTakeaways": [
+        "探头的标称深度是指特定条件下从皮肤表面到声束焦点的距离，但面部各部位及不同患者之间的组织厚度差异显著。",
+        "3D 立体摄影记录可见的外部轮廓，而实时超声则能直接显示特定位置皮下的真实组织分层。",
+        "治疗前请务必告知医生治疗区及邻近部位是否存在植入物或既往手术史，并说明任何基础感觉异常及最关注的改善区域。"
+      ],
+      "sections": [
+        {
+          "heading": "结合解剖背景理解聚焦深度",
+          "paragraphs": [
+            "探头的标称深度是指特定条件下从皮肤表面到声束焦点的距离，但面部各部位及不同患者之间的组织厚度差异显著。",
+            "实时超声影像使医生能够在每次发射能量线前看清相关组织平面，并核实探头与皮肤的耦合贴合状态。"
+          ]
+        },
+        {
+          "heading": "两种截然不同的影像工具",
+          "paragraphs": [
+            "3D 立体摄影记录可见的外部轮廓，而实时超声则能直接显示特定位置皮下的真实组织分层。",
+            "因此，面诊阶段常以 3D 影像作为轮廓基线，而在实际操作中则依赖实时超声引导所选层次的精准落点。"
+          ]
+        },
+        {
+          "heading": "术前建议充分沟通的事项",
+          "paragraphs": [
+            "治疗前请务必告知医生治疗区及邻近部位是否存在植入物或既往手术史，并说明任何基础感觉异常及最关注的改善区域。",
+            "可以提前了解方案如何避开组织较薄部位、术中舒适度如何管理，以及出现何种症状变化时需要及时联系医院。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ultherapy-prime",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Device Science",
+        "ultherapy-prime",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "pigment-and-redness",
+      "title": "为什么褐斑与面部泛红需要分别评估",
+      "koreanTitle": "색소와 홍조를 구별하는 진료",
+      "category": "device-science",
+      "categoryLabel": "设备原理",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "肉眼看到的相近颜色可能源于完全不同的病理机制，对应的治疗考量也各不相同。",
+      "heroImage": "/images/journal/journal-pigment.jpg",
+      "heroVideo": "/video/journal/journal-pigment.mp4",
+      "keyTakeaways": [
+        "色素斑与血管性泛红常在同一面部区域重叠出现。部分褐色斑片与日光照射相关，另一些则继发于痤疮、外部刺激或黄褐斑等色素性疾病。",
+        "宽谱光滤光片决定进入皮肤的光谱波段。医生必须结合目标靶基、基础肤色以及近期日晒情况综合权衡。",
+        "近期的皮肤刺激或晒黑会直接改变治疗方案。建议携带常用护肤品清单，并记录色斑或泛红最早出现的时间。"
+      ],
+      "sections": [
+        {
+          "heading": "一切始于准确诊断",
+          "paragraphs": [
+            "色素斑与血管性泛红常在同一面部区域重叠出现。部分褐色斑片与日光照射相关，另一些则继发于痤疮、外部刺激或黄褐斑等色素性疾病。",
+            "对于新发、形态改变或外观不典型的皮损，在考虑任何美容光电治疗前都必须先接受医学诊断评估。"
+          ]
+        },
+        {
+          "heading": "光线如何同时作用于色素与血红蛋白",
+          "paragraphs": [
+            "宽谱光滤光片决定进入皮肤的光谱波段。医生必须结合目标靶基、基础肤色以及近期日晒情况综合权衡。",
+            "表皮背景色素会竞争性吸收光能，因此单凭滤光片数值并不足以判断当下是否适合接受光照治疗。"
+          ]
+        },
+        {
+          "heading": "时机把握与术后随访",
+          "paragraphs": [
+            "近期的皮肤刺激或晒黑会直接改变治疗方案。建议携带常用护肤品清单，并记录色斑或泛红最早出现的时间。",
+            "术后请留意是否出现异常反黑或水疱，并严格遵照医院指引及时反馈恢复变化。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "bbl-hero",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Device Science",
+        "bbl-hero",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "barrier-first-recovery",
+      "title": "易敏高反应性肌肤接受治疗前的准备",
+      "koreanTitle": "민감한 피부의 시술 전 장벽 관리",
+      "category": "barrier-recovery",
+      "categoryLabel": "屏障与修复",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "刺痛、脱屑或反复泛红的既往史，是医生判断治疗时机的重要参考依据。",
+      "heroImage": "/images/journal/journal-barrier.jpg",
+      "heroVideo": "/video/journal/journal-barrier.mp4",
+      "keyTakeaways": [
+        "请向医生详细说明不适症状开始的时间，以及是否总在特定护肤品、剃须、日晒或此前某次治疗后诱发。",
+        "请列出正在使用的维A酸类、酸类去角质产品及处方药膏名称。具体停用与重启时机需结合产品成分及拟行治疗共同判断。",
+        "部分治疗后出现短暂轻微泛红属常见现象；但若出现疼痛加剧、红斑扩散、水疱或新发渗液，则应立即联系医院复查。"
+      ],
+      "sections": [
+        {
+          "heading": "描述清晰症状规律",
+          "paragraphs": [
+            "请向医生详细说明不适症状开始的时间，以及是否总在特定护肤品、剃须、日晒或此前某次治疗后诱发。",
+            "“高反应性肌肤”只是一种现象描述，背后可能有多种病因。皮肤科医生会在制定方案前先排查皮炎、玫瑰痤疮或屏障受损等潜在问题。"
+          ]
+        },
+        {
+          "heading": "梳理日常护肤流程",
+          "paragraphs": [
+            "请列出正在使用的维A酸类、酸类去角质产品及处方药膏名称。具体停用与重启时机需结合产品成分及拟行治疗共同判断。",
+            "精简的修复流程有助于识别究竟是哪一成分或步骤引发刺痛。请向诊室确认恢复期适宜使用的护肤品及启用时间。"
+          ]
+        },
+        {
+          "heading": "识别恢复期异常信号",
+          "paragraphs": [
+            "部分治疗后出现短暂轻微泛红属常见现象；但若出现疼痛加剧、红斑扩散、水疱或新发渗液，则应立即联系医院复查。",
+            "是否需要叠加舒缓辅助护理，应在医生检查皮肤及症状稳定后再另行决定。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ldm-med",
+        "astrodom-oxygen"
+      ],
+      "tags": [
+        "Skin Barrier & Recovery",
+        "ldm-med",
+        "astrodom-oxygen"
+      ]
+    },
+    {
+      "slug": "prp-preparation",
+      "title": "自体富血小板浓缩液（PRP）究竟包含什么",
+      "koreanTitle": "자가혈 혈소판 농축액의 구성",
+      "category": "medical-column",
+      "categoryLabel": "医学科普",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "制备工艺、拟定用途与临床循证依据，是 PRP 面诊咨询中需要分别审视的三个层面。",
+      "heroImage": "/images/journal/journal-prp.jpg",
+      "heroVideo": "/video/journal/journal-prp.mp4",
+      "keyTakeaways": [
+        "离心机依据密度差异分离全血成分，所得浓缩层富含血浆与血小板，其具体组成取决于采血与分离系统。",
+        "面诊时应了解浓缩液的具体给药途径及支持该用途的临床证据。不同组织、制备系统或注射方案的研究结论不能简单互相套用。",
+        "请主动沟通当前用药、出血倾向及既往抽血或注射反应；任何处方药物的调整决定均须由原开方医生作出。"
+      ],
+      "sections": [
+        {
+          "heading": "从全血到浓缩成分的分离过程",
+          "paragraphs": [
+            "离心机依据密度差异分离全血成分，所得浓缩层富含血浆与血小板，其具体组成取决于采血与分离系统。",
+            "血小板可释放多种信号蛋白分子，但仅仅存在这些分子本身，并不足以直接证明某项特定临床应用必然有效。"
+          ]
+        },
+        {
+          "heading": "循证依据必须对应具体适应症",
+          "paragraphs": [
+            "面诊时应了解浓缩液的具体给药途径及支持该用途的临床证据。不同组织、制备系统或注射方案的研究结论不能简单互相套用。",
+            "PRP 来源于患者自身血液中的特定成分，而干细胞制剂的成分性质截然不同，需要各自独立的临床证据与监管规范。"
+          ]
+        },
+        {
+          "heading": "术前临床筛查与术后恢复",
+          "paragraphs": [
+            "请主动沟通当前用药、出血倾向及既往抽血或注射反应；任何处方药物的调整决定均须由原开方医生作出。",
+            "请提前了解可能出现的肿胀或淤青程度、需要联系医院的预警症状以及后续复诊安排。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "zimmer-gps3",
+        "dermashine-pro"
+      ],
+      "tags": [
+        "Medical Columns",
+        "zimmer-gps3",
+        "dermashine-pro"
+      ]
+    },
+    {
+      "slug": "first-visit-apgujeong",
+      "title": "初次前往狎鸥亭 BOMÉ 就诊的实用规划",
+      "koreanTitle": "압구정 보메피부과 첫 방문 안내",
+      "category": "clinic-updates",
+      "categoryLabel": "医院动态",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "阅读约 2 分钟",
+      "author": "BOMÉ 临床医学编辑部",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "BOMÉ 临床医学编辑部 · 医学专栏",
+      "sourceUrl": "https://bomeskin.co.kr/map/",
+      "excerpt": "来院前请整理好护肤及既往医美史，并提前核对当日接诊截止时间。",
+      "heroImage": "/images/clinic/entrance-signage.png",
+      "heroVideo": "/video/bome-hero.mp4",
+      "keyTakeaways": [
+        "BOMÉ 皮肤科医院位于首尔江南区论岘路 857 号 A857 大厦 5 层，地铁 3 号线狎鸥亭站 4 号出口出站即达。",
+        "建议按优先级列出最希望改善的问题，并备好常用药物、护肤品及既往医美项目名称。",
+        "医院周一、周四、周五 19:00 闭馆，周二延长至 20:00，周六 15:00 闭馆；所有工作日及周六均于闭馆前 30 分钟停止挂号接待。"
+      ],
+      "sections": [
+        {
+          "heading": "交通与泊车指引",
+          "paragraphs": [
+            "BOMÉ 皮肤科医院位于首尔江南区论岘路 857 号 A857 大厦 5 层，地铁 3 号线狎鸥亭站 4 号出口出站即达。",
+            "大厦提供代客泊车服务，费用为 KRW 4,000，接受治疗患者可免费停放。"
+          ]
+        },
+        {
+          "heading": "面诊前的信息准备",
+          "paragraphs": [
+            "建议按优先级列出最希望改善的问题，并备好常用药物、护肤品及既往医美项目名称。",
+            "如有返程航班、重要拍摄或公开活动计划，以及对恢复期的具体要求，也请在面诊时一并告知医生。"
+          ]
+        },
+        {
+          "heading": "营业与挂号截止时间",
+          "paragraphs": [
+            "医院周一、周四、周五 19:00 闭馆，周二延长至 20:00，周六 15:00 闭馆；所有工作日及周六均于闭馆前 30 分钟停止挂号接待。",
+            "工作日午休时间为 13:00 至 14:00；每周三、周日及韩国法定节假日休诊。"
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2"
+      ],
+      "tags": [
+        "Clinic Updates",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "hydrafacial-md-vs-aqua-peel",
+      "title": "海菲秀 HydraFacial MD 与传统水氧小气泡（Aqua Peel）对比解析",
+      "koreanTitle": "피부과전문의가 푹 빠진 하이드라페이셜, 아쿠아필과 차이점은?",
+      "category": "doctor-column",
+      "categoryLabel": "院长专栏",
+      "publishedAt": "2026-12-24",
+      "syncedAt": "2026-12-28",
+      "readTime": "阅读约 2 分钟",
+      "author": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "sourceType": "naver-blog",
+      "sourceLabel": "Naver Blog · 中文医学审校版",
+      "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224529176335",
+      "naverLogNo": "224529176335",
+      "excerpt": "权贤贞院长详解 BOMÉ 引进海菲秀 HydraFacial MD 的临床初衷，并对比其可定制步骤与传统小气泡在敏感肌上的差异。",
+      "heroImage": "/images/journal/hydra/hydra-cover-en.jpg",
+      "summaryHighlights": [
+        {
+          "label": "核心发现",
+          "text": "HydraFacial MD 可依据肌肤敏感程度灵活调节清洁、温和去角质与活性营养导入步骤。"
+        },
+        {
+          "label": "小气泡 vs. 海菲秀",
+          "text": "两者均借助溶液实现清洁；但权院长在临床观察中发现，传统水氧小气泡更易诱发高敏肌肤泛红与刺痛。"
+        },
+        {
+          "label": "临床方案",
+          "text": "联合其他项目时采用 3 步精简配合流程；单独护理则采用 5 步完整修护方案。"
+        }
+      ],
+      "keyTakeaways": [
+        "诞生于美国的海菲秀 HydraFacial MD 被广泛视为韩国传统小气泡（Aqua Peel）的技术源头，通过专利涡旋水润系统温和疏通毛孔。",
+        "权贤贞院长在 BOMÉ 引进该设备，旨在帮助屏障受损或易敏肌肤在不加重刺激的前提下完成毛孔清洁与水润护理。",
+        "护理采用模块化 3 步或 5 步流程，依次涵盖表层水润准备、毛孔净澈、可选温和焕肤、抗氧化舒缓及定制精华导入。",
+        "与其他设备或注射联合时，第 1、2 步用于术前清洁备皮，第 4 步则用于术后镇静泛红。",
+        "单独进行 5 步完整护理通常无需停工恢复期，权院长建议结合皮肤代谢周期每 5–6 次为一周期规律维护。"
+      ],
+      "sections": [
+        {
+          "heading": "什么是海菲秀 HydraFacial MD？它与传统水氧小气泡有何不同？",
+          "paragraphs": [
+            "HydraFacial 于三十多年前研发于美国，在韩国常被视为传统水氧小气泡（Aqua Peel）的原型技术。虽然两者都通过溶液软化油脂并清理表皮角质堆积，但传统小气泡往往容易让敏感或屏障偏薄的皮肤产生潮红和刺痛感，这也促使权贤贞院长对流体输送机制与操作步骤进行了深入对比。"
+          ],
+          "comparisonTable": {
+            "caption": "海菲秀 HydraFacial MD 与传统小气泡（Aqua Peel）对比",
+            "headers": [
+              "评估维度",
+              "海菲秀 HydraFacial MD",
+              "传统水氧小气泡（Aqua Peel）"
+            ],
+            "rows": [
+              [
+                "护理核心",
+                "深层净澈同步结合保湿、抗氧化及定制精华导入",
+                "主要侧重于清理油脂与表层老废角质"
+              ],
+              [
+                "作用方式",
+                "专利 Vortex-Fusion 涡旋水润清洁与精华灌注",
+                "溶液辅助剥脱配合负压吸附"
+              ],
+              [
+                "敏感肌耐受",
+                "可按屏障状态分步精准调节精华与剥脱强度",
+                "权院长观察到部分高敏肤质易出现泛红及刺激不适"
+              ]
+            ]
+          },
+          "image": {
+            "alt": "传统小气泡治疗头与蓝色海菲秀 HydraFacial MD 治疗头的近景对比及参数对照表。",
+            "caption": "传统小气泡与海菲秀 HydraFacial MD 治疗头及输送机制对比。"
+          }
+        },
+        {
+          "heading": "BOMÉ 为什么决定引进海菲秀 HydraFacial MD？",
+          "paragraphs": [
+            "如今越来越多的就诊患者表现为易潮红、高反应性肌肤，且希望选择几乎无恢复期的医学护理。尽管权院长多年来一直关注该系统，但高昂的仪器、原厂精华与一次性探头成本以及对专业护理手法的高要求曾令她反复权衡；直至对比试用多种本土替代设备后，皮肤细腻度与温和舒适度的明显差异最终促成了正式引进。"
+          ],
+          "image": {
+            "alt": "陈列于 BOMÉ 医院石灰岩底座上的海菲秀 HydraFacial MD 主机设备。",
+            "caption": "首尔狎鸥亭 BOMÉ 皮肤科医院正式引进的海菲秀 HydraFacial MD 系统。"
+          }
+        },
+        {
+          "heading": "可灵活定制的 3 步与 5 步护理如何构成？",
+          "paragraphs": [
+            "单次护理会根据皮肤当天状态在 3 步至 5 步之间灵活调整：第 1 步润泽角质层温和备皮；第 2 步清理毛孔油脂并平滑肌理；可选的第 3 步采用敏感肌适配焕肤液温和松解老废角质；第 4 步导入抗氧化修护液帮助稳定恢复；可选的第 5 步则根据提亮、紧致、光泽或深层补水诉求定制精华结尾。"
+          ],
+          "image": {
+            "alt": "五枚海菲秀 Vortex 治疗头与第 1 至 5 步（含第 3、5 步可选标注）流程示意图。",
+            "caption": "五款 Vortex 专用治疗头及可定制的第 1–5 步诊疗流程。"
+          }
+        },
+        {
+          "heading": "单独完整护理后观察到的肤色与肤质变化",
+          "paragraphs": [
+            "完成 5 步完整护理后，在清除表层堵塞物的同时为角质层充分补充保湿因子与抗氧化成分，有助于令双颊及面中部呈现更加匀净、柔润且富于自然光泽的肌肤表面状态。"
+          ],
+          "images": [
+            {
+              "alt": "海菲秀护理前后对比：面颊与下眼睑区域纹理细节改善。",
+              "caption": "面颊及眼周肤质参考案例（HydraFacial 原厂临床示例）。"
+            },
+            {
+              "alt": "海菲秀护理前后对比：全面部呈现更匀净清透的肤质状态。",
+              "caption": "全面部水润度与清透度参考案例（HydraFacial 原厂临床示例）。"
+            }
+          ]
+        },
+        {
+          "heading": "3 步方案如何与其他光电或注射项目科学联合？",
+          "paragraphs": [
+            "当与光电设备或皮肤营养剂注射联合开展时，BOMÉ 会将海菲秀拆分为术前与术后两个阶段：先以第 1、2 步净澈毛孔并湿润表皮，完成主治疗并跳过剥脱步骤后，再通过第 4 步导入抗氧化舒缓液帮助镇静泛红。"
+          ],
+          "comparisonTable": {
+            "caption": "3 步术前/术后联合方案 vs. 5 步单独完整修护方案",
+            "headers": [
+              "护理阶段",
+              "3 步联合配套方案",
+              "5 步单独完整护理"
+            ],
+            "rows": [
+              [
+                "起始阶段",
+                "在兼容主治疗前完成表层补水与温和净澈",
+                "表层补水与温和净澈"
+              ],
+              [
+                "角质剥脱",
+                "省略此步骤",
+                "经评估适宜时搭配敏感肌温和焕肤"
+              ],
+              [
+                "收尾修护",
+                "主治疗结束后视肤况导入抗氧化修护液",
+                "抗氧化修护液联合个体化定制精华"
+              ]
+            ]
+          },
+          "images": [
+            {
+              "alt": "海菲秀护理前后鼻翼侧面对比图，显示表面起皮减少及毛孔更清透。",
+              "caption": "鼻翼角质堆积清理参考案例（HydraFacial 原厂临床示例）。"
+            },
+            {
+              "alt": "海菲秀护理前后鼻尖及面颊毛孔局部微距对比照片。",
+              "caption": "黑头与毛孔堵塞改善参考案例（HydraFacial 原厂临床示例）。"
+            }
+          ]
+        },
+        {
+          "heading": "何时适合选择 5 步完整护理及建议频次",
+          "paragraphs": [
+            "若您无法预留恢复期或当天未搭配其他设备治疗，完整的 5 步修护方案有助于即时改善表皮粗糙度、提升通透光泽感并令后续底妆更加服帖。顺应皮肤自然更新周期规律完成 5 至 6 次管理，有助于巩固皮肤屏障并维持稳定健康的原生光泽。"
+          ],
+          "image": {
+            "alt": "展示健康皮肤屏障与自然光泽肌态的肖像参考图。",
+            "caption": "遵循屏障友好间隔的日常自然光泽肌维持。"
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "敏感肌也可以评估是否适合海菲秀吗？",
+          "answer": "可以。皮肤科专科医生会先检查是否存在急性刺激或炎症，再决定是否需要调整参数、省略焕肤步骤或延后治疗。"
+        },
+        {
+          "question": "3 步联合方案具体包含哪三个步骤？",
+          "answer": "包含表层水润准备、温和毛孔净澈以及抗氧化舒缓修护。"
+        },
+        {
+          "question": "5 步单独护理在此基础上增加了什么？",
+          "answer": "增加了敏感肌适配的温和焕肤步骤，以及根据个人肤况定制的外用精华导入。"
+        },
+        {
+          "question": "做完后需要请假休息吗？",
+          "answer": "单独进行海菲秀通常无需专门休假恢复，部分人可能出现短暂轻微泛红或敏感；若当天联合了其他主治疗，则需遵循主治疗对应的恢复期安排。"
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "hydrafacial",
+        "bbl-hero",
+        "ldm-med"
+      ],
+      "tags": [
+        "Doctor’s Column",
+        "hydrafacial"
+      ]
+    }
+  ]
+}

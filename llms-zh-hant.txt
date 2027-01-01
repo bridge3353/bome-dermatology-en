@@ -1,0 +1,54 @@
+# BOMÉ 皮膚科診所
+
+> 位於韓國首爾江南區狎鷗亭的 BOMÉ 皮膚科診所，由權賢貞醫師與崔秀伊醫師兩位皮膚科專科醫師領銜診療。以精準診斷為先，涵蓋 22 項醫療儀器與肌膚再生水光療程，提供分層拉提、膚質改善與修復照護。
+
+- **關於診所:** BOMÉ 皮膚科診所 · 韓國首爾特別市江南區論峴路 857 A857 大樓 5 樓（新沙洞）
+- **醫師團隊:** 權賢貞 醫師（Dr. Hyun-jung Kwon, M.D.） · 崔秀伊 醫師（Dr. Soo-yi Choi, M.D.）
+- **預約電話:** +82-2-514-1019
+
+- [首頁](./zh-hant/)
+- [關於診所](./zh-hant/about/)
+- [專科醫師認證](./zh-hant/dermatologist/)
+- [醫師團隊](./zh-hant/specialist/)
+- [療程與儀器](./zh-hant/treatments/)
+- [外國人價目表](./zh-hant/pricing/)
+- [醫學專欄](./zh-hant/journal/)
+- [交通預約](./zh-hant/visit/)
+- [純文字價目表（.md）](./pricing-zh-hant.md): 韓元（KRW），已含 10% 增值稅
+- [醫學專欄 JSON](./api/journal-feed-zh-hant.json)
+- [Sitemap](./sitemap.xml)
+
+## 療程與儀器
+
+- [音波拉提 Ultherapy PRIME](./zh-hant/treatments/ultherapy-prime/): 在韓國首爾狎鷗亭 BOMÉ 皮膚科診所，當輕度至中度鬆弛使眉眼或頸部輪廓改變時，可透過音波拉提 Ultherapy PRIME 評估溫和漸進的非手術拉提。
+- [電波拉提 Thermage FLX](./zh-hant/treatments/thermage-flx/): 在 BOMÉ 皮膚科診所，容易產生細褶的臉頰與體積凹陷的臉頰需要截然不同的治療邏輯。當皮膚緊實度下降造成細微皺摺時，電波拉提 Thermage FLX 能成為合適選項。
+- [BBL HERO 寬頻光](./zh-hant/treatments/bbl-hero/): 在 BOMÉ 皮膚科診所，首要步驟是判斷該棕色斑點或紅色微血管是否適合光療。精確診斷決定了光學濾片波長的選擇，以及哪些區域應該刻意避開。
+- [Alltite](./zh-hant/treatments/alltite/): 在 BOMÉ 皮膚科診所，希望以無針方式改善細微皺摺與下半臉鬆軟感的患者可諮詢評估 Alltite。檢查重點涵蓋皮膚回彈力、屏障健康度與對熱能的耐受度。
+- [EMFACE 菲斯波](./zh-hant/treatments/emface/): 在 BOMÉ 皮膚科診所評估 EMFACE 菲斯波前，醫師會同時檢查靜態與動態時的眉毛與臉頰表現。左右兩側的肌肉活動差異，往往與靜態照片中的位置同樣關鍵。
+- [Ole Wave](./zh-hant/treatments/ole-wave/): 在 BOMÉ 皮膚科診所，對熱能療程存有顧慮的患者可諮詢針對特定下半臉輪廓的 Ole Wave。局部壓痛反應與下顎線條改變的根本原因，將引導醫師的評估方向。
+- [CoolSoniq](./zh-hant/treatments/coolsoniq/): 在 BOMÉ 皮膚科診所，下頰局部小範圍鬆弛可能需要更精細的治療地圖。CoolSoniq 配備圓形筆狀接觸探頭，能貼合大尺寸探頭難以服貼的狹窄曲面輪廓。
+- [BTL EXION](./zh-hant/treatments/exion/): 在 BOMÉ 皮膚科診所，EXION 的諮詢始於雙頰膚質的細部診斷。合併輕度鬆弛的粗大毛孔、單純出油型毛孔，以及凹陷性痘疤，各自會引導至截然不同的治療方案。
+- [Zimmer Biomet GPS 3 系統](./zh-hant/treatments/zimmer-gps3/): 在 BOMÉ 皮膚科診所，PRP 諮詢始於您的實際肌膚困擾。權賢貞醫師會在您同意抽血前，先詳細評估血小板濃縮液能為該治療目標帶來多少實質助益。
+- [Vectra H2](./zh-hant/treatments/vectra-h2/): BOMÉ 皮膚科診所運用 VECTRA H2 攝影系統記錄靜態臉部輪廓、客觀比對左右不對稱性，並長期追蹤臉頰或下顎線條立體度的細微變化。
+- [Dermashine Pro](./zh-hant/treatments/dermashine-pro/): BOMÉ 皮膚科診所會先針對擬注射的劑型進行專業評估，再由皮膚科專科醫師判斷電動負壓多針探頭是否適合該治療區域、配方性質與目標注射深度。
+- [LDM MED 雙頻超音波](./zh-hant/treatments/ldm-med/): BOMÉ 皮膚科診所針對乾燥敏弱肌與術後舒緩管理，在由專科醫師確認肌膚屏障狀態與泛紅成因後，審慎評估導入接觸式雙頻超音波。
+- [Astrodom 面部活氧療法](./zh-hant/treatments/astrodom-oxygen/): BOMÉ 皮膚科診所將 Astrodom 列為提升臉部舒適度的選配表皮護理。任何恢復期管理皆始於專科醫師檢視皮膚對先前療程的實際癒合反應。
+- [Tiffany 能量共振護理](./zh-hant/treatments/tiffany/): BOMÉ 皮膚科診所將 Tiffany 列為輔助性能量管理選項。您的專科醫師會先行檢視皮膚癒合情形，並誠實說明現有設備配置實際能提供的協助範圍。
+- [HydraFacial MD 海菲秀](./zh-hant/treatments/hydrafacial/): 在 BOMÉ 皮膚科診所，權賢貞醫師會依毛孔阻塞程度、皮膚敏弱度與屏障健康狀態，為患者規劃搭配相容主療程的三步驟 HydraFacial MD，或完整獨立的五步驟深層修護管理。
+- [Hilowave](./zh-hant/treatments/hilowave/): 在 BOMÉ 皮膚科診所，當寬淺的凹陷打斷了臉頰平滑輪廓、同時肌膚又伴隨乾燥感時，權賢貞醫師會將原版 Hilowave 納入評估考量。
+- [Hilowave ID](./zh-hant/treatments/hilowave-id/): 在 BOMÉ 皮膚科診所，當雙頰本身已具備足夠立體支撐、但肌膚呈現乾燥與細紋質感，且患者重視極短外觀恢復期時，權賢貞醫師會評估採用 Hilowave ID。
+- [Elravie Re2O](./zh-hant/treatments/re2o/): 在討論由人類捐贈皮膚製備而成的基質材料 Re2O 之前，BOMÉ 皮膚科診所會先評估真皮支撐力下降究竟在多大程度上影響了您的毛孔外觀或細紋。
+- [Elravie Re2O Fine](./zh-hant/treatments/re2o-fine/): 在 BOMÉ 皮膚科診所，眼周暗沉諮詢的第一步，是精確拆解黑眼圈究竟有多少比例源自結構凹陷陰影、薄弱皮膚、色素沉澱或是透出的深層血管。
+- [Laetigen Eye](./zh-hant/treatments/laetigen-eye/): 在 BOMÉ 皮膚科診所，下眼瞼細紋的評估嚴格獨立於色素與深層淚溝之外。Laetigen Eye 將 1.0 mL 純化第 I 型去端膠原蛋白直接補充至經篩選的纖薄眼周真皮。
+- [無丘疹麗珠蘭 Emboless Rejuran](./zh-hant/treatments/emboless-rejuran/): 權賢貞醫師專為過去因害怕劇痛或擔心臉上突起丘疹印記遲遲不敢補打麗珠蘭的患者，研發出 BOMÉ 專屬的無丘疹麗珠蘭（Emboless Rejuran）分區微注技術。
+- [Juvelook 喬雅露](./zh-hant/treatments/juvelook/): 在 BOMÉ 皮膚科診所，權賢貞醫師在討論 Juvelook 喬雅露、漸進式膠原重塑以及延遲性結節風險前，會先仔細檢查青春痘疤的形狀、深度與底部活動度。
+
+## 醫學專欄
+
+- [是什麼改變了下半臉的輪廓線條？](./zh-hant/journal/facial-laxity-assessment/): 看起來相似的輪廓改變，可能源自皮膚鬆弛、體積分布位移，或是底層骨骼結構。
+- [即時影像如何引導聚焦超音波的深度定位](./zh-hant/journal/focused-ultrasound-depth/): 探頭標示的名義聚焦深度，只是依個人局部解剖構造制定治療計畫的其中一項參考輸入。
+- [為何棕色斑點與泛紅需要不同的診斷評估](./zh-hant/journal/pigment-and-redness/): 肉眼所見的膚色變化可能源自截然不同的病理機轉，各自對應不同的治療考量。
+- [在進行療程前，如何為敏弱肌膚做好準備](./zh-hant/journal/barrier-first-recovery/): 刺痛、脫屑或持續泛紅的病史，是專科醫師評估療程合適時機的重要依據。
+- [自體血小板濃縮液（PRP）裡究竟含有什麼？](./zh-hant/journal/prp-preparation/): 離心製備、預期應用方式以及臨床實證基礎，是 PRP 諮詢中必須分開釐清的三個面向。
+- [規劃您的首次狎鷗亭 BOMÉ 就診行程](./zh-hant/journal/first-visit-apgujeong/): 來院前請整理好您的保養與過往療程紀錄，並先確認門診最後掛號時間。
+- [HydraFacial MD 海菲秀 vs. 傳統水飛梭（Aqua Peel）](./zh-hant/journal/hydrafacial-md-vs-aqua-peel/): 權賢貞醫師說明 BOMÉ 引進 HydraFacial MD 海菲秀的臨床契機，並深入比較其可調式多步驟管理與傳統 Aqua Peel 的差異。

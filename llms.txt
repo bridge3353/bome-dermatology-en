@@ -1,64 +1,69 @@
 # BOMÉ Dermatologic Clinic
 
-> Dermatology clinic in Apgujeong, Seoul, with two board-certified dermatologists, Dr. Hyun-jung Kwon, M.D. and Dr. Soo-yi Choi, M.D.
+> BOMÉ Dermatologic Clinic in Apgujeong, Gangnam, Seoul, led by two board-certified dermatologists, Dr. Hyun-jung Kwon and Dr. Soo-yi Choi. Diagnosis-first lifting, skin quality and regenerative care across 22 medical systems and skin boosters.
 
-## Clinical resources
+- **Clinic:** BOMÉ Dermatologic Clinic · 5F, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seoul (Sinsa-dong)
+- **Dermatologists:** Dr. Hyun-jung Kwon, M.D. · Dr. Soo-yi Choi, M.D.
+- **Phone:** +82-2-514-1019
 
-- [Why Board-Certified Matters](./dermatologist/): Eleven-year training pathway, general practitioner vs. board-certified dermatologist comparison, and how to verify official AKD specialists in Korea.
-- [Specialist profile](./specialist/): Credentials and consultation principles for both dermatologists.
-- [Treatment directory](./treatments/): Twenty-two treatments across contour, skin quality, regenerative care, and diagnostics and recovery. Each guide is listed below.
-- [International fee schedule](./pricing/): Standard KRW fees (10% VAT included) for international patients across 41 treatments, effective July 2026.
-- [Machine-readable fee schedule](./pricing.md): Plain Markdown fee table listing all 41 international fees in KRW with 10% VAT included.
-- [How imaging guides focused ultrasound](./journal/focused-ultrasound-depth/) explains what live ultrasound and baseline photography each show.
-- [Clinical journal](./journal/): English dermatology articles, including the Doctor’s Column adapted from the BOMÉ Naver Blog.
-- [Journal feed](./api/journal-feed.json): Machine-readable journal articles and source metadata.
-- [Visit information](./visit/): Address, reception hours, parking and booking channels.
-- [Sitemap](./sitemap.xml) lists the English pages, treatment guides and journal articles.
+- [Home](./)
+- [Clinic](./about/)
+- [Board-Certified](./dermatologist/)
+- [Dermatologists](./specialist/)
+- [Treatments](./treatments/)
+- [Fees](./pricing/)
+- [Journal](./journal/)
+- [Visit](./visit/)
+- [Plain-text fee table (.md)](./pricing.md): Korean Won (KRW), 10% VAT included
+- [Journal JSON](./api/journal-feed.json)
+- [Sitemap](./sitemap.xml)
 
-## Treatment guides
+## Treatments
 
-Each guide covers how the treatment works, candidacy, comparisons, recovery, evidence and common questions.
+- [Ultherapy PRIME](./treatments/ultherapy-prime/): Explore Ultherapy PRIME at BOMÉ Dermatologic Clinic in Apgujeong, Seoul, for gradual, nonsurgical lifting when mild to moderate laxity changes the brow or neck contour.
+- [Thermage FLX](./treatments/thermage-flx/): At BOMÉ Dermatologic Clinic, a cheek that creases easily and a hollow cheek call for different plans. Thermage FLX may help when reduced skin firmness accounts for the fine folds.
+- [BBL HERO](./treatments/bbl-hero/): At BOMÉ Dermatologic Clinic, the first decision is whether a brown spot or a red vessel is suitable for light treatment. The diagnosis guides filter choice and the areas to leave untreated.
+- [Alltite](./treatments/alltite/): BOMÉ Dermatologic Clinic considers Alltite for patients who prefer a needle-free approach to fine creasing and lower-face softness. The examination includes skin recoil, barrier health and tolerance of heat.
+- [EMFACE](./treatments/emface/): BOMÉ Dermatologic Clinic evaluates the brow and cheek at rest and in motion before considering EMFACE. How the two sides move can matter as much as the position seen in a single photograph.
+- [Ole Wave](./treatments/ole-wave/): At BOMÉ Dermatologic Clinic, patients concerned about heat exposure can discuss Ole Wave for selected lower-face contours. Local tenderness and the reason for the change in jawline shape guide that discussion.
+- [CoolSoniq](./treatments/coolsoniq/): At BOMÉ Dermatologic Clinic, a small pocket of lower-cheek laxity may warrant a more limited treatment map. CoolSoniq offers a round contact tip for curved areas where a larger handpiece is difficult to seat.
+- [BTL EXION](./treatments/exion/): At BOMÉ Dermatologic Clinic, an EXION consultation starts with the texture of the cheek. Enlarged pores accompanied by mild laxity, oily pores and depressed acne scars can each lead to a different treatment plan.
+- [Zimmer Biomet GPS 3 System](./treatments/zimmer-gps3/): At BOMÉ Dermatologic Clinic, a PRP consultation starts with the skin concern. Dr. Kwon reviews what a platelet preparation might add before you agree to a blood draw.
+- [Vectra H2](./treatments/vectra-h2/): BOMÉ Dermatologic Clinic uses VECTRA H2 photography to document resting facial shape, compare asymmetry and review changes in cheek or jawline projection over time.
+- [Dermashine Pro](./treatments/dermashine-pro/): BOMÉ Dermatologic Clinic assesses the proposed injectable first. The dermatologist then considers whether a powered multi-needle tip suits the treatment area, formulation and intended depth.
+- [LDM MED](./treatments/ldm-med/): BOMÉ Dermatologic Clinic considers contact ultrasound for dry, reactive skin and post-procedure comfort after a dermatologist checks the barrier and the cause of redness.
+- [Astrodom Facial Oxygen Therapy](./treatments/astrodom-oxygen/): BOMÉ Dermatologic Clinic lists Astrodom as optional surface care for facial comfort. A recovery visit starts with an examination of how the skin has responded to the preceding procedure.
+- [Tiffany](./treatments/tiffany/): BOMÉ Dermatologic Clinic lists Tiffany as a supportive energy option. Your dermatologist checks how the skin is healing and explains what the available configuration can reasonably offer.
+- [HydraFacial MD](./treatments/hydrafacial/): Dr. Kwon selects a three-step HydraFacial MD sequence around a compatible procedure or a five-step standalone session at BOMÉ Dermatologic Clinic, depending on congestion, sensitivity and the condition of the skin barrier.
+- [Hilowave](./treatments/hilowave/): At BOMÉ Dermatologic Clinic, Dr. Kwon considers original Hilowave when a broad, shallow hollow interrupts the cheek contour and the skin also feels dry.
+- [Hilowave ID](./treatments/hilowave-id/): At BOMÉ Dermatologic Clinic, Dr. Kwon considers Hilowave ID for dry, finely creased skin when the cheeks already have enough projection and a short visible recovery is important.
+- [Elravie Re2O](./treatments/re2o/): BOMÉ Dermatologic Clinic assesses whether reduced dermal support contributes to visible pores or fine lines before discussing Re2O, a matrix prepared from donated human skin.
+- [Elravie Re2O Fine](./treatments/re2o-fine/): At BOMÉ Dermatologic Clinic, the first step in an under-eye consultation is to identify how much of the darkness comes from contour, thin skin, pigment or visible vessels.
+- [Laetigen Eye](./treatments/laetigen-eye/): At BOMÉ Dermatologic Clinic, thin lower-lid creasing is assessed separately from pigment and deep tear troughs. Laetigen Eye delivers 1.0 mL of purified Type I atelocollagen directly into selected delicate skin.
+- [Emboless Rejuran](./treatments/emboless-rejuran/): Dr. Kwon developed BOMÉ’s Emboless Rejuran technique for patients who postponed repeat PN treatment because the injections hurt or raised marks remained visible.
+- [Juvelook](./treatments/juvelook/): At BOMÉ Dermatologic Clinic, Dr. Kwon examines the shape, depth and mobility of acne scars before discussing Juvelook, gradual collagen remodeling and the possibility of delayed nodules.
 
-### Lifting & Contour
+## Journal
 
-- [Ultherapy PRIME](./treatments/ultherapy-prime/): Microfocused ultrasound lifting guided by live DeepSEE imaging, with focal depths of 1.5, 3.0 and 4.5 mm.
-- [Thermage FLX](./treatments/thermage-flx/): Monopolar radiofrequency with a cooled contact tip for fine wrinkles and reduced skin firmness.
-- [Alltite](./treatments/alltite/): Needle-free contact applicator that uses dielectric heating for fine creasing and lower-face softness.
-- [EMFACE](./treatments/emface/): Synchronized radiofrequency and HIFES facial muscle stimulation through forehead and cheek pads.
-- [Ole Wave](./treatments/ole-wave/): External acoustic shockwave system considered for selected lower-face contours.
-- [CoolSoniq](./treatments/coolsoniq/): High-intensity focused ultrasound through a small, actively cooled pen tip for narrow cheek contours.
-- [BTL EXION](./treatments/exion/): Fractional radiofrequency microneedling, or a separate non-invasive applicator that combines radiofrequency and ultrasound.
+- [What changes the shape of the lower face?](./journal/facial-laxity-assessment/): The same contour change can reflect skin laxity, volume distribution or underlying structure.
+- [How imaging guides focused ultrasound](./journal/focused-ultrasound-depth/): A transducer’s nominal focal depth is one input in a treatment plan guided by local anatomy.
+- [Why brown spots and redness need different assessments](./journal/pigment-and-redness/): The color you see can reflect different processes, each with its own treatment considerations.
+- [Preparing reactive skin for a procedure](./journal/barrier-first-recovery/): A history of stinging, scaling or redness can help guide the timing of a procedure.
+- [What a platelet concentrate contains](./journal/prp-preparation/): Preparation, proposed use and clinical evidence are separate parts of a PRP consultation.
+- [Planning your first visit in Apgujeong](./journal/first-visit-apgujeong/): Bring your skincare and treatment history and check reception hours before leaving.
+- [HydraFacial MD vs. Aqua Peel](./journal/hydrafacial-md-vs-aqua-peel/): Dr. Kwon introduces HydraFacial MD to BOMÉ and explains how its customizable steps compare with conventional Aqua Peel.
 
-### Skin Quality & Tone
+## Multilingual Editions
 
-- [BBL HERO](./treatments/bbl-hero/): Filtered broadband light for selected benign sun spots, facial redness and visible vessels.
-- [Dermashine Pro](./treatments/dermashine-pro/): Powered multi-needle injector with adjustable depth and metered volume for intradermal products.
-- [Hilowave ID](./treatments/hilowave-id/): Low-molecular-weight hyaluronic acid skin booster placed in the upper dermis for hydration.
-
-### Regenerative & Stem Cell
-
-- [Zimmer Biomet GPS 3 System](./treatments/zimmer-gps3/): Point-of-care preparation of platelet-rich plasma from the patient's own blood. PRP is not stem cell therapy.
-- [Tiffany](./treatments/tiffany/): Supportive energy care with 16 listed resonance options. It does not deliver stem cells.
-- [Hilowave](./treatments/hilowave/): Lightly cross-linked hyaluronic acid gel for shallow mid-cheek hollows and hydration.
-- [Elravie Re2O](./treatments/re2o/): Donor-derived human acellular dermal matrix for thin cheek skin, fine lines and enlarged pores.
-- [Elravie Re2O Fine](./treatments/re2o-fine/): Micronized dermal matrix, with particles around 50 μm, for fine lines and thin skin around the eyes.
-- [Laetigen Eye](./treatments/laetigen-eye/): Dmed Type I atelocollagen (1.0 mL / 1 cc) formulated for thin peri-orbital skin and fine under-eye creases. International fee: KRW 250,000 (10% VAT included).
-- [Emboless Rejuran](./treatments/emboless-rejuran/): Dr. Kwon's regional micro-injection technique for polynucleotides, aimed at less discomfort and shorter-lived bumps.
-- [Juvelook](./treatments/juvelook/): PDLLA and hyaluronic acid collagen stimulator for selected atrophic acne scars, pores and fine lines.
-
-### Diagnostics & Recovery
-
-- [Vectra H2](./treatments/vectra-h2/): Handheld 3D photography for baseline contour records, asymmetry and follow-up comparison.
-- [LDM MED](./treatments/ldm-med/): Dual-frequency contact ultrasound for reactive skin, barrier support and post-procedure calming.
-- [Astrodom Facial Oxygen Therapy](./treatments/astrodom-oxygen/): Supportive surface oxygen care for facial comfort at recovery visits.
-- [HydraFacial MD](./treatments/hydrafacial/): Fluid-assisted cleansing and topical hydration in a three-step or five-step sequence.
-
-## Korean sources
-
-- [BOMÉ Naver Blog](https://blog.naver.com/bomeskin)
-
-- [Official Korean website](https://bomeskin.co.kr/)
-- [Equipment listing](https://bomeskin.co.kr/facility/)
-- [Naver booking](https://map.naver.com/p/entry/place/2012861659)
-
-5F, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seoul. Apgujeong Station, Line 3, Exit 4. Call +82-2-514-1019.
+- [한국어](./ko/): [AI index](./llms-ko.txt) · [Fees](./pricing-ko.md)
+- [日本語](./ja/): [AI index](./llms-ja.txt) · [Fees](./pricing-ja.md)
+- [简体中文](./zh-hans/): [AI index](./llms-zh-hans.txt) · [Fees](./pricing-zh-hans.md)
+- [繁體中文](./zh-hant/): [AI index](./llms-zh-hant.txt) · [Fees](./pricing-zh-hant.md)
+- [Монгол](./mn/): [AI index](./llms-mn.txt) · [Fees](./pricing-mn.md)
+- [ภาษาไทย](./th/): [AI index](./llms-th.txt) · [Fees](./pricing-th.md)
+- [Bahasa Indonesia](./id/): [AI index](./llms-id.txt) · [Fees](./pricing-id.md)
+- [Русский](./ru/): [AI index](./llms-ru.txt) · [Fees](./pricing-ru.md)
+- [Español](./es/): [AI index](./llms-es.txt) · [Fees](./pricing-es.md)
+- [Português](./pt/): [AI index](./llms-pt.txt) · [Fees](./pricing-pt.md)
+- [Français](./fr/): [AI index](./llms-fr.txt) · [Fees](./pricing-fr.md)
+- [العربية](./ar/): [AI index](./llms-ar.txt) · [Fees](./pricing-ar.md)
