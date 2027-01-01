@@ -306,9 +306,9 @@ export default function SiteHeader({
             <nav aria-label={ui.nav.treatments} className="col-span-7 min-w-0 grid grid-cols-2 gap-x-5 gap-y-8 xl:col-span-8 xl:grid-cols-4 xl:gap-x-7">
               {deviceGroups.map((g) => (
                 <div key={g.category} className="min-w-0">
-                  <p className="flex items-baseline gap-2 font-serif text-[1.25rem] leading-tight break-words xl:text-[1.35rem]">
+                  <p className="font-serif text-[1.25rem] leading-tight [overflow-wrap:anywhere] xl:text-[1.35rem]">
                     {g.label}
-                    <span className="tabular font-sans text-label text-muted">{g.devices.length}</span>
+                    <span className="ms-2 tabular font-sans text-label text-muted">{g.devices.length}</span>
                   </p>
                   <ul className={`mt-5 flex flex-col ${g.devices.length > 6 ? 'gap-2' : 'gap-3.5'}`}>
                     {g.devices.map((d) => (
@@ -329,7 +329,7 @@ export default function SiteHeader({
               ))}
             </nav>
 
-            <div className="col-span-5 min-w-0 grid grid-cols-1 gap-x-6 gap-y-8 bg-surface p-6 xl:col-span-4 xl:grid-cols-2 xl:p-7">
+            <div className="col-span-5 min-w-0 grid content-start grid-cols-1 gap-x-6 gap-y-8 bg-surface p-6 xl:col-span-4 xl:grid-cols-2 xl:p-7">
               <div className="min-w-0">
                 <p className="font-serif text-[1.25rem] leading-tight break-words xl:text-[1.35rem]">{ui.nav.signatureProtocols}</p>
                 <ul className="mt-5 flex flex-col gap-3">
