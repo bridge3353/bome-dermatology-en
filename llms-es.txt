@@ -39,7 +39,7 @@
 - [Hilowave ID](./es/treatments/hilowave-id/): En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave ID para piel seca con pliegues finos cuando las mejillas ya tienen suficiente proyección y se desea una recuperación visible breve.
 - [Elravie Re2O](./es/treatments/re2o/): La Clínica Dermatológica BOMÉ estudia si la pérdida de sostén dérmico contribuye a los poros visibles o las líneas finas antes de plantear Re2O, una matriz de piel humana donada.
 - [Elravie Re2O Fine](./es/treatments/re2o-fine/): En la Clínica Dermatológica BOMÉ, la consulta sobre ojeras comienza por identificar cuánto contribuyen el contorno, la piel fina, el pigmento o los vasos visibles al oscurecimiento.
-- [Laetigen Eye](./es/treatments/laetigen-eye/): En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1,0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.
+- [Laetigen Eye](./es/treatments/laetigen-eye/): En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1.0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.
 - [Emboless Rejuran](./es/treatments/emboless-rejuran/): La Dra. Kwon desarrolló la técnica Emboless Rejuran de BOMÉ para quienes aplazaban nuevas sesiones de PN por dolor o marcas elevadas persistentes.
 - [Juvelook](./es/treatments/juvelook/): En la Clínica Dermatológica BOMÉ, la Dra. Kwon examina la forma, profundidad y movilidad de las cicatrices de acné antes de hablar de Juvelook, la remodelación gradual del colágeno y la posibilidad de nódulos tardíos.
 
