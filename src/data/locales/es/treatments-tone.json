@@ -500,7 +500,7 @@
         "limitationsNote": "La expresión, la postura, las referencias ocultas y la alineación influyen en las estimaciones. Un cambio en el volumen superficial no demuestra pérdida de grasa, profundidad tisular ni la causa de una asimetría.",
         "sources": [
           {
-            "label": "Folleto del sistema de imagen 3D VECTRA H2",
+            "label": "Folleto de VECTRA H2, sistema de imagen 3D",
             "publisher": "Canfield Scientific",
             "context": "Cámara portátil, distancia de captura y prestaciones de imagen facial."
           },
@@ -1738,8 +1738,8 @@
         "subtitle": "Compare los dos protocolos de BOMÉ con una visita de ultrasonido de contacto para piel reactiva.",
         "headers": [
           "Decisión",
-          "Combinado de 3 pasos",
-          "Independiente de 5 pasos",
+          "Combinado de tres pasos",
+          "Independiente de cinco pasos",
           "LDM MED"
         ],
         "rows": [

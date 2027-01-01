@@ -307,7 +307,7 @@
       "id": "mapping",
       "label": "Mapeo 3D",
       "depth": "Superficie de todo el rostro",
-      "target": "Mapeo tridimensional de la superficie facial",
+      "target": "Mapeo 3D de la superficie facial",
       "rationale": "Las dermatólogas de BOMÉ comienzan por elaborar un mapa facial. Las imágenes tridimensionales distinguen la pigmentación del enrojecimiento y muestran los cambios de distribución del volumen. Estos datos permiten decidir la energía, la profundidad y el número de pasadas.",
       "question": "¿Qué necesita realmente mi piel?"
     },

@@ -21,7 +21,7 @@
           },
           {
             "label": "Penghubungan silang",
-            "value": "Sekitar 0,7%"
+            "value": "Sekitar 0.7%"
           },
           {
             "label": "Durasi yang diamati",
@@ -58,7 +58,7 @@
       ],
       "mechanismTitle": "Dukungan HA lembut di dalam rongga",
       "mechanismSubtitle": "Penyerapan dan distribusi air di seluruh lapisan jaringan yang dipilih",
-      "mechanismDescription": "Asam hialuronat menarik air. Ikatan antar rantai HA membantu membentuk gel. BOMÉ menggambarkan Hilowave sebagai campuran dua berat molekul dengan sekitar 0,7% ikatan silang. Jumlah yang digunakan, distribusinya, dan jaringan di atasnya semuanya memengaruhi kontur yang terlihat.",
+      "mechanismDescription": "Asam hialuronat menarik air. Ikatan antar rantai HA membantu membentuk gel. BOMÉ menggambarkan Hilowave sebagai campuran dua berat molekul dengan sekitar 0.7% ikatan silang. Jumlah yang digunakan, distribusinya, dan jaringan di atasnya semuanya memengaruhi kontur yang terlihat.",
       "depthOrTipSpecs": [
         {
           "label": "Campuran HA",
@@ -69,7 +69,7 @@
         {
           "label": "Struktur gel",
           "targetLayer": "Transisi pipi",
-          "spec": "Sekitar 0,7% ikatan silang",
+          "spec": "Sekitar 0.7% ikatan silang",
           "purpose": "Berikan dukungan lembut di mana perubahan kontur kecil sesuai."
         },
         {
@@ -1151,7 +1151,7 @@
       ],
       "mechanismTitle": "Kolagen tipe I langsung",
       "mechanismSubtitle": "Mengapa kolagen langsung berbeda dari stimulasi berbasis partikel",
-      "mechanismDescription": "Dermis sebagian besar tersusun atas kolagen tipe I dalam jaringan triple-helix. Dmed memurnikan kolagen babi dan menghilangkan telopeptida ujung untuk menurunkan imunogenisitas, sambil mempertahankan struktur triple-helix pada pH mendekati netral (sekitar 7,2). Dengan ditempatkan dalam deposit kecil di dermis bagian atas, kolagen ini menambah matriks yang ada secara langsung tanpa menunggu berbulan-bulan hingga muncul respons peradangan akibat partikel.",
+      "mechanismDescription": "Dermis sebagian besar tersusun atas kolagen tipe I dalam jaringan triple-helix. Dmed memurnikan kolagen babi dan menghilangkan telopeptida ujung untuk menurunkan imunogenisitas, sambil mempertahankan struktur triple-helix pada pH mendekati netral (sekitar 7.2). Dengan ditempatkan dalam deposit kecil di dermis bagian atas, kolagen ini menambah matriks yang ada secara langsung tanpa menunggu berbulan-bulan hingga muncul respons peradangan akibat partikel.",
       "depthOrTipSpecs": [
         {
           "label": "Spuit Laetigen Eye",
@@ -1168,7 +1168,7 @@
         {
           "label": "Desain pH netral",
           "targetLayer": "Antarmuka injeksi",
-          "spec": "Penyangga fisiologis pH ~7,2",
+          "spec": "Penyangga fisiologis pH ~7.2",
           "purpose": "Mendukung penyuntikan yang nyaman pada jaringan halus di sekitar mata."
         }
       ],
@@ -1886,7 +1886,7 @@
             "context": "Seri studi pendahuluan pada lima pasien dengan pemantauan singkat dan intervensi gabungan."
           },
           {
-            "label": "Reaksi nodular setelah suntikan PDLLA, PMC111743236",
+            "label": "Reaksi nodular setelah suntikan PDLLA, PMC11743236",
             "publisher": "PubMed Central",
             "context": "Laporan kasus di area tear trough yang menggambarkan kemungkinan komplikasi pada lokasi perawatan yang berbeda."
           }
