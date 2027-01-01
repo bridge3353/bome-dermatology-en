@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "ジマー・バイオメット GPS 3 システム（Zimmer Biomet GPS 3 System）",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "院内調製・自己多血小板血漿（PRP）分離システム",
       "headlineSummary": "BOMÉ皮膚科クリニックでのPRP相談はお肌の悩みの評価から始まります。採血にご同意いただく前に、クォン院長が血小板濃縮液を加える医学的意義と限界をご説明します。",
       "editorialHeadline": "ソウル狎鴎亭で行う自己PRP調製（Zimmer Biomet GPS 3）",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "ベクトラH2（Vectra H2）",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "ハンディ型3D立体顔面撮影システム",
       "headlineSummary": "BOMÉ皮膚科クリニックではVECTRA H2撮影を活用し、安静時の顔面形状の記録、左右差の比較、頬やフェイスラインの立体感の経時的変化を客観的に評価します。",
       "editorialHeadline": "ソウル狎鴎亭のVECTRA H2 3D顔面輪郭イメージング",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "ダーマシャインプロ（Dermashine Pro）",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "定量マルチニードル自動注入インジェクター",
       "headlineSummary": "BOMÉ皮膚科クリニックではまず注入する製剤そのものを評価します。そのうえで、電動マルチニードルチップが対象部位・製剤特性・目標深度に適しているかを皮膚科専門医が判断します。",
       "editorialHeadline": "ソウル狎鴎亭の皮内注入デリバリー・ダーマシャインプロ",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "敏感肌・赤み肌のための二重周波数超音波ケア",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、皮膚科専門医が皮膚バリアの状態と赤みの原因を診察したうえで、乾燥しやすく反応しやすい肌や施術後の鎮静ケアとして接触型超音波LDM MEDを検討します。",
       "editorialHeadline": "ソウル狎鴎亭のバリアサポート・施術後鎮静ケア（LDM MED）",
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "アストロドーム酸素テラピー（Astrodom Facial Oxygen Therapy）",
+      "manufacturer": "アストロドーム医療酸素システム",
       "shortTagline": "回復期のリラックスを目的とした顔面表面酸素ケア",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、アストロドームを肌の快適さを補う任意の表面ケアとしてご案内しています。回復期の来院ではまず先行施術に対する皮膚の反応を診察することから始めます。",
       "editorialHeadline": "ソウル狎鴎亭の回復期顔面酸素ケア（アストロドーム）",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "ティファニー（Tiffany）",
+      "manufacturer": "16共鳴セルラーシステム",
       "shortTagline": "補助的エネルギーケアと回復状態の評価",
       "headlineSummary": "BOMÉ皮膚科クリニックではティファニーを補助的なエネルギーケアの選択肢としてご案内しています。皮膚科専門医がお肌の治癒状況を確認したうえで、機器構成で現実的に期待できる範囲をご説明します。",
       "editorialHeadline": "ソウル狎鴎亭の回復期サポートケア・ティファニー（Tiffany）",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "ハイドラフェイシャルMD（HydraFacial MD）",
+      "manufacturer": "HydraFacial",
       "shortTagline": "スパイラル水流洗浄と美容成分トピカル導入",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、クォン院長が毛穴の詰まり、敏感さ、皮膚バリアの状態に応じて、他施術と組み合わせる3ステップ、または単独完結の5ステップのハイドラフェイシャルMDを選択します。",
       "editorialHeadline": "ソウル狎鴎亭の併用・単独ハイドラフェイシャルMD",

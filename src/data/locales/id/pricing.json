@@ -4,27 +4,27 @@
   "categories": [
     {
       "id": "botox-filler",
-      "title": "Botox dan Filler",
+      "title": "Botoks dan Filler",
       "summary": "Neuromodulator dan filler asam hialuronat diberikan setelah dokter memeriksa otot dan kontur wajah secara langsung.",
       "items": [
         {
           "id": "coretox-ff-1",
-          "name": "Coretox (Korea), Botox seluruh wajah",
+          "name": "Coretox (Korea), Botoks seluruh wajah",
           "unit": "1 sesi"
         },
         {
           "id": "coretox-ff-2",
-          "name": "Coretox (Korea), Botox seluruh wajah",
+          "name": "Coretox (Korea), Botoks seluruh wajah",
           "unit": "2 sesi"
         },
         {
           "id": "xeomin-ff-1",
-          "name": "Xeomin (Jerman), Botox seluruh wajah",
+          "name": "Xeomin (Jerman), Botoks seluruh wajah",
           "unit": "1 sesi"
         },
         {
           "id": "xeomin-ff-2",
-          "name": "Xeomin (Jerman), Botox seluruh wajah",
+          "name": "Xeomin (Jerman), Botoks seluruh wajah",
           "unit": "2 sesi"
         },
         {
@@ -61,7 +61,7 @@
         },
         {
           "id": "eye-ultherapy-prime-200",
-          "name": "Eye Ultherapy PRIME",
+          "name": "Ultherapy PRIME Area Mata",
           "unit": "200 tembakan"
         },
         {
@@ -71,7 +71,7 @@
         },
         {
           "id": "eye-thermage-flx-450",
-          "name": "Eye Thermage FLX",
+          "name": "Thermage FLX Area Mata",
           "unit": "450 tembakan"
         },
         {
@@ -98,7 +98,7 @@
     },
     {
       "id": "skin-booster",
-      "title": "Skin Booster",
+      "title": "Skin Booster / Penguat Kulit",
       "summary": "Sediaan suntik kolagen, polinukleotida, PDLLA, dan asam hialuronat untuk memperbaiki kualitas dermis dan menyamarkan garis halus.",
       "items": [
         {
@@ -202,27 +202,27 @@
         },
         {
           "id": "velvet-therapy",
-          "name": "Velvet Therapy",
+          "name": "Terapi Velvet",
           "unit": "1 sesi"
         },
         {
           "id": "obagi-peel",
-          "name": "Obagi Peel",
+          "name": "Peeling Obagi",
           "unit": "1 sesi"
         },
         {
           "id": "pink-peel",
-          "name": "Pink Peel",
+          "name": "Peeling Merah Muda",
           "unit": "1 sesi"
         },
         {
           "id": "pumpkin-peel",
-          "name": "Pumpkin Peel",
+          "name": "Peeling Labu",
           "unit": "1 sesi"
         },
         {
           "id": "black-peel",
-          "name": "Black Peel",
+          "name": "Peeling Hitam",
           "unit": "1 sesi"
         },
         {

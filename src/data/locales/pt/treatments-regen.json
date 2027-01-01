@@ -3,6 +3,7 @@
     {
       "slug": "hilowave",
       "name": "Hilowave",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "Ácido hialurónico bimodal para suporte suave das bochechas",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, a Dra. Kwon considera o Hilowave original quando uma depressão ampla e pouco profunda interrompe o contorno da bochecha e a pele também se sente seca.",
       "editorialHeadline": "Hilowave para depressões do terço médio facial e hidratação em Apgujeong, Seul",
@@ -232,17 +233,17 @@
         "limitationsNote": "Os detalhes da formulação e a duração refletem a descrição e a experiência clínica da BOMÉ. Investigação geral sobre AH não permite estabelecer um resultado individual nem comprovar que o Hilowave dura mais do que o ID.",
         "sources": [
           {
-            "label": "Hilowave, Hilowave ID and Rejuran Compared",
+            "label": "Comparação entre Hilowave, Hilowave ID e Rejuran",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Escolha técnica e duração observada pela Dra. Kwon."
           },
           {
-            "label": "Hyaluronic Acid Basics and Rheology, PMID 37169405",
+            "label": "Fundamentos e reologia do ácido hialurónico, PMID 37169405",
             "publisher": "Clinics in Plastic Surgery",
             "context": "Como o AH se liga à água e como as propriedades do gel influenciam a colocação."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Preenchimentos dérmicos (preenchimentos de tecidos moles)",
             "publisher": "U.S. FDA",
             "context": "Riscos gerais de injeções e sintomas de emergência. Esta orientação não estabelece aprovação do produto."
           }
@@ -274,12 +275,13 @@
     {
       "slug": "hilowave-id",
       "name": "Hilowave ID",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "AH intradérmico para hidratação superficial",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, a Dra. Kwon considera o Hilowave ID para pele seca e com rugas finas quando as bochechas já têm projeção suficiente e uma recuperação visível curta é prioritária.",
-      "editorialHeadline": "Skin booster Hilowave ID para pele desidratada em Apgujeong, Seul",
+      "editorialHeadline": "Revitalizante cutâneo Hilowave ID para pele desidratada em Apgujeong, Seul",
       "directAnswer": {
         "question": "Em que difere o Hilowave ID do Hilowave original?",
-        "answer": "O Hilowave ID é um skin booster de ácido hialurónico (AH) de baixo peso molecular colocado em pequenos depósitos na derme superior para hidratação difusa. A Dra. Kwon considera o ID quando a textura seca e o regresso rápido à rotina são prioridades. O Hilowave original pode também dar suporte subtil numa depressão pouco profunda da bochecha.",
+        "answer": "O Hilowave ID é um revitalizante cutâneo de ácido hialurónico (AH) de baixo peso molecular colocado em pequenos depósitos na derme superior para hidratação difusa. A Dra. Kwon considera o ID quando a textura seca e o regresso rápido à rotina são prioridades. O Hilowave original pode também dar suporte subtil numa depressão pouco profunda da bochecha.",
         "quickFacts": [
           {
             "label": "Colocação",
@@ -503,17 +505,17 @@
         "limitationsNote": "As comparações de formulação da Dra. Kwon não preveem melhoria proporcional da hidratação nem tempo fixo de recuperação. Estudos gerais sobre AH não permitem estabelecer quanto tempo dura o Hilowave ID.",
         "sources": [
           {
-            "label": "Hilowave ID and Hilowave treatment information",
+            "label": "Informação sobre os tratamentos Hilowave ID e Hilowave",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Comparações de peso molecular e teor de AH, colocação e seleção clínica da Dra. Kwon."
           },
           {
-            "label": "Injectable hyaluronic acid and facial skin quality, PMID 37038447",
+            "label": "Ácido hialurónico injetável e qualidade da pele do rosto, PMID 37038447",
             "publisher": "PubMed",
             "context": "Revisão sistemática de várias formulações de AH, sem estimativa específica para o ID."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Preenchimentos dérmicos (preenchimentos de tecidos moles)",
             "publisher": "U.S. FDA",
             "context": "Sinais de alerta vasculares gerais após injeção de preenchimento facial. Esta referência não estabelece aprovação do Hilowave ID."
           }
@@ -545,6 +547,7 @@
     {
       "slug": "re2o",
       "name": "Elravie Re2O",
+      "manufacturer": "L&C Bio",
       "shortTagline": "Matriz dérmica derivada de dador para textura cutânea",
       "headlineSummary": "A Clínica Dermatológica BOMÉ avalia se um menor suporte dérmico contribui para poros visíveis ou linhas finas antes de abordar o Re2O, uma matriz preparada a partir de pele humana doada.",
       "editorialHeadline": "Elravie Re2O para pele fina das bochechas e rugas finas em Apgujeong, Seul",
@@ -774,22 +777,22 @@
         "limitationsNote": "Um pequeno estudo de face dividida sobre hADM particulada analisou a rugosidade da bochecha. Os seus resultados não permitem prever resultados individuais, comprovar reposição duradoura de volume nem determinar qual a técnica de aplicação preferível.",
         "sources": [
           {
-            "label": "How BOMÉ Chooses a Re2O Delivery Technique",
+            "label": "Como a BOMÉ escolhe a técnica de aplicação do Re2O",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Preferência por cânula e motivos para ponderar injeção manual focal."
           },
           {
-            "label": "Re2O and Gouri for Different Facial Needs",
+            "label": "Re2O e Gouri para diferentes necessidades do rosto",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Densidade dérmica, origem tecidular humana e considerações imunitárias."
           },
           {
-            "label": "Particulated hADM split-face study, PMID 41828422",
+            "label": "Estudo comparativo das duas metades do rosto com hADM particulada, PMID 41828422",
             "publisher": "PubMed",
             "context": "Comparação com AH em 20 adultos com aspereza na bochecha."
           },
           {
-            "label": "Tissue and Tissue Product Questions and Answers",
+            "label": "Perguntas e respostas sobre tecidos e produtos derivados de tecidos",
             "publisher": "U.S. FDA",
             "context": "Princípios gerais de rastreio de dadores e risco infecioso, independentes do estatuto do produto na Coreia."
           }
@@ -821,6 +824,7 @@
     {
       "slug": "re2o-fine",
       "name": "Elravie Re2O Fine",
+      "manufacturer": "L&C Bio / Humedix",
       "shortTagline": "Matriz dérmica micronizada para pele periocular fina",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, o primeiro passo numa consulta para olheiras é identificar quanto do escurecimento provém do contorno, de pele fina, de pigmento ou de vasos visíveis.",
       "editorialHeadline": "Re2O Fine para linhas oculares e sombras infraorbitais em Apgujeong, Seul",
@@ -1050,17 +1054,17 @@
         "limitationsNote": "A experiência inicial da BOMÉ com o Re2O Fine não comprova correção duradoura das olheiras. Investigação sobre textura da bochecha ou causas de descoloração não demonstra eficácia na região ocular.",
         "sources": [
           {
-            "label": "Why BOMÉ Introduced Re2O and Re2O Fine",
+            "label": "Porque é que a BOMÉ introduziu o Re2O e o Re2O Fine",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Experiência inicial da Dra. Kwon em pele periocular fina e linhas finas."
           },
           {
-            "label": "Periorbital discoloration review, PMID 37169406",
+            "label": "Revisão sobre as alterações da pigmentação periocular, PMID 37169406",
             "publisher": "Clinics in Plastic Surgery",
             "context": "Causas pigmentares, vasculares, estruturais e mistas de escurecimento infraorbital."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Preenchimentos dérmicos (preenchimentos de tecidos moles)",
             "publisher": "U.S. FDA",
             "context": "Sinais de alerta vasculares gerais após injeções faciais. Não se infere frequência específica para o produto."
           }
@@ -1092,12 +1096,13 @@
     {
       "slug": "laetigen-eye",
       "name": "Laetigen Eye",
+      "manufacturer": "Dmed",
       "shortTagline": "Atelocolagénio de tipo I (1 cc) para pele periocular fina",
-      "headlineSummary": "Na Clínica Dermatológica BOMÉ, as rugas finas da pálpebra inferior são avaliadas separadamente do pigmento e dos sulcos lacrimais profundos. O Laetigen Eye administra 1.0 mL de atelocolagénio purificado de tipo I diretamente na pele delicada selecionada.",
-      "editorialHeadline": "Booster de colagénio Laetigen Eye para linhas finas infraorbitais em Gangnam, Seul",
+      "headlineSummary": "Na Clínica Dermatológica BOMÉ, as rugas finas da pálpebra inferior são avaliadas separadamente do pigmento e dos sulcos lacrimais profundos. O Laetigen Eye administra 1,0 mL de atelocolagénio purificado de tipo I diretamente na pele delicada selecionada.",
+      "editorialHeadline": "Revitalizante de colagénio Laetigen Eye para linhas finas infraorbitais em Gangnam, Seul",
       "directAnswer": {
-        "question": "O que é o Laetigen Eye e quanto custa?",
-        "answer": "O Laetigen Eye (1.0 mL / 1 cc) é um skin booster injetável de atelocolagénio de tipo I, dispositivo médico de Classe 4 aprovado pelo MFDS coreano e fabricado pela Dmed para pele fina em torno dos olhos. Ao contrário de bioestimuladores que dependem apenas de neocolagénese tardia, fornece colagénio purificado em tripla hélice diretamente à derme. Na BOMÉ, o valor internacional publicado é KRW 250,000 por 1 cc (10% de IVA incluído).",
+        "question": "O que é o Laetigen Eye e como atua nas rugas finas sob os olhos?",
+        "answer": "O Laetigen Eye (1,0 mL / 1 cc) é um revitalizante cutâneo injetável de atelocolagénio de tipo I fabricado pela Dmed para a pele fina do contorno dos olhos. O MFDS da Coreia do Sul autorizou a sua utilização como dispositivo médico de classe 4. Ao contrário dos bioestimuladores que dependem exclusivamente da formação gradual de novo colagénio, fornece colagénio purificado em tripla hélice diretamente à derme. Apresenta-se numa seringa pré-cheia de 1,0 mL. Após a avaliação médica, a dose é ajustada à pele delicada sob os olhos ou em redor da boca.",
         "quickFacts": [
           {
             "label": "Material ativo",
@@ -1105,11 +1110,11 @@
           },
           {
             "label": "Volume",
-            "value": "Seringa específica para os olhos de 1.0 mL (1 cc)"
+            "value": "Seringa para a zona periocular de 1,0 mL (1 cc)"
           },
           {
-            "label": "Preço publicado",
-            "value": "KRW 250,000 por 1 cc (10% IVA incl.)"
+            "label": "Zona de aplicação",
+            "value": "Pele sob os olhos e pele fina em redor da boca"
           },
           {
             "label": "Estatuto regulamentar",
@@ -1123,7 +1128,7 @@
       "recommendedCycle": "Habitualmente reavaliado a intervalos de 4 semanas antes de repetir",
       "overview": [
         "As linhas finas sob a pálpebra inferior comportam-se de modo diferente da perda de volume malar ou da pigmentação castanha. Esticar suavemente a pele e comparar iluminação frontal e oblíqua ajuda a Dra. Kwon a separar rugas dérmicas finas de sombras do sulco lacrimal ou vasos visíveis.",
-        "O Laetigen Eye contém atelocolagénio purificado porcino de tipo I, com remoção das regiões telopeptídicas imunogénicas durante o processamento. Apresenta-se numa seringa de 1.0 mL concebida para zonas estreitas e delicadas como a pálpebra inferior ou linhas finas periorais, distinta da seringa padrão de 2.0 mL do Laetigen.",
+        "O Laetigen Eye contém atelocolagénio purificado porcino de tipo I, com remoção das regiões telopeptídicas imunogénicas durante o processamento. Apresenta-se numa seringa de 1,0 mL concebida para zonas estreitas e delicadas como a pálpebra inferior ou linhas finas periorais, distinta da seringa padrão de 2,0 mL do Laetigen.",
         "Como a reposição de colagénio visa a qualidade dérmica e não a melanina nem as bolsas adiposas, não elimina olheiras pigmentadas nem papos proeminentes herniados. O exame confirma se a suplementação dérmica por si só corresponde ao seu objetivo."
       ],
       "targetIndications": [
@@ -1151,7 +1156,7 @@
         {
           "label": "Seringa Laetigen Eye",
           "targetLayer": "Derme superficial a média",
-          "spec": "1.0 mL (1 cc) pré-carregada",
+          "spec": "1,0 mL (1 cc) pré-carregada",
           "purpose": "Colocação de pequeno volume calibrada para pele fina da região ocular."
         },
         {
@@ -1161,9 +1166,9 @@
           "purpose": "Reduzir a reatividade imunitária face ao colagénio nativo não processado."
         },
         {
-          "label": "Design a pH neutro",
-          "targetLayer": "Interface de injeção",
-          "spec": "Tampão fisiológico pH ~7.2",
+          "label": "Formulação com pH neutro",
+          "targetLayer": "Local da injeção",
+          "spec": "Tampão fisiológico com pH de cerca de 7,2",
           "purpose": "Favorecer uma administração confortável em tecido periocular delicado."
         }
       ],
@@ -1183,7 +1188,7 @@
       ],
       "comparison": {
         "title": "Laetigen Eye, Re2O Fine ou Juvelook?",
-        "subtitle": "Material de origem, mecanismo e comportamento na região ocular variam entre boosters dérmicos.",
+        "subtitle": "Material de origem, mecanismo e comportamento na região ocular variam entre revitalizantes dérmicos.",
         "headers": [
           "Questão",
           "Laetigen Eye",
@@ -1205,7 +1210,7 @@
           ],
           [
             "Volume típico",
-            "Seringa ocular de 1.0 mL (1 cc)",
+            "Seringa ocular de 1,0 mL (1 cc)",
             "Alíquota periocular fina",
             "Campo mapeado de textura dérmica"
           ],
@@ -1259,7 +1264,7 @@
       "timelineStages": [
         {
           "phase": "Consulta",
-          "title": "Mapear textura vs. contorno",
+          "title": "Distinguir textura e contorno",
           "description": "Compare vistas da pálpebra inferior em repouso e ao sorrir sob iluminação consistente."
         },
         {
@@ -1321,17 +1326,17 @@
         "limitationsNote": "Suplementos diretos de colagénio suavizam gradualmente as rugas superficiais finas e variam consoante a espessura cutânea e o envelhecimento basal. O Laetigen Eye não remove papos herniados, pigmento escuro nem depressões ósseas profundas.",
         "sources": [
           {
-            "label": "Laetigen (Type I atelocollagen) product information",
+            "label": "Informação sobre o Laetigen (atelocolagénio de tipo I)",
             "publisher": "Dmed",
             "context": "Composição, purificação em tripla hélice e classificação como dispositivo médico Classe 4 MFDS."
           },
           {
-            "label": "Periorbital discoloration review, PMID 37169406",
+            "label": "Revisão sobre as alterações da pigmentação periocular, PMID 37169406",
             "publisher": "Clinics in Plastic Surgery",
             "context": "Causas pigmentares, vasculares, estruturais e mistas das sombras infraorbitais."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Preenchimentos dérmicos (preenchimentos de tecidos moles)",
             "publisher": "U.S. FDA",
             "context": "Sinais de alerta vasculares gerais aplicáveis a injeções perioculares."
           }
@@ -1339,12 +1344,12 @@
       },
       "faqs": [
         {
-          "question": "Quanto custa o Laetigen Eye na BOMÉ para pacientes internacionais?",
-          "answer": "O preço internacional publicado para o Laetigen Eye é de KRW 250,000 por 1 cc (seringa de 1.0 mL), com 10% de IVA incluído. Os planos finais de tratamento e eventuais sessões combinadas são confirmados por escrito após exame."
+          "question": "O que é avaliado antes de se recomendar o Laetigen Eye?",
+          "answer": "Na consulta presencial, a dermatologista avalia a espessura da pele, a tendência para edema das pálpebras, a pigmentação e os antecedentes de alergias para determinar se uma sessão de 1,0 mL (1 cc) é adequada. Os preços de referência de todos os procedimentos indicados são publicados separadamente na página «Tabela de preços internacionais». O plano de tratamento definitivo é confirmado por escrito após o exame."
         },
         {
           "question": "Em que difere o Laetigen Eye do Laetigen habitual?",
-          "answer": "O Laetigen padrão apresenta-se em seringa de 2.0 mL para áreas faciais mais amplas. O Laetigen Eye é formulado e acondicionado numa seringa de 1.0 mL (1 cc) destinada a zonas finas e delicadas como a pálpebra inferior e linhas finas periorais."
+          "answer": "O Laetigen padrão apresenta-se em seringa de 2,0 mL para áreas faciais mais amplas. O Laetigen Eye é formulado e acondicionado numa seringa de 1,0 mL (1 cc) destinada a zonas finas e delicadas como a pálpebra inferior e linhas finas periorais."
         },
         {
           "question": "O Laetigen Eye é vegano ou de origem humana?",
@@ -1363,6 +1368,7 @@
     {
       "slug": "emboless-rejuran",
       "name": "Emboless Rejuran",
+      "manufacturer": "PharmaResearch",
       "shortTagline": "Microinjeção regional de polinucleótidos Rejuran",
       "headlineSummary": "A Dra. Kwon desenvolveu a técnica Emboless Rejuran da BOMÉ para pacientes que adiaram repetir tratamentos com PN por dor nas injeções ou porque as marcas elevadas permaneciam visíveis.",
       "editorialHeadline": "Emboless Rejuran e pápulas visíveis após injeção em Apgujeong, Seul",
@@ -1393,7 +1399,7 @@
       "anesthesia": "Medidas de conforto local escolhidas após avaliar a sensibilidade",
       "recommendedCycle": "Avaliar a resposta e se um intervalo de 1–2 meses é adequado",
       "overview": [
-        "«Embossing» designa as pequenas saliências onde o produto injetável fica logo abaixo da superfície. A Dra. Kwon ouviu pacientes que adiaram uma nova visita porque essas marcas tinham durado dois ou três dias após injeções anteriores; outros acharam as injeções difíceis de tolerar.",
+        "Podem surgir pequenas saliências nos pontos onde o produto é injetado logo abaixo da superfície da pele. A Dra. Kwon ouviu pacientes que adiaram uma nova visita porque essas marcas tinham durado dois ou três dias após injeções anteriores; outros acharam as injeções difíceis de tolerar.",
         "O nome Emboless descreve a forma como a BOMÉ administra o Rejuran. A dermatologista divide a quantidade prevista por muitos pontos pequenos e ajusta os parâmetros à medida que a espessura da pele varia. Uma zona irritada ou particularmente sensível pode ser excluída.",
         "Secura, ardor ou vermelhidão recorrentes podem motivar uma discussão sobre apoio à barreira cutânea. Estes sintomas podem também refletir dermatite ou uma rotina de pele irritante; um diagnóstico e cuidados domiciliários mais simples podem ter prioridade sobre um injetável."
       ],
@@ -1598,17 +1604,17 @@
         "limitationsNote": "Os estudos sobre PN variam em técnica e qualidade. A evidência geral sobre PN não comprova que este protocolo clínico reduza a dor ou o tempo de recuperação face à injeção manual em todos os pacientes.",
         "sources": [
           {
-            "label": "How BOMÉ Reduces Visible Bumps After Rejuran",
+            "label": "Como a BOMÉ reduz as pequenas saliências visíveis após o tratamento com Rejuran",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Fundamentação clínica, parâmetros regionais e quantidade facial total aproximada da Dra. Kwon."
           },
           {
-            "label": "REJURAN HB Plus launch announcement in Singapore",
+            "label": "Anúncio do lançamento do REJURAN HB Plus em Singapura",
             "publisher": "PharmaResearch",
             "context": "Identifica o PN no Rejuran original e explica a origem em ADN de salmão. O HB Plus é uma formulação distinta."
           },
           {
-            "label": "Polynucleotides in aesthetic medicine, PMID 39645667",
+            "label": "Polinucleótidos em medicina estética, PMID 39645667",
             "publisher": "PubMed",
             "context": "Revisão sistemática de nove estudos de qualidade baixa a moderada."
           }
@@ -1640,6 +1646,7 @@
     {
       "slug": "juvelook",
       "name": "Juvelook",
+      "manufacturer": "VAIM Global",
       "shortTagline": "Estimulação de colagénio com PDLLA para textura irregular",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, a Dra. Kwon examina a forma, profundidade e mobilidade das cicatrizes de acne antes de discutir o Juvelook, a remodelação gradual do colagénio e a possibilidade de nódulos tardios.",
       "editorialHeadline": "Juvelook para cicatrizes atróficas de acne e poros visíveis em Apgujeong, Seul",
@@ -1869,17 +1876,17 @@
         "limitationsNote": "Pequenos estudos que combinam Juvelook com libertação de cicatrizes não permitem isolar o efeito do PDLLA. Um relato de caso de nódulos após injeção de PDLLA não estima o risco para uma formulação ou zona específica. A remoção total de cicatrizes é improvável.",
         "sources": [
           {
-            "label": "JUVELOOK product brochure",
+            "label": "Brochura do JUVELOOK",
             "publisher": "VAIM Global",
             "context": "Estrutura das partículas de PDLLA, veículo de AH e distinção entre Juvelook e Juvelook Volume."
           },
           {
-            "label": "Gas subcision with PDLLA for atrophic scars, PMID 42389218",
+            "label": "Subcisão com gás e PDLLA para cicatrizes atróficas, PMID 42389218",
             "publisher": "PubMed",
             "context": "Série piloto de cinco pacientes com seguimento curto e intervenção combinada."
           },
           {
-            "label": "Nodular reaction after PDLLA injection, PMC11743236",
+            "label": "Reação nodular após injeção de PDLLA, PMC11743236",
             "publisher": "PubMed Central",
             "context": "Relato de caso no sulco lacrimal ilustrando uma complicação possível noutra zona de tratamento."
           }

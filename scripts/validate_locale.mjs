@@ -61,6 +61,12 @@ function isInvariantKey(keyPath) {
   return INVARIANT_KEY_SUFFIXES.some((suffix) => keyPath.endsWith(suffix));
 }
 
+const DESCRIPTIVE_EN_MFG = new Set([
+  'Acoustic Shockwave System',
+  '16-Resonance Cellular System',
+  'Astrodom Medical Oxygen System',
+]);
+
 function compareStructure(enNode, targetNode, keyPath, locale, errors, untranslatedWarnings) {
   if (enNode === null || typeof enNode !== 'object') {
     if (typeof targetNode !== typeof enNode) {
@@ -70,6 +76,12 @@ function compareStructure(enNode, targetNode, keyPath, locale, errors, untransla
     if (typeof enNode === 'string') {
       if (enNode.trim().length > 0 && targetNode.trim().length === 0) {
         errors.push(`Empty string at ${keyPath}`);
+      }
+      if (keyPath.startsWith('treatments-') && (/\bKRW\b/.test(targetNode) || /250[.,\s]000/.test(targetNode))) {
+        errors.push(`Unexpected price amount in treatment data (${keyPath}): "${targetNode.slice(0, 80)}"`);
+      }
+      if (locale !== 'en' && keyPath.endsWith('.manufacturer') && DESCRIPTIVE_EN_MFG.has(enNode) && targetNode === enNode) {
+        errors.push(`Untranslated descriptive manufacturer (${keyPath}): "${enNode}"`);
       }
       if (
         locale !== 'en' &&

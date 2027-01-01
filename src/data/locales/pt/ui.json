@@ -10,15 +10,15 @@
   "metadata": {
     "defaultTitle": "Clínica Dermatológica BOMÉ | Dermatologia certificada em Apgujeong, Gangnam, Seul",
     "titleTemplate": "%s | Clínica Dermatológica BOMÉ, Seul",
-    "defaultDescription": "Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul, dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi. Lifting orientado pelo diagnóstico, qualidade da pele e cuidados regenerativos em {count} sistemas médicos e skin boosters.",
+    "defaultDescription": "Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul, dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi. Lifting orientado pelo diagnóstico, qualidade da pele e cuidados regenerativos em {count} sistemas médicos e revitalizantes cutâneos.",
     "aboutTitle": "A clínica e o método B.O.M.E",
     "aboutDescription": "Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul: uma prática dermatológica centrada no diagnóstico, assente em Equilíbrio, Otimização, Atenção e Elegância.",
     "dermatologistTitle": "Dermatologista Certificado na Coreia | 11 anos de formação e verificação",
     "dermatologistDescription": "Compreenda o que define um dermatologista certificado coreano (피부과전문의): 11 anos entre faculdade de medicina, internato e residência hospitalar, a diferença face a médicos generalistas e como verificar a acreditação oficial da AKD.",
     "specialistTitle": "As nossas dermatologistas: Dra. Hyun-jung Kwon e Dra. Soo-yi Choi",
     "specialistDescription": "A Clínica Dermatológica BOMÉ em Apgujeong, Seul, é dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi, membros das sociedades coreanas de dermatologia e laser.",
-    "treatmentsTitle": "Tratamentos, dispositivos médicos e skin boosters",
-    "treatmentsDescription": "{count} sistemas médicos e skin boosters na Clínica Dermatológica BOMÉ, Seul: lifting e contorno, qualidade e tom da pele, cuidados regenerativos, diagnóstico e recuperação, calibrados pessoalmente por uma de duas dermatologistas certificadas.",
+    "treatmentsTitle": "Tratamentos, dispositivos médicos e revitalizantes cutâneos",
+    "treatmentsDescription": "{count} sistemas médicos e revitalizantes cutâneos na Clínica Dermatológica BOMÉ, Seul: lifting e contorno, qualidade e tom da pele, cuidados regenerativos, diagnóstico e recuperação, calibrados pessoalmente por uma de duas dermatologistas certificadas.",
     "pricingTitle": "Tabela de Preços Internacionais (KRW, 10% de IVA incluído)",
     "pricingDescription": "Tabela oficial de preços internacionais da Clínica Dermatológica BOMÉ em Gangnam, Seul: {count} valores transparentes em KRW com 10% de IVA incluído para Ultherapy PRIME, Thermage FLX, BBL HERO, EMFACE, Laetigen Eye, Rejuran, Juvelook, toxina botulínica, preenchimentos e cuidados médicos da pele.",
     "journalTitle": "Jornal clínico: artigos de dermatologia de Seul",
@@ -70,7 +70,7 @@
   },
   "modalities": {
     "Medical Device": "Dispositivo médico",
-    "Skin Booster": "Skin Booster",
+    "Skin Booster": "Revitalizante cutâneo",
     "Medical Skincare": "Cuidados médicos da pele"
   },
   "footer": {
@@ -175,7 +175,7 @@
           "value": "Mapeia a projeção malar, a inclinação do contorno mandibular e a assimetria bilateral."
         },
         {
-          "label": "Análise pigmentar vs. vascular",
+          "label": "Análise pigmentar e vascular",
           "value": "Distingue a profundidade da melanina da vermelhidão difusa antes de selecionar filtros de luz."
         },
         {
@@ -194,8 +194,8 @@
       "boardLink": "Porque importa a certificação de especialista com 11 anos de formação"
     },
     "devices": {
-      "title": "{count} sistemas médicos e skin boosters, um diagnóstico",
-      "intro": "Dispositivos médicos, skin boosters injetáveis e cuidados dermatológicos, cada um selecionado pela profundidade que alcança. Abra qualquer tratamento para consultar parâmetros, protocolo e cuidados posteriores.",
+      "title": "{count} sistemas médicos e revitalizantes cutâneos, um diagnóstico",
+      "intro": "Dispositivos médicos, revitalizantes cutâneos injetáveis e cuidados dermatológicos, cada um selecionado pela profundidade que alcança. Abra qualquer tratamento para consultar parâmetros, protocolo e cuidados posteriores.",
       "directoryLink": "Diretório completo de tratamentos",
       "filterAria": "Filtrar tratamentos por categoria",
       "showingCount": "A mostrar {count} tratamentos",
@@ -218,10 +218,10 @@
     "journalPreview": {
       "title": "Da sala de consulta em Seul",
       "introBefore": "Artigos das nossas dermatologistas, originalmente redigidos para pacientes em coreano no ",
-      "naverBlogLabel": "Naver Blog",
+      "naverBlogLabel": "Blogue da Naver",
       "introAfter": " da clínica, depois adaptados para {language} e revistos medicamente antes da publicação.",
       "allLink": "Todos os artigos do jornal",
-      "featuredColumnBadge": "Artigo médico em destaque · Sincronização Naver Blog · "
+      "featuredColumnBadge": "Artigo médico em destaque · Sincronizado com o blogue da Naver · "
     },
     "visitFaq": {
       "title": "Antes da sua visita",
@@ -233,7 +233,7 @@
       "directionsLink": "Direções e estacionamento"
     },
     "concierge": {
-      "ariaLabel": "Contactar o concierge",
+      "ariaLabel": "Contactar a equipa de atendimento",
       "title": "Vai visitar Seul em breve?",
       "lead": "Escreva-nos antes da sua viagem e a nossa equipa de atendimento coordenará o seu diagnóstico em função das datas da sua estadia.",
       "emblemAlt": "O emblema BOMÉ embutido no pavimento em terrazzo",
@@ -318,7 +318,7 @@
     "sealCaption": "Selo oficial de especialista da AKD",
     "referencePrefix": "Referência:",
     "referenceLinkText": "Associação de Dermatologistas da Coreia (akd.or.kr)",
-    "compareTitle": "Dermatologista especialista vs. médico generalista",
+    "compareTitle": "Diferenças entre dermatologista e médico generalista",
     "compareLead": "Embora qualquer médico generalista na Coreia possa abrir uma clínica estética, a certificação de especialidade garante o domínio do diagnóstico patológico completo aliado à calibração médica dos equipamentos.",
     "colCriterion": "Critério clínico",
     "colGeneral": "Médico generalista (não especialista)",
@@ -371,10 +371,10 @@
         "detail": "Após exames nacionais altamente seletivos, dois anos de ciências pré-clínicas (anatomia, fisiologia, bioquímica) e quatro anos de rotações clínicas hospitalares."
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · Exame KMLE",
         "sub": "의사 국가시험",
         "title": "Exame Nacional de Licenciamento",
-        "detail": "A aprovação no Korean Medical Licensing Examination (KMLE) confere habilitação legal para exercer medicina geral."
+        "detail": "A aprovação no exame nacional de habilitação médica da Coreia do Sul (KMLE) permite exercer legalmente medicina geral."
       },
       {
         "step": "03 · 1 ano",
@@ -389,7 +389,7 @@
         "detail": "Quatro anos de internato da especialidade dedicado exclusivamente à biologia cutânea, dermatopatologia, doenças inflamatórias, oncologia cirúrgica e física do laser."
       },
       {
-        "step": "05 · Top ~2%",
+        "step": "05 · Cerca de 2%",
         "sub": "피부과 전문의 시험",
         "title": "Certificação de Especialidade",
         "detail": "A aprovação no exame nacional da especialidade atribui a qualificação oficial de Dermatologista Especialista (피부과전문의), detida por cerca de 2% dos médicos na Coreia."
@@ -423,7 +423,7 @@
       {
         "title": "Planos individualizados",
         "korean": "개인별 맞춤 치료 설계",
-        "detail": "Os planos tecidulares, a espessura dérmica e o estado da barreira cutânea ditam os parâmetros de energia, a seleção de skin boosters e os intervalos de recuperação, em vez de pacotes padronizados."
+        "detail": "Os planos tecidulares, a espessura dérmica e o estado da barreira cutânea ditam os parâmetros de energia, a seleção de revitalizantes cutâneos e os intervalos de recuperação, em vez de pacotes padronizados."
       },
       {
         "title": "Resultados documentados",
@@ -455,7 +455,7 @@
   },
   "treatmentsPage": {
     "title": "Tratamentos escolhidos pela profundidade, não por tendências",
-    "lead": "{count} sistemas médicos e skin boosters, cada um ajustado à camada do rosto que alcança. O seu plano só é definido após a Dra. Hyun-jung Kwon ou a Dra. Soo-yi Choi, ambas dermatologistas certificadas, examinarem a sua pele presencialmente.",
+    "lead": "{count} sistemas médicos e revitalizantes cutâneos, cada um ajustado à camada do rosto que alcança. O seu plano só é definido após a Dra. Hyun-jung Kwon ou a Dra. Soo-yi Choi, ambas dermatologistas certificadas, examinarem a sua pele presencialmente.",
     "feesLink": "Consultar tabela de preços internacionais (KRW, IVA incluído)",
     "directoryAria": "Diretório de tratamentos",
     "depthTitle": "Comece antes pela camada anatómica",
@@ -568,7 +568,7 @@
     },
     "inquireAction": "Consultar",
     "policyTitle": "Diagnóstico primeiro, orçamento escrito antes do tratamento",
-    "policyLead": "A mesma unidade listada não se adequa a todos os rostos. O número de disparos, o volume de preenchimento e a aplicação de skin boosters são definidos apenas depois de uma dermatologista certificada examinar a espessura cutânea, a mímica facial e o historial clínico.",
+    "policyLead": "A mesma unidade listada não se adequa a todos os rostos. O número de disparos, o volume de preenchimento e a aplicação de revitalizantes cutâneos são definidos apenas depois de uma dermatologista certificada examinar a espessura cutânea, a mímica facial e o historial clínico.",
     "policyBody": "Os procedimentos que variam consoante o número de lesões ou o protocolo personalizado, incluindo remoção com laser de CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine e HydraFacial MD, são orçamentados individualmente na consulta.",
     "askQuoteCta": "Pedir informação sobre orçamento",
     "browseTreatmentsLink": "Explorar todos os tratamentos",

@@ -191,6 +191,7 @@ function pickTreatment(d) {
   return {
     slug: d.slug,
     name: d.name,
+    manufacturer: d.manufacturer,
     shortTagline: d.shortTagline,
     headlineSummary: d.headlineSummary,
     ...(d.editorialHeadline ? { editorialHeadline: d.editorialHeadline } : {}),

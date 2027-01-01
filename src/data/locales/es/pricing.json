@@ -202,27 +202,27 @@
         },
         {
           "id": "velvet-therapy",
-          "name": "Velvet Therapy",
+          "name": "Terapia de efecto aterciopelado",
           "unit": "1 sesión"
         },
         {
           "id": "obagi-peel",
-          "name": "Obagi Peel",
+          "name": "Exfoliación Obagi",
           "unit": "1 sesión"
         },
         {
           "id": "pink-peel",
-          "name": "Pink Peel",
+          "name": "Exfoliación rosa",
           "unit": "1 sesión"
         },
         {
           "id": "pumpkin-peel",
-          "name": "Pumpkin Peel",
+          "name": "Exfoliación de calabaza",
           "unit": "1 sesión"
         },
         {
           "id": "black-peel",
-          "name": "Black Peel",
+          "name": "Exfoliación negra",
           "unit": "1 sesión"
         },
         {

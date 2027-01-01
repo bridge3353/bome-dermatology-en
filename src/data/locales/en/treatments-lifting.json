@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "Imaging-Guided Ultrasound Lifting",
       "headlineSummary": "Explore Ultherapy PRIME at BOMÉ Dermatologic Clinic in Apgujeong, Seoul, for gradual, nonsurgical lifting when mild to moderate laxity changes the brow or neck contour.",
       "editorialHeadline": "Real-Time Visualized Microfocused Ultrasound Lifting in Apgujeong, Seoul",
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "Monopolar RF for Skin Firmness",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, a cheek that creases easily and a hollow cheek call for different plans. Thermage FLX may help when reduced skin firmness accounts for the fine folds.",
       "editorialHeadline": "Thermage FLX for Fine Wrinkles and Skin Laxity in Apgujeong, Seoul",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "Filtered Light for Sun Spots and Redness",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, the first decision is whether a brown spot or a red vessel is suitable for light treatment. The diagnosis guides filter choice and the areas to leave untreated.",
       "editorialHeadline": "BBL HERO for Sun Spots and Facial Redness in Apgujeong, Seoul",
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "Contact Dielectric Heating",
       "headlineSummary": "BOMÉ Dermatologic Clinic considers Alltite for patients who prefer a needle-free approach to fine creasing and lower-face softness. The examination includes skin recoil, barrier health and tolerance of heat.",
       "editorialHeadline": "Alltite for Cheek and Lower-Face Firmness in Apgujeong, Seoul",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "Synchronized RF and Facial Muscle Stimulation",
       "headlineSummary": "BOMÉ Dermatologic Clinic evaluates the brow and cheek at rest and in motion before considering EMFACE. How the two sides move can matter as much as the position seen in a single photograph.",
       "editorialHeadline": "EMFACE for Brow and Midface Assessment in Apgujeong, Seoul",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "Acoustic Shockwave System",
       "shortTagline": "External Acoustic Shock Waves",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, patients concerned about heat exposure can discuss Ole Wave for selected lower-face contours. Local tenderness and the reason for the change in jawline shape guide that discussion.",
       "editorialHeadline": "Ole Wave and Nonthermal Lower-Face Care in Apgujeong, Seoul",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "Cooled Pen HIFU for Narrow Contours",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, a small pocket of lower-cheek laxity may warrant a more limited treatment map. CoolSoniq offers a round contact tip for curved areas where a larger handpiece is difficult to seat.",
       "editorialHeadline": "CoolSoniq Pen HIFU for Selected Cheek Contours in Apgujeong, Seoul",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "Fractional RF or Non-Invasive RF and Ultrasound",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, an EXION consultation starts with the texture of the cheek. Enlarged pores accompanied by mild laxity, oily pores and depressed acne scars can each lead to a different treatment plan.",
       "editorialHeadline": "BTL EXION for Enlarged Pores, Acne Scars and Mild Laxity in Apgujeong, Seoul",

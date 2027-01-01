@@ -247,7 +247,7 @@
   "protocols": [
     {
       "slug": "bome-architecture-lift",
-      "name": "BOMÉ Architecture Lift",
+      "name": "Lifting Architecture BOMÉ",
       "subtitle": "Planification du contour guidée par imagerie",
       "focusArea": "Tiers inférieur du visage et cou",
       "summary": "Une évaluation et un protocole par étapes pour le relâchement visible.",
@@ -261,7 +261,7 @@
     },
     {
       "slug": "bome-needle-free-contour",
-      "name": "BOMÉ Needle-Free Contour",
+      "name": "Contour sans aiguille BOMÉ",
       "subtitle": "Évaluation cutanée et musculaire",
       "focusArea": "Visage",
       "summary": "Options appliquées en surface, sélectionnées selon la préoccupation dominante.",
@@ -275,7 +275,7 @@
     },
     {
       "slug": "bome-barrier-tone-reset",
-      "name": "BOMÉ Barrier & Tone Reset",
+      "name": "Rééquilibrage Barrière et Teint BOMÉ",
       "subtitle": "Prise en charge graduée de la sensibilité et des dyschromies",
       "focusArea": "Teint et barrière cutanée",
       "summary": "Un plan guidé par l'examen qui traite l'irritation avant d'envisager la lumière.",
@@ -289,7 +289,7 @@
     },
     {
       "slug": "bome-autologous-cellular",
-      "name": "BOMÉ Autologous Cellular",
+      "name": "Protocole Cellulaire Autologue BOMÉ",
       "subtitle": "Préparation plaquettaire autologue",
       "focusArea": "Qualité de la peau",
       "summary": "Une consultation portant sur la préparation d'un concentré plaquettaire issu du propre sang du patient.",

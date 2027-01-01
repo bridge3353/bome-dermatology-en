@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "Lifting Ultrasound dengan Panduan Pencitraan",
       "headlineSummary": "Kenali Ultherapy PRIME di BOMÉ Dermatologic Clinic, Apgujeong, Seoul, untuk lifting nonbedah yang bertahap ketika kekenduran ringan hingga sedang mengubah kontur alis atau leher.",
       "editorialHeadline": "Lifting Ultrasound Mikrofokus dengan Visualisasi Real-Time di Apgujeong, Seoul",
@@ -23,8 +24,8 @@
             "value": "Visualisasi ultrasound langsung DeepSEE"
           },
           {
-            "label": "Downtime",
-            "value": "Downtime sosial minimal"
+            "label": "Waktu pemulihan",
+            "value": "Waktu pemulihan sosial minimal"
           }
         ]
       },
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "RF Monopolar untuk Kekencangan Kulit",
       "headlineSummary": "Di BOMÉ Dermatologic Clinic, pipi yang mudah berkerut dan pipi yang cekung memerlukan rencana yang berbeda. Thermage FLX dapat membantu bila berkurangnya kekencangan kulit menjadi penyebab lipatan halus.",
       "editorialHeadline": "Thermage FLX untuk Kerutan Halus dan Kekenduran Kulit di Apgujeong, Seoul",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "Cahaya Terfilter untuk Flek Matahari dan Kemerahan",
       "headlineSummary": "Di BOMÉ Dermatologic Clinic, keputusan pertama adalah apakah bercak cokelat atau pembuluh darah merah tersebut cocok untuk terapi cahaya. Diagnosis menentukan pemilihan filter dan area yang tidak diterapi.",
       "editorialHeadline": "BBL HERO untuk Flek Matahari dan Kemerahan Wajah di Apgujeong, Seoul",
@@ -660,7 +663,7 @@
       },
       "clinicalIllustrations": {
         "mechanismAlt": "Handpiece BBL HERO dengan pendinginan kontak safir yang meluncur di atas kulit, sementara filter spektral pigmen 515–560 nm dan vaskular 590+ nm menargetkan kromofor yang berbeda.",
-        "mechanismCaption": "Smart Filter yang dapat diganti memisahkan panjang gelombang pigmen dan vaskular di bawah pendinginan kontak safir yang berkelanjutan."
+        "mechanismCaption": "Filter cerdas yang dapat diganti memisahkan panjang gelombang pigmen dan vaskular di bawah pendinginan kontak safir yang berkelanjutan."
       },
       "sessionTime": "15–45 menit (tergantung area)",
       "downtime": "Dapat timbul kemerahan sementara dan penggelapan pada bercak yang diterapi.",
@@ -691,10 +694,10 @@
       ],
       "mechanismTitle": "Cahaya terfilter untuk pigmen dan pembuluh darah",
       "mechanismSubtitle": "Batas spektrum, durasi pulsa, dan pendinginan permukaan",
-      "mechanismDescription": "Setiap Smart Filter memblokir sebagian spektrum cahaya. Nilai batas seperti 515, 560, atau 590 nm menandai tepi bawah suatu rentang panjang gelombang. Melanin dan hemoglobin sama-sama dapat menyerap cahaya dalam rentang tersebut. Durasi pulsa dan energi memengaruhi pemanasan pada target dan kulit di sekitarnya. Jendela safir yang didinginkan membantu membatasi panas permukaan.",
+      "mechanismDescription": "Setiap filter cerdas memblokir sebagian spektrum cahaya. Nilai batas seperti 515, 560, atau 590 nm menandai tepi bawah suatu rentang panjang gelombang. Melanin dan hemoglobin sama-sama dapat menyerap cahaya dalam rentang tersebut. Durasi pulsa dan energi memengaruhi pemanasan pada target dan kulit di sekitarnya. Jendela safir yang didinginkan membantu membatasi panas permukaan.",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "Filter Cerdas",
           "targetLayer": "Lesi berpigmen dan vaskular",
           "spec": "Batas spektrum yang dapat diganti",
           "purpose": "Memilih rentang panjang gelombang sesuai keluhan yang terdiagnosis."
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "Pemanasan Dielektrik Kontak",
       "headlineSummary": "BOMÉ Dermatologic Clinic mempertimbangkan Alltite bagi pasien yang menginginkan pendekatan tanpa jarum untuk kerutan halus dan wajah bawah yang mulai melunak. Pemeriksaan mencakup daya lenting kulit, kesehatan skin barrier, dan toleransi terhadap panas.",
       "editorialHeadline": "Alltite untuk Kekencangan Pipi dan Wajah Bawah di Apgujeong, Seoul",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF Tersinkronisasi dan Stimulasi Otot Wajah",
       "headlineSummary": "BOMÉ Dermatologic Clinic mengevaluasi alis dan pipi saat rileks maupun bergerak sebelum mempertimbangkan EMFACE. Cara kedua sisi bergerak dapat sama pentingnya dengan posisi yang terlihat dalam satu foto.",
       "editorialHeadline": "EMFACE untuk Penilaian Alis dan Wajah Tengah di Apgujeong, Seoul",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "Sistem Gelombang Kejut Akustik",
       "shortTagline": "Gelombang Kejut Akustik Eksternal",
       "headlineSummary": "Di BOMÉ Dermatologic Clinic, pasien yang mengkhawatirkan paparan panas dapat mendiskusikan Ole Wave untuk kontur wajah bawah tertentu. Nyeri tekan lokal dan penyebab perubahan bentuk garis rahang menjadi panduan diskusi tersebut.",
       "editorialHeadline": "Ole Wave dan Perawatan Wajah Bawah Nontermal di Apgujeong, Seoul",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "HIFU Pena Berpendingin untuk Kontur Sempit",
       "headlineSummary": "Di BOMÉ Dermatologic Clinic, kantung kecil kekenduran pada pipi bawah mungkin memerlukan peta terapi yang lebih terbatas. CoolSoniq menawarkan tip kontak bulat untuk area melengkung tempat handpiece yang lebih besar sulit menempel.",
       "editorialHeadline": "HIFU Pena CoolSoniq untuk Kontur Pipi Tertentu di Apgujeong, Seoul",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF Fraksional atau RF dan Ultrasound Noninvasif",
       "headlineSummary": "Di BOMÉ Dermatologic Clinic, konsultasi EXION diawali dengan tekstur pipi. Pori-pori membesar disertai kekenduran ringan, pori-pori berminyak, dan bekas jerawat cekung masing-masing dapat mengarah pada rencana terapi yang berbeda.",
       "editorialHeadline": "BTL EXION untuk Pori-Pori Membesar, Bekas Jerawat, dan Kekenduran Ringan di Apgujeong, Seoul",
@@ -2026,7 +2034,7 @@
             "value": "Microneedling RF monopolar terkendali AI"
           },
           {
-            "label": "Extended mode",
+            "label": "Mode diperluas",
             "value": "Perluasan efek termal opsional"
           },
           {
@@ -2068,7 +2076,7 @@
       ],
       "mechanismTitle": "Kedalaman jarum vs. jangkauan termal",
       "mechanismSubtitle": "RF monopolar fraksional, extended mode opsional, dan aplikator permukaan terpisah",
-      "mechanismDescription": "EXION Fractional RF menggunakan penghantaran energi terkendali AI melalui susunan jarum berlapis emas. Resistansi jaringan menghasilkan zona panas kecil di sekitar jarum. Extended mode dapat membawa efek termal melampaui kedalaman penusukan untuk target pengencangan tertentu. Dengan handpiece noninvasif, RF dan ultrasound terarah menghantarkan energi melalui permukaan tanpa membentuk saluran jarum.",
+      "mechanismDescription": "EXION Fractional RF menggunakan penghantaran energi terkendali AI melalui susunan jarum berlapis emas. Resistansi jaringan menghasilkan zona panas kecil di sekitar jarum. Mode diperluas dapat membawa efek termal melampaui kedalaman penusukan untuk target pengencangan tertentu. Dengan handpiece noninvasif, RF dan ultrasound terarah menghantarkan energi melalui permukaan tanpa membentuk saluran jarum.",
       "depthOrTipSpecs": [
         {
           "label": "EXION Fractional RF",
@@ -2077,7 +2085,7 @@
           "purpose": "Menyesuaikan kedalaman jarum dan energi RF monopolar menurut area."
         },
         {
-          "label": "Extended mode",
+          "label": "Mode diperluas",
           "targetLayer": "Target termal dalam terpilih",
           "spec": "Perluasan termal opsional",
           "purpose": "Memperluas pemanasan melampaui kedalaman jarum bila anatomi memungkinkan."
@@ -2096,7 +2104,7 @@
         },
         {
           "title": "Perluasan termal selektif",
-          "description": "Extended mode dapat dihilangkan pada area tempat pemanasan lebih dalam tidak diinginkan."
+          "description": "Mode diperluas dapat dihilangkan pada area tempat pemanasan lebih dalam tidak diinginkan."
         },
         {
           "title": "Opsi permukaan terpisah",
@@ -2266,7 +2274,7 @@
         },
         {
           "question": "Apakah extended mode berarti jarum masuk lebih dalam ke kulit saya?",
-          "answer": "Kedalaman penusukan jarum dan jangkauan termal adalah dua hal berbeda. Extended mode dapat memperluas pemanasan melampaui ujung jarum. Tanyakan mengapa pemanasan lebih dalam akan bermanfaat pada area yang direncanakan, terutama bila pipi Anda tipis."
+          "answer": "Kedalaman penusukan jarum dan jangkauan termal adalah dua hal berbeda. Mode diperluas dapat memperluas pemanasan melampaui ujung jarum. Tanyakan mengapa pemanasan lebih dalam akan bermanfaat pada area yang direncanakan, terutama bila pipi Anda tipis."
         },
         {
           "question": "Apakah EXION sesuai bila pori-pori saya tampak lebih besar di siang hari?",

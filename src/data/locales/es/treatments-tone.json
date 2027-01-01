@@ -2,7 +2,8 @@
   "treatments": [
     {
       "slug": "zimmer-gps3",
-      "name": "Zimmer Biomet GPS 3 System",
+      "name": "Sistema Zimmer Biomet GPS 3",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "Preparación de plasma rico en plaquetas en consulta",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, una consulta de PRP comienza con la alteración cutánea concreta. La Dra. Kwon valora qué puede aportar un concentrado plaquetario antes de que usted acepte una extracción de sangre.",
       "editorialHeadline": "Preparación de PRP autólogo en Apgujeong, Seúl",
@@ -232,17 +233,17 @@
         "limitationsNote": "Zimmer Biomet señala que el PRP preparado con este dispositivo no ha sido evaluado para indicaciones clínicas. Las revisiones sobre PRP facial indican baja certeza para varios resultados. El kit no establece una indicación estética.",
         "sources": [
           {
-            "label": "GPS® III Platelet Concentration System",
+            "label": "Sistema de concentración de plaquetas GPS® III",
             "publisher": "Zimmer Biomet",
             "context": "Preparación en el punto de atención, composición del concentrado y límites de las declaraciones del dispositivo."
           },
           {
-            "label": "Facial PRP overview of systematic reviews, PMID 38557322",
+            "label": "Síntesis de revisiones sistemáticas sobre el PRP facial, PMID 38557322",
             "publisher": "PubMed",
             "context": "Calidad de los estudios e incertidumbre sobre el beneficio añadido en procedimientos combinados."
           },
           {
-            "label": "Blood tests",
+            "label": "Análisis de sangre",
             "publisher": "NHS",
             "context": "Qué esperar en el lugar de punción tras una extracción de sangre."
           }
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "Fotografía facial 3D portátil",
       "headlineSummary": "La Clínica Dermatológica BOMÉ utiliza fotografía VECTRA H2 para documentar la forma facial en reposo, comparar asimetrías y revisar cambios en la proyección de mejillas o mandíbula a lo largo del tiempo.",
       "editorialHeadline": "Imagen del contorno facial VECTRA H2 en Apgujeong, Seúl",
@@ -498,17 +500,17 @@
         "limitationsNote": "La expresión, la postura, las referencias ocultas y la alineación influyen en las estimaciones. Un cambio en el volumen superficial no demuestra pérdida de grasa, profundidad tisular ni la causa de una asimetría.",
         "sources": [
           {
-            "label": "VECTRA H2 3D Imaging System brochure",
+            "label": "Folleto del sistema de imagen 3D VECTRA H2",
             "publisher": "Canfield Scientific",
             "context": "Cámara portátil, distancia de captura y prestaciones de imagen facial."
           },
           {
-            "label": "VECTRA H2 periocular measurement validation, PMID 35360740",
+            "label": "Validación de las mediciones perioculares con VECTRA H2, PMID 35360740",
             "publisher": "PubMed",
             "context": "Mediciones repetidas alrededor de los ojos bajo condiciones estandarizadas. La precisión varía según región y medida."
           },
           {
-            "label": "Ultherapy PRIME treatment information",
+            "label": "Información sobre el tratamiento con Ultherapy PRIME",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Uso de fotografía de referencia y ecografía DeepSEE en directo para cuestiones clínicas distintas."
           }
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "Inyección multiaguja dosificada",
       "headlineSummary": "La Clínica Dermatológica BOMÉ evalúa primero el producto inyectable propuesto. Después, la dermatóloga valora si un cabezal multiaguja motorizado se adapta al área de tratamiento, a la formulación y a la profundidad prevista.",
       "editorialHeadline": "Dermashine Pro para administración intradérmica en Apgujeong, Seúl",
@@ -775,17 +778,17 @@
         "limitationsNote": "Las especificaciones del dispositivo describen la administración. La evidencia de un inyectable no establece el efecto ni la seguridad de otro producto administrado con el mismo cabezal.",
         "sources": [
           {
-            "label": "Dermashine PRO product specifications",
+            "label": "Especificaciones técnicas de Dermashine PRO",
             "publisher": "Huons Meditech",
             "context": "Inyección motorizada, sensor de presión y cartucho de nueve agujas."
           },
           {
-            "label": "Dermashine Pro treatment information",
+            "label": "Información sobre el tratamiento con Dermashine Pro",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Revisión de la formulación, consentimiento independiente y marcas cutáneas esperadas."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Rellenos dérmicos (rellenos de tejidos blandos)",
             "publisher": "U.S. FDA",
             "context": "Signos vasculares de alarma urgentes en inyecciones de relleno. Los riesgos varían según el inyectable elegido."
           }
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "Ultrasonido de doble frecuencia para piel reactiva",
       "headlineSummary": "La Clínica Dermatológica BOMÉ valora el ultrasonido de contacto para piel seca y reactiva y confort tras procedimientos después de que la dermatóloga revise la barrera cutánea y la causa del enrojecimiento.",
       "editorialHeadline": "LDM MED para soporte de barrera y cuidado posprocedimiento en Apgujeong, Seúl",
@@ -1052,12 +1056,12 @@
         "limitationsNote": "Un estudio pequeño sobre ultrasonido de doble frecuencia evaluó el enrojecimiento y la pérdida de agua en personas con rosácea o acné; no permite predecir la recuperación tras BBL ni establecer una pauta universal de LDM.",
         "sources": [
           {
-            "label": "LDM MED technical data",
+            "label": "Ficha técnica de LDM MED",
             "publisher": "Wellcomet",
             "context": "Cabezales disponibles, pares de frecuencia y proporciones variables de frecuencia."
           },
           {
-            "label": "Dual-frequency ultrasound for facial erythema, PMID 33670631",
+            "label": "Ultrasonido de doble frecuencia para el eritema facial, PMID 33670631",
             "publisher": "PubMed",
             "context": "Estudio de 26 participantes que midió eritema y pérdida transepidérmica de agua."
           },
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Oxigenoterapia facial Astrodom",
+      "manufacturer": "Sistema de oxígeno medicinal Astrodom",
       "shortTagline": "Oxígeno en la superficie facial para visitas de recuperación",
       "headlineSummary": "La Clínica Dermatológica BOMÉ ofrece Astrodom como cuidado superficial opcional para el confort facial. Una visita de recuperación comienza examinando cómo ha respondido la piel al procedimiento previo.",
       "editorialHeadline": "Cuidado facial con oxígeno Astrodom en Apgujeong, Seúl",
@@ -1323,17 +1328,17 @@
         "limitationsNote": "La evidencia del oxígeno tópico cosmético es limitada. Los hallazgos de tratamientos con oxígeno presurizado no demuestran cicatrización más rápida, prevención de infecciones ni menor tiempo de baja con Astrodom.",
         "sources": [
           {
-            "label": "Astrodom Facial Oxygen Therapy treatment information",
+            "label": "Información sobre la oxigenoterapia facial Astrodom",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Aplicación local en superficie y función de cuidado de apoyo en la clínica."
           },
           {
-            "label": "Systematic review of topical oxygen and other facial treatments, PMID 21533984",
+            "label": "Revisión sistemática del oxígeno tópico y otros tratamientos faciales, PMID 21533984",
             "publisher": "PubMed",
             "context": "Límites de la evidencia cosmética publicada. La revisión no evalúa el protocolo de BOMÉ."
           },
           {
-            "label": "Hyperbaric oxygen therapy",
+            "label": "Oxigenoterapia hiperbárica",
             "publisher": "Mayo Clinic",
             "context": "Requisitos de cámara presurizada y oxígeno inhalado para terapia médica hiperbárica."
           }
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "Sistema celular de 16 resonancias",
       "shortTagline": "Cuidado energético de apoyo y valoración de la recuperación",
       "headlineSummary": "La Clínica Dermatológica BOMÉ incluye Tiffany como opción energética de apoyo. Su dermatóloga comprueba cómo cicatriza la piel y explica qué puede ofrecer razonablemente la configuración disponible.",
       "editorialHeadline": "Valoración de Tiffany durante la recuperación cutánea en Apgujeong, Seúl",
@@ -1594,12 +1600,12 @@
         "limitationsNote": "El catálogo clínico no demuestra activación de células madre, cicatrización más rápida ni una profundidad de acción específica. Confirme en consulta el equipo y la evidencia para cada indicación. Una visita de recuperación puede realizarse sin exposición energética.",
         "sources": [
           {
-            "label": "Tiffany treatment listing",
+            "label": "Ficha del tratamiento Tiffany",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Terminología de la clínica, 16 opciones listadas y cobertura local. Esta descripción no aporta datos de resultados clínicos."
           },
           {
-            "label": "LDM MED and Astrodom treatment listings",
+            "label": "Fichas de los tratamientos LDM MED y Astrodom",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Consideraciones sobre equipos y recuperación para las alternativas de la comparativa."
           }
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "Limpieza asistida por fluidos e hidratación tópica",
       "headlineSummary": "La Dra. Kwon selecciona en la Clínica Dermatológica BOMÉ una secuencia de HydraFacial MD de tres pasos combinada con un procedimiento compatible o una sesión independiente de cinco pasos, según la congestión, la sensibilidad y el estado de la barrera cutánea.",
       "editorialHeadline": "HydraFacial MD en Apgujeong, Seúl, como visita combinada o independiente",
@@ -1877,12 +1884,12 @@
             "context": "Combinación de tres pasos de la Dra. Kwon, secuencia independiente de cinco pasos y opciones de concentrado tópico."
           },
           {
-            "label": "Hydrafacial frequently asked questions",
+            "label": "Preguntas frecuentes sobre HydraFacial",
             "publisher": "Hydrafacial",
             "context": "Cabezales Vortex-Fusion, extracción asistida por fluidos e hidratación tópica."
           },
           {
-            "label": "Freedman, hydradermabrasion study, PMID 19146604",
+            "label": "Estudio de Freedman sobre la hidrodermoabrasión, PMID 19146604",
             "publisher": "Journal of Cosmetic Dermatology",
             "context": "Estudio clínico de hidrodermoabrasión con sérum antioxidante bajo un protocolo de investigación específico."
           }

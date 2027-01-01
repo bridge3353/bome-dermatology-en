@@ -319,6 +319,7 @@ export function getTreatmentDevices(locale: LocaleCode): TreatmentDevice[] {
     return {
       ...device,
       name: ov.name ?? device.name,
+      manufacturer: ov.manufacturer ?? device.manufacturer,
       shortTagline: ov.shortTagline ?? device.shortTagline,
       headlineSummary: ov.headlineSummary ?? device.headlineSummary,
       editorialHeadline: ov.editorialHeadline ?? device.editorialHeadline,

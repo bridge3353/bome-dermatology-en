@@ -25,7 +25,7 @@
 | --- | --- | ---: | --- |
 | Ultherapy PRIME | 100 импульсов | KRW 400,000 | [Процедуры](./ru/treatments/ultherapy-prime/) |
 | Ultherapy PRIME | 600 импульсов | KRW 2,000,000 | [Процедуры](./ru/treatments/ultherapy-prime/) |
-| Ultherapy PRIME | 1,000 импульсов | KRW 3,000,000 | [Процедуры](./ru/treatments/ultherapy-prime/) |
+| Ultherapy PRIME | 1 000 импульсов | KRW 3,000,000 | [Процедуры](./ru/treatments/ultherapy-prime/) |
 | Ultherapy PRIME для области вокруг глаз | 200 импульсов | KRW 700,000 | [Процедуры](./ru/treatments/ultherapy-prime/) |
 | Thermage FLX | 600 импульсов | KRW 2,500,000 | [Процедуры](./ru/treatments/thermage-flx/) |
 | Thermage FLX для области вокруг глаз | 450 импульсов | KRW 1,500,000 | [Процедуры](./ru/treatments/thermage-flx/) |

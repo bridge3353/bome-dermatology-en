@@ -3,6 +3,7 @@
     {
       "slug": "hilowave",
       "name": "Hilowave",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "Ácido hialurónico de dos pesos moleculares para un sostén suave de las mejillas",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave original cuando una depresión amplia y superficial interrumpe el contorno de la mejilla y la piel también se siente seca.",
       "editorialHeadline": "Hilowave para depresiones de la zona media de la mejilla e hidratación en Apgujeong, Seúl",
@@ -274,6 +275,7 @@
     {
       "slug": "hilowave-id",
       "name": "Hilowave ID",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "AH intradérmico para hidratación superficial",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave ID para piel seca con pliegues finos cuando las mejillas ya tienen suficiente proyección y se desea una recuperación visible breve.",
       "editorialHeadline": "Bioestimulador Hilowave ID para piel deshidratada en Apgujeong, Seúl",
@@ -545,6 +547,7 @@
     {
       "slug": "re2o",
       "name": "Elravie Re2O",
+      "manufacturer": "L&C Bio",
       "shortTagline": "Matriz dérmica de donante para la textura cutánea",
       "headlineSummary": "La Clínica Dermatológica BOMÉ estudia si la pérdida de sostén dérmico contribuye a los poros visibles o las líneas finas antes de plantear Re2O, una matriz de piel humana donada.",
       "editorialHeadline": "Elravie Re2O para piel fina de las mejillas y pliegues finos en Apgujeong, Seúl",
@@ -821,6 +824,7 @@
     {
       "slug": "re2o-fine",
       "name": "Elravie Re2O Fine",
+      "manufacturer": "L&C Bio / Humedix",
       "shortTagline": "Matriz dérmica micronizada para piel periocular fina",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, la consulta sobre ojeras comienza por identificar cuánto contribuyen el contorno, la piel fina, el pigmento o los vasos visibles al oscurecimiento.",
       "editorialHeadline": "Re2O Fine para líneas perioculares y sombras bajo los ojos en Apgujeong, Seúl",
@@ -1092,12 +1096,13 @@
     {
       "slug": "laetigen-eye",
       "name": "Laetigen Eye",
+      "manufacturer": "Dmed",
       "shortTagline": "Atelocolágeno tipo I (1 cc) para piel periocular fina",
-      "headlineSummary": "En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1.0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1,0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.",
       "editorialHeadline": "Laetigen Eye, tratamiento de colágeno para líneas finas bajo los ojos en Gangnam, Seúl",
       "directAnswer": {
-        "question": "¿Qué es Laetigen Eye y cuánto cuesta?",
-        "answer": "Laetigen Eye (1.0 mL / 1 cc) es un revitalizante inyectable de atelocolágeno tipo I fabricado por Dmed para la piel fina periocular, autorizado por el MFDS coreano como dispositivo de clase 4. A diferencia de los bioestimuladores que dependen exclusivamente de la neocolagénesis tardía, aporta directamente a la dermis colágeno purificado de triple hélice. En BOMÉ la tarifa internacional estándar es de KRW 250,000 por 1 cc (IVA del 10% incluido).",
+        "question": "¿Qué es Laetigen Eye y cómo actúa sobre las líneas finas bajo los ojos?",
+        "answer": "Laetigen Eye (1,0 mL / 1 cc) es un revitalizante cutáneo inyectable de atelocolágeno de tipo I fabricado por Dmed para la piel fina del contorno de los ojos. El MFDS de Corea del Sur lo ha autorizado como dispositivo médico de clase 4. A diferencia de los bioestimuladores que dependen exclusivamente de la formación gradual de nuevo colágeno, aporta colágeno purificado de triple hélice directamente a la dermis. Se presenta en una jeringa precargada de 1,0 mL. Tras la valoración médica, se ajusta la dosis para la piel delicada bajo los ojos o alrededor de la boca.",
         "quickFacts": [
           {
             "label": "Material activo",
@@ -1105,11 +1110,11 @@
           },
           {
             "label": "Volumen",
-            "value": "Jeringa periocular específica de 1.0 mL (1 cc)"
+            "value": "Jeringa específica para la zona periocular de 1,0 mL (1 cc)"
           },
           {
-            "label": "Tarifa publicada",
-            "value": "KRW 250,000 por 1 cc (IVA del 10% incluido)"
+            "label": "Zona de aplicación",
+            "value": "Piel bajo los ojos y piel fina alrededor de la boca"
           },
           {
             "label": "Situación regulatoria",
@@ -1123,7 +1128,7 @@
       "recommendedCycle": "Suele revisarse a intervalos de 4 semanas antes de repetir",
       "overview": [
         "Las líneas finas bajo el párpado inferior se comportan de forma distinta a la pérdida de volumen de las mejillas o la pigmentación marrón. Estirar suavemente la piel y comparar la luz frontal y oblicua ayuda a la Dra. Kwon a distinguir los pliegues dérmicos finos de las sombras del surco lagrimal o los vasos visibles.",
-        "Laetigen Eye contiene atelocolágeno porcino tipo I purificado al que se eliminan las regiones telopeptídicas inmunógenas durante el procesamiento. Su jeringa de 1.0 mL se adapta a zonas estrechas y delicadas como el párpado inferior o los pliegues periorales finos, a diferencia de la jeringa estándar Laetigen de 2.0 mL.",
+        "Laetigen Eye contiene atelocolágeno porcino tipo I purificado al que se eliminan las regiones telopeptídicas inmunógenas durante el procesamiento. Su jeringa de 1,0 mL se adapta a zonas estrechas y delicadas como el párpado inferior o los pliegues periorales finos, a diferencia de la jeringa estándar Laetigen de 2,0 mL.",
         "La reposición de colágeno se dirige a la calidad dérmica y no actúa sobre la melanina ni los compartimentos grasos, por lo que no elimina ojeras pigmentadas ni bolsas prominentes por herniación. La exploración confirma si el aporte dérmico por sí solo responde a su objetivo."
       ],
       "targetIndications": [
@@ -1151,7 +1156,7 @@
         {
           "label": "Jeringa Laetigen Eye",
           "targetLayer": "Dermis superficial a media",
-          "spec": "Precargada con 1.0 mL (1 cc)",
+          "spec": "Precargada con 1,0 mL (1 cc)",
           "purpose": "Aplicación de poco volumen ajustada a la piel fina periocular."
         },
         {
@@ -1205,7 +1210,7 @@
           ],
           [
             "Volumen habitual",
-            "Jeringa periocular de 1.0 mL (1 cc)",
+            "Jeringa periocular de 1,0 mL (1 cc)",
             "Pequeña porción periocular",
             "Área de textura dérmica delimitada"
           ],
@@ -1339,12 +1344,12 @@
       },
       "faqs": [
         {
-          "question": "¿Cuánto cuesta Laetigen Eye en BOMÉ para pacientes internacionales?",
-          "answer": "La tarifa internacional publicada de Laetigen Eye es de KRW 250,000 por 1 cc (jeringa de 1.0 mL), con IVA del 10% incluido. El plan definitivo y las sesiones combinadas se confirman por escrito tras la exploración."
+          "question": "¿Qué se evalúa antes de recomendar Laetigen Eye?",
+          "answer": "En la consulta presencial, la dermatóloga evalúa el grosor de la piel, la tendencia a la hinchazón de los párpados, la pigmentación y los antecedentes de alergias para determinar si es adecuada una sesión de 1,0 mL (1 cc). Las tarifas estándar de todos los procedimientos incluidos en el listado se publican por separado en la página «Tarifas internacionales». El plan de tratamiento definitivo se confirma por escrito tras la exploración."
         },
         {
           "question": "¿En qué se diferencia Laetigen Eye de Laetigen convencional?",
-          "answer": "Laetigen estándar viene en jeringa de 2.0 mL para zonas faciales extensas. Laetigen Eye se formula y presenta en jeringa de 1.0 mL (1 cc) para zonas finas y delicadas como el párpado inferior y las líneas finas periorales."
+          "answer": "Laetigen estándar viene en jeringa de 2,0 mL para zonas faciales extensas. Laetigen Eye se formula y presenta en jeringa de 1,0 mL (1 cc) para zonas finas y delicadas como el párpado inferior y las líneas finas periorales."
         },
         {
           "question": "¿Laetigen Eye es vegano o de origen humano?",
@@ -1363,6 +1368,7 @@
     {
       "slug": "emboless-rejuran",
       "name": "Emboless Rejuran",
+      "manufacturer": "PharmaResearch",
       "shortTagline": "Microinyección regional de polinucleótidos Rejuran",
       "headlineSummary": "La Dra. Kwon desarrolló la técnica Emboless Rejuran de BOMÉ para quienes aplazaban nuevas sesiones de PN por dolor o marcas elevadas persistentes.",
       "editorialHeadline": "Emboless Rejuran y bultitos visibles tras inyecciones en Apgujeong, Seúl",
@@ -1640,6 +1646,7 @@
     {
       "slug": "juvelook",
       "name": "Juvelook",
+      "manufacturer": "VAIM Global",
       "shortTagline": "Estimulación del colágeno con PDLLA para textura cutánea irregular",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon examina la forma, profundidad y movilidad de las cicatrices de acné antes de hablar de Juvelook, la remodelación gradual del colágeno y la posibilidad de nódulos tardíos.",
       "editorialHeadline": "Juvelook para cicatrices atróficas de acné y poros visibles en Apgujeong, Seúl",

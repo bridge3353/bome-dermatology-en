@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "Lifting par ultrasons guidé par l’imagerie",
       "headlineSummary": "Découvrez Ultherapy PRIME à BOMÉ Dermatologic Clinic à Apgujeong, Séoul : un lifting progressif et non chirurgical lorsqu’un relâchement léger à modéré modifie la ligne du sourcil ou du cou.",
       "editorialHeadline": "Lifting Ultherapy PRIME par ultrasons microfocalisés avec visualisation en temps réel à Apgujeong, Séoul",
@@ -158,7 +159,7 @@
         "headers": [
           "Critère clinique",
           "Ultherapy PRIME (MFU-V)",
-          "Thermage FLX (Monopolar RF)",
+          "Thermage FLX (RF monopolaire)",
           "HIFU générique sans visualisation"
         ],
         "rows": [
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "RF monopolaire pour la fermeté de la peau",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, une joue qui se froisse facilement et une joue creusée appellent des plans différents. Thermage FLX peut aider lorsque la perte de fermeté explique les plis fins.",
       "editorialHeadline": "Thermage FLX contre les ridules et le relâchement à Apgujeong, Séoul",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "Lumière filtrée pour les taches solaires et les rougeurs",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la première décision consiste à déterminer si une tache brune ou un vaisseau rouge se prête à un traitement par la lumière. Le diagnostic guide le choix du filtre et les zones à laisser intactes.",
       "editorialHeadline": "BBL HERO pour les taches solaires et rougeurs du visage à Apgujeong, Séoul",
@@ -660,7 +663,7 @@
       },
       "clinicalIllustrations": {
         "mechanismAlt": "Pièce à main BBL HERO à refroidissement par saphir glissant sur la peau, avec les filtres pigmentaire 515–560 nm et vasculaire 590+ nm ciblant des chromophores distincts.",
-        "mechanismCaption": "Des Smart Filters interchangeables séparent les longueurs d’onde pigmentaires et vasculaires sous un refroidissement continu au saphir."
+        "mechanismCaption": "Des filtres intelligents interchangeables séparent les longueurs d’onde pigmentaires et vasculaires sous un refroidissement continu au saphir."
       },
       "sessionTime": "15–45 min (selon la zone)",
       "downtime": "Rougeur temporaire et assombrissement des taches traitées possibles.",
@@ -691,10 +694,10 @@
       ],
       "mechanismTitle": "Lumière filtrée pour le pigment et les vaisseaux",
       "mechanismSubtitle": "Seuils spectraux, durée d’impulsion et refroidissement de surface",
-      "mechanismDescription": "Chaque Smart Filter bloque une partie du spectre. Un seuil de 515, 560 ou 590 nm marque la limite inférieure d’une plage de longueurs d’onde. La mélanine et l’hémoglobine peuvent toutes deux absorber dans cette plage. La durée et l’énergie de l’impulsion influencent l’échauffement de la cible et de la peau voisine. La fenêtre en saphir refroidie aide à limiter la chaleur de surface.",
+      "mechanismDescription": "Chaque filtre intelligent bloque une partie du spectre. Un seuil de 515, 560 ou 590 nm marque la limite inférieure d’une plage de longueurs d’onde. La mélanine et l’hémoglobine peuvent toutes deux absorber dans cette plage. La durée et l’énergie de l’impulsion influencent l’échauffement de la cible et de la peau voisine. La fenêtre en saphir refroidie aide à limiter la chaleur de surface.",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "Filtres intelligents",
           "targetLayer": "Lésions pigmentées et vasculaires",
           "spec": "Seuils spectraux interchangeables",
           "purpose": "Choisir la plage de longueurs d’onde selon la préoccupation diagnostiquée."
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "Chauffage diélectrique de contact",
       "headlineSummary": "BOMÉ Dermatologic Clinic envisage Alltite pour les patients préférant une approche sans aiguille des ridules et du relâchement du bas du visage. L’examen porte sur l’élasticité, la santé de la barrière et la tolérance à la chaleur.",
       "editorialHeadline": "Alltite pour la fermeté des joues et du bas du visage à Apgujeong, Séoul",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF synchronisée et stimulation des muscles du visage",
       "headlineSummary": "BOMÉ Dermatologic Clinic évalue le sourcil et la joue au repos et en mouvement avant d’envisager EMFACE. La façon dont les deux côtés bougent peut compter autant que la position visible sur une seule photo.",
       "editorialHeadline": "EMFACE pour l’évaluation du sourcil et du tiers moyen à Apgujeong, Séoul",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "Système à ondes de choc acoustiques",
       "shortTagline": "Ondes de choc acoustiques externes",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, les patients préoccupés par la chaleur peuvent évoquer Ole Wave pour certains contours du bas du visage. La sensibilité locale et la cause du changement de la mâchoire guident cette discussion.",
       "editorialHeadline": "Ole Wave et soin non thermique du bas du visage à Apgujeong, Séoul",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "HIFU stylo refroidi pour les contours étroits",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, une petite poche de relâchement au bas de la joue peut justifier une carte de traitement plus limitée. CoolSoniq offre un embout de contact rond pour les zones courbes où une pièce à main plus large s’applique mal.",
       "editorialHeadline": "Stylo HIFU CoolSoniq pour certains contours de joue à Apgujeong, Séoul",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF fractionnée ou RF et ultrasons non invasifs",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, une consultation EXION commence par la texture de la joue. Pores dilatés avec léger relâchement, pores gras et cicatrices d’acné en creux peuvent chacun conduire à un plan différent.",
       "editorialHeadline": "BTL EXION pour pores dilatés, cicatrices d’acné et léger relâchement à Apgujeong, Séoul",

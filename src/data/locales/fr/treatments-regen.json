@@ -3,6 +3,7 @@
     {
       "slug": "hilowave",
       "name": "Hilowave",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "AH à double poids moléculaire pour un soutien doux de la joue",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la Dre Kwon envisage Hilowave original lorsqu’un creux large et peu profond rompt le contour de la joue et que la peau est également sèche.",
       "editorialHeadline": "Hilowave pour les creux du milieu de joue et l’hydratation à Apgujeong, Séoul",
@@ -274,6 +275,7 @@
     {
       "slug": "hilowave-id",
       "name": "Hilowave ID",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "AH intradermique pour l’hydratation de surface",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la Dre Kwon envisage Hilowave ID pour une peau sèche finement plissée lorsque la projection des joues suffit et qu’une récupération visible brève est importante.",
       "editorialHeadline": "Skin booster Hilowave ID pour peau déshydratée à Apgujeong, Séoul",
@@ -545,6 +547,7 @@
     {
       "slug": "re2o",
       "name": "Elravie Re2O",
+      "manufacturer": "L&C Bio",
       "shortTagline": "Matrice dermique de donneur pour la texture de la peau",
       "headlineSummary": "BOMÉ Dermatologic Clinic évalue si une perte de soutien dermique contribue aux pores ou ridules avant d’évoquer Re2O, une matrice préparée à partir de peau humaine de donneur.",
       "editorialHeadline": "Elravie Re2O pour peau fine des joues et ridules à Apgujeong, Séoul",
@@ -821,6 +824,7 @@
     {
       "slug": "re2o-fine",
       "name": "Elravie Re2O Fine",
+      "manufacturer": "L&C Bio / Humedix",
       "shortTagline": "Matrice dermique micronisée pour la peau périorbitaire fine",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la première étape d’une consultation du contour des yeux est de déterminer la part du contour, de la peau fine, du pigment ou des vaisseaux dans l’obscurité.",
       "editorialHeadline": "Re2O Fine pour les rides et ombres sous les yeux à Apgujeong, Séoul",
@@ -1092,12 +1096,13 @@
     {
       "slug": "laetigen-eye",
       "name": "Laetigen Eye",
+      "manufacturer": "Dmed",
       "shortTagline": "Atélocollagène de type I (1 cc) pour la peau périorbitaire fine",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, les plis fins de la paupière inférieure sont évalués séparément du pigment et des sillons profonds. Laetigen Eye apporte 1.0 mL d’atélocollagène de type I purifié directement dans une peau délicate choisie.",
       "editorialHeadline": "Booster au collagène Laetigen Eye pour les ridules sous les yeux à Gangnam, Séoul",
       "directAnswer": {
-        "question": "Qu’est-ce que Laetigen Eye et combien coûte-t-il ?",
-        "answer": "Laetigen Eye (1.0 mL / 1 cc) est un skin booster injectable à l’atélocollagène de type I, dispositif de classe 4 autorisé par le MFDS coréen, fabriqué par Dmed pour la peau fine autour des yeux. Contrairement aux biostimulateurs reposant uniquement sur une néocollagenèse différée, il apporte directement au derme un collagène purifié en triple hélice. À BOMÉ, le tarif international standard est de KRW 250,000 par cc (TVA de 10 % incluse).",
+        "question": "Qu’est-ce que Laetigen Eye et comment agit-il sur les ridules sous les yeux ?",
+        "answer": "Laetigen Eye (1.0 mL / 1 cc) est un skin booster injectable à l’atélocollagène de type I, dispositif de classe 4 autorisé par le MFDS coréen, fabriqué par Dmed pour la peau fine autour des yeux. Contrairement aux biostimulateurs reposant uniquement sur une néocollagenèse différée, il apporte directement au derme un collagène purifié en triple hélice. Sa seringue préremplie de 1.0 mL est spécialement dosée pour la peau délicate sous les yeux ou autour de la bouche, après évaluation médicale.",
         "quickFacts": [
           {
             "label": "Principe actif",
@@ -1108,8 +1113,8 @@
             "value": "Seringue de 1.0 mL (1 cc) dédiée aux yeux"
           },
           {
-            "label": "Tarif publié",
-            "value": "KRW 250,000 par cc (TVA 10 % incl.)"
+            "label": "Zone ciblée",
+            "value": "Sous les yeux et peau fine péribuccale"
           },
           {
             "label": "Statut réglementaire",
@@ -1339,8 +1344,8 @@
       },
       "faqs": [
         {
-          "question": "Combien coûte Laetigen Eye chez BOMÉ pour les patients internationaux ?",
-          "answer": "Le tarif international publié de Laetigen Eye est de KRW 250,000 par cc (seringue de 1.0 mL), TVA de 10 % incluse. Les plans définitifs et séances combinées sont confirmés par écrit après examen."
+          "question": "Qu’évalue-t-on avant de recommander Laetigen Eye ?",
+          "answer": "Votre dermatologue évalue en personne l’épaisseur de la peau, la tendance à l’œdème des paupières, la pigmentation et les antécédents allergiques avant de confirmer si une séance de 1.0 mL (1 cc) est appropriée. Les tarifs standard de tous les actes répertoriés sont publiés séparément sur la page des tarifs internationaux, et le plan de traitement définitif est confirmé par écrit après examen."
         },
         {
           "question": "En quoi Laetigen Eye diffère-t-il du Laetigen classique ?",
@@ -1363,6 +1368,7 @@
     {
       "slug": "emboless-rejuran",
       "name": "Emboless Rejuran",
+      "manufacturer": "PharmaResearch",
       "shortTagline": "Micro-injection régionale de polynucléotides Rejuran",
       "headlineSummary": "La Dre Kwon a mis au point la technique Emboless Rejuran de BOMÉ pour les patients qui reportaient une nouvelle séance de PN parce que les injections faisaient mal ou que des papules restaient visibles.",
       "editorialHeadline": "Emboless Rejuran et papules d’injection visibles à Apgujeong, Séoul",
@@ -1640,6 +1646,7 @@
     {
       "slug": "juvelook",
       "name": "Juvelook",
+      "manufacturer": "VAIM Global",
       "shortTagline": "Stimulation du collagène au PDLLA pour une texture irrégulière",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la Dre Kwon examine la forme, la profondeur et la mobilité des cicatrices d’acné avant d’évoquer Juvelook, le remodelage collagénique progressif et le risque de nodules tardifs.",
       "editorialHeadline": "Juvelook pour cicatrices d’acné atrophiques et pores visibles à Apgujeong, Séoul",

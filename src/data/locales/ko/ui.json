@@ -4,7 +4,7 @@
     "shortName": "보메피부과",
     "homeAria": "보메피부과의원 홈",
     "badgeAlt": "대한피부과의사회 공식 피부과전문의 인증 마크",
-    "badgeTitle": "피부과 전문의 · Board-Certified Dermatologist",
+    "badgeTitle": "피부과 전문의",
     "badgeAria": "대한피부과의사회 피부과전문의 인증"
   },
   "metadata": {
@@ -365,31 +365,31 @@
     "pathwayLead": "대한피부과의사회 공식 수련 교육과정에 따라 내과적 피부 질환, 피부외과학, 피부병리학, 레이저 물리학을 아우르는 체계적인 임상 수련을 거칩니다.",
     "pathwaySteps": [
       {
-        "step": "01 · 6 Years",
+        "step": "01 · 6년",
         "sub": "의과대학 6년",
         "title": "의과대학 교육",
         "detail": "예과 2년간 해부학·생리학·생화학 등 기초 의학을 이수하고, 본과 4년간 대학병원 임상 실습 과정을 거칩니다."
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · 의사국시(KMLE)",
         "sub": "의사 국가시험",
         "title": "의사 국가고시 합격",
         "detail": "대한민국 의사 국가시험(KMLE)을 통과하여 일반 의학 진료를 수행할 수 있는 법적 면허를 취득합니다."
       },
       {
-        "step": "03 · 1 Year",
+        "step": "03 · 1년",
         "sub": "인턴 1년",
         "title": "수련병원 인턴 과정",
         "detail": "인증된 수련병원에서 내과, 외과, 소아청소년과, 응급의학과 및 피부과 등 주요 임상과를 1년간 순환 수련합니다."
       },
       {
-        "step": "04 · 4 Years",
+        "step": "04 · 4년",
         "sub": "피부과 전공의 4년",
         "title": "피부과 전공의(레지던트)",
         "detail": "4년간 오직 피부생물학, 피부병리학, 염증성 피부질환, 피부종양 수술 및 레이저 의학만을 집중 수련합니다."
       },
       {
-        "step": "05 · Top ~2%",
+        "step": "05 · 상위 ~2%",
         "sub": "피부과 전문의 시험",
         "title": "피부과전문의 자격 취득",
         "detail": "전문의 자격시험 합격 후 대한민국 전체 의사의 약 2%에 해당하는 공식 피부과전문의 자격을 취득합니다."
@@ -523,9 +523,9 @@
         "sensation": "시술 시 느낌"
       },
       "console": {
-        "badge": "DeepSEE™ Live View",
+        "badge": "DeepSEE™ 실시간 뷰",
         "transducer": "트랜스듀서",
-        "diagnosticScan": "Diagnostic scan",
+        "diagnosticScan": "진단 스캔",
         "imagingRange": "영상 탐색 범위",
         "frequency": "주파수",
         "energy": "에너지",
@@ -601,7 +601,7 @@
       "dailyTextBefore": "자동 연동 파이프라인이 ",
       "dailyTextAfter": " 소식을 확인하여 {cadence} 주기(엄선된 원장님 칼럼 1편)로 업데이트합니다.",
       "lastSynced": "최근 동기화",
-      "pipeline": "Pipeline",
+      "pipeline": "연동 파이프라인",
       "sourcesCaption": "연동된 저널 출처",
       "sourceCol": "출처",
       "typeCol": "유형",
@@ -646,7 +646,7 @@
     "kakaoTitle": "KakaoTalk",
     "kakaoBody": "희망 내원일과 고민 부위를 카카오톡 채널로 남겨주시면 순차적으로 안내해 드립니다.",
     "kakaoCta": "카카오톡 채널 열기",
-    "naverTitle": "Naver Reservation",
+    "naverTitle": "네이버 예약",
     "naverBody": "네이버 예약 캘린더에서 원하시는 진료 시간대를 직접 선택해 예약하실 수 있습니다.",
     "naverCta": "네이버로 예약하기",
     "onlineTitle": "온라인 상담 메모",

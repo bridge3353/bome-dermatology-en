@@ -51,7 +51,7 @@
     "internationalFeesShort": "料金表（税込）",
     "languageLabel": "言語",
     "switchLanguageAria": "ウェブサイトの言語を切り替え",
-    "newNote": "New",
+    "newNote": "新導入",
     "newlyIntroduced": "新規導入",
     "careLabels": {
       "co2-laser": "CO2レーザー",
@@ -371,7 +371,7 @@
         "detail": "難関の入試を経て、基礎医学（解剖学・生理学・生化学）2年間と病院での臨床実習4年間を修了します。"
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · 韓国医師国家試験",
         "sub": "의사 국가시험",
         "title": "韓国医師国家試験",
         "detail": "韓国医師国家試験（KMLE）に合格し、医師としての法的な診療資格を取得します。"
@@ -646,7 +646,7 @@
     "kakaoTitle": "KakaoTalk",
     "kakaoBody": "ご滞在日程とご相談されたいお悩み内容を公式チャンネルへお送りください。",
     "kakaoCta": "カカオトーク公式チャンネルを開く",
-    "naverTitle": "Naver Reservation",
+    "naverTitle": "Naver予約",
     "naverBody": "NAVER予約カレンダーから、ご希望の診療枠を直接お選びいただけます。",
     "naverCta": "NAVERで予約する",
     "onlineTitle": "オンラインお問い合わせ",

@@ -61,7 +61,7 @@
         },
         {
           "id": "eye-ultherapy-prime-200",
-          "name": "Eye Ultherapy PRIME",
+          "name": "Ultherapy PRIME รอบดวงตา",
           "unit": "200 ช็อต"
         },
         {
@@ -71,7 +71,7 @@
         },
         {
           "id": "eye-thermage-flx-450",
-          "name": "Eye Thermage FLX",
+          "name": "Thermage FLX รอบดวงตา",
           "unit": "450 ช็อต"
         },
         {
@@ -187,7 +187,7 @@
         },
         {
           "id": "astrodom-oxygen",
-          "name": "ออกซิเจนบำบัดใบหน้า Astrodom",
+          "name": "บำบัดผิวด้วยออกซิเจน Astrodom",
           "unit": "1 ครั้ง"
         },
         {
@@ -202,27 +202,27 @@
         },
         {
           "id": "velvet-therapy",
-          "name": "Velvet Therapy",
+          "name": "การบำบัด Velvet",
           "unit": "1 ครั้ง"
         },
         {
           "id": "obagi-peel",
-          "name": "Obagi Peel",
+          "name": "ผลัดเซลล์ผิว Obagi",
           "unit": "1 ครั้ง"
         },
         {
           "id": "pink-peel",
-          "name": "Pink Peel",
+          "name": "ผลัดเซลล์ผิว Pink",
           "unit": "1 ครั้ง"
         },
         {
           "id": "pumpkin-peel",
-          "name": "Pumpkin Peel",
+          "name": "ผลัดเซลล์ผิว Pumpkin",
           "unit": "1 ครั้ง"
         },
         {
           "id": "black-peel",
-          "name": "Black Peel",
+          "name": "ผลัดเซลล์ผิว Black",
           "unit": "1 ครั้ง"
         },
         {

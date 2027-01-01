@@ -48,7 +48,10 @@ export function TreatmentHero({ device, locale = 'en' }: { device: TreatmentDevi
             {device.name}
           </h1>
           <p className="mt-3 text-body text-muted">
-            {device.manufacturer} <span lang="ko">· {device.koreanName}</span>
+            <bdi>{device.manufacturer}</bdi>
+            {locale !== 'ko' && device.koreanName && !device.name.includes(device.koreanName) ? (
+              <span lang="ko"> · {device.koreanName}</span>
+            ) : null}
           </p>
           <p className="mt-8 max-w-[38ch] text-lead text-ink">{lead}</p>
           {summary ? <p className="mt-4 max-w-prose text-body text-muted">{summary}</p> : null}

@@ -38,7 +38,7 @@
         }
       ],
       "tags": [
-        "Medical Columns",
+        "医学专栏",
         "vectra-h2",
         "ultherapy-prime",
         "thermage-flx"
@@ -82,7 +82,7 @@
         }
       ],
       "tags": [
-        "Device Science",
+        "仪器科学",
         "ultherapy-prime",
         "vectra-h2"
       ]
@@ -125,7 +125,7 @@
         }
       ],
       "tags": [
-        "Device Science",
+        "仪器科学",
         "bbl-hero",
         "vectra-h2"
       ]
@@ -168,7 +168,7 @@
         }
       ],
       "tags": [
-        "Skin Barrier & Recovery",
+        "皮肤屏障与修复",
         "ldm-med",
         "astrodom-oxygen"
       ]
@@ -211,7 +211,7 @@
         }
       ],
       "tags": [
-        "Medical Columns",
+        "医学专栏",
         "zimmer-gps3",
         "dermashine-pro"
       ]
@@ -254,7 +254,7 @@
         }
       ],
       "tags": [
-        "Clinic Updates",
+        "诊所动态",
         "vectra-h2"
       ]
     },
@@ -265,7 +265,7 @@
       "readTime": "阅读约 2 分钟",
       "author": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
       "reviewedBy": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
-      "sourceLabel": "Naver Blog · 中文医学审校版",
+      "sourceLabel": "Naver 博客 · 中文医学审校版",
       "excerpt": "权贤贞院长详解 BOMÉ 引进海菲秀 HydraFacial MD 的临床初衷，并对比其可定制步骤与传统小气泡在敏感肌上的差异。",
       "summaryHighlights": [
         {
@@ -431,7 +431,7 @@
         }
       ],
       "tags": [
-        "Doctor’s Column",
+        "院长专栏",
         "hydrafacial"
       ]
     }

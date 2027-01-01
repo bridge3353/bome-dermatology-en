@@ -24,7 +24,7 @@
     "journalTitle": "Journal : chroniques dermatologiques de Séoul",
     "journalDescription": "Chroniques médicales, science des dispositifs, soins de la barrière cutanée et actualités de la Clinique Dermatologique BOMÉ, traduits du coréen et relus par nos dermatologues certifiées.",
     "visitTitle": "Visite : horaires, accès Apgujeong sortie 4 et prise de rendez-vous",
-    "visitDescription": "Horaires, itinéraire depuis la sortie 4 de la station Apgujeong, stationnement et prise de rendez-vous à la Clinique Dermatologique BOMÉ à Séoul : KakaoTalk, Naver Reservation, téléphone ou demande en ligne."
+    "visitDescription": "Horaires, itinéraire depuis la sortie 4 de la station Apgujeong, stationnement et prise de rendez-vous à la Clinique Dermatologique BOMÉ à Séoul : KakaoTalk, Réservation Naver, téléphone ou demande en ligne."
   },
   "nav": {
     "skipToContent": "Aller au contenu",
@@ -252,7 +252,7 @@
     "copyButton": "Copier le message",
     "copiedButton": "Copié dans le presse-papiers",
     "kakaoCta": "Ouvrir le canal KakaoTalk",
-    "naverCta": "Réserver sur Naver Reservation",
+    "naverCta": "Réserver sur Naver",
     "callPrefix": "Ou appeler le",
     "editNote": "Modifier le message",
     "formIntro": "Chaque plan de soin débute par un examen clinique en personne réalisé par une dermatologue certifiée. Précisez votre demande afin que nous préparions votre visite.",
@@ -371,7 +371,7 @@
         "detail": "Après un concours national très sélectif, deux années de sciences fondamentales (anatomie, physiologie, biochimie) suivies de quatre années de stages cliniques hospitaliers."
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · Examen KMLE",
         "sub": "의사 국가시험",
         "title": "Examen national de licence",
         "detail": "La réussite au Korean Medical Licensing Examination (KMLE) confère l'autorisation légale d'exercer la médecine générale."
@@ -389,7 +389,7 @@
         "detail": "Quatre années de spécialisation hospitalière consacrées exclusivement à la biologie cutanée, la dermatopathologie, les dermatoses inflammatoires, l'oncologie chirurgicale et la physique des lasers."
       },
       {
-        "step": "05 · Top ~2%",
+        "step": "05 · Top ~2 %",
         "sub": "피부과 전문의 시험",
         "title": "Certification nationale",
         "detail": "La réussite à l'examen national du conseil décerne le titre officiel de spécialiste en dermatologie (피부과전문의), détenu par environ 2% des médecins coréens."
@@ -601,7 +601,7 @@
       "dailyTextBefore": "Une exécution quotidienne automatisée lit ",
       "dailyTextAfter": " et met en file {cadence} : une chronique médicale sélectionnée.",
       "lastSynced": "Dernière synchronisation",
-      "pipeline": "Pipeline",
+      "pipeline": "Pipeline de synchronisation",
       "sourcesCaption": "Sources du journal configurées",
       "sourceCol": "Source",
       "typeCol": "Type",

@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "ウルセラプライム（Ultherapy PRIME）",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "リアルタイム超音波映像ガイド下リフティング",
       "headlineSummary": "韓国・ソウル江南・狎鴎亭のBOMÉ皮膚科クリニックで行うウルセラプライム。軽度〜中等度の皮膚弛緩により眉や顎下・首元の輪郭が変化してきた場合に、切らずに段階的な引き締めを検討します。",
       "editorialHeadline": "ソウル狎鴎亭のリアルタイム視覚化マイクロフォーカス超音波リフティング（ウルセラプライム）",
@@ -235,12 +236,12 @@
       },
       "timelineStages": [
         {
-          "phase": "Step 1",
+          "phase": "ステップ 1",
           "title": "マッピング＆VECTRA 3D基準撮影",
           "description": "VECTRA H2撮影により安静時の輪郭と左右差を記録します。"
         },
         {
-          "phase": "Step 2",
+          "phase": "ステップ 2",
           "title": "疼痛管理計画と精密照射",
           "description": "照射前に一時停止の合図を確認したうえで慎重に照射を進めます。"
         },
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "サーマジFLX（Thermage FLX）",
+      "manufacturer": "Solta Medical",
       "shortTagline": "皮膚のハリ・弾力を高めるモノポーラ高周波",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、シワが寄りやすい頬とボリュームが不足してコケた頬では異なる計画を立てます。皮膚のハリ低下による細かな折れジワに対して、サーマジFLXを検討します。",
       "editorialHeadline": "ソウル狎鴎亭の小ジワ・皮膚弛緩に対するサーマジFLX",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "シミ・赤ら顔のための波長フィルター光治療",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、まずその茶色いシミや赤い血管が光治療の適応かどうかを診断します。その診断結果が、フィルター選択と照射を避けるべき部位の判断を導きます。",
       "editorialHeadline": "ソウル狎鴎亭のシミ・赤ら顔に対するBBL HERO光治療",
@@ -694,7 +697,7 @@
       "mechanismDescription": "各Smart Filterは光スペクトルの一部を遮断します。515、560、590 nmといったカットオフ数値は通過させる波長帯の下限を示し、その範囲内の光をメラニンやヘモグロビンが吸収します。パルス幅と出力は標的と周囲皮膚への熱伝達を左右し、冷却されたサファイアウィンドウが表皮表面の過熱を抑えます。",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "スマートフィルター",
           "targetLayer": "色素性・血管性病変",
           "spec": "交換式スペクトルカットオフ",
           "purpose": "診断された症状に適した波長帯を選択します。"
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "オールタイト（Alltite）",
+      "manufacturer": "Innoxus",
       "shortTagline": "接触型誘電加熱によるタイトニングケア",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、細かなシワや下顔面のゆるみに対して針を使わないケアを希望される方にオールタイトを検討します。皮膚の復元力、バリア状態、熱への耐性を診察で確認します。",
       "editorialHeadline": "ソウル狎鴎亭の頬・下顔面のハリケアに対するオールタイト",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "エムフェイス（EMFACE）",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "高周波（RF）と表情筋電気刺激（HIFES）の同時アプローチ",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、EMFACEを検討する前に安静時と表情運動時の眉・頬を診察します。一枚の写真だけでなく左右の動きのバランスが重要な判断材料になります。",
       "editorialHeadline": "ソウル狎鴎亭の眉・中顔面評価とエムフェイス（EMFACE）",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "オレウェーブ（Ole Wave）",
+      "manufacturer": "音響衝撃波システム",
       "shortTagline": "体外式音響衝撃波による輪郭ケア",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、熱エネルギーの使用に不安がある患者様に対し、適応のある下顔面輪郭の選択肢としてオレウェーブをご相談いただけます。局所の圧痛や輪郭変化の原因を踏まえて判断します。",
       "editorialHeadline": "ソウル狎鴎亭の非温熱下顔面ケア・オレウェーブ（Ole Wave）",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "クールソニック（CoolSoniq）",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "狭小・曲面部位向けの冷却式ペン型HIFU",
       "headlineSummary": "BOMÉ皮膚科クリニックでは、下頬部の限局したたるみに対してより繊細な照射マップが必要と判断した場合、大きなハンドピースが密着しにくい曲面部位に適した丸型コンタクトチップのクールソニックを検討します。",
       "editorialHeadline": "ソウル狎鴎亭の頬の曲面部位に対するペン型HIFU・クールソニック",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTLエクシオン（BTL EXION）",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "フラクショナルRF または 非侵襲RF＋超音波",
       "headlineSummary": "BOMÉ皮膚科クリニックでのEXION診察は頬の質感を見極めることから始まります。軽度のたるみを伴う毛穴の開き、皮脂性の毛穴、陥没したニキビ跡ではそれぞれ異なる治療計画となります。",
       "editorialHeadline": "ソウル狎鴎亭の毛穴開き・ニキビ跡・軽度弛緩に対するBTLエクシオン",

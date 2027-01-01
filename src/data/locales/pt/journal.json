@@ -54,7 +54,7 @@
       "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
       "excerpt": "A profundidade focal nominal de um transdutor é apenas um dos parâmetros de um plano guiado pela anatomia local.",
       "keyTakeaways": [
-        "A profundidade de um transdutor descreve a distância entre a interface da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
+        "A profundidade de um transdutor descreve a distância entre a superfície da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
         "Uma fotografia 3D regista os contornos visíveis. A ecografia em tempo real mostra as estruturas sob a pele num ponto específico.",
         "Informe a médica sobre implantes e procedimentos anteriores na zona a tratar ou nas proximidades. Descreva qualquer alteração prévia da sensibilidade e as áreas mais prioritárias para si."
       ],
@@ -62,7 +62,7 @@
         {
           "heading": "A profundidade focal em contexto",
           "paragraphs": [
-            "A profundidade de um transdutor descreve a distância entre a interface da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
+            "A profundidade de um transdutor descreve a distância entre a superfície da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
             "A ecografia ao vivo permite à médica visualizar os planos anatómicos relevantes e verificar o acoplamento do gel antes de emitir cada linha de energia."
           ]
         },
@@ -260,12 +260,12 @@
     },
     {
       "slug": "hydrafacial-md-vs-aqua-peel",
-      "title": "HydraFacial MD vs. Aqua Peel",
+      "title": "HydraFacial MD e Aqua Peel: quais são as diferenças?",
       "categoryLabel": "Artigo da médica",
       "readTime": "Leitura de 2 min",
       "author": "Dra. Hyun-jung Kwon, M.D.",
       "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
-      "sourceLabel": "Naver Blog · Edição Clínica em Português",
+      "sourceLabel": "Blogue da Naver · Edição clínica em português",
       "excerpt": "A Dra. Kwon apresenta o HydraFacial MD na BOMÉ e explica como as suas etapas personalizáveis se comparam ao Aqua Peel convencional.",
       "summaryHighlights": [
         {
@@ -273,7 +273,7 @@
           "text": "O HydraFacial MD permite à clínica adaptar a limpeza, a esfoliação e os cuidados tópicos à sensibilidade cutânea."
         },
         {
-          "label": "Aqua Peel vs. HydraFacial",
+          "label": "Comparação entre Aqua Peel e HydraFacial",
           "text": "Ambos limpam com soluções líquidas. A Dra. Kwon observou maior irritação com o Aqua Peel convencional em peles reativas."
         },
         {
@@ -284,7 +284,7 @@
       "keyTakeaways": [
         "Desenvolvido nos Estados Unidos e reconhecido como precursor do Aqua Peel, o HydraFacial MD proporciona hidratação em vórtice e limpeza suave dos poros.",
         "A Dra. Kwon introduziu o HydraFacial MD na BOMÉ para pacientes com pele reativa ou barreira sensibilizada que ainda assim necessitam de limpeza suave dos poros e luminosidade.",
-        "As sessões seguem uma sequência modular de três ou cinco etapas que inclui hidratação superficial, desobstrução dos poros, peeling opcional, proteção antioxidante e boosters personalizados.",
+        "As sessões seguem uma sequência modular de três ou cinco etapas que inclui hidratação superficial, desobstrução dos poros, peeling opcional, proteção antioxidante e concentrados personalizados.",
         "Quando associado a outro procedimento, as etapas 1 e 2 preparam a pele antes do tratamento e a etapa 4 ajuda a acalmar a vermelhidão após a sessão.",
         "As sessões autónomas de cinco etapas não exigem tempo de recuperação programado, recomendando a Dra. Kwon cinco a seis visitas acompanhando o ciclo de renovação cutânea."
       ],
@@ -295,7 +295,7 @@
             "O HydraFacial foi desenvolvido nos Estados Unidos há mais de 30 anos e é amplamente considerado o precursor do Aqua Peel convencional na Coreia. Embora ambos utilizem soluções para amolecer o sebo e os resíduos à superfície, o Aqua Peel convencional pode deixar a pele sensível ou com a barreira comprometida mais ruborizada ou com sensação de ardor, o que levou a Dra. Kwon a comparar em pormenor o fluxo de fluidos e a estrutura do protocolo."
           ],
           "comparisonTable": {
-            "caption": "HydraFacial MD vs. Aqua Peel convencional",
+            "caption": "Comparação entre HydraFacial MD e Aqua Peel convencional",
             "headers": [
               "Aspeto clínico",
               "HydraFacial MD",
@@ -304,7 +304,7 @@
             "rows": [
               [
                 "Foco do cuidado",
-                "Limpeza associada a hidratação, antioxidantes e boosters personalizados",
+                "Limpeza associada a hidratação, antioxidantes e concentrados personalizados",
                 "Centrado sobretudo na remoção de sebo e impurezas superficiais"
               ],
               [
@@ -314,7 +314,7 @@
               ],
               [
                 "Pele sensível",
-                "Calibração passo a passo dos boosters conforme o estado da barreira",
+                "Calibração passo a passo dos concentrados conforme o estado da barreira",
                 "A Dra. Kwon observou rubor e irritação em algumas peles reativas"
               ]
             ]
@@ -327,7 +327,7 @@
         {
           "heading": "Porque introduziu a BOMÉ o HydraFacial MD?",
           "paragraphs": [
-            "Cada vez mais pacientes apresentam pele que ruboriza com facilidade e procuram cuidados com mínima ou nenhuma recuperação. Apesar de acompanhar esta plataforma há anos, o custo elevado do equipamento, dos boosters e das ponteiras descartáveis — aliado ao trabalho manual minucioso exigido — manteve a Dra. Kwon prudente até testar alternativas locais e confirmar uma clara diferença na suavidade e no acabamento."
+            "Cada vez mais pacientes apresentam pele que ruboriza com facilidade e procuram cuidados com mínima ou nenhuma recuperação. Apesar de acompanhar esta plataforma há anos, o custo elevado do equipamento, dos concentrados e das ponteiras descartáveis — aliado ao trabalho manual minucioso exigido — manteve a Dra. Kwon prudente até testar alternativas locais e confirmar uma clara diferença na suavidade e no acabamento."
           ],
           "image": {
             "alt": "Torre HydraFacial MD exposta sobre um plinto de pedra calcária na BOMÉ.",
@@ -337,7 +337,7 @@
         {
           "heading": "Como se estruturam as sessões personalizáveis de três e cinco etapas?",
           "paragraphs": [
-            "A sessão ajusta-se entre três e cinco etapas consoante o estado da pele. A etapa 1 hidrata a superfície para uma preparação suave; a etapa 2 limpa o sebo dos poros e alisa a textura; a etapa opcional 3 aplica um peeling delicado para soltar células mortas; a etapa 4 infunde solução antioxidante para apoiar a recuperação; e a etapa opcional 5 conclui com boosters específicos para luminosidade, firmeza, viço ou hidratação."
+            "A sessão ajusta-se entre três e cinco etapas consoante o estado da pele. A etapa 1 hidrata a superfície para uma preparação suave; a etapa 2 limpa o sebo dos poros e alisa a textura; a etapa opcional 3 aplica um peeling delicado para soltar células mortas; a etapa 4 infunde solução antioxidante para apoiar a recuperação; e a etapa opcional 5 conclui com concentrados específicos para luminosidade, firmeza, viço ou hidratação."
           ],
           "image": {
             "alt": "Cinco ponteiras Vortex HydraFacial acima de um diagrama das etapas 1 a 5 com indicação opcional nas etapas 3 e 5.",
@@ -366,7 +366,7 @@
             "Ao associar o HydraFacial MD a dispositivos de energia ou injetáveis, a BOMÉ divide o protocolo em fases pré e pós-procedimento: as etapas 1 e 2 limpam os poros e preparam a superfície antes do tratamento principal, enquanto a etapa 4 se segue ao procedimento para acalmar a vermelhidão e fornecer antioxidantes, omitindo a esfoliação."
           ],
           "comparisonTable": {
-            "caption": "Associação pré/pós em 3 etapas vs. Recuperação completa autónoma em 5 etapas",
+            "caption": "Comparação entre o cuidado associado em três etapas e a recuperação autónoma em cinco etapas",
             "headers": [
               "Fase",
               "Associação pré/pós em 3 etapas",
@@ -386,7 +386,7 @@
               [
                 "Finalização",
                 "Solução antioxidante após o procedimento, quando indicado",
-                "Solução antioxidante e booster individualizado"
+                "Solução antioxidante e concentrado individualizado"
               ]
             ]
           },
@@ -423,7 +423,7 @@
         },
         {
           "question": "O que acrescenta uma sessão autónoma?",
-          "answer": "Um peeling para pele sensível e um booster tópico individualizado."
+          "answer": "Um peeling para pele sensível e um concentrado tópico individualizado."
         },
         {
           "question": "Terei de tirar dias de descanso?",

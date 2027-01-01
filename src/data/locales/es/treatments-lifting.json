@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "Lifting con ultrasonido guiado por imagen",
       "headlineSummary": "Conozca Ultherapy PRIME en la Clínica Dermatológica BOMÉ de Apgujeong, Seúl. Una opción de lifting gradual sin cirugía cuando la flacidez leve o moderada altera el contorno de las cejas o el cuello.",
       "editorialHeadline": "Lifting con ultrasonido microfocalizado y visualización en tiempo real en Apgujeong, Seúl",
@@ -298,7 +299,7 @@
         "limitationsNote": "La profundidad del SMAS y la respuesta del colágeno varían. En la flacidez avanzada, una sesión no sustituye a la ritidectomía.",
         "sources": [
           {
-            "label": "Ulthera System PRIME, 510(k) K233996",
+            "label": "Sistema Ulthera PRIME, 510(k) K233996",
             "publisher": "FDA de EE. UU.",
             "context": "Indicaciones de Merz y equivalencia de las consolas."
           },
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "Radiofrecuencia monopolar para la firmeza cutánea",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, una mejilla que se pliega fácilmente y una mejilla hundida requieren planes distintos. Thermage FLX puede ayudar cuando la pérdida de firmeza cutánea explica los pliegues finos.",
       "editorialHeadline": "Thermage FLX para arrugas finas y flacidez cutánea en Apgujeong, Seúl",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "Luz filtrada para manchas solares y enrojecimiento",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ primero se determina si una mancha marrón o un vaso rojizo puede tratarse con luz. El diagnóstico orienta la selección del filtro y las zonas que se deben excluir.",
       "editorialHeadline": "BBL HERO para manchas solares y enrojecimiento facial en Apgujeong, Seúl",
@@ -660,7 +663,7 @@
       },
       "clinicalIllustrations": {
         "mechanismAlt": "Aplicador BBL HERO con enfriamiento por contacto de zafiro que se desliza sobre la piel mientras los filtros pigmentarios de 515–560 nm y vasculares de 590+ nm actúan sobre cromóforos distintos.",
-        "mechanismCaption": "Los Smart Filters intercambiables separan las longitudes de onda para pigmento y vasos con enfriamiento continuo por contacto de zafiro."
+        "mechanismCaption": "Los filtros inteligentes intercambiables separan las longitudes de onda para pigmento y vasos con enfriamiento continuo por contacto de zafiro."
       },
       "sessionTime": "15–45 min según la región",
       "downtime": "Puede haber enrojecimiento y oscurecimiento temporal de las manchas tratadas.",
@@ -691,10 +694,10 @@
       ],
       "mechanismTitle": "Luz filtrada para pigmento y vasos",
       "mechanismSubtitle": "Umbrales espectrales, duración del pulso y enfriamiento superficial",
-      "mechanismDescription": "Cada Smart Filter bloquea parte del espectro luminoso. Un umbral de 515, 560 o 590 nm señala el límite inferior de un intervalo de longitudes de onda. Tanto la melanina como la hemoglobina pueden absorber luz en ese intervalo. La duración y energía del pulso influyen en el calentamiento del objetivo y la piel próxima. La ventana de zafiro refrigerada ayuda a limitar el calor superficial.",
+      "mechanismDescription": "Cada filtro inteligente bloquea parte del espectro luminoso. Un umbral de 515, 560 o 590 nm señala el límite inferior de un intervalo de longitudes de onda. Tanto la melanina como la hemoglobina pueden absorber luz en ese intervalo. La duración y energía del pulso influyen en el calentamiento del objetivo y la piel próxima. La ventana de zafiro refrigerada ayuda a limitar el calor superficial.",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "Filtros inteligentes",
           "targetLayer": "Lesiones pigmentadas y vasculares",
           "spec": "Filtros intercambiables con distintos umbrales espectrales",
           "purpose": "Seleccionar un intervalo de longitudes de onda según el diagnóstico."
@@ -874,7 +877,7 @@
           {
             "label": "Folleto de la familia BBL, 2600-029-03 Rev K",
             "publisher": "Sciton",
-            "context": "Umbrales de filtros HERO, dimensiones del pulso, adaptadores y refrigeración."
+            "context": "Longitudes de onda de corte de los filtros HERO, dimensiones del punto de luz, adaptadores y refrigeración."
           },
           {
             "label": "Terapia con luz pulsada intensa",
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "Calentamiento dieléctrico por contacto",
       "headlineSummary": "La Clínica Dermatológica BOMÉ valora Alltite para quienes prefieren tratar sin agujas los pliegues finos y la pérdida de definición del tercio inferior facial. Se examinan la elasticidad cutánea, la barrera y la tolerancia al calor.",
       "editorialHeadline": "Alltite para la firmeza de las mejillas y el tercio inferior facial en Apgujeong, Seúl",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF sincronizada y estimulación muscular facial",
       "headlineSummary": "La Clínica Dermatológica BOMÉ evalúa cejas y mejillas en reposo y movimiento antes de considerar EMFACE. El movimiento de ambos lados puede ser tan importante como la posición en una fotografía.",
       "editorialHeadline": "EMFACE y valoración de cejas y tercio medio facial en Apgujeong, Seúl",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "Sistema de ondas de choque acústicas",
       "shortTagline": "Ondas de choque acústicas externas",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, quienes desean evitar el calor pueden consultar sobre Ole Wave para determinados contornos del tercio inferior facial. La sensibilidad local y la causa del cambio mandibular orientan la consulta.",
       "editorialHeadline": "Ole Wave y cuidados no térmicos del tercio inferior facial en Apgujeong, Seúl",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "HIFU con aplicador tipo lápiz refrigerado para contornos estrechos",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ, una pequeña zona flácida en la parte baja de la mejilla puede justificar un mapa más limitado. CoolSoniq ofrece una punta redonda para curvas donde cuesta apoyar un aplicador grande.",
       "editorialHeadline": "HIFU tipo lápiz CoolSoniq para contornos seleccionados de la mejilla en Apgujeong, Seúl",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF fraccionada o RF no invasiva con ultrasonido",
       "headlineSummary": "En la Clínica Dermatológica BOMÉ la consulta de EXION comienza por la textura de la mejilla. Los poros dilatados con flacidez leve, los poros grasos y las cicatrices deprimidas de acné pueden requerir planes distintos.",
       "editorialHeadline": "BTL EXION para poros dilatados, cicatrices de acné y flacidez leve en Apgujeong, Seúl",

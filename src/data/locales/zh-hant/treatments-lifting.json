@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "音波拉提 Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "即時超音波影像導引拉提",
       "headlineSummary": "在韓國首爾狎鷗亭 BOMÉ 皮膚科診所，當輕度至中度鬆弛使眉眼或頸部輪廓改變時，可透過音波拉提 Ultherapy PRIME 評估溫和漸進的非手術拉提。",
       "editorialHeadline": "首爾狎鷗亭即時視覺化微聚焦音波拉提",
@@ -62,12 +63,12 @@
         },
         {
           "id": "depth-deepsee",
-          "depthLabel": "Up to 8.0 mm",
+          "depthLabel": "最深 8.0 mm",
           "frequencyLabel": "最深 8 mm",
           "sampleEnergy": "診斷影像",
           "deepSeeNote": "自表皮延伸至深層筋膜與骨膜骨骼回音的連續灰階超音波圖，於擊發前確認凝膠耦合與貼合品質。",
           "layerName": "即時 DeepSEE 超音波視窗",
-          "transducer": "Real-Time Diagnostic Scan",
+          "transducer": "即時診斷掃描",
           "targetSummary": "組織層次與探頭貼合度檢查影像。",
           "clinicalRationale": "掃描立體彎曲輪廓時，可即時察覺骨骼鄰近距離及探頭接觸間隙。",
           "sensationNote": "掃描過程中僅有輕微探頭貼壓感。",
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "電波拉提 Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "提升肌膚緊實度的單極電波技術",
       "headlineSummary": "在 BOMÉ 皮膚科診所，容易產生細褶的臉頰與體積凹陷的臉頰需要截然不同的治療邏輯。當皮膚緊實度下降造成細微皺摺時，電波拉提 Thermage FLX 能成為合適選項。",
       "editorialHeadline": "首爾狎鷗亭改善細紋與肌膚鬆弛的電波拉提 Thermage FLX",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO 寬頻光",
+      "manufacturer": "Sciton",
       "shortTagline": "精準濾片光療改善曬斑與泛紅",
       "headlineSummary": "在 BOMÉ 皮膚科診所，首要步驟是判斷該棕色斑點或紅色微血管是否適合光療。精確診斷決定了光學濾片波長的選擇，以及哪些區域應該刻意避開。",
       "editorialHeadline": "首爾狎鷗亭改善曬斑與臉部泛紅的 BBL HERO 寬頻光",
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "接觸式介電加熱緊緻技術",
       "headlineSummary": "在 BOMÉ 皮膚科診所，希望以無針方式改善細微皺摺與下半臉鬆軟感的患者可諮詢評估 Alltite。檢查重點涵蓋皮膚回彈力、屏障健康度與對熱能的耐受度。",
       "editorialHeadline": "首爾狎鷗亭改善臉頰與下半臉緊實度的 Alltite 療程",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE 菲斯波",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "同步射頻加熱與臉部肌肉電刺激",
       "headlineSummary": "在 BOMÉ 皮膚科診所評估 EMFACE 菲斯波前，醫師會同時檢查靜態與動態時的眉毛與臉頰表現。左右兩側的肌肉活動差異，往往與靜態照片中的位置同樣關鍵。",
       "editorialHeadline": "首爾狎鷗亭針對額眉與中臉肌肉評估的 EMFACE 菲斯波",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "聲波衝擊波系統",
       "shortTagline": "體外聲波震盪非熱能輪廓護理",
       "headlineSummary": "在 BOMÉ 皮膚科診所，對熱能療程存有顧慮的患者可諮詢針對特定下半臉輪廓的 Ole Wave。局部壓痛反應與下顎線條改變的根本原因，將引導醫師的評估方向。",
       "editorialHeadline": "首爾狎鷗亭的 Ole Wave 與非熱能下半臉照護",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "搭配接觸冷卻的筆型局部聚焦音波",
       "headlineSummary": "在 BOMÉ 皮膚科診所，下頰局部小範圍鬆弛可能需要更精細的治療地圖。CoolSoniq 配備圓形筆狀接觸探頭，能貼合大尺寸探頭難以服貼的狹窄曲面輪廓。",
       "editorialHeadline": "首爾狎鷗亭針對精細臉頰曲面設計的 CoolSoniq 筆型 HIFU",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "黃金微針射頻或非侵入式射頻＋超聲波雙系統",
       "headlineSummary": "在 BOMÉ 皮膚科診所，EXION 的諮詢始於雙頰膚質的細部診斷。合併輕度鬆弛的粗大毛孔、單純出油型毛孔，以及凹陷性痘疤，各自會引導至截然不同的治療方案。",
       "editorialHeadline": "首爾狎鷗亭改善毛孔、痘疤與輕度鬆弛的 BTL EXION",

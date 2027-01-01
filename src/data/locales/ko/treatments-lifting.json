@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "울쎄라피 프라임 (Ultherapy PRIME)",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "실시간 영상 가이드 집속 초음파 리프팅",
       "headlineSummary": "서울 압구정 보메피부과의원에서 눈썹 또는 목 라인의 경미~중등도 처짐이 시작될 때, 비수술적·점진적 리프팅을 위해 울쎄라피 프라임을 상담해 보세요.",
       "editorialHeadline": "서울 압구정 실시간 영상 가이드 미세집속 초음파 리프팅, 울쎄라피 프라임",
@@ -67,7 +68,7 @@
           "sampleEnergy": "진단 전용",
           "deepSeeNote": "피부 표면부터 심부 근막과 골막 뼈 반사선까지 연속 그레이스케일 초음파 영상을 통해 시술 전 젤 밀착 상태를 점검합니다.",
           "layerName": "실시간 DeepSEE 음향 창",
-          "transducer": "Real-Time Diagnostic Scan",
+          "transducer": "실시간 진단 스캔",
           "targetSummary": "조직 두께 및 밀착 확인용 영상.",
           "clinicalRationale": "굴곡진 얼굴선을 스캔하면 뼈와의 거리나 프로브 밀착 틈새를 사전에 파악할 수 있습니다.",
           "sensationNote": "스캔 시 프로브가 닿는 가벼운 압박감.",
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "써마지 FLX (Thermage FLX)",
+      "manufacturer": "Solta Medical",
       "shortTagline": "피부 탄성과 잔주름을 위한 모노폴라 고주파",
       "headlineSummary": "보메피부과의원에서는 쉽게 주름지는 볼과 살이 꺼진 볼을 다르게 진단합니다. 피부 자체의 탄성 저하로 잔주름이 잡힐 때 써마지 FLX가 도움이 될 수 있습니다.",
       "editorialHeadline": "서울 압구정 잔주름과 피부 탄력 저하를 위한 써마지 FLX",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "비비엘 히어로 (BBL HERO)",
+      "manufacturer": "Sciton",
       "shortTagline": "잡티·흑자와 안면 홍조를 위한 파장 맞춤 광선 치료",
       "headlineSummary": "보메피부과의원에서는 갈색 반점이나 붉은 혈관이 광선 치료에 적합한 병변인지 먼저 감별합니다. 진단 결과에 따라 필터 종류와 피해야 할 부위가 결정됩니다.",
       "editorialHeadline": "서울 압구정 일광 흑자 및 안면 홍조 케어를 위한 비비엘 히어로",
@@ -694,7 +697,7 @@
       "mechanismDescription": "각 스마트 필터는 특정 파장 대역 이하의 빛을 차단합니다. 예를 들어 515nm, 560nm, 590nm 등의 수치는 피부에 도달하는 파장 범위의 하한선을 뜻합니다. 멜라닌과 헤모글로빈은 이 범위 내에서 모두 빛을 흡수할 수 있으며, 펄스 지속 시간과 에너지 설정이 표적과 주변 피부의 가열 정도를 좌우합니다. 냉각된 사파이어 창은 표피 열 손상을 줄이는 역할을 합니다.",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "스마트 필터",
           "targetLayer": "색소 및 혈관 병변",
           "spec": "교체형 스펙트럼 컷오프 필터",
           "purpose": "진단된 피부 고민에 맞는 파장 범위 선택."
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "올타이트 (Alltite)",
+      "manufacturer": "Innoxus",
       "shortTagline": "접촉식 유전 가열 고주파 리프팅",
       "headlineSummary": "보메피부과의원은 바늘 없는 비침습 방식으로 볼 잔주름과 하안면 탄력 저하를 케어하고 싶은 분께 올타이트를 상담합니다. 피부 복원력, 장벽 건강, 열 내성을 함께 평가합니다.",
       "editorialHeadline": "서울 압구정 볼·하안면 탄력 케어를 위한 올타이트",
@@ -971,19 +975,19 @@
       "mechanismDescription": "교류 전자기장이 조직 내 하전 입자와 극성 분자를 진동시키면서 에너지의 일부가 열로 전환됩니다. 핸드피스 설계와 하부 조직 성질에 따라 열 분포가 달라지며, 피부 표면의 감각만으로는 깊은 층의 실제 온도를 단정할 수 없습니다.",
       "depthOrTipSpecs": [
         {
-          "label": "Contact head",
+          "label": "접촉 헤드",
           "targetLayer": "피부 접촉면",
           "spec": "유전 가열 핸드피스",
           "purpose": "온전한 피부를 통해 전자기 에너지를 전달."
         },
         {
-          "label": "Thermal field",
+          "label": "열장(Thermal field)",
           "targetLayer": "하부 연부조직",
           "spec": "분산형 가열 방식",
           "purpose": "목표 조직 영역에 온열 자극 전달."
         },
         {
-          "label": "Footprint",
+          "label": "조사 면적",
           "targetLayer": "선별된 안면 부위",
           "spec": "팁 크기에 따른 커버 범위",
           "purpose": "계획된 각 시술 구역의 경계 설정."
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "엠페이스 (EMFACE)",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "동기화 고주파(RF)와 안면 거상 근육 자극",
       "headlineSummary": "보메피부과의원은 엠페이스를 고려하기 전 정지 상태와 표정을 지을 때의 이마·볼 상태를 모두 진찰합니다. 사진 한 장에 담긴 위치만큼이나 양측 근육의 움직임 차이가 중요합니다.",
       "editorialHeadline": "서울 압구정 이마·중안면 근육 및 탄력 평가를 위한 엠페이스",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "올레 웨이브 (Ole Wave)",
+      "manufacturer": "음향 충격파 시스템",
       "shortTagline": "외부 음향 충격파 하안면 케어",
       "headlineSummary": "보메피부과의원에서는 열 자극에 부담을 느끼는 환자분께 선별된 하안면 윤곽 케어로 올레 웨이브를 상담할 수 있습니다. 국소 압통 유무와 턱선 변화의 원인이 판단 기준이 됩니다.",
       "editorialHeadline": "서울 압구정 비열(Nonthermal) 하안면 케어, 올레 웨이브",
@@ -1526,13 +1532,13 @@
       "mechanismDescription": "음향 헤드는 피부를 통해 조직으로 짧은 압력 파동을 전달합니다. 어플리케이터 형태와 얼굴 윤곽 밀착 정도가 압력이 퍼지는 범위에 영향을 줍니다. 파동 전파 설명만으로는 고정된 작용 깊이나 리프팅 크기를 단정할 수 없습니다.",
       "depthOrTipSpecs": [
         {
-          "label": "Acoustic head",
+          "label": "음향 헤드",
           "targetLayer": "피부 접촉면",
           "spec": "외부 접촉식 전달",
           "purpose": "접촉 영역을 통해 기계적 에너지를 전달."
         },
         {
-          "label": "Acoustic field",
+          "label": "음향장",
           "targetLayer": "안면 연부조직",
           "spec": "기계적 압력파",
           "purpose": "어플리케이터 설계에 따라 펄스를 분산 전달."
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "쿨소닉 (CoolSoniq)",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "굴곡진 국소 부위를 위한 쿨링 펜타입 HIFU",
       "headlineSummary": "보메피부과의원에서는 아래볼의 작은 국소 처짐만 다룰 때 시술 범위를 좁혀 설계할 수 있습니다. 쿨소닉은 넓은 핸드피스가 뜨기 쉬운 굴곡 부위에 밀착하는 둥근 펜형 팁을 제공합니다.",
       "editorialHeadline": "서울 압구정 국소 볼 윤곽을 위한 펜타입 HIFU, 쿨소닉",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL 엑시온 (BTL EXION)",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "프락셔널 RF 또는 비침습 RF·초음파 복합 케어",
       "headlineSummary": "보메피부과의원의 엑시온 상담은 볼 피부결을 살피는 것에서 시작합니다. 탄력 저하가 동반된 모공, 피지성 모공, 패인 여드름 흉터는 각각 전혀 다른 치료 계획으로 이어집니다.",
       "editorialHeadline": "서울 압구정 모공·여드름 흉터·경미한 탄력 개선을 위한 BTL 엑시온",

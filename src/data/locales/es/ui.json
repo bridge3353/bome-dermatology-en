@@ -161,8 +161,8 @@
       "intro": "Elija una capa del rostro para consultar el fundamento clínico y los dispositivos de BOMÉ ajustados a esa profundidad.",
       "tablistAria": "Profundidad de los tejidos faciales",
       "bands": {
-        "epidermis": "Epidermis",
-        "dermis": "Dermis",
+        "epidermis": "Epidermis (capa externa)",
+        "dermis": "Dermis (capa intermedia)",
         "smas": "Grasa y SMAS",
         "muscle": "Músculo"
       },
@@ -371,7 +371,7 @@
         "detail": "Tras superar las pruebas nacionales de acceso, se cursan dos años de ciencias preclínicas (anatomía, fisiología y bioquímica) y cuatro de rotaciones clínicas hospitalarias."
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · Examen KMLE",
         "sub": "의사 국가시험",
         "title": "Examen de habilitación",
         "detail": "Aprobar el examen coreano de habilitación médica (KMLE) permite ejercer legalmente la medicina general."

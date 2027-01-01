@@ -3,6 +3,7 @@
     {
       "slug": "hilowave",
       "name": "Hilowave",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "柔和支撐中臉凹陷的雙重分子玻尿酸",
       "headlineSummary": "在 BOMÉ 皮膚科診所，當寬淺的凹陷打斷了臉頰平滑輪廓、同時肌膚又伴隨乾燥感時，權賢貞醫師會將原版 Hilowave 納入評估考量。",
       "editorialHeadline": "首爾狎鷗亭改善中臉前頰淺凹與補水的 Hilowave",
@@ -274,6 +275,7 @@
     {
       "slug": "hilowave-id",
       "name": "Hilowave ID",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "淺真皮保水導向之低分子玻尿酸水光",
       "headlineSummary": "在 BOMÉ 皮膚科診所，當雙頰本身已具備足夠立體支撐、但肌膚呈現乾燥與細紋質感，且患者重視極短外觀恢復期時，權賢貞醫師會評估採用 Hilowave ID。",
       "editorialHeadline": "首爾狎鷗亭專注改善乾燥缺水肌的 Hilowave ID 水光針",
@@ -545,6 +547,7 @@
     {
       "slug": "re2o",
       "name": "Elravie Re2O",
+      "manufacturer": "L&C Bio",
       "shortTagline": "改善真皮膚質的異體捐贈來源真皮基質",
       "headlineSummary": "在討論由人類捐贈皮膚製備而成的基質材料 Re2O 之前，BOMÉ 皮膚科診所會先評估真皮支撐力下降究竟在多大程度上影響了您的毛孔外觀或細紋。",
       "editorialHeadline": "首爾狎鷗亭針對薄弱臉頰肌膚與細紋的 Elravie Re2O",
@@ -821,6 +824,7 @@
     {
       "slug": "re2o-fine",
       "name": "Elravie Re2O Fine",
+      "manufacturer": "L&C Bio / Humedix",
       "shortTagline": "專為纖薄眼周肌膚設計的微粒化真皮基質",
       "headlineSummary": "在 BOMÉ 皮膚科診所，眼周暗沉諮詢的第一步，是精確拆解黑眼圈究竟有多少比例源自結構凹陷陰影、薄弱皮膚、色素沉澱或是透出的深層血管。",
       "editorialHeadline": "首爾狎鷗亭改善眼周細紋與眼下陰影的 Re2O Fine",
@@ -1092,12 +1096,13 @@
     {
       "slug": "laetigen-eye",
       "name": "Laetigen Eye",
+      "manufacturer": "Dmed",
       "shortTagline": "專為纖薄眼周設計之第 I 型去端膠原蛋白（1 cc）",
       "headlineSummary": "在 BOMÉ 皮膚科診所，下眼瞼細紋的評估嚴格獨立於色素與深層淚溝之外。Laetigen Eye 將 1.0 mL 純化第 I 型去端膠原蛋白直接補充至經篩選的纖薄眼周真皮。",
       "editorialHeadline": "首爾江南改善眼周細紋的 Laetigen Eye 膠原蛋白針劑",
       "directAnswer": {
-        "question": "什麼是 Laetigen Eye？外國人收費標準為何？",
-        "answer": "Laetigen Eye（1.0 mL / 1 cc）是由韓國 Dmed 原廠生產、獲得韓國食藥處（MFDS）第 4 級醫療器材許可之眼周專用可注射第 I 型去端膠原蛋白（Atelocollagen）。不同於僅仰賴延遲性自體膠原增生的粒子型刺激劑，它能直接為真皮層補充純化的三螺旋結構膠原蛋白。BOMÉ 公開之外國人標準定價為每 1 cc 250,000 韓元（已含 10% 增值稅）。",
+        "question": "什麼是 Laetigen Eye？它如何改善眼周細紋？",
+        "answer": "Laetigen Eye（1.0 mL / 1 cc）是由韓國 Dmed 原廠生產、獲得韓國食藥處（MFDS）第 4 級醫療器材許可之眼周專用可注射第 I 型去端膠原蛋白（Atelocollagen）。不同於僅仰賴延遲性自體膠原增生的粒子型刺激劑，它能直接為真皮層補充純化的三螺旋結構膠原蛋白。專用 1.0 mL 預充式針劑經醫師親自評估後，精準施打於嬌嫩的眼下或唇周肌膚。",
         "quickFacts": [
           {
             "label": "核心活性成分",
@@ -1108,8 +1113,8 @@
             "value": "1.0 mL（1 cc）眼周專用預充式針劑"
           },
           {
-            "label": "公開標準價格",
-            "value": "每 1 cc 250,000 韓元（含 10% 增值稅）"
+            "label": "適用部位",
+            "value": "眼下及唇周細緻肌膚"
           },
           {
             "label": "法規認證",
@@ -1339,8 +1344,8 @@
       },
       "faqs": [
         {
-          "question": "BOMÉ 外國人價目表上的 Laetigen Eye 價格是多少？",
-          "answer": "本院公開之外國人標準費用為每 1 cc（1.0 mL 針劑）250,000 韓元，已包含 10% 增值稅。最終治療方案與若合併其他療程之總費用，皆於醫師面診後以書面確認。"
+          "question": "在建議施打 Laetigen Eye 前會評估哪些項目？",
+          "answer": "皮膚科專科醫師會親自面診評估肌膚厚度、眼瞼水腫傾向、色素沉澱與過敏病史，再確認是否適合進行 1.0 mL（1 cc）療程。所有列示療程之標準收費均另行公開於外國人價目表頁面，最終治療方案將於檢查後以書面確認。"
         },
         {
           "question": "Laetigen Eye 跟一般版 Laetigen 有什麼不同？",
@@ -1363,6 +1368,7 @@
     {
       "slug": "emboless-rejuran",
       "name": "無丘疹麗珠蘭 Emboless Rejuran",
+      "manufacturer": "PharmaResearch",
       "shortTagline": "分區微調深度與吸力的麗珠蘭多核苷酸注射",
       "headlineSummary": "權賢貞醫師專為過去因害怕劇痛或擔心臉上突起丘疹印記遲遲不敢補打麗珠蘭的患者，研發出 BOMÉ 專屬的無丘疹麗珠蘭（Emboless Rejuran）分區微注技術。",
       "editorialHeadline": "首爾狎鷗亭降低丘疹印記與痛感的無丘疹麗珠蘭",
@@ -1640,6 +1646,7 @@
     {
       "slug": "juvelook",
       "name": "Juvelook 喬雅露",
+      "manufacturer": "VAIM Global",
       "shortTagline": "改善凹凸膚質的 PDLLA 聚雙旋乳酸膠原增生劑",
       "headlineSummary": "在 BOMÉ 皮膚科診所，權賢貞醫師在討論 Juvelook 喬雅露、漸進式膠原重塑以及延遲性結節風險前，會先仔細檢查青春痘疤的形狀、深度與底部活動度。",
       "editorialHeadline": "首爾狎鷗亭改善萎縮性痘疤與毛孔的 Juvelook 喬雅露",

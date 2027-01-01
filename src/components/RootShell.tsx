@@ -60,6 +60,14 @@ export default function RootShell({ locale, children }: { locale: LocaleCode; ch
     hoursNotes: clinic.hoursNotes,
   };
 
+  const clientUi = {
+    ...ui,
+    pricingPage: {
+      ...ui.pricingPage,
+      summaryAnswer: '',
+    },
+  };
+
   return (
     <html
       lang={meta.htmlLang}
@@ -80,7 +88,7 @@ export default function RootShell({ locale, children }: { locale: LocaleCode; ch
           {ui.nav.skipToContent}
         </a>
         <JsonLd data={buildClinicJsonLd(locale, clinic, ui)} />
-        <I18nProvider locale={locale} ui={ui} clinic={clientClinic}>
+        <I18nProvider locale={locale} ui={clientUi} clinic={clientClinic}>
           <SmoothScrollProvider>
             <BookingProvider devices={navDevices}>
               <SiteHeader

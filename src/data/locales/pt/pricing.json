@@ -202,7 +202,7 @@
         },
         {
           "id": "velvet-therapy",
-          "name": "Terapia Velvet",
+          "name": "Terapia de efeito aveludado",
           "unit": "1 sessão"
         },
         {
@@ -212,7 +212,7 @@
         },
         {
           "id": "pink-peel",
-          "name": "Peeling Pink",
+          "name": "Peeling rosa",
           "unit": "1 sessão"
         },
         {
@@ -222,7 +222,7 @@
         },
         {
           "id": "black-peel",
-          "name": "Peeling Black",
+          "name": "Peeling preto",
           "unit": "1 sessão"
         },
         {

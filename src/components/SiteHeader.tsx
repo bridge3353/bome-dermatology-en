@@ -193,10 +193,10 @@ export default function SiteHeader({
           overPhoto ? 'bg-transparent' : 'bg-bg'
         } ${tone}`}
       >
-        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-2 sm:gap-3 xl:gap-6">
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 xl:gap-3">
+        <div className="page-x mx-auto flex h-[var(--header-h)] max-w-page items-center justify-between gap-2 sm:gap-3 2xl:gap-6">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 2xl:gap-3">
             <Link href={homeHref} className={`shrink-0 ${overPhoto ? 'text-field-ink' : 'text-bronze'}`} aria-label={ui.brand.homeAria}>
-              <Wordmark className="h-6 sm:h-8 xl:h-10" />
+              <Wordmark className="h-6 sm:h-7 2xl:h-10" />
             </Link>
             <Link
               href={lPath('/dermatologist/')}
@@ -209,13 +209,13 @@ export default function SiteHeader({
                 alt={ui.brand.badgeAlt}
                 width={36}
                 height={36}
-                className="h-6 w-6 object-contain sm:h-8 sm:w-8 xl:h-9 xl:w-9"
+                className="h-6 w-6 object-contain sm:h-7 sm:w-7 2xl:h-9 2xl:w-9"
               />
             </Link>
           </div>
 
-          <nav aria-label={ui.nav.primaryAria} className="hidden lg:block">
-            <ul className="flex items-center gap-3 xl:gap-6">
+          <nav aria-label={ui.nav.primaryAria} className="hidden lg:block min-w-0">
+            <ul className="flex items-center gap-2.5 xl:gap-3.5 2xl:gap-6">
               {navItems.map((item) => {
                 const active = isActive(pathname, item.href);
                 if (item.route === '/treatments/') {
@@ -228,7 +228,7 @@ export default function SiteHeader({
                         aria-controls="treatments-menu"
                         aria-current={active ? 'page' : undefined}
                         onClick={() => (megaOpen ? closeMega() : openMega())}
-                        className={`flex items-center gap-1.5 whitespace-nowrap text-[14px] font-medium underline-offset-[7px] transition-colors hover:underline xl:gap-2 xl:text-[15px] ${
+                        className={`flex items-center gap-1 whitespace-nowrap text-[13.5px] font-medium underline-offset-[7px] transition-colors hover:underline xl:text-[14px] 2xl:gap-2 2xl:text-[15px] ${
                           active ? 'underline decoration-2' : ''
                         }`}
                       >
@@ -243,7 +243,7 @@ export default function SiteHeader({
                     <Link
                       href={item.href}
                       aria-current={active ? 'page' : undefined}
-                      className={`whitespace-nowrap text-[14px] font-medium underline-offset-[7px] transition-colors hover:underline xl:text-[15px] ${
+                      className={`whitespace-nowrap text-[13.5px] font-medium underline-offset-[7px] transition-colors hover:underline xl:text-[14px] 2xl:text-[15px] ${
                         active ? 'underline decoration-2' : ''
                       }`}
                     >
@@ -255,7 +255,7 @@ export default function SiteHeader({
             </ul>
           </nav>
 
-          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 xl:gap-3">
+          <div className="flex shrink-0 items-center gap-1.5 sm:gap-2 2xl:gap-3">
             <LanguageSwitcher
               currentLocale={locale}
               label={ui.nav.languageLabel}
@@ -264,7 +264,7 @@ export default function SiteHeader({
             />
             <BookButton
               variant={overPhoto ? 'paper' : 'ink'}
-              className="hidden min-h-[2.75rem] whitespace-nowrap px-4 sm:inline-flex xl:px-5"
+              className="hidden min-h-[2.75rem] whitespace-nowrap px-3.5 text-[13.5px] sm:inline-flex 2xl:px-5 2xl:text-[15px]"
             />
             <button
               ref={toggleRef}
@@ -302,23 +302,25 @@ export default function SiteHeader({
           }`}
           data-lenis-prevent
         >
-          <div className="page-x mx-auto grid max-h-[calc(100vh-var(--header-h))] max-w-page grid-cols-12 gap-x-8 overflow-y-auto pb-12 pt-10">
-            <nav aria-label={ui.nav.treatments} className="col-span-8 grid grid-cols-4 gap-x-8">
+          <div className="page-x mx-auto grid max-h-[calc(100vh-var(--header-h))] max-w-page grid-cols-12 gap-x-6 overflow-y-auto pb-12 pt-10 xl:gap-x-8">
+            <nav aria-label={ui.nav.treatments} className="col-span-7 min-w-0 grid grid-cols-2 gap-x-5 gap-y-8 xl:col-span-8 xl:grid-cols-4 xl:gap-x-7">
               {deviceGroups.map((g) => (
-                <div key={g.category}>
-                  <p className="flex items-baseline gap-2 font-serif text-[1.35rem] leading-tight">
+                <div key={g.category} className="min-w-0">
+                  <p className="flex items-baseline gap-2 font-serif text-[1.25rem] leading-tight break-words xl:text-[1.35rem]">
                     {g.label}
                     <span className="tabular font-sans text-label text-muted">{g.devices.length}</span>
                   </p>
                   <ul className={`mt-5 flex flex-col ${g.devices.length > 6 ? 'gap-2' : 'gap-3.5'}`}>
                     {g.devices.map((d) => (
-                      <li key={d.slug}>
+                      <li key={d.slug} className="min-w-0">
                         <Link href={lPath(`/treatments/${d.slug}/`)} onClick={closeMega} className="group block leading-snug">
-                          <span className="line-clamp-2 text-[15px] font-medium group-hover:underline group-hover:underline-offset-4">
+                          <span className="block text-[14px] font-medium [overflow-wrap:anywhere] group-hover:underline group-hover:underline-offset-4 xl:text-[15px]">
                             {d.name}
                             {d.note ? <ModalityNote>{d.note}</ModalityNote> : null}
                           </span>
-                          <span className="block truncate text-label text-muted">{d.manufacturer}</span>
+                          <span className="block text-label leading-snug text-muted [overflow-wrap:anywhere]">
+                            <bdi>{d.manufacturer}</bdi>
+                          </span>
                         </Link>
                       </li>
                     ))}
@@ -327,16 +329,16 @@ export default function SiteHeader({
               ))}
             </nav>
 
-            <div className="col-span-4 grid grid-cols-2 gap-x-8 bg-surface p-7">
-              <div>
-                <p className="font-serif text-[1.35rem] leading-tight">{ui.nav.signatureProtocols}</p>
+            <div className="col-span-5 min-w-0 grid grid-cols-1 gap-x-6 gap-y-8 bg-surface p-6 xl:col-span-4 xl:grid-cols-2 xl:p-7">
+              <div className="min-w-0">
+                <p className="font-serif text-[1.25rem] leading-tight break-words xl:text-[1.35rem]">{ui.nav.signatureProtocols}</p>
                 <ul className="mt-5 flex flex-col gap-3">
                   {protocols.map((p) => (
-                    <li key={p.slug}>
+                    <li key={p.slug} className="min-w-0">
                       <Link
                         href={lPath('/treatments/#signature')}
                         onClick={closeMega}
-                        className="text-[15px] leading-snug hover:underline hover:underline-offset-4"
+                        className="block text-[14px] leading-snug break-words hover:underline hover:underline-offset-4 xl:text-[15px]"
                       >
                         {p.name}
                       </Link>
@@ -344,12 +346,16 @@ export default function SiteHeader({
                   ))}
                 </ul>
               </div>
-              <div>
-                <p className="font-serif text-[1.35rem] leading-tight">{ui.nav.medicalCare}</p>
+              <div className="min-w-0">
+                <p className="font-serif text-[1.25rem] leading-tight break-words xl:text-[1.35rem]">{ui.nav.medicalCare}</p>
                 <ul className="mt-5 flex flex-col gap-3">
                   {medicalCare.map((c) => (
-                    <li key={c.id} className="leading-snug">
-                      <Link href={c.href} onClick={closeMega} className="text-[15px] hover:underline hover:underline-offset-4">
+                    <li key={c.id} className="min-w-0 leading-snug">
+                      <Link
+                        href={c.href}
+                        onClick={closeMega}
+                        className="text-[14px] break-words hover:underline hover:underline-offset-4 xl:text-[15px]"
+                      >
                         {c.label}
                       </Link>
                       {c.isNew ? <ModalityNote>{ui.nav.newNote}</ModalityNote> : null}
@@ -357,13 +363,13 @@ export default function SiteHeader({
                   ))}
                 </ul>
               </div>
-              <Link href={lPath('/treatments/')} onClick={closeMega} className="btn-ink col-span-2 mt-8">
+              <Link href={lPath('/treatments/')} onClick={closeMega} className="btn-ink col-span-1 mt-2 w-full text-center xl:col-span-2 xl:mt-6">
                 {t(ui.nav.viewAllTreatments, { count: devices.length })}
               </Link>
               <Link
                 href={lPath('/pricing/')}
                 onClick={closeMega}
-                className="link-quiet col-span-2 mt-4 justify-self-center text-small font-medium text-ink"
+                className="link-quiet col-span-1 justify-self-center text-small font-medium text-ink xl:col-span-2"
               >
                 {ui.nav.viewFees}
               </Link>
@@ -503,5 +509,5 @@ export default function SiteHeader({
 }
 
 function ModalityNote({ children }: { children: string }) {
-  return <span className="ms-1.5 whitespace-nowrap font-serif text-label italic text-bronze">{children}</span>;
+  return <span className="ms-1.5 font-serif text-label italic text-bronze [overflow-wrap:anywhere]">{children}</span>;
 }

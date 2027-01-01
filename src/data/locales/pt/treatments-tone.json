@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "Sistema Zimmer Biomet GPS 3",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "Preparação de plasma rico em plaquetas no ponto de atendimento",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, uma consulta sobre PRP começa pela avaliação da queixa cutânea. A Dra. Kwon analisa o que uma preparação plaquetária poderá acrescentar antes de o paciente aceitar a colheita de sangue.",
       "editorialHeadline": "Preparação de PRP autólogo em Apgujeong, Seul",
@@ -232,17 +233,17 @@
         "limitationsNote": "A Zimmer Biomet declara que o PRP preparado por este dispositivo não foi avaliado para indicações clínicas. Revisões sobre PRP facial apontam baixo grau de certeza para vários resultados. O kit não estabelece uma indicação estética.",
         "sources": [
           {
-            "label": "GPS® III Platelet Concentration System",
+            "label": "Sistema de concentração de plaquetas GPS® III",
             "publisher": "Zimmer Biomet",
             "context": "Preparação no ponto de atendimento, composição do concentrado e limites das alegações do dispositivo."
           },
           {
-            "label": "Facial PRP overview of systematic reviews, PMID 38557322",
+            "label": "Síntese de revisões sistemáticas sobre o PRP facial, PMID 38557322",
             "publisher": "PubMed",
             "context": "Qualidade dos estudos e incerteza quanto ao benefício adicional em procedimentos combinados."
           },
           {
-            "label": "Blood tests",
+            "label": "Análises ao sangue",
             "publisher": "NHS",
             "context": "O que esperar no local da punção após uma colheita de sangue."
           }
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "Fotografia facial 3D portátil",
       "headlineSummary": "A Clínica Dermatológica BOMÉ utiliza a fotografia VECTRA H2 para documentar o contorno facial em repouso, comparar assimetrias e acompanhar alterações na projeção das bochechas ou da linha mandibular ao longo do tempo.",
       "editorialHeadline": "Imagem 3D do contorno facial VECTRA H2 em Apgujeong, Seul",
@@ -498,17 +500,17 @@
         "limitationsNote": "A expressão, a postura, pontos de referência ocultos e o alinhamento influenciam as estimativas. Uma alteração no volume de superfície não permite comprovar perda adiposa, profundidade tecidular nem a causa da assimetria.",
         "sources": [
           {
-            "label": "VECTRA H2 3D Imaging System brochure",
+            "label": "Brochura do sistema de imagem 3D VECTRA H2",
             "publisher": "Canfield Scientific",
             "context": "Câmara portátil, distância de captação e capacidades de imagem facial."
           },
           {
-            "label": "VECTRA H2 periocular measurement validation, PMID 35360740",
+            "label": "Validação das medições perioculares com VECTRA H2, PMID 35360740",
             "publisher": "PubMed",
             "context": "Medições repetidas na região periocular em condições padronizadas; a exatidão varia consoante a região e a medição."
           },
           {
-            "label": "Ultherapy PRIME treatment information",
+            "label": "Informação sobre o tratamento com Ultherapy PRIME",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Utilização da fotografia inicial e da imagem DeepSEE em tempo real para questões clínicas distintas."
           }
@@ -540,11 +542,12 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "Injeção multiagulhas doseada",
       "headlineSummary": "A Clínica Dermatológica BOMÉ avalia primeiro o produto injetável proposto. A dermatologista analisa depois se uma ponteira motorizada de múltiplas agulhas se adequa à zona a tratar, à formulação e à profundidade pretendida.",
       "editorialHeadline": "Dermashine Pro para administração intradérmica em Apgujeong, Seul",
       "directAnswer": {
-        "question": "O Dermashine Pro é um skin booster ou um injetor?",
+        "question": "O Dermashine Pro é um revitalizante cutâneo ou um injetor?",
         "answer": "O Dermashine Pro é um injetor motorizado de múltiplas agulhas que utiliza sucção para colocar a pele em contacto com um cartucho estéril. A médica define a profundidade e o volume para cada aplicação. Os efeitos clínicos dependem da formulação selecionada, o que exige uma discussão separada sobre benefícios, riscos e alternativas antes do consentimento.",
         "quickFacts": [
           {
@@ -670,7 +673,7 @@
             "Vermelhidão e cicatrização após RF"
           ]
         ],
-        "bottomLine": "Pergunte qual a substância que seria injetada e porquê. Um booster tópico e um tratamento com agulhas de RF implicam exposições e decisões de consentimento distintas."
+        "bottomLine": "Pergunte qual a substância que seria injetada e porquê. Um concentrado tópico e um tratamento com agulhas de RF implicam exposições e decisões de consentimento distintas."
       },
       "candidacy": {
         "idealFor": [
@@ -775,17 +778,17 @@
         "limitationsNote": "As especificações do dispositivo descrevem o método de administração. A evidência de um produto injetável não comprova o efeito nem a segurança de outro produto administrado com a mesma ponteira.",
         "sources": [
           {
-            "label": "Dermashine PRO product specifications",
+            "label": "Especificações técnicas do Dermashine PRO",
             "publisher": "Huons Meditech",
             "context": "Injeção motorizada, deteção de pressão e cartucho de nove agulhas."
           },
           {
-            "label": "Dermashine Pro treatment information",
+            "label": "Informação sobre o tratamento com Dermashine Pro",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Avaliação da formulação, consentimento separado e marcas cutâneas esperadas."
           },
           {
-            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "label": "Preenchimentos dérmicos (preenchimentos de tecidos moles)",
             "publisher": "U.S. FDA",
             "context": "Sinais de alerta vasculares urgentes para injeções de preenchimento. Os riscos variam conforme o injetável escolhido."
           }
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "Ultrassons de dupla frequência para pele reativa",
       "headlineSummary": "A Clínica Dermatológica BOMÉ considera os ultrassons de contacto para pele seca e reativa e para conforto após procedimentos, depois de uma dermatologista avaliar a barreira cutânea e a causa da vermelhidão.",
       "editorialHeadline": "LDM MED para apoio à barreira cutânea e cuidados pós-procedimento em Apgujeong, Seul",
@@ -875,7 +879,7 @@
       "depthOrTipSpecs": [
         {
           "label": "Cabeçote de contacto",
-          "targetLayer": "Interface cutânea",
+          "targetLayer": "Superfície de contacto com a pele",
           "spec": "Aplicador acoplado",
           "purpose": "Transmitir som através de uma camada contínua de gel."
         },
@@ -1052,18 +1056,18 @@
         "limitationsNote": "Um pequeno estudo sobre ultrassons de dupla frequência avaliou a vermelhidão e a perda de água em pessoas com rosácea ou acne. Não permite prever a recuperação após BBL nem estabelecer um calendário universal para LDM.",
         "sources": [
           {
-            "label": "LDM MED technical data",
+            "label": "Ficha técnica do LDM MED",
             "publisher": "Wellcomet",
             "context": "Cabeçotes disponíveis, pares de frequências e proporções variáveis de frequência."
           },
           {
-            "label": "Dual-frequency ultrasound for facial erythema, PMID 33670631",
+            "label": "Ultrassons de dupla frequência para o eritema facial, PMID 33670631",
             "publisher": "PubMed",
             "context": "Estudo com 26 participantes que mediu o eritema e a perda transepidérmica de água."
           },
           {
-            "label": "Preparing reactive skin for a procedure",
-            "publisher": "BOMÉ Clinical Desk",
+            "label": "Preparar a pele reativa antes de um procedimento",
+            "publisher": "Redação Clínica BOMÉ",
             "context": "Revisão de desencadeantes, integridade cutânea e sinais de alerta durante a recuperação."
           }
         ]
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Oxigenoterapia facial Astrodom",
+      "manufacturer": "Sistema de oxigénio medicinal Astrodom",
       "shortTagline": "Oxigénio à superfície facial para consultas de recuperação",
       "headlineSummary": "A Clínica Dermatológica BOMÉ disponibiliza o Astrodom como cuidado superficial opcional para conforto facial. Uma consulta de recuperação começa pela avaliação de como a pele respondeu ao procedimento anterior.",
       "editorialHeadline": "Cuidados com oxigénio facial Astrodom em Apgujeong, Seul",
@@ -1323,17 +1328,17 @@
         "limitationsNote": "A evidência para oxigénio tópico estético é limitada. Os resultados de tratamentos com oxigénio pressurizado não comprovam cicatrização mais rápida, prevenção de infeções nem redução do tempo de recuperação com o Astrodom.",
         "sources": [
           {
-            "label": "Astrodom Facial Oxygen Therapy treatment information",
+            "label": "Informação sobre a oxigenoterapia facial Astrodom",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Aplicação local à superfície e função de cuidado de suporte da clínica."
           },
           {
-            "label": "Systematic review of topical oxygen and other facial treatments, PMID 21533984",
+            "label": "Revisão sistemática do oxigénio tópico e de outros tratamentos faciais, PMID 21533984",
             "publisher": "PubMed",
             "context": "Limites da evidência estética publicada. A revisão não avalia o protocolo da BOMÉ."
           },
           {
-            "label": "Hyperbaric oxygen therapy",
+            "label": "Oxigenoterapia hiperbárica",
             "publisher": "Mayo Clinic",
             "context": "Requisitos de câmara pressurizada e oxigénio inalado para tratamento médico hiperbárico."
           }
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "Sistema celular de 16 ressonâncias",
       "shortTagline": "Cuidados energéticos de suporte e avaliação da recuperação",
       "headlineSummary": "A Clínica Dermatológica BOMÉ disponibiliza o sistema Tiffany como opção energética de suporte. A sua dermatologista verifica como a pele está a recuperar e explica o que a configuração disponível pode realisticamente oferecer.",
       "editorialHeadline": "Ponderação do sistema Tiffany durante a recuperação cutânea em Apgujeong, Seul",
@@ -1386,7 +1392,7 @@
           },
           {
             "label": "Antes de utilizar",
-            "value": "Verificar o modo, a interface e a evidência"
+            "value": "Verificar o modo, o aplicador e a evidência"
           }
         ]
       },
@@ -1428,7 +1434,7 @@
           "purpose": "Identificar qual o modo proposto pela médica e porquê."
         },
         {
-          "label": "Interface",
+          "label": "Aplicador",
           "targetLayer": "Zona de aplicação",
           "spec": "Confirmar na consulta",
           "purpose": "Conferir o aplicador acoplado face à respetiva documentação."
@@ -1471,7 +1477,7 @@
             "Aplicação de oxigénio facial"
           ],
           [
-            "Interface",
+            "Aplicador",
             "Verificar o aplicador instalado",
             "Cabeçote com meio de acoplamento",
             "Aplicador facial externo"
@@ -1558,7 +1564,7 @@
         },
         {
           "title": "Verificar o equipamento",
-          "description": "Confirmar o modelo exato, a interface, o modo e as precauções aplicáveis."
+          "description": "Confirmar o modelo exato, o aplicador, o modo e as precauções aplicáveis."
         },
         {
           "title": "Definir o campo",
@@ -1594,12 +1600,12 @@
         "limitationsNote": "A listagem clínica não comprova ativação de células estaminais, cicatrização mais rápida nem uma profundidade de ação específica. Confirme o equipamento e a evidência para a indicação em consulta. Uma consulta de recuperação pode decorrer sem exposição energética.",
         "sources": [
           {
-            "label": "Tiffany treatment listing",
+            "label": "Ficha do tratamento Tiffany",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Terminologia clínica, 16 opções listadas e cobertura local. Esta descrição não fornece dados de resultados clínicos."
           },
           {
-            "label": "LDM MED and Astrodom treatment listings",
+            "label": "Fichas dos tratamentos LDM MED e Astrodom",
             "publisher": "Clínica Dermatológica BOMÉ",
             "context": "Considerações sobre equipamento e recuperação para as alternativas da comparação."
           }
@@ -1631,12 +1637,13 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "Limpeza assistida por fluido e hidratação tópica",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, a Dra. Kwon seleciona uma sequência HydraFacial MD de três etapas em associação a um procedimento compatível ou uma sessão autónoma de cinco etapas, consoante a congestão, a sensibilidade e o estado da barreira cutânea.",
       "editorialHeadline": "HydraFacial MD em Apgujeong, Seul, em consulta associada ou autónoma",
       "directAnswer": {
         "question": "HydraFacial MD de três etapas ou de cinco etapas?",
-        "answer": "O HydraFacial MD utiliza fluido e sucção para soltar resíduos superficiais e aplicar soluções tópicas. Na BOMÉ, a sequência de três etapas hidrata e limpa suavemente os poros antes de um procedimento compatível, com antioxidantes depois quando indicado. A sessão autónoma de cinco etapas acrescenta um peeling suave antes dos antioxidantes e termina com um booster tópico personalizado.",
+        "answer": "O HydraFacial MD utiliza fluido e sucção para soltar resíduos superficiais e aplicar soluções tópicas. Na BOMÉ, a sequência de três etapas hidrata e limpa suavemente os poros antes de um procedimento compatível, com antioxidantes depois quando indicado. A sessão autónoma de cinco etapas acrescenta um peeling suave antes dos antioxidantes e termina com um concentrado tópico personalizado.",
         "quickFacts": [
           {
             "label": "Tecnologia",
@@ -1648,10 +1655,10 @@
           },
           {
             "label": "Cuidado autónomo",
-            "value": "Cinco etapas incluindo peeling suave e booster tópico"
+            "value": "Cinco etapas incluindo peeling suave e concentrado tópico"
           },
           {
-            "label": "Opções de booster",
+            "label": "Opções de concentrado",
             "value": "Hidratação, tom, firmeza ou luminosidade"
           }
         ]
@@ -1662,8 +1669,8 @@
       "recommendedCycle": "Sessão única associada ou série autónoma individualizada",
       "overview": [
         "Um nariz congestionado e bochechas que ardem após a limpeza podem ocorrer em simultâneo. Na BOMÉ, em Apgujeong, Seul, a Dra. Kwon avalia cada zona separadamente antes de decidir onde utilizar sucção e se a pele tolera esfoliação.",
-        "Num procedimento compatível de energia ou injetável, a BOMÉ divide as três etapas de cuidado em torno do tratamento principal. A hidratação e a extração suave vêm primeiro. A médica volta a observar a pele antes de aplicar uma solução antioxidante e omite o peeling e o booster final.",
-        "Quando o HydraFacial MD é o tratamento principal da consulta, a sequência de cinco etapas permite um peeling suave entre a extração e os antioxidantes. É selecionado um booster tópico final de acordo com a queixa. Irritação ativa pode ainda justificar simplificar ou adiar o cuidado."
+        "Num procedimento compatível de energia ou injetável, a BOMÉ divide as três etapas de cuidado em torno do tratamento principal. A hidratação e a extração suave vêm primeiro. A médica volta a observar a pele antes de aplicar uma solução antioxidante e omite o peeling e o concentrado final.",
+        "Quando o HydraFacial MD é o tratamento principal da consulta, a sequência de cinco etapas permite um peeling suave entre a extração e os antioxidantes. É selecionado um concentrado tópico final de acordo com a queixa. Irritação ativa pode ainda justificar simplificar ou adiar o cuidado."
       ],
       "targetIndications": [
         {
@@ -1685,7 +1692,7 @@
       ],
       "mechanismTitle": "Como o Vortex-Fusion limpa a pele",
       "mechanismSubtitle": "Limpeza assistida por fluido, sucção controlada e aplicação tópica",
-      "mechanismDescription": "A solução flui através da peça de mão à medida que a ponteira desliza sobre a pele. O fluido ajuda a soltar material à superfície e a sucção remove resíduos e solução utilizada. Passagens posteriores distribuem ingredientes tópicos sobre a camada externa da pele. A esfoliação e a escolha do booster dependem da sequência planeada e da resposta cutânea.",
+      "mechanismDescription": "A solução flui através da peça de mão à medida que a ponteira desliza sobre a pele. O fluido ajuda a soltar material à superfície e a sucção remove resíduos e solução utilizada. Passagens posteriores distribuem ingredientes tópicos sobre a camada externa da pele. A esfoliação e a escolha do concentrado dependem da sequência planeada e da resposta cutânea.",
       "depthOrTipSpecs": [
         {
           "label": "Hidratação",
@@ -1708,8 +1715,8 @@
         {
           "label": "Soluções finais",
           "targetLayer": "Superfície cutânea",
-          "spec": "Antioxidantes, seguidos de booster opcional",
-          "purpose": "Aplicar antioxidantes após cuidado associado compatível ou completá-los com um booster específico para a queixa no plano de cinco etapas."
+          "spec": "Antioxidantes, seguidos de concentrado opcional",
+          "purpose": "Aplicar antioxidantes após cuidado associado compatível ou completá-los com um concentrado específico para a queixa no plano de cinco etapas."
         }
       ],
       "advantages": [
@@ -1757,7 +1764,7 @@
           [
             "Finalização",
             "Antioxidantes após o procedimento principal, se indicado",
-            "Antioxidantes seguidos de booster tópico",
+            "Antioxidantes seguidos de concentrado tópico",
             "Remover o gel e avaliar tolerância"
           ],
           [
@@ -1798,12 +1805,12 @@
             "detail": "Evite extração sobre feridas, herpes labial ou zonas inflamadas e dolorosas."
           },
           {
-            "title": "Resurfacing ou injeções recentes",
+            "title": "Renovação cutânea ou injeções recentes",
             "detail": "Confirme quando a zona tratada pode tolerar sucção e ingredientes tópicos."
           },
           {
             "title": "Sensibilidade a ingredientes",
-            "detail": "Reveja reações prévias a ácidos, soluções antioxidantes e ingredientes de boosters."
+            "detail": "Reveja reações prévias a ácidos, soluções antioxidantes e ingredientes de concentrados."
           }
         ]
       },
@@ -1821,7 +1828,7 @@
         {
           "phase": "Durante a consulta",
           "title": "Seguir a sequência acordada",
-          "description": "O plano associado faz uma pausa para o procedimento principal; o cuidado autónomo prossegue com peeling, antioxidantes e booster."
+          "description": "O plano associado faz uma pausa para o procedimento principal; o cuidado autónomo prossegue com peeling, antioxidantes e concentrado."
         },
         {
           "phase": "Depois",
@@ -1844,7 +1851,7 @@
         },
         {
           "title": "Concluir o cuidado tópico",
-          "description": "Confirmar aptidão para antioxidantes e finalizar o plano de cinco etapas com um booster tópico selecionado."
+          "description": "Confirmar aptidão para antioxidantes e finalizar o plano de cinco etapas com um concentrado tópico selecionado."
         }
       ],
       "specialistNote": "A Dra. Kwon adapta a sucção e as etapas de peeling à tolerância da barreira no próprio dia.",
@@ -1872,17 +1879,17 @@
         "limitationsNote": "Uma superfície mais lisa pode ser temporária. A hidrodermoabrasão não altera permanentemente a anatomia dos poros. Estudos publicados sobre outras sequências não determinam o resultado de nenhum dos protocolos da BOMÉ.",
         "sources": [
           {
-            "label": "HydraFacial MD vs. Aqua Peel",
+            "label": "HydraFacial MD e Aqua Peel: quais são as diferenças?",
             "publisher": "Clínica Dermatológica BOMÉ",
-            "context": "Associação em três etapas, sequência autónoma de cinco etapas e opções de booster tópico da Dra. Kwon."
+            "context": "Associação em três etapas, sequência autónoma de cinco etapas e opções de concentrado tópico da Dra. Kwon."
           },
           {
-            "label": "Hydrafacial frequently asked questions",
+            "label": "Perguntas frequentes sobre HydraFacial",
             "publisher": "Hydrafacial",
             "context": "Ponteiras Vortex-Fusion, extração assistida por fluido e hidratação tópica."
           },
           {
-            "label": "Freedman, hydradermabrasion study, PMID 19146604",
+            "label": "Estudo de Freedman sobre hidrodermoabrasão, PMID 19146604",
             "publisher": "Journal of Cosmetic Dermatology",
             "context": "Estudo clínico sobre hidrodermoabrasão com sérum antioxidante num protocolo de investigação específico."
           }
@@ -1891,15 +1898,15 @@
       "faqs": [
         {
           "question": "O que acrescenta o HydraFacial MD de cinco etapas?",
-          "answer": "Acrescenta um peeling suave após a extração e um booster tópico após os antioxidantes. O peeling solta células superficiais e a solução final é escolhida para hidratação, tom, firmeza ou luminosidade de acordo com a avaliação cutânea."
+          "answer": "Acrescenta um peeling suave após a extração e um concentrado tópico após os antioxidantes. O peeling solta células superficiais e a solução final é escolhida para hidratação, tom, firmeza ou luminosidade de acordo com a avaliação cutânea."
         },
         {
           "question": "Posso combinar o HydraFacial MD com BBL HERO ou um injetável?",
           "answer": "Apenas se a dermatologista assistente confirmar compatibilidade. Na BOMÉ, a hidratação e a extração suave antecedem um procedimento adequado. A médica reavalia a pele tratada antes de qualquer aplicação antioxidante. A associação no mesmo dia pode ser recusada se a barreira estiver vulnerável."
         },
         {
-          "question": "O booster final é injetado como o Hilowave ID?",
-          "answer": "Não. O booster do HydraFacial é aplicado topicamente. O Hilowave ID coloca ácido hialurónico na derme superficial através de injeções e exige avaliação, consentimento e discussão de recuperação próprios."
+          "question": "O concentrado final é injetado como o Hilowave ID?",
+          "answer": "Não. O concentrado do HydraFacial é aplicado topicamente. O Hilowave ID coloca ácido hialurónico na derme superficial através de injeções e exige avaliação, consentimento e discussão de recuperação próprios."
         },
         {
           "question": "Em que difere o HydraFacial MD de um Aqua Peel?",

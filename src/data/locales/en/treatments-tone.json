@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "Zimmer Biomet GPS 3 System",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "Point-of-Care Platelet-Rich Plasma Preparation",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, a PRP consultation starts with the skin concern. Dr. Kwon reviews what a platelet preparation might add before you agree to a blood draw.",
       "editorialHeadline": "Preparing Autologous PRP in Apgujeong, Seoul",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "Handheld 3D Facial Photography",
       "headlineSummary": "BOMÉ Dermatologic Clinic uses VECTRA H2 photography to document resting facial shape, compare asymmetry and review changes in cheek or jawline projection over time.",
       "editorialHeadline": "VECTRA H2 Facial Contour Imaging in Apgujeong, Seoul",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "Metered Multi-Needle Injection",
       "headlineSummary": "BOMÉ Dermatologic Clinic assesses the proposed injectable first. The dermatologist then considers whether a powered multi-needle tip suits the treatment area, formulation and intended depth.",
       "editorialHeadline": "Dermashine Pro for Intradermal Delivery in Apgujeong, Seoul",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "Dual-Frequency Ultrasound for Reactive Skin",
       "headlineSummary": "BOMÉ Dermatologic Clinic considers contact ultrasound for dry, reactive skin and post-procedure comfort after a dermatologist checks the barrier and the cause of redness.",
       "editorialHeadline": "LDM MED for Barrier Support and Post-Procedure Care in Apgujeong, Seoul",
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Astrodom Facial Oxygen Therapy",
+      "manufacturer": "Astrodom Medical Oxygen System",
       "shortTagline": "Facial Surface Oxygen for Recovery Visits",
       "headlineSummary": "BOMÉ Dermatologic Clinic lists Astrodom as optional surface care for facial comfort. A recovery visit starts with an examination of how the skin has responded to the preceding procedure.",
       "editorialHeadline": "Astrodom Facial Oxygen Care in Apgujeong, Seoul",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "16-Resonance Cellular System",
       "shortTagline": "Supportive Energy Care and Recovery Assessment",
       "headlineSummary": "BOMÉ Dermatologic Clinic lists Tiffany as a supportive energy option. Your dermatologist checks how the skin is healing and explains what the available configuration can reasonably offer.",
       "editorialHeadline": "Considering Tiffany During Skin Recovery in Apgujeong, Seoul",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "Fluid-Assisted Cleansing and Topical Hydration",
       "headlineSummary": "Dr. Kwon selects a three-step HydraFacial MD sequence around a compatible procedure or a five-step standalone session at BOMÉ Dermatologic Clinic, depending on congestion, sensitivity and the condition of the skin barrier.",
       "editorialHeadline": "HydraFacial MD in Apgujeong, Seoul, as a Paired or Standalone Visit",

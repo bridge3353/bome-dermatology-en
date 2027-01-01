@@ -3,6 +3,7 @@
     {
       "slug": "hilowave",
       "name": "Hilowave",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "Dual-Molecular HA for Soft Cheek Support",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon considers original Hilowave when a broad, shallow hollow interrupts the cheek contour and the skin also feels dry.",
       "editorialHeadline": "Hilowave for Mid-Cheek Hollows and Hydration in Apgujeong, Seoul",
@@ -274,6 +275,7 @@
     {
       "slug": "hilowave-id",
       "name": "Hilowave ID",
+      "manufacturer": "Higher Corp. / SCL Co., Ltd.",
       "shortTagline": "Intradermal HA for Surface Hydration",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon considers Hilowave ID for dry, finely creased skin when the cheeks already have enough projection and a short visible recovery is important.",
       "editorialHeadline": "Hilowave ID Skin Booster for Dehydrated Skin in Apgujeong, Seoul",
@@ -545,6 +547,7 @@
     {
       "slug": "re2o",
       "name": "Elravie Re2O",
+      "manufacturer": "L&C Bio",
       "shortTagline": "Donor-Derived Dermal Matrix for Skin Texture",
       "headlineSummary": "BOMÉ Dermatologic Clinic assesses whether reduced dermal support contributes to visible pores or fine lines before discussing Re2O, a matrix prepared from donated human skin.",
       "editorialHeadline": "Elravie Re2O for Thin Cheek Skin and Fine Creasing in Apgujeong, Seoul",
@@ -821,6 +824,7 @@
     {
       "slug": "re2o-fine",
       "name": "Elravie Re2O Fine",
+      "manufacturer": "L&C Bio / Humedix",
       "shortTagline": "Micronized Dermal Matrix for Thin Peri-Orbital Skin",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, the first step in an under-eye consultation is to identify how much of the darkness comes from contour, thin skin, pigment or visible vessels.",
       "editorialHeadline": "Re2O Fine for Eye Lines and Under-Eye Shadows in Apgujeong, Seoul",
@@ -1092,12 +1096,13 @@
     {
       "slug": "laetigen-eye",
       "name": "Laetigen Eye",
+      "manufacturer": "Dmed",
       "shortTagline": "Type I Atelocollagen (1 cc) for Thin Peri-Orbital Skin",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, thin lower-lid creasing is assessed separately from pigment and deep tear troughs. Laetigen Eye delivers 1.0 mL of purified Type I atelocollagen directly into selected delicate skin.",
       "editorialHeadline": "Laetigen Eye Collagen Booster for Fine Under-Eye Lines in Gangnam, Seoul",
       "directAnswer": {
-        "question": "What is Laetigen Eye and how much does it cost?",
-        "answer": "Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. At BOMÉ, the standard international fee is KRW 250,000 per 1 cc (10% VAT included).",
+        "question": "What is Laetigen Eye and how does it work for fine under-eye lines?",
+        "answer": "Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. Its dedicated 1.0 mL pre-filled syringe is dosed specifically for delicate under-eye or perioral skin following physician assessment.",
         "quickFacts": [
           {
             "label": "Active material",
@@ -1108,8 +1113,8 @@
             "value": "1.0 mL (1 cc) eye-specific syringe"
           },
           {
-            "label": "Published fee",
-            "value": "KRW 250,000 per 1 cc (10% VAT incl.)"
+            "label": "Target area",
+            "value": "Under-eye and fine perioral skin"
           },
           {
             "label": "Regulatory status",
@@ -1339,8 +1344,8 @@
       },
       "faqs": [
         {
-          "question": "How much is Laetigen Eye at BOMÉ for international patients?",
-          "answer": "The published international fee for Laetigen Eye is KRW 250,000 per 1 cc (1.0 mL syringe), including 10% VAT. Final treatment plans and any combined sessions are confirmed in writing after examination."
+          "question": "What is assessed before recommending Laetigen Eye?",
+          "answer": "Your dermatologist evaluates skin thickness, eyelid edema tendency, pigmentation, and allergy history in person before confirming whether a 1.0 mL (1 cc) session is appropriate. Standard pricing for all listed procedures is published separately on the International Fee Schedule page, and final treatment plans are confirmed in writing after examination."
         },
         {
           "question": "How is Laetigen Eye different from regular Laetigen?",
@@ -1363,6 +1368,7 @@
     {
       "slug": "emboless-rejuran",
       "name": "Emboless Rejuran",
+      "manufacturer": "PharmaResearch",
       "shortTagline": "Regional Micro-Injection of Rejuran Polynucleotides",
       "headlineSummary": "Dr. Kwon developed BOMÉ’s Emboless Rejuran technique for patients who postponed repeat PN treatment because the injections hurt or raised marks remained visible.",
       "editorialHeadline": "Emboless Rejuran and Visible Injection Bumps in Apgujeong, Seoul",
@@ -1640,6 +1646,7 @@
     {
       "slug": "juvelook",
       "name": "Juvelook",
+      "manufacturer": "VAIM Global",
       "shortTagline": "PDLLA Collagen Stimulation for Uneven Skin Texture",
       "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon examines the shape, depth and mobility of acne scars before discussing Juvelook, gradual collagen remodeling and the possibility of delayed nodules.",
       "editorialHeadline": "Juvelook for Atrophic Acne Scars and Visible Pores in Apgujeong, Seoul",

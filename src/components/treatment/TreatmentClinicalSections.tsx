@@ -1,8 +1,6 @@
-import Link from 'next/link';
-import { localizedPath, type LocaleCode } from '@/i18n/locales';
-import { getPricingForTreatmentLocalized, getUi } from '@/lib/i18nData';
+import type { LocaleCode } from '@/i18n/locales';
+import { getUi } from '@/lib/i18nData';
 import type { TreatmentDevice } from '@/types/clinic';
-import { formatKrw } from '@/data/pricing';
 import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from '@/components/MotionReveal';
 import MechanismMotionMedia from './MechanismMotionMedia';
@@ -143,7 +141,6 @@ export function OverviewSection({ device, tone, locale = 'en' }: Section) {
 export function SpecificationSection({ device, tone, locale = 'en' }: Section) {
   const td = getUi(locale).treatmentDetail;
   const cmp = device.comparison;
-  const fees = getPricingForTreatmentLocalized(locale, device.slug);
 
   return (
     <section className={`${toneClass[tone]} py-section`} aria-labelledby="spec-title">
@@ -259,51 +256,6 @@ export function SpecificationSection({ device, tone, locale = 'en' }: Section) {
             <p className={`${raisedClass(tone)} col-span-4 p-6 text-lead text-ink md:col-span-12 lg:col-span-8`}>
               {cmp.bottomLine}
             </p>
-          </>
-        ) : null}
-
-        {fees.length > 0 ? (
-          <>
-            <div className="col-span-4 mt-16 md:col-span-12 lg:col-span-8">
-              <h2 id="treatment-fees-title" className="text-h3 md:text-h2">
-                {td.feesTitle}
-              </h2>
-              <p className="mt-4 max-w-prose text-body text-muted">{td.feesLead}</p>
-            </div>
-            <MotionReveal className="col-span-4 md:col-span-12 lg:col-span-8">
-              <div className="flex flex-col gap-4 md:hidden">
-                {fees.map((fee) => (
-                  <div key={fee.id} className={`${raisedClass(tone)} p-5`}>
-                    <p className="text-body font-medium text-ink">{fee.name}</p>
-                    <p className="mt-1 text-small text-muted">{fee.unit}</p>
-                    <p className="tabular mt-3 text-lead font-medium text-ink">{formatKrw(fee.priceKrw)}</p>
-                  </div>
-                ))}
-              </div>
-              <div className="hidden md:block" role="region" aria-labelledby="treatment-fees-title" tabIndex={0}>
-                <table data-ui="spec-table" className="w-full text-small">
-                  <thead>
-                    <tr className="text-label text-muted">
-                      <th scope="col" className="font-medium">{td.feeHeaders.option}</th>
-                      <th scope="col" className="font-medium">{td.feeHeaders.unit}</th>
-                      <th scope="col" className="pe-0 text-end font-medium">{td.feeHeaders.fee}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    {fees.map((fee) => (
-                      <tr key={fee.id}>
-                        <th scope="row" className="font-medium text-ink">{fee.name}</th>
-                        <td className="text-muted">{fee.unit}</td>
-                        <td className="tabular pe-0 text-end font-medium text-ink">{formatKrw(fee.priceKrw)}</td>
-                      </tr>
-                    ))}
-                  </tbody>
-                </table>
-              </div>
-              <Link href={localizedPath(locale, '/pricing/')} className="link-quiet mt-6 inline-block text-small font-medium text-ink">
-                {td.viewFullFeesLink}
-              </Link>
-            </MotionReveal>
           </>
         ) : null}
       </div>

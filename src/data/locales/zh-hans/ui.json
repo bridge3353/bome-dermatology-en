@@ -218,7 +218,7 @@
     "journalPreview": {
       "title": "来自首尔皮肤科诊室的专业专栏",
       "introBefore": "以下医学专栏由我院皮肤科专科医生率先以韩文撰写并发布于医院官方 ",
-      "naverBlogLabel": "Naver Blog",
+      "naverBlogLabel": "Naver 博客",
       "introAfter": "，经专业翻译为{language}并由医生本人完成医学审校后呈现于此。",
       "allLink": "浏览全部专栏文章",
       "featuredColumnBadge": "精选院长专栏 · Naver 博客同步 · "
@@ -371,7 +371,7 @@
         "detail": "通过竞争激烈的全国高考进入医学院，完成 2 年临床前基础医学（解剖学、生理学、生物化学）及 4 年医院临床轮转实习。"
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · 韩国医师执照考试 (KMLE)",
         "sub": "의사 국가시험",
         "title": "韩国医师国家考试",
         "detail": "通过韩国医师国家资格考试（KMLE），取得合法从事一般医疗执业的资格。"

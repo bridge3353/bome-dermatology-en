@@ -20,11 +20,11 @@
     "treatmentsTitle": "Perawatan, alat medis, dan skin booster",
     "treatmentsDescription": "BOMÉ Dermatologic Clinic di Seoul menyediakan {count} pilihan sistem medis dan skin booster untuk pengencangan dan kontur, kualitas dan warna kulit, perawatan regeneratif, diagnosis, serta pemulihan. Masing-masing disesuaikan oleh salah satu dari dua dokter spesialis kulit dan kelamin bersertifikat.",
     "pricingTitle": "Daftar Tarif Internasional (KRW, Termasuk PPN 10%)",
-    "pricingDescription": "Daftar tarif internasional BOMÉ Dermatologic Clinic di Gangnam, Seoul memuat {count} tarif dalam KRW termasuk PPN 10% untuk Ultherapy PRIME, Thermage FLX, BBL HERO, EMFACE, Laetigen Eye, Rejuran, Juvelook, Botox, filler, dan perawatan kulit medis.",
+    "pricingDescription": "Daftar tarif internasional BOMÉ Dermatologic Clinic di Gangnam, Seoul memuat {count} tarif dalam KRW termasuk PPN 10% untuk Ultherapy PRIME, Thermage FLX, BBL HERO, EMFACE, Laetigen Eye, Rejuran, Juvelook, Botoks, filler, dan perawatan kulit medis.",
     "journalTitle": "Jurnal Dermatologi dari Seoul",
     "journalDescription": "Kolom medis, teknologi alat, perawatan sawar kulit, dan kabar BOMÉ Dermatologic Clinic yang diterjemahkan dari bahasa Korea dan ditinjau oleh dokter spesialis kulit dan kelamin bersertifikat kami.",
     "visitTitle": "Kunjungan, jam layanan, petunjuk dari Pintu Keluar 4 Stasiun Apgujeong, dan reservasi",
-    "visitDescription": "Jam layanan, petunjuk dari Pintu Keluar 4 Stasiun Apgujeong, parkir, dan pilihan reservasi BOMÉ Dermatologic Clinic di Seoul melalui KakaoTalk, Naver Reservation, telepon, atau formulir daring."
+    "visitDescription": "Jam layanan, petunjuk dari Pintu Keluar 4 Stasiun Apgujeong, parkir, dan pilihan reservasi BOMÉ Dermatologic Clinic di Seoul melalui KakaoTalk, Reservasi Naver, telepon, atau formulir daring."
   },
   "nav": {
     "skipToContent": "Lewati ke konten",
@@ -55,7 +55,7 @@
     "newlyIntroduced": "Baru Tersedia",
     "careLabels": {
       "co2-laser": "Laser CO2",
-      "botox": "Botox",
+      "botox": "Botoks",
       "inflammation-care": "Perawatan Terarah untuk Jerawat dan Peradangan",
       "hydrafacial": "HydraFacial MD",
       "medical-skincare": "Perawatan Medis Sawar Kulit"
@@ -70,7 +70,7 @@
   },
   "modalities": {
     "Medical Device": "Alat Medis",
-    "Skin Booster": "Skin Booster",
+    "Skin Booster": "Skin Booster / Penguat Kulit",
     "Medical Skincare": "Perawatan Kulit Medis"
   },
   "footer": {
@@ -85,7 +85,7 @@
       "visit": "Kunjungan dan jam layanan"
     },
     "kakaoConcierge": "Layanan pasien KakaoTalk",
-    "naverReservation": "Naver Reservation",
+    "naverReservation": "Reservasi Naver",
     "koreanWebsite": "Situs bahasa Korea",
     "copyrightNotice": "Nomor registrasi usaha {businessNumber}. Kesesuaian perawatan, hasil, dan pemulihan berbeda pada setiap pasien dan hanya dapat dinilai setelah diagnosis melalui pemeriksaan langsung."
   },
@@ -207,7 +207,7 @@
       "intro": "Penggunaan satu alat saja sering kali belum cukup. Setiap protokol memadukan perawatan pada lapisan yang saling menunjang. Dokter spesialis kulit dan kelamin bersertifikat menentukan urutannya dalam satu kunjungan.",
       "focusLabel": "Fokus",
       "visitLabel": "Kunjungan",
-      "downtimeLabel": "Masa pemulihan",
+      "downtimeLabel": "Waktu pemulihan",
       "consideredForPrefix": "Dipertimbangkan untuk "
     },
     "gallery": {
@@ -218,10 +218,10 @@
     "journalPreview": {
       "title": "Dari ruang konsultasi di Korea",
       "introBefore": "Dokter kami pertama kali menulis kolom ini dalam bahasa Korea untuk pasien di ",
-      "naverBlogLabel": "Naver Blog",
+      "naverBlogLabel": "Blog Naver",
       "introAfter": ", kemudian diadaptasi ke dalam {language} dan ditinjau secara medis sebelum diterbitkan di sini.",
       "allLink": "Semua artikel jurnal",
-      "featuredColumnBadge": "Kolom Dokter Pilihan · Sinkronisasi Naver Blog · "
+      "featuredColumnBadge": "Kolom Dokter Pilihan · Sinkronisasi Blog Naver · "
     },
     "visitFaq": {
       "title": "Sebelum berkunjung",
@@ -239,7 +239,7 @@
       "emblemAlt": "Lambang BOMÉ yang tertanam di lantai teraso",
       "prompt": "Bagaimana Anda ingin menghubungi kami?",
       "kakao": "Layanan pasien KakaoTalk",
-      "naver": "Naver Reservation",
+      "naver": "Reservasi Naver",
       "inquiry": "Ajukan pertanyaan di sini",
       "locationPrefix": "Apgujeong, Seoul."
     }
@@ -252,7 +252,7 @@
     "copyButton": "Salin pesan",
     "copiedButton": "Disalin ke papan klip",
     "kakaoCta": "Buka kanal KakaoTalk",
-    "naverCta": "Buat janji melalui Naver Reservation",
+    "naverCta": "Buat janji melalui Reservasi Naver",
     "callPrefix": "Atau telepon",
     "editNote": "Edit pesan",
     "formIntro": "Setiap rencana dimulai dengan diagnosis melalui pemeriksaan langsung oleh dokter spesialis kulit dan kelamin bersertifikat. Berikan beberapa informasi agar kami dapat mempersiapkan kunjungan Anda.",
@@ -317,7 +317,7 @@
     "meetDoctorsLink": "Kenali dr. Kwon dan dr. Choi",
     "sealCaption": "Tanda Resmi Spesialis AKD",
     "referencePrefix": "Rujukan:",
-    "referenceLinkText": "Association of Korean Dermatologists (akd.or.kr)",
+    "referenceLinkText": "Asosiasi Dokter Spesialis Kulit Korea (akd.or.kr)",
     "compareTitle": "Perbedaan dokter spesialis kulit dan dokter umum",
     "compareLead": "Dokter umum di Korea dapat membuka klinik estetika. Sertifikasi spesialis mencakup kompetensi diagnosis penyakit kulit secara menyeluruh serta pengaturan alat estetika.",
     "colCriterion": "Kriteria Klinis",
@@ -371,7 +371,7 @@
         "detail": "Setelah lulus seleksi nasional yang kompetitif, calon dokter menempuh dua tahun pendidikan praklinis (anatomi, fisiologi, biokimia) dan empat tahun rotasi klinis di rumah sakit."
       },
       {
-        "step": "02 · KMLE",
+        "step": "02 · Ujian KMLE",
         "sub": "의사 국가시험",
         "title": "Ujian Lisensi",
         "detail": "Kelulusan Korean Medical Licensing Examination (KMLE) memberikan kewenangan hukum untuk menjalankan praktik kedokteran umum."
@@ -389,7 +389,7 @@
         "detail": "Program spesialis empat tahun dengan seleksi ketat yang berfokus pada biologi kulit, dermatopatologi, penyakit inflamasi, bedah onkologi, dan fisika laser."
       },
       {
-        "step": "05 · Sekitar 2%",
+        "step": "05 · 2% Teratas",
         "sub": "피부과 전문의 시험",
         "title": "Sertifikasi Spesialis",
         "detail": "Kelulusan ujian nasional spesialis memberikan kualifikasi resmi dokter spesialis dermatologi (피부과전문의) yang dimiliki sekitar 2% dokter di Korea."
@@ -467,7 +467,7 @@
     "breadcrumbRoot": "Perawatan",
     "allDevicesLabel": "Semua {count} perawatan",
     "session": "Sesi",
-    "downtime": "Masa pemulihan",
+    "downtime": "Waktu pemulihan",
     "comfort": "Kenyamanan",
     "recommendedCycle": "Siklus yang dianjurkan",
     "askAbout": "Tanyakan tentang {name}",
@@ -658,7 +658,7 @@
     "kakaoTitle": "KakaoTalk",
     "kakaoBody": "Kirim pesan melalui kanal klinik dengan mencantumkan tanggal kunjungan dan keluhan yang ingin diperiksa.",
     "kakaoCta": "Buka kanal KakaoTalk",
-    "naverTitle": "Naver Reservation",
+    "naverTitle": "Reservasi Naver",
     "naverBody": "Pilih waktu konsultasi yang tersedia langsung di kalender reservasi Naver.",
     "naverCta": "Buat janji di Naver",
     "onlineTitle": "Pertanyaan daring",

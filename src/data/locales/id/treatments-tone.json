@@ -2,7 +2,8 @@
   "treatments": [
     {
       "slug": "zimmer-gps3",
-      "name": "Zimmer Biomet GPS 3 System",
+      "name": "Sistem Zimmer Biomet GPS 3",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "Penyiapan plasma kaya trombosit di klinik",
       "headlineSummary": "Di Klinik Dermatologi BOMÉ, konsultasi PRP dimulai dengan membahas keluhan kulit Anda. Sebelum Anda menyetujui pengambilan darah, Dr. Kwon menilai manfaat tambahan yang mungkin diberikan oleh sediaan trombosit.",
       "editorialHeadline": "Penyiapan PRP autolog di Apgujeong, Seoul",
@@ -97,7 +98,7 @@
         "subtitle": "Masing-masing dimulai dengan bahan yang berbeda dan memerlukan evaluasi kesesuaian khusus.",
         "headers": [
           "Keputusan",
-          "GPS 3 PRP",
+          "PRP GPS 3",
           "Elravie Re2O",
           "Emboless Rejuran"
         ],
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "Fotografi wajah 3D dengan kamera genggam",
       "headlineSummary": "Klinik Dermatologi BOMÉ menggunakan fotografi VECTRA H2 untuk mendokumentasikan bentuk wajah saat rileks, membandingkan asimetri, serta menilai perubahan proyeksi pipi atau garis rahang dari waktu ke waktu.",
       "editorialHeadline": "Pencitraan kontur wajah dengan VECTRA H2 di Apgujeong, Seoul",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "Injeksi multijarum dengan volume terukur",
       "headlineSummary": "Di Klinik Dermatologi BOMÉ, dokter terlebih dahulu mengevaluasi sediaan yang akan disuntikkan. Selanjutnya, dokter spesialis kulit menilai kesesuaian injektor multijarum dengan area tindakan, formulasi, dan kedalaman yang dituju.",
       "editorialHeadline": "Pemberian sediaan intradermal dengan Dermashine Pro di Apgujeong, Seoul",
@@ -603,7 +606,7 @@
           "purpose": "Deteksi kontak sebelum pemberian otomatis."
         },
         {
-          "label": "Cartridge",
+          "label": "Kartrid",
           "targetLayer": "Titik masuk jarum",
           "spec": "Kartrid steril dengan sembilan jarum",
           "purpose": "Sebarkan aplikasi pada beberapa titik."
@@ -649,7 +652,7 @@
             "Metode",
             "Injeksi terukur",
             "Pembersihan dengan bantuan cairan",
-            "Radiofrequency microneedling"
+            "Microneedling radiofrekuensi"
           ],
           [
             "Peran ujung",
@@ -680,7 +683,7 @@
           },
           {
             "title": "Ruang lingkup perawatan yang luas",
-            "detail": "Area memungkinkan kontak cartridge yang stabil selama beberapa kali penempatan."
+            "detail": "Area memungkinkan kontak kartrid yang stabil selama beberapa kali penempatan."
           },
           {
             "title": "Kulit utuh",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "Ultrasonografi terapeutik dua frekuensi untuk kulit reaktif",
       "headlineSummary": "Untuk kulit kering dan reaktif atau kenyamanan pascatindakan, Klinik Dermatologi BOMÉ mempertimbangkan terapi ultrasonik kontak setelah dokter spesialis kulit menilai kondisi sawar kulit dan penyebab kemerahan.",
       "editorialHeadline": "LDM MED untuk sawar kulit dan perawatan pascatindakan di Apgujeong, Seoul",
@@ -1093,7 +1097,8 @@
     },
     {
       "slug": "astrodom-oxygen",
-      "name": "Astrodom Facial Oxygen Therapy",
+      "name": "Terapi Oksigen Wajah Astrodom",
+      "manufacturer": "Sistem Oksigen Medis Astrodom",
       "shortTagline": "Aplikasi oksigen pada permukaan wajah selama pemulihan",
       "headlineSummary": "Klinik Dermatologi BOMÉ menawarkan Astrodom sebagai perawatan permukaan wajah pilihan untuk meningkatkan kenyamanan. Pada kunjungan selama pemulihan, dokter terlebih dahulu memeriksa respons kulit terhadap tindakan sebelumnya.",
       "editorialHeadline": "Perawatan oksigen wajah Astrodom di Apgujeong, Seoul",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "Sistem Seluler 16-Resonansi",
       "shortTagline": "Terapi energi sebagai perawatan penunjang dan evaluasi pemulihan",
       "headlineSummary": "Klinik Dermatologi BOMÉ menawarkan Tiffany sebagai pilihan terapi energi penunjang. Dokter spesialis kulit memeriksa proses pemulihan kulit dan menjelaskan manfaat yang secara realistis dapat diharapkan dari konfigurasi alat yang tersedia.",
       "editorialHeadline": "Pertimbangan penggunaan Tiffany selama pemulihan kulit di Apgujeong, Seoul",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "Pembersihan berbantuan cairan dan hidrasi topikal",
       "headlineSummary": "Di Klinik Dermatologi BOMÉ, Dr. Kwon memilih rangkaian HydraFacial MD tiga tahap sebagai pendamping tindakan yang sesuai atau lima tahap sebagai sesi tersendiri. Pilihan bergantung pada sumbatan pori, sensitivitas, dan kondisi sawar kulit.",
       "editorialHeadline": "HydraFacial MD sebagai perawatan tunggal atau kombinasi di Apgujeong, Seoul",

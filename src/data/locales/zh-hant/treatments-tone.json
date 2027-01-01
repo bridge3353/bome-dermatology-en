@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "Zimmer Biomet GPS 3 系統",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "診所端即時自體高濃度血小板血漿（PRP）製備",
       "headlineSummary": "在 BOMÉ 皮膚科診所，PRP 諮詢始於您的實際肌膚困擾。權賢貞醫師會在您同意抽血前，先詳細評估血小板濃縮液能為該治療目標帶來多少實質助益。",
       "editorialHeadline": "首爾狎鷗亭自體高濃度血小板血漿（PRP）精準製備",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "手持式 3D 立體臉部影像攝影系統",
       "headlineSummary": "BOMÉ 皮膚科診所運用 VECTRA H2 攝影系統記錄靜態臉部輪廓、客觀比對左右不對稱性，並長期追蹤臉頰或下顎線條立體度的細微變化。",
       "editorialHeadline": "首爾狎鷗亭的 VECTRA H2 臉部輪廓 3D 影像分析",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "精準定量多針水光注射系統",
       "headlineSummary": "BOMÉ 皮膚科診所會先針對擬注射的劑型進行專業評估，再由皮膚科專科醫師判斷電動負壓多針探頭是否適合該治療區域、配方性質與目標注射深度。",
       "editorialHeadline": "首爾狎鷗亭用於真皮定量注射的 Dermashine Pro",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED 雙頻超音波",
+      "manufacturer": "Wellcomet",
       "shortTagline": "專為敏弱肌膚設計的雙頻動態超音波管理",
       "headlineSummary": "BOMÉ 皮膚科診所針對乾燥敏弱肌與術後舒緩管理，在由專科醫師確認肌膚屏障狀態與泛紅成因後，審慎評估導入接觸式雙頻超音波。",
       "editorialHeadline": "首爾狎鷗亭用於屏障修護與術後鎮靜的 LDM MED",
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Astrodom 面部活氧療法",
+      "manufacturer": "Astrodom 醫用氧療系統",
       "shortTagline": "術後恢復期之表皮活氧舒緩照護",
       "headlineSummary": "BOMÉ 皮膚科診所將 Astrodom 列為提升臉部舒適度的選配表皮護理。任何恢復期管理皆始於專科醫師檢視皮膚對先前療程的實際癒合反應。",
       "editorialHeadline": "首爾狎鷗亭的 Astrodom 面部活氧修復照護",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany 能量共振護理",
+      "manufacturer": "16共振細胞系統",
       "shortTagline": "輔助性能量護理與術後恢復評估",
       "headlineSummary": "BOMÉ 皮膚科診所將 Tiffany 列為輔助性能量管理選項。您的專科醫師會先行檢視皮膚癒合情形，並誠實說明現有設備配置實際能提供的協助範圍。",
       "editorialHeadline": "首爾狎鷗亭皮膚恢復期的 Tiffany 輔助能量考量",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD 海菲秀",
+      "manufacturer": "HydraFacial",
       "shortTagline": "流體渦漩溫和淨化與精華保濕導入",
       "headlineSummary": "在 BOMÉ 皮膚科診所，權賢貞醫師會依毛孔阻塞程度、皮膚敏弱度與屏障健康狀態，為患者規劃搭配相容主療程的三步驟 HydraFacial MD，或完整獨立的五步驟深層修護管理。",
       "editorialHeadline": "首爾狎鷗亭可彈性單作或複合搭配的 HydraFacial MD 海菲秀",

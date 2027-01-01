@@ -40,7 +40,7 @@
 - [Elravie Re2O](./zh-hans/treatments/re2o/): 在 BOMÉ 皮肤科医院，面对毛孔粗大或细小皱纹时，医生会先评估真皮支撑力是否减弱，再与患者充分探讨采用捐献人源真皮制备的 Re2O 方案。
 - [Elravie Re2O Fine](./zh-hans/treatments/re2o-fine/): 在 BOMÉ 皮肤科医院，眼周与黑眼圈面诊的第一步是准确分辨暗沉究竟有多少来自凹陷阴影、皮肤菲薄、褐色色素还是血管透青。
 - [Laetigen Eye 眼周胶原](./zh-hans/treatments/laetigen-eye/): 在 BOMÉ 皮肤科医院，下眼睑菲薄细纹与色素型黑眼圈、深层泪沟均会分别评估。Laetigen Eye 将 1.0 mL 高纯度 I 型去端肽胶原蛋白直接补充至经筛选的娇嫩眼周真皮。
-- [Emboless 丽珠兰（Emboless Rejuran）](./zh-hans/treatments/emboless-rejuran/): 许多患者曾因丽珠兰注射痛感明显或术后鼓包印记迟迟不退而推迟复诊——权贤贞医生正是为此研发了 BOMÉ 专属的 Emboless 丽珠兰精细注射方案。
+- [Emboless 丽珠兰 (Rejuran)](./zh-hans/treatments/emboless-rejuran/): 许多患者曾因丽珠兰注射痛感明显或术后鼓包印记迟迟不退而推迟复诊——权贤贞医生正是为此研发了 BOMÉ 专属的 Emboless 丽珠兰精细注射方案。
 - [乔雅露 Juvelook](./zh-hans/treatments/juvelook/): 在 BOMÉ 皮肤科医院，面诊乔雅露 Juvelook 前，权贤贞医生会先细致评估痤疮瘢痕的形态、深浅及下方粘连活动度，并充分沟通渐进胶原新生规律与迟发性结节的潜在风险。
 
 ## 医学专栏

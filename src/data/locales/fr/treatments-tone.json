@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "Système Zimmer Biomet GPS 3",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "Préparation de plasma riche en plaquettes sur place",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, une consultation PRP commence par la préoccupation cutanée. La Dre Kwon examine ce qu’une préparation plaquettaire pourrait apporter avant que vous consentiez à une prise de sang.",
       "editorialHeadline": "Préparation de PRP autologue à Apgujeong, Séoul",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "Photographie 3D du visage à main levée",
       "headlineSummary": "BOMÉ Dermatologic Clinic utilise la photographie VECTRA H2 pour documenter la forme du visage au repos, comparer l’asymétrie et suivre l’évolution de la projection des joues ou de la mâchoire.",
       "editorialHeadline": "Imagerie des contours du visage VECTRA H2 à Apgujeong, Séoul",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "Injection multi-aiguilles dosée",
       "headlineSummary": "BOMÉ Dermatologic Clinic évalue d’abord le produit injectable envisagé. La dermatologue considère ensuite si un embout multi-aiguilles motorisé convient à la zone, à la formulation et à la profondeur visée.",
       "editorialHeadline": "Dermashine Pro pour l’injection intradermique à Apgujeong, Séoul",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED",
+      "manufacturer": "Wellcomet",
       "shortTagline": "Ultrasons à double fréquence pour peau réactive",
       "headlineSummary": "BOMÉ Dermatologic Clinic envisage les ultrasons de contact pour la peau sèche et réactive et le confort après un acte, une fois que la dermatologue a vérifié la barrière et la cause des rougeurs.",
       "editorialHeadline": "LDM MED pour le soutien de la barrière et les soins post-acte à Apgujeong, Séoul",
@@ -1094,12 +1098,13 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Oxygénothérapie faciale Astrodom",
+      "manufacturer": "Système médical à oxygène Astrodom",
       "shortTagline": "Oxygène de surface pour les visites de récupération",
       "headlineSummary": "BOMÉ Dermatologic Clinic propose Astrodom comme soin de surface facultatif pour le confort du visage. Une visite de récupération commence par l’examen de la réaction de la peau à l’acte précédent.",
       "editorialHeadline": "Soin facial à l’oxygène Astrodom à Apgujeong, Séoul",
       "directAnswer": {
         "question": "Astrodom est-il de l’oxygène hyperbare ?",
-        "answer": "Astrodom Facial Oxygen Therapy est un soin de soutien qui expose la surface du visage à l’oxygène. BOMÉ peut l’envisager pour le confort après vérification de la cicatrisation. L’oxygénothérapie hyperbare exige de respirer de l’oxygène dans un caisson pressurisé. Une application faciale ne peut remplacer ce traitement médical ni une oxygénothérapie systémique.",
+        "answer": "L’oxygénothérapie faciale Astrodom est un soin de soutien qui expose la surface du visage à l’oxygène. BOMÉ peut l’envisager pour le confort après vérification de la cicatrisation. L’oxygénothérapie hyperbare exige de respirer de l’oxygène dans un caisson pressurisé. Une application faciale ne peut remplacer ce traitement médical ni une oxygénothérapie systémique.",
         "quickFacts": [
           {
             "label": "Exposition",
@@ -1323,7 +1328,7 @@
         "limitationsNote": "Les preuves sur l’oxygène topique cosmétique sont limitées. Les résultats de l’oxygénothérapie sous pression n’établissent ni cicatrisation plus rapide, ni prévention d’infection, ni réduction de l’éviction avec Astrodom.",
         "sources": [
           {
-            "label": "Informations sur le traitement Astrodom Facial Oxygen Therapy",
+            "label": "Informations sur l’oxygénothérapie faciale Astrodom",
             "publisher": "BOMÉ Dermatologic Clinic",
             "context": "Application locale en surface et rôle de soin de soutien de la clinique."
           },
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "Système cellulaire à 16 résonances",
       "shortTagline": "Soin énergétique de soutien et évaluation de la récupération",
       "headlineSummary": "BOMÉ Dermatologic Clinic propose Tiffany comme option énergétique de soutien. La dermatologue vérifie la cicatrisation et explique ce que la configuration disponible peut raisonnablement offrir.",
       "editorialHeadline": "Envisager Tiffany pendant la récupération cutanée à Apgujeong, Séoul",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "Nettoyage assisté par fluides et hydratation topique",
       "headlineSummary": "À BOMÉ Dermatologic Clinic, la Dre Kwon choisit une séquence HydraFacial MD en trois étapes autour d’un acte compatible ou une séance autonome en cinq étapes, selon l’encombrement des pores, la sensibilité et l’état de la barrière.",
       "editorialHeadline": "HydraFacial MD à Apgujeong, Séoul, en association ou en séance autonome",

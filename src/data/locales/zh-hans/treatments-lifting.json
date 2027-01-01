@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "美版超声刀二代 Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "实时超声影像引导的聚焦超声提拉",
       "headlineSummary": "在首尔江南狎鸥亭 BOMÉ 皮肤科医院，当轻中度皮肤松弛改变眉部、下颌缘或颈部轮廓时，由韩国皮肤科专科医生评估后开展美版超声刀二代 Ultherapy PRIME 渐进式非手术提拉。",
       "editorialHeadline": "首尔狎鸥亭：实时可视化微聚焦超声提升（美版超声刀二代 Ultherapy PRIME）",
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "热玛吉 Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "改善皮肤紧致度的单极射频",
       "headlineSummary": "在 BOMÉ 皮肤科医院，容易产生细密折痕的面颊与容积凹陷的面颊需要截然不同的方案。当皮肤紧致度下降是细纹形成的主因时，热玛吉 Thermage FLX 往往是更契合的考量。",
       "editorialHeadline": "首尔狎鸥亭：针对细纹与皮肤松弛的热玛吉 Thermage FLX 诊疗",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "针对晒斑与面部泛红的精准滤光宽谱光",
       "headlineSummary": "在 BOMÉ 皮肤科医院，首要步骤是判断褐色色斑或红色血管是否适合光热治疗。明确诊断后，医生才会选定滤光片并标出必须避开的区域。",
       "editorialHeadline": "首尔狎鸥亭：针对日晒斑与面部红血丝的 BBL HERO 诊疗",
@@ -694,7 +697,7 @@
       "mechanismDescription": "每枚智能滤光片可截断部分光谱——例如 515、560 或 590 nm 代表允许通过波长的起始下限。黑色素与血红蛋白均可吸收该波段内的光线，而脉冲宽度与能量设置则决定了目标靶基与周围组织的热量分布，配合冷却蓝宝石窗口帮助降低表皮热损伤风险。",
       "depthOrTipSpecs": [
         {
-          "label": "智能滤光片（Smart Filters）",
+          "label": "智能滤光片",
           "targetLayer": "色素性及血管性皮损",
           "spec": "可更换光谱截止滤片",
           "purpose": "针对已确诊的皮肤问题筛选适配波长区间。"
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "接触式介电加热紧致",
       "headlineSummary": "在 BOMÉ 皮肤科医院，偏好无针无创改善细纹与下面部松软感的患者可面诊评估 Alltite；评估重点包括皮肤回弹度、屏障健康及对热感的耐受情况。",
       "editorialHeadline": "首尔狎鸥亭：用于面颊与下面部紧致的 Alltite 诊疗",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "同步射频与面部肌肉电刺激联合提升",
       "headlineSummary": "在 BOMÉ 皮肤科医院，评估 EMFACE 前会同时观察额部与面颊在静态与动态表情下的状态；两侧肌肉运动模式的差异往往与单张静态照片上的高度同样重要。",
       "editorialHeadline": "首尔狎鸥亭：用于额眉与中面部评估的 EMFACE 诊疗",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "声波冲击波系统",
       "shortTagline": "体外声波冲击波非热能轮廓护理",
       "headlineSummary": "在 BOMÉ 皮肤科医院，对热能治疗有所顾虑的患者可针对特定下面部轮廓问题面诊咨询 Ole Wave；局部压痛耐受度及下颌线形态改变的实际成因将决定该方案是否合适。",
       "editorialHeadline": "首尔狎鸥亭：Ole Wave 与下面部非热能护理评估",
@@ -1744,6 +1750,7 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "适配狭窄面部曲线的冷却笔式 HIFU",
       "headlineSummary": "在 BOMÉ 皮肤科医院，面对下面颊小范围局部松弛时可能需要更精细的分区设计。CoolSoniq 的圆形笔式治疗头能够在常规大探头难以完全贴合的曲线部位保持稳定接触。",
       "editorialHeadline": "首尔狎鸥亭：用于局部精细面颊轮廓的 CoolSoniq 笔式 HIFU",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "微针点阵射频或无创射频联合靶向超声",
       "headlineSummary": "在 BOMÉ 皮肤科医院，BTL EXION 的面诊始于细致判别面颊肤质：伴随轻度松弛的毛孔粗大、单纯油脂分泌型毛孔以及凹陷性痤疮瘢痕，分别对应完全不同的处理策略。",
       "editorialHeadline": "首尔狎鸥亭：针对毛孔粗大、痘坑及轻度松弛的 BTL EXION 诊疗",

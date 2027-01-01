@@ -1,25 +1,25 @@
 {
   "clinic": {
-    "tagline": "Beauty of Me — นำทางด้วย Balance มุ่งสู่การ Optimize ดูแลอย่าง Mindful และส่งมอบ Elegance",
+    "tagline": "Beauty of Me — นำทางด้วยความสมดุล (Balance) มุ่งสู่การปรับให้เหมาะที่สุด (Optimize) ดูแลอย่างใส่ใจ (Mindful) และส่งมอบความสง่างาม (Elegance)",
     "acronymPillars": [
       {
         "letter": "B",
-        "word": "Balance",
+        "word": "Balance (สมดุล)",
         "summary": "พิจารณาสุขภาพผิวและสัดส่วนใบหน้าไปพร้อมกัน"
       },
       {
         "letter": "O",
-        "word": "Optimize",
+        "word": "Optimize (ปรับให้เหมาะ)",
         "summary": "เลือกการรักษาตามผลการตรวจทางคลินิก"
       },
       {
         "letter": "M",
-        "word": "Mindful",
+        "word": "Mindful (ใส่ใจ)",
         "summary": "คำนึงถึงความบอบบาง ลำดับความสำคัญ และเวลาพักฟื้น"
       },
       {
         "letter": "E",
-        "word": "Elegance",
+        "word": "Elegance (สง่างาม)",
         "summary": "รักษาเอกลักษณ์ที่ทำให้แต่ละใบหน้าแตกต่าง"
       }
     ],
@@ -176,13 +176,13 @@
         "อดีตผู้อำนวยการ Lim Ee-seok Thema Dermatology สาขาซินซา"
       ],
       "societies": [
-        "Korean Dermatological Association",
+        "สมาคมตจวิทยาแห่งเกาหลี (KDA)",
         "สมาคมแพทย์ผิวหนังแห่งเกาหลี",
-        "Korean Society for Aesthetic & Laser Dermatology",
-        "Korean Society for Skin Barrier Research",
-        "Korean Society for Acne & Rosacea Research",
-        "Korean Society of Skin Phenotype Research",
-        "Korean Skin Anti-Aging Research Society"
+        "สมาคมตจวิทยาความงามและเลเซอร์แห่งเกาหลี",
+        "สมาคมวิจัยเกราะป้องกันผิวแห่งเกาหลี",
+        "สมาคมวิจัยสิวและโรซาเซียแห่งเกาหลี",
+        "สมาคมวิจัยฟีโนไทป์ผิวแห่งเกาหลี",
+        "สมาคมวิจัยศาสตร์ชะลอวัยผิวแห่งเกาหลี"
       ],
       "formerRoles": [
         "อดีตผู้อำนวยการ Lim Ee-seok Thema Dermatology สาขาซินซา"
@@ -214,15 +214,15 @@
         "ดิฉันประเมินและทำหัตถการทางการแพทย์ด้วยตนเอง พร้อมติดตามการตอบสนองของผิว หากการอักเสบหรือความบอบบางทำให้แผนเปลี่ยน ดิฉันจะอธิบายว่าควรดูแลสิ่งใดก่อนและจะประเมินใหม่ได้เมื่อใด"
       ],
       "highlights": [
-        "ผู้อำนวยการแพทย์ BOMÉ Dermatologic Clinic",
+        "ผู้อำนวยการแพทย์ คลินิกผิวหนังเฉพาะทาง BOMÉ",
         "แพทย์ผิวหนังเฉพาะทาง"
       ],
       "societies": [
-        "สมาชิกเต็มรูป The Korean Dermatological Association (대한피부과학회 정회원)",
+        "สมาชิกเต็มรูป สมาคมตจวิทยาแห่งเกาหลี (대한피부과학회 정회원)",
         "สมาชิกเต็มรูป สมาคมแพทย์ผิวหนังแห่งเกาหลี (대한피부과의사회 정회원)",
         "สมาชิกเต็มรูป Korean Association for Anti-Aging Dermatology (대한피부항노화학회 정회원)",
-        "สมาชิกเต็มรูป Korean Society of Dermatologic Laser Surgery (대한피부레이저학회 정회원)",
-        "สมาชิกเต็มรูป Korean Society for Clinical Therapeutic Dermatology (대한임상피부치료연구회 정회원)"
+        "สมาชิกเต็มรูป สมาคมศัลยกรรมเลเซอร์ผิวหนังแห่งเกาหลี (대한피부레이저학회 정회원)",
+        "สมาชิกเต็มรูป สมาคมตจวิทยาเพื่อการรักษาทางคลินิกแห่งเกาหลี (대한임상피부치료연구회 정회원)"
       ],
       "formerRoles": [
         "อดีตผู้อำนวยการ Yonsei Bombit Dermatology Clinic (전) 연세봄빛피부과 원장)",
@@ -247,7 +247,7 @@
   "protocols": [
     {
       "slug": "bome-architecture-lift",
-      "name": "BOMÉ Architecture Lift",
+      "name": "BOMÉ ยกกระชับโครงสร้างใบหน้า",
       "subtitle": "การวางแผนรูปหน้าโดยอิงภาพถ่ายทางการแพทย์",
       "focusArea": "ใบหน้าส่วนล่างและลำคอ",
       "summary": "การประเมินและแผนการรักษาแบบเป็นขั้นตอนสำหรับความหย่อนคล้อยที่มองเห็นได้",
@@ -261,7 +261,7 @@
     },
     {
       "slug": "bome-needle-free-contour",
-      "name": "BOMÉ Needle-Free Contour",
+      "name": "BOMÉ ปรับรูปหน้าแบบไม่ใช้เข็ม",
       "subtitle": "การประเมินผิวและกล้ามเนื้อ",
       "focusArea": "ใบหน้า",
       "summary": "ตัวเลือกแบบใช้บนผิว โดยเลือกตามความกังวลหลัก",
@@ -275,7 +275,7 @@
     },
     {
       "slug": "bome-barrier-tone-reset",
-      "name": "BOMÉ Barrier & Tone Reset",
+      "name": "BOMÉ ฟื้นฟูเกราะป้องกันผิวและโทนสี",
       "subtitle": "การดูแลแบบเป็นขั้นตอนสำหรับความบอบบางและรอยคล้ำ",
       "focusArea": "สีผิวและเกราะป้องกันผิว",
       "summary": "แผนที่เริ่มจากการประเมิน โดยดูแลการระคายเคืองก่อนพิจารณาใช้แสง",
@@ -289,7 +289,7 @@
     },
     {
       "slug": "bome-autologous-cellular",
-      "name": "BOMÉ Autologous Cellular",
+      "name": "BOMÉ ฟื้นฟูระดับเซลล์จากตนเอง",
       "subtitle": "การเตรียมเกล็ดเลือดจากตนเอง",
       "focusArea": "คุณภาพผิว",
       "summary": "การปรึกษาเกี่ยวกับการเตรียมเกล็ดเลือดเข้มข้นจากเลือดของผู้ป่วยเอง",

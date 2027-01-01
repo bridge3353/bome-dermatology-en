@@ -3,6 +3,7 @@
     {
       "slug": "ultherapy-prime",
       "name": "Ultherapy PRIME",
+      "manufacturer": "Merz Aesthetics",
       "shortTagline": "Lifting por ultrassons orientado por imagem",
       "headlineSummary": "Conheça o Ultherapy PRIME na Clínica Dermatológica BOMÉ em Apgujeong, Seul, para um lifting gradual e não cirúrgico quando a flacidez ligeira a moderada altera o contorno das sobrancelhas ou do pescoço.",
       "editorialHeadline": "Lifting por ultrassons microfocados com visualização em tempo real em Apgujeong, Seul",
@@ -67,7 +68,7 @@
           "sampleEnergy": "Diagnóstico",
           "deepSeeNote": "Ecograma contínuo em escala de cinzentos desde a superfície cutânea até à fáscia profunda e ao eco ósseo periosteal, verificando o acoplamento do gel antes do disparo.",
           "layerName": "Janela acústica DeepSEE ao vivo",
-          "transducer": "Rastreio diagnóstico em tempo real",
+          "transducer": "Exame de diagnóstico em tempo real",
           "targetSummary": "Imagem para verificação tecidular e de contacto.",
           "clinicalRationale": "O rastreio em contornos curvos revela a proximidade óssea e falhas de contacto da sonda.",
           "sensationNote": "Pressão ligeira da sonda durante o rastreio.",
@@ -298,7 +299,7 @@
         "limitationsNote": "A profundidade do SMAS e a resposta de colagénio variam. Uma única sessão não substitui uma ritidectomia na flacidez avançada.",
         "sources": [
           {
-            "label": "Ulthera System PRIME, 510(k) K233996",
+            "label": "Sistema Ulthera PRIME, 510(k) K233996",
             "publisher": "U.S. FDA",
             "context": "Indicações Merz e equivalência de consola."
           },
@@ -348,6 +349,7 @@
     {
       "slug": "thermage-flx",
       "name": "Thermage FLX",
+      "manufacturer": "Solta Medical",
       "shortTagline": "RF monopolar para firmeza cutânea",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, uma bochecha que forma pregas com facilidade e uma bochecha encovada exigem planos diferentes. O Thermage FLX pode ajudar quando a perda de firmeza cutânea explica as pregas finas.",
       "editorialHeadline": "Thermage FLX para rugas finas e flacidez cutânea em Apgujeong, Seul",
@@ -422,7 +424,7 @@
         },
         {
           "label": "AccuREP",
-          "targetLayer": "Interface pele–ponteira",
+          "targetLayer": "Contacto entre a pele e a ponteira",
           "spec": "Retorno de impedância",
           "purpose": "Adaptar cada pulso às condições elétricas locais."
         },
@@ -506,7 +508,7 @@
         "cautionOrDefer": [
           {
             "title": "Dispositivos elétricos implantados",
-            "detail": "Pacemaker, desfibrilhador implantado ou outro dispositivo elétrico implantado contraindicam o Thermage."
+            "detail": "Estimulador cardíaco, desfibrilhador implantado ou outro dispositivo elétrico implantado contraindicam o Thermage."
           },
           {
             "title": "Doença cutânea ativa",
@@ -587,14 +589,14 @@
         "limitationsNote": "A reafirmação cutânea varia consoante a anatomia e a cicatrização. O Thermage não repõe volume malar perdido nem remove excesso acentuado de pele palpebral.",
         "sources": [
           {
-            "label": "Thermage FLX System, 510(k) K170758",
+            "label": "Sistema Thermage FLX, 510(k) K170758",
             "publisher": "U.S. FDA",
             "context": "Entrega de RF, ajuste de impedância, monitorização de contacto e arrefecimento epidérmico."
           },
           {
             "label": "Informação importante de segurança Thermage CPT/FLX",
             "publisher": "Solta Medical",
-            "context": "Contraindicações de implantes, proteção ocular e efeitos adversos."
+            "context": "Contraindicações na presença de implantes, proteção ocular e efeitos adversos."
           },
           {
             "label": "O que altera o contorno do terço inferior do rosto?",
@@ -633,6 +635,7 @@
     {
       "slug": "bbl-hero",
       "name": "BBL HERO",
+      "manufacturer": "Sciton",
       "shortTagline": "Luz filtrada para manchas solares e vermelhidão",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, a primeira decisão é confirmar se uma mancha castanha ou um vaso vermelho tem indicação para terapia luminosa. O diagnóstico orienta a escolha do filtro e as áreas a poupar.",
       "editorialHeadline": "BBL HERO para manchas solares e vermelhidão facial em Apgujeong, Seul",
@@ -694,13 +697,13 @@
       "mechanismDescription": "Cada filtro inteligente bloqueia parte do espetro luminoso. Um corte como 515, 560 ou 590 nm define o limite inferior de uma faixa de comprimentos de onda. Tanto a melanina como a hemoglobina podem absorver luz nessa faixa. A duração e a energia do pulso influenciam o aquecimento no alvo e na pele circundante. A janela de safira arrefecida ajuda a limitar o calor à superfície.",
       "depthOrTipSpecs": [
         {
-          "label": "Smart Filters",
+          "label": "Filtros inteligentes",
           "targetLayer": "Lesões pigmentadas e vasculares",
           "spec": "Cortes espectrais intermutáveis",
           "purpose": "Selecionar uma faixa de comprimentos de onda para a queixa diagnosticada."
         },
         {
-          "label": "Spot completo",
+          "label": "Área total do feixe",
           "targetLayer": "Áreas amplas de pele",
           "spec": "15 × 45 mm",
           "purpose": "Cobrir zonas adequadas com contacto uniforme."
@@ -713,7 +716,7 @@
         },
         {
           "label": "Janela de safira",
-          "targetLayer": "Interface epidérmica",
+          "targetLayer": "Superfície da epiderme",
           "spec": "Arrefecimento por contacto",
           "purpose": "Controlar o aquecimento superficial durante a emissão."
         }
@@ -872,9 +875,9 @@
         "limitationsNote": "Os filtros ilustrados são exemplos. As respetivas faixas de absorção sobrepõem-se e um filtro por si só não garante segurança nem eliminação total. O pigmento pode recidivar com exposição solar.",
         "sources": [
           {
-            "label": "Brochura de produto BBL Family, 2600-029-03 Rev K",
+            "label": "Brochura da gama BBL, 2600-029-03 Rev. K",
             "publisher": "Sciton",
-            "context": "Cortes de filtro HERO, dimensões de spot, adaptadores e arrefecimento."
+            "context": "Cortes de filtro HERO, dimensões do feixe, adaptadores e arrefecimento."
           },
           {
             "label": "Terapia com luz intensa pulsada",
@@ -914,6 +917,7 @@
     {
       "slug": "alltite",
       "name": "Alltite",
+      "manufacturer": "Innoxus",
       "shortTagline": "Aquecimento dielétrico por contacto",
       "headlineSummary": "A Clínica Dermatológica BOMÉ considera o Alltite para pacientes que preferem uma abordagem sem agulhas para pregas finas e perda de firmeza no terço inferior do rosto. O exame inclui retração cutânea, saúde da barreira e tolerância ao calor.",
       "editorialHeadline": "Alltite para firmeza malar e do terço inferior do rosto em Apgujeong, Seul",
@@ -972,7 +976,7 @@
       "depthOrTipSpecs": [
         {
           "label": "Cabeça de contacto",
-          "targetLayer": "Interface cutânea",
+          "targetLayer": "Superfície de contacto com a pele",
           "spec": "Peça de mão dielétrica",
           "purpose": "Acoplar energia eletromagnética através da pele íntegra."
         },
@@ -1077,7 +1081,7 @@
         {
           "phase": "Antes da marcação",
           "title": "Reunir datas de tratamentos",
-          "description": "Incluir RF prévia, ultrassons e resurfacing na mesma área."
+          "description": "Incluir RF prévia, ultrassons e renovação cutânea na mesma área."
         },
         {
           "phase": "Na consulta",
@@ -1184,6 +1188,7 @@
     {
       "slug": "emface",
       "name": "EMFACE",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF sincronizada e estimulação muscular facial",
       "headlineSummary": "A Clínica Dermatológica BOMÉ avalia a sobrancelha e a bochecha em repouso e em movimento antes de considerar o EMFACE. A forma como ambos os lados se movem pode ser tão relevante quanto a posição observada numa fotografia estática.",
       "editorialHeadline": "EMFACE para avaliação da sobrancelha e do terço médio em Apgujeong, Seul",
@@ -1469,6 +1474,7 @@
     {
       "slug": "ole-wave",
       "name": "Ole Wave",
+      "manufacturer": "Sistema de ondas de choque acústicas",
       "shortTagline": "Ondas de choque acústicas externas",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, pacientes preocupados com a exposição ao calor podem discutir o Ole Wave para contornos selecionados do terço inferior do rosto. A sensibilidade local e a causa da alteração mandibular orientam essa decisão.",
       "editorialHeadline": "Ole Wave e cuidados não térmicos do terço inferior em Apgujeong, Seul",
@@ -1481,7 +1487,7 @@
             "value": "Ondas de pressão mecânica"
           },
           {
-            "label": "Interface",
+            "label": "Aplicador",
             "value": "Cabeça acústica externa"
           },
           {
@@ -1527,7 +1533,7 @@
       "depthOrTipSpecs": [
         {
           "label": "Cabeça acústica",
-          "targetLayer": "Interface cutânea",
+          "targetLayer": "Superfície de contacto com a pele",
           "spec": "Entrega externa por contacto",
           "purpose": "Transferir energia mecânica através do campo de contacto."
         },
@@ -1744,12 +1750,13 @@
     {
       "slug": "coolsoniq",
       "name": "CoolSoniq",
+      "manufacturer": "ASTERASYS",
       "shortTagline": "HIFU em caneta arrefecida para contornos estreitos",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, uma pequena bolsa de flacidez na parte inferior da bochecha pode justificar um mapa terapêutico mais circunscrito. O CoolSoniq oferece uma ponteira redonda tipo caneta para áreas curvas onde uma peça de mão maior assenta com dificuldade.",
       "editorialHeadline": "HIFU em caneta CoolSoniq para contornos malares selecionados em Apgujeong, Seul",
       "directAnswer": {
         "question": "Quando escolhe a BOMÉ a caneta CoolSoniq?",
-        "answer": "O CoolSoniq emite ultrassons focalizados de alta intensidade (HIFU) através de uma pequena ponteira redonda tipo caneta com Active Contact Cooling (ACC). A BOMÉ considera-o para contornos estreitos selecionados da bochecha, incluindo tecido acima dos sulcos nasogenianos. A dermatologista verifica a espessura tecidular e o contacto antes do tratamento. O arrefecimento melhora o conforto, embora os pulsos profundos ainda possam ser sentidos.",
+        "answer": "O CoolSoniq emite ultrassons focalizados de alta intensidade (HIFU) através de uma pequena ponteira redonda tipo caneta com arrefecimento ativo por contacto (ACC). A BOMÉ considera-o para contornos estreitos selecionados da bochecha, incluindo tecido acima dos sulcos nasogenianos. A dermatologista verifica a espessura tecidular e o contacto antes do tratamento. O arrefecimento melhora o conforto, embora os pulsos profundos ainda possam ser sentidos.",
         "quickFacts": [
           {
             "label": "Aplicador",
@@ -1809,7 +1816,7 @@
         {
           "label": "Arrefecimento por contacto",
           "targetLayer": "Superfície cutânea",
-          "spec": "Arrefecimento ativo na interface",
+          "spec": "Arrefecimento ativo na zona de contacto",
           "purpose": "Limitar o calor onde a caneta toca na pele."
         },
         {
@@ -1975,7 +1982,7 @@
           {
             "label": "Como a ecografia em tempo real orienta os ultrassons focalizados",
             "publisher": "Redação Clínica BOMÉ",
-            "context": "Anatomia e profundidade focal no planeamento guiado por imagem."
+            "context": "Anatomia e profundidade focal no planeamento do tratamento com ultrassons guiado por imagem."
           },
           {
             "label": "Revisão sistemática de ultrassons microfocados para lifting facial, PMID 36674277",
@@ -2014,6 +2021,7 @@
     {
       "slug": "exion",
       "name": "BTL EXION",
+      "manufacturer": "BTL Aesthetics",
       "shortTagline": "RF fracionada ou RF não invasiva com ultrassons",
       "headlineSummary": "Na Clínica Dermatológica BOMÉ, uma consulta de EXION começa pela textura da bochecha. Poros dilatados com flacidez ligeira, poros oleosos e cicatrizes de acne deprimidas podem conduzir a planos terapêuticos distintos.",
       "editorialHeadline": "BTL EXION para poros dilatados, cicatrizes de acne e flacidez ligeira em Apgujeong, Seul",
@@ -2066,9 +2074,9 @@
           "description": "Avaliar se a RF superficial com ultrassons dirigidos serve o objetivo clínico."
         }
       ],
-      "mechanismTitle": "Profundidade das agulhas vs. alcance térmico",
+      "mechanismTitle": "Profundidade das agulhas e alcance térmico",
       "mechanismSubtitle": "RF monopolar fracionada, modo estendido opcional e aplicador superficial independente",
-      "mechanismDescription": "O EXION Fractional RF utiliza entrega de energia controlada por IA através de uma matriz de microagulhas revestidas a ouro. A resistência tecidular gera pequenas zonas aquecidas em torno das agulhas. O modo estendido pode prolongar o efeito térmico para além da profundidade de inserção em alvos selecionados de firmeza. Com a peça de mão não invasiva, a RF e os ultrassons dirigidos atuam pela superfície sem criar canais de agulha.",
+      "mechanismDescription": "A radiofrequência fracionada EXION utiliza entrega de energia controlada por IA através de uma matriz de microagulhas revestidas a ouro. A resistência tecidular gera pequenas zonas aquecidas em torno das agulhas. O modo estendido pode prolongar o efeito térmico para além da profundidade de inserção em alvos selecionados de firmeza. Com a peça de mão não invasiva, a RF e os ultrassons dirigidos atuam pela superfície sem criar canais de agulha.",
       "depthOrTipSpecs": [
         {
           "label": "EXION RF fracionada",

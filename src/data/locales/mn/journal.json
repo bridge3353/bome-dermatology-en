@@ -38,7 +38,7 @@
         }
       ],
       "tags": [
-        "Medical Columns",
+        "Эмнэлзүйн нийтлэл",
         "vectra-h2",
         "ultherapy-prime",
         "thermage-flx"
@@ -82,7 +82,7 @@
         }
       ],
       "tags": [
-        "Device Science",
+        "Төхөөрөмжийн шинжлэх ухаан",
         "ultherapy-prime",
         "vectra-h2"
       ]
@@ -125,7 +125,7 @@
         }
       ],
       "tags": [
-        "Device Science",
+        "Төхөөрөмжийн шинжлэх ухаан",
         "bbl-hero",
         "vectra-h2"
       ]
@@ -168,7 +168,7 @@
         }
       ],
       "tags": [
-        "Skin Barrier & Recovery",
+        "Арьсны хамгаалалтын давхарга ба сэргэлт",
         "ldm-med",
         "astrodom-oxygen"
       ]
@@ -211,7 +211,7 @@
         }
       ],
       "tags": [
-        "Medical Columns",
+        "Эмнэлзүйн нийтлэл",
         "zimmer-gps3",
         "dermashine-pro"
       ]
@@ -254,7 +254,7 @@
         }
       ],
       "tags": [
-        "Clinic Updates",
+        "Эмнэлгийн мэдээ",
         "vectra-h2"
       ]
     },
@@ -265,7 +265,7 @@
       "readTime": "2 мин унших",
       "author": "Dr. Hyun-jung Kwon, M.D.",
       "reviewedBy": "Dr. Hyun-jung Kwon, M.D.",
-      "sourceLabel": "Naver Blog · Монгол эмнэлзүйн хувилбар",
+      "sourceLabel": "Naver блог · Монгол эмнэлзүйн хувилбар",
       "excerpt": "Квон эмч BOMÉ эмнэлэгт HydraFacial MD-г танилцуулж, түүний хувьчилж болдог алхмууд уламжлалт Aqua Peel-ээс хэрхэн ялгардгийг тайлбарлав.",
       "summaryHighlights": [
         {
@@ -431,7 +431,7 @@
         }
       ],
       "tags": [
-        "Doctor’s Column",
+        "Эмчийн булан",
         "hydrafacial"
       ]
     }

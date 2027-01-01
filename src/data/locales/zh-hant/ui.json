@@ -218,10 +218,10 @@
     "journalPreview": {
       "title": "來自首爾診療室的醫學專欄",
       "introBefore": "本院專科醫師最初以韓文撰寫並發布於診所官方 ",
-      "naverBlogLabel": "Naver Blog",
+      "naverBlogLabel": "Naver 部落格",
       "introAfter": " 的患者衛教專欄，經轉譯為{language}並通過醫師醫療審校後刊載於此。",
       "allLink": "瀏覽所有專欄文章",
-      "featuredColumnBadge": "精選醫師專欄 · Naver Blog 同步 · "
+      "featuredColumnBadge": "精選醫師專欄 · Naver 部落格同步 · "
     },
     "visitFaq": {
       "title": "初診來院前須知",

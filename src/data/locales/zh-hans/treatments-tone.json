@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "Zimmer Biomet GPS 3 系统",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "床旁自体富血小板血浆（PRP）制备系统",
       "headlineSummary": "在 BOMÉ 皮肤科医院，PRP 面诊始于明确的皮肤诉求。在您同意采血前，权贤贞医生会先行评估血小板浓缩制剂能为当前皮肤状况带来何种合理价值。",
       "editorialHeadline": "首尔狎鸥亭：自体富血小板血浆（PRP）规范制备与评估",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "Vectra H2",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "手持式 3D 面部立体摄影诊断系统",
       "headlineSummary": "BOMÉ 皮肤科医院采用 VECTRA H2 立体摄影客观记录静态面部轮廓、比对左右不对称性，并跨周期追踪面颊或下颌线饱满度与坡度的细微变化。",
       "editorialHeadline": "首尔狎鸥亭：VECTRA H2 3D 面部轮廓影像诊断",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "德玛莎 Dermashine Pro",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "负压定量九针水光注射仪",
       "headlineSummary": "在 BOMÉ 皮肤科医院，医生会先明确拟注射的皮肤营养剂配方，再评估带有负压的电动九针治疗头是否契合治疗部位、药液黏度及预设层次。",
       "editorialHeadline": "首尔狎鸥亭：用于真皮精准定量导入的 Dermashine Pro",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED 水滴超声",
+      "manufacturer": "Wellcomet",
       "shortTagline": "面向敏感高反应肌肤的双频接触式超声",
       "headlineSummary": "在 BOMÉ 皮肤科医院，面对干燥易敏肌肤或光电术后的舒缓需求，皮肤科专科医生会先检查屏障完整性与泛红成因，再评估是否搭配 LDM MED 接触式超声管理。",
       "editorialHeadline": "首尔狎鸥亭：用于皮肤屏障支持与术后舒缓的 LDM MED 诊疗",
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "Astrodom 面部注氧护理",
+      "manufacturer": "Astrodom 医用氧疗系统",
       "shortTagline": "面向恢复期随访的体表局部氧疗护理",
       "headlineSummary": "在 BOMÉ 皮肤科医院，Astrodom 被定位为一项注重面部舒适度的可选表层护理。每次恢复期随访均始于医生检查皮肤对前序主治疗的实际恢复反馈。",
       "editorialHeadline": "首尔狎鸥亭：Astrodom 面部注氧恢复护理",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "Tiffany",
+      "manufacturer": "16共振细胞系统",
       "shortTagline": "辅助能量舒缓护理与恢复期评估",
       "headlineSummary": "在 BOMÉ 皮肤科医院，Tiffany 被列为可选的辅助性能量护理项目。专科医生会先评估皮肤实际愈合进度，并客观说明现有设备配置能够提供的合理支持范围。",
       "editorialHeadline": "首尔狎鸥亭：皮肤恢复期中的 Tiffany 辅助护理考量",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "海菲秀 HydraFacial MD",
+      "manufacturer": "HydraFacial",
       "shortTagline": "涡旋水润净澈毛孔与外用精华导入",
       "headlineSummary": "在 BOMÉ 皮肤科医院，权贤贞医生会依据毛孔堵塞程度、肌肤敏感度及屏障状态，灵活决定是在兼容主治疗前后配合 3 步海菲秀 HydraFacial MD，还是单独开展 5 步完整护理。",
       "editorialHeadline": "首尔狎鸥亭：海菲秀 HydraFacial MD 联合备皮与单独完整护理方案",

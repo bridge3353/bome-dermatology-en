@@ -3,6 +3,7 @@
     {
       "slug": "zimmer-gps3",
       "name": "짐머 바이오메트 GPS 3 시스템 (Zimmer Biomet GPS 3)",
+      "manufacturer": "Zimmer Biomet",
       "shortTagline": "원내 자가 혈소판 풍부 혈장(PRP) 정밀 분리",
       "headlineSummary": "보메피부과의원의 PRP 상담은 현재 피부 고민에서 시작합니다. 권현정 원장은 채혈에 동의하시기 전에 혈소판 농축액이 실제로 어떤 도움을 줄 수 있는지 근거를 먼저 설명합니다.",
       "editorialHeadline": "서울 압구정 자가 혈소판 풍부 혈장(PRP) 분리 시스템, 짐머 GPS 3",
@@ -274,6 +275,7 @@
     {
       "slug": "vectra-h2",
       "name": "벡트라 H2 (Vectra H2)",
+      "manufacturer": "Canfield Scientific",
       "shortTagline": "초정밀 핸드헬드 3D 안면 입체 촬영",
       "headlineSummary": "보메피부과의원은 VECTRA H2 3D 촬영으로 정지 상태의 얼굴 윤곽을 기록하고 좌우 비대칭을 비교하며, 시간에 따른 볼·턱선 돌출도 변화를 객관적으로 검토합니다.",
       "editorialHeadline": "서울 압구정 3D 안면 윤곽 정밀 진단 촬영, 벡트라 H2",
@@ -540,6 +542,7 @@
     {
       "slug": "dermashine-pro",
       "name": "더마샤인 프로 (Dermashine Pro)",
+      "manufacturer": "Huons Meditech",
       "shortTagline": "정량 멀티니들 스킨부스터 인젝터",
       "headlineSummary": "보메피부과의원은 먼저 주입할 약물을 진찰·선택합니다. 이후 시술 부위, 제제 특성, 목표 깊이에 비추어 전동식 멀티니들 팁이 적합한지 피부과전문의가 결정합니다.",
       "editorialHeadline": "서울 압구정 정량 진피 내 약물 전달 시스템, 더마샤인 프로",
@@ -817,6 +820,7 @@
     {
       "slug": "ldm-med",
       "name": "LDM MED (물방울 리프팅·진정)",
+      "manufacturer": "Wellcomet",
       "shortTagline": "예민하고 붉은 피부를 위한 이중 주파수 초음파",
       "headlineSummary": "보메피부과의원은 피부과전문의가 피부장벽과 홍조 원인을 먼저 진찰한 뒤, 건조하고 예민한 피부나 시술 후 진정 케어가 필요할 때 접촉 초음파 LDM MED를 상담합니다.",
       "editorialHeadline": "서울 압구정 피부장벽 회복과 시술 후 진정을 위한 LDM MED",
@@ -1094,6 +1098,7 @@
     {
       "slug": "astrodom-oxygen",
       "name": "아스트로돔 산소테라피 (Astrodom Facial Oxygen Therapy)",
+      "manufacturer": "아스트로돔 메디컬 산소 시스템",
       "shortTagline": "시술 후 회복 내원을 위한 안면 표면 산소 케어",
       "headlineSummary": "보메피부과의원은 아스트로돔을 피부 편안함을 돕는 선택적 표면 케어로 안내합니다. 회복 내원 시에는 먼저 직전 시술에 대한 피부 회복 경과를 진찰합니다.",
       "editorialHeadline": "서울 압구정 시술 후 회복을 위한 안면 산소 케어, 아스트로돔",
@@ -1365,6 +1370,7 @@
     {
       "slug": "tiffany",
       "name": "티파니 (Tiffany)",
+      "manufacturer": "16공진 셀룰러 시스템",
       "shortTagline": "보조 에너지 케어 및 회복 경과 평가",
       "headlineSummary": "보메피부과의원은 티파니를 선택적인 보조 에너지 옵션으로 안내합니다. 피부과전문의가 현재 치유 상태를 확인하고 가용 사양이 합리적으로 도울 수 있는 범위를 설명합니다.",
       "editorialHeadline": "서울 압구정 피부 회복기 보조 케어, 티파니 상담 안내",
@@ -1631,6 +1637,7 @@
     {
       "slug": "hydrafacial",
       "name": "하이드라페이셜 MD (HydraFacial MD)",
+      "manufacturer": "HydraFacial",
       "shortTagline": "볼텍스 유체 세정 및 국소 수분·항산화 케어",
       "headlineSummary": "권현정 원장은 모공 노폐물, 민감도, 피부장벽 상태에 따라 보메피부과의원의 호환 시술 전후로 진행하는 3단계 하이드라페이셜 MD 또는 5단계 단독 관리를 선택합니다.",
       "editorialHeadline": "서울 압구정 병행·단독 맞춤 프로토콜, 하이드라페이셜 MD",

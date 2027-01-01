@@ -1,6 +1,6 @@
 # Clínica Dermatológica BOMÉ
 
-> Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul, dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi. Lifting orientado pelo diagnóstico, qualidade da pele e cuidados regenerativos em 22 sistemas médicos e skin boosters.
+> Clínica Dermatológica BOMÉ em Apgujeong, Gangnam, Seul, dirigida por duas dermatologistas certificadas, a Dra. Hyun-jung Kwon e a Dra. Soo-yi Choi. Lifting orientado pelo diagnóstico, qualidade da pele e cuidados regenerativos em 22 sistemas médicos e revitalizantes cutâneos.
 
 - **A Clínica:** Clínica Dermatológica BOMÉ · 5.º andar, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seul (Sinsa-dong)
 - **Médicas:** Dra. Hyun-jung Kwon · Dra. Soo-yi Choi
@@ -39,7 +39,7 @@
 - [Hilowave ID](./pt/treatments/hilowave-id/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon considera o Hilowave ID para pele seca e com rugas finas quando as bochechas já têm projeção suficiente e uma recuperação visível curta é prioritária.
 - [Elravie Re2O](./pt/treatments/re2o/): A Clínica Dermatológica BOMÉ avalia se um menor suporte dérmico contribui para poros visíveis ou linhas finas antes de abordar o Re2O, uma matriz preparada a partir de pele humana doada.
 - [Elravie Re2O Fine](./pt/treatments/re2o-fine/): Na Clínica Dermatológica BOMÉ, o primeiro passo numa consulta para olheiras é identificar quanto do escurecimento provém do contorno, de pele fina, de pigmento ou de vasos visíveis.
-- [Laetigen Eye](./pt/treatments/laetigen-eye/): Na Clínica Dermatológica BOMÉ, as rugas finas da pálpebra inferior são avaliadas separadamente do pigmento e dos sulcos lacrimais profundos. O Laetigen Eye administra 1.0 mL de atelocolagénio purificado de tipo I diretamente na pele delicada selecionada.
+- [Laetigen Eye](./pt/treatments/laetigen-eye/): Na Clínica Dermatológica BOMÉ, as rugas finas da pálpebra inferior são avaliadas separadamente do pigmento e dos sulcos lacrimais profundos. O Laetigen Eye administra 1,0 mL de atelocolagénio purificado de tipo I diretamente na pele delicada selecionada.
 - [Emboless Rejuran](./pt/treatments/emboless-rejuran/): A Dra. Kwon desenvolveu a técnica Emboless Rejuran da BOMÉ para pacientes que adiaram repetir tratamentos com PN por dor nas injeções ou porque as marcas elevadas permaneciam visíveis.
 - [Juvelook](./pt/treatments/juvelook/): Na Clínica Dermatológica BOMÉ, a Dra. Kwon examina a forma, profundidade e mobilidade das cicatrizes de acne antes de discutir o Juvelook, a remodelação gradual do colagénio e a possibilidade de nódulos tardios.
 
@@ -51,4 +51,4 @@
 - [Preparar a pele reativa antes de um procedimento](./pt/journal/barrier-first-recovery/): Um historial de ardor, descamação ou vermelhidão ajuda a definir o momento mais seguro para realizar um procedimento.
 - [O que contém um concentrado plaquetário](./pt/journal/prp-preparation/): A preparação, a utilização proposta e a evidência clínica são componentes distintos numa consulta de PRP.
 - [Planear a sua primeira visita em Apgujeong](./pt/journal/first-visit-apgujeong/): Traga o seu historial de cosméticos e tratamentos e confirme o horário da receção antes de sair.
-- [HydraFacial MD vs. Aqua Peel](./pt/journal/hydrafacial-md-vs-aqua-peel/): A Dra. Kwon apresenta o HydraFacial MD na BOMÉ e explica como as suas etapas personalizáveis se comparam ao Aqua Peel convencional.
+- [HydraFacial MD e Aqua Peel: quais são as diferenças?](./pt/journal/hydrafacial-md-vs-aqua-peel/): A Dra. Kwon apresenta o HydraFacial MD na BOMÉ e explica como as suas etapas personalizáveis se comparam ao Aqua Peel convencional.

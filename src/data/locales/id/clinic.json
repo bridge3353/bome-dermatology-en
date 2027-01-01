@@ -176,13 +176,13 @@
         "Pernah menjabat sebagai direktur di Lim Ee-seok Thema Dermatology Sinsa"
       ],
       "societies": [
-        "Korean Dermatological Association",
-        "Association of Korean Dermatologists",
-        "Korean Society for Aesthetic & Laser Dermatology",
-        "Korean Society for Skin Barrier Research",
-        "Korean Society for Acne & Rosacea Research",
-        "Korean Society of Skin Phenotype Research",
-        "Korean Skin Anti-Aging Research Society"
+        "Perhimpunan Dermatologi Korea",
+        "Asosiasi Dokter Spesialis Kulit Korea",
+        "Perhimpunan Dermatologi Estetik dan Laser Korea",
+        "Perhimpunan Riset Sawar Kulit Korea",
+        "Perhimpunan Riset Jerawat dan Rosacea Korea",
+        "Perhimpunan Riset Fenotipe Kulit Korea",
+        "Perhimpunan Riset Anti-Penuaan Kulit Korea"
       ],
       "formerRoles": [
         "Pernah menjabat sebagai direktur di Lim Ee-seok Thema Dermatology Sinsa"
@@ -247,7 +247,7 @@
   "protocols": [
     {
       "slug": "bome-architecture-lift",
-      "name": "BOMÉ Architecture Lift",
+      "name": "Lift Arsitektur BOMÉ",
       "subtitle": "Perencanaan kontur berdasarkan pencitraan",
       "focusArea": "Wajah bagian bawah dan leher",
       "summary": "Pemeriksaan dan rencana perawatan bertahap untuk kulit yang tampak kendur.",
@@ -261,7 +261,7 @@
     },
     {
       "slug": "bome-needle-free-contour",
-      "name": "BOMÉ Needle-Free Contour",
+      "name": "Kontur Tanpa Jarum BOMÉ",
       "subtitle": "Pemeriksaan kulit dan otot",
       "focusArea": "Wajah",
       "summary": "Pilihan perawatan melalui permukaan kulit disesuaikan dengan keluhan utama.",
@@ -275,7 +275,7 @@
     },
     {
       "slug": "bome-barrier-tone-reset",
-      "name": "BOMÉ Barrier & Tone Reset",
+      "name": "Pemulihan Sawar dan Warna Kulit BOMÉ",
       "subtitle": "Perawatan bertahap untuk kulit sensitif dan perubahan warna kulit",
       "focusArea": "Warna dan sawar kulit",
       "summary": "Berdasarkan hasil pemeriksaan, dokter menangani iritasi terlebih dahulu sebelum mempertimbangkan terapi cahaya.",
@@ -289,7 +289,7 @@
     },
     {
       "slug": "bome-autologous-cellular",
-      "name": "BOMÉ Autologous Cellular",
+      "name": "Seluler Autologus BOMÉ",
       "subtitle": "Penyiapan trombosit autologus",
       "focusArea": "Kualitas kulit",
       "summary": "Konsultasi mengenai penyiapan konsentrat trombosit dari darah pasien sendiri.",

@@ -819,13 +819,13 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
     anesthesia: 'Topical numbing cream chosen for peri-orbital comfort',
     recommendedCycle: 'Typically reviewed at 4-week intervals before repeating',
     directAnswer: {
-      question: 'What is Laetigen Eye and how much does it cost?',
+      question: 'What is Laetigen Eye and how does it work for fine under-eye lines?',
       answer:
-        'Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. At BOMÉ, the standard international fee is KRW 250,000 per 1 cc (10% VAT included).',
+        'Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. Its dedicated 1.0 mL pre-filled syringe is dosed specifically for delicate under-eye or perioral skin following physician assessment.',
       quickFacts: [
         { label: 'Active material', value: 'Purified Type I atelocollagen (porcine-derived)' },
         { label: 'Volume', value: '1.0 mL (1 cc) eye-specific syringe' },
-        { label: 'Published fee', value: 'KRW 250,000 per 1 cc (10% VAT incl.)' },
+        { label: 'Target area', value: 'Under-eye and fine perioral skin' },
         { label: 'Regulatory status', value: 'Korean MFDS Class 4 medical device' },
       ],
     },
@@ -914,9 +914,9 @@ export const REGENERATIVE_DEVICES: TreatmentDevice[] = [
     },
     faqs: [
       {
-        question: 'How much is Laetigen Eye at BOMÉ for international patients?',
+        question: 'What is assessed before recommending Laetigen Eye?',
         answer:
-          'The published international fee for Laetigen Eye is KRW 250,000 per 1 cc (1.0 mL syringe), including 10% VAT. Final treatment plans and any combined sessions are confirmed in writing after examination.',
+          'Your dermatologist evaluates skin thickness, eyelid edema tendency, pigmentation, and allergy history in person before confirming whether a 1.0 mL (1 cc) session is appropriate. Standard pricing for all listed procedures is published separately on the International Fee Schedule page, and final treatment plans are confirmed in writing after examination.',
       },
       {
         question: 'How is Laetigen Eye different from regular Laetigen?',
