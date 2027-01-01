@@ -6,6 +6,8 @@ import { useEffect, useId, useRef, useState, type KeyboardEvent as ReactKeyboard
 import { Globe } from 'lucide-react';
 import { LOCALE_CODES, LOCALE_META, localizedPath, parseLocaleFromPathname, type LocaleCode } from '@/i18n/locales';
 
+const MENU_LOCALES = LOCALE_CODES.filter((code) => code !== 'ko');
+
 export interface LanguageSwitcherProps {
   currentLocale: LocaleCode;
   /** Visible heading of the drawer and footer lists. */
@@ -39,7 +41,7 @@ export default function LanguageSwitcher({
     <div role="group" aria-label={ariaLabel}>
       <p className={`text-label ${isDrawer ? 'text-muted' : 'text-field-ink/75'}`}>{label}</p>
       <ul className={isDrawer ? 'mt-2 grid grid-cols-2 gap-x-6 sm:grid-cols-3' : 'mt-2 flex flex-wrap gap-x-7'}>
-        {LOCALE_CODES.map((code) => {
+        {MENU_LOCALES.map((code) => {
           const current = code === currentLocale;
           return (
             <li key={code} className="flex">
@@ -169,7 +171,7 @@ function HeaderMenu({
             : 'pointer-events-none invisible -translate-y-1 opacity-0 transition-[opacity,transform,visibility]'
         }`}
       >
-        {LOCALE_CODES.map((code) => {
+        {MENU_LOCALES.map((code) => {
           const meta = LOCALE_META[code];
           return (
             <li key={code} role="none">
