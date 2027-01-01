@@ -65,11 +65,11 @@
 | Oxigenoterapia facial Astrodom | 1 sessão | KRW 150,000 | [Tratamentos](./pt/treatments/astrodom-oxygen/) |
 | Ole Wave | 1 sessão | KRW 200,000 | [Tratamentos](./pt/treatments/ole-wave/) |
 | Tiffany | 1 sessão | KRW 150,000 | [Tratamentos](./pt/treatments/tiffany/) |
-| Terapia Velvet | 1 sessão | KRW 150,000 | - |
+| Terapia de efeito aveludado | 1 sessão | KRW 150,000 | - |
 | Peeling Obagi | 1 sessão | KRW 150,000 | - |
-| Peeling Pink | 1 sessão | KRW 100,000 | - |
+| Peeling rosa | 1 sessão | KRW 100,000 | - |
 | Peeling de abóbora | 1 sessão | KRW 100,000 | - |
-| Peeling Black | 1 sessão | KRW 100,000 | - |
+| Peeling preto | 1 sessão | KRW 100,000 | - |
 | Tratamento da acne | 1 sessão | KRW 100,000 | [Tratamentos](./pt/treatments/#care-inflammation-care) |
 | Terapia iluminadora | 1 sessão | KRW 100,000 | - |
 | Crioterapia | 1 sessão | KRW 60,000 | - |

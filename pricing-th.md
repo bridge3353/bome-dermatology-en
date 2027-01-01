@@ -1,12 +1,12 @@
-# BOMÉ Dermatologic Clinic: ตารางราคาสำหรับผู้ป่วยต่างชาติ
+# คลินิกผิวหนังเฉพาะทาง BOMÉ: ตารางราคาสำหรับผู้ป่วยต่างชาติ
 
 - **มีผลตั้งแต่:** กรกฎาคม 2026 (อัปเดตล่าสุด: 2026-12-30)
 - **สกุลเงินและภาษี:** วอนเกาหลี (KRW) รวม VAT 10%
-- **คลินิก:** BOMÉ Dermatologic Clinic · ชั้น 5 อาคาร A857, 857 Nonhyeon-ro, Gangnam-gu, Seoul (ซินซาดง)
+- **คลินิก:** คลินิกผิวหนังเฉพาะทาง BOMÉ · ชั้น 5 อาคาร A857, 857 Nonhyeon-ro, Gangnam-gu, Seoul (ซินซาดง)
 - **แพทย์ผิวหนัง:** พญ. Hyun-jung Kwon, M.D. · พญ. Soo-yi Choi, M.D.
 - **โทรศัพท์:** +82-2-514-1019
 - **HTML:** [ตารางราคาสำหรับผู้ป่วยต่างชาติ](./th/pricing/)
-- **วินิจฉัยก่อน ใบเสนอราคาเป็นลายลักษณ์อักษรก่อนรักษา:** ค่าบริการมาตรฐานเป็นเงินวอน (KRW) รวม VAT 10% สำหรับผู้ป่วยต่างชาติที่ BOMÉ Dermatologic Clinic ย่านคังนัม กรุงโซล แผนสุดท้ายและจำนวนช็อตจะยืนยันเป็นลายลักษณ์อักษรหลังการตรวจแบบพบแพทย์เท่านั้น
+- **วินิจฉัยก่อน ใบเสนอราคาเป็นลายลักษณ์อักษรก่อนรักษา:** ค่าบริการมาตรฐานเป็นเงินวอน (KRW) รวม VAT 10% สำหรับผู้ป่วยต่างชาติที่ คลินิกผิวหนังเฉพาะทาง BOMÉ ย่านคังนัม กรุงโซล แผนสุดท้ายและจำนวนช็อตจะยืนยันเป็นลายลักษณ์อักษรหลังการตรวจแบบพบแพทย์เท่านั้น
 
 ## โบท็อกซ์และฟิลเลอร์
 
@@ -26,9 +26,9 @@
 | Ultherapy PRIME | 100 ช็อต | KRW 400,000 | [การรักษา](./th/treatments/ultherapy-prime/) |
 | Ultherapy PRIME | 600 ช็อต | KRW 2,000,000 | [การรักษา](./th/treatments/ultherapy-prime/) |
 | Ultherapy PRIME | 1,000 ช็อต | KRW 3,000,000 | [การรักษา](./th/treatments/ultherapy-prime/) |
-| Eye Ultherapy PRIME | 200 ช็อต | KRW 700,000 | [การรักษา](./th/treatments/ultherapy-prime/) |
+| Ultherapy PRIME รอบดวงตา | 200 ช็อต | KRW 700,000 | [การรักษา](./th/treatments/ultherapy-prime/) |
 | Thermage FLX | 600 ช็อต | KRW 2,500,000 | [การรักษา](./th/treatments/thermage-flx/) |
-| Eye Thermage FLX | 450 ช็อต | KRW 1,500,000 | [การรักษา](./th/treatments/thermage-flx/) |
+| Thermage FLX รอบดวงตา | 450 ช็อต | KRW 1,500,000 | [การรักษา](./th/treatments/thermage-flx/) |
 | BBL HERO | ปรับฟิลเตอร์ 2 ตัว | KRW 500,000 | [การรักษา](./th/treatments/bbl-hero/) |
 | Alltite | 200 ช็อต | KRW 400,000 | [การรักษา](./th/treatments/alltite/) |
 | Alltite | 400 ช็อต | KRW 800,000 | [การรักษา](./th/treatments/alltite/) |
@@ -62,14 +62,14 @@
 | หัตถการ | หน่วย / พื้นที่ | ค่าบริการ (KRW รวม VAT 10%) | การรักษา |
 | --- | --- | ---: | --- |
 | LDM | 1 ครั้ง | KRW 150,000 | [การรักษา](./th/treatments/ldm-med/) |
-| ออกซิเจนบำบัดใบหน้า Astrodom | 1 ครั้ง | KRW 150,000 | [การรักษา](./th/treatments/astrodom-oxygen/) |
+| บำบัดผิวด้วยออกซิเจน Astrodom | 1 ครั้ง | KRW 150,000 | [การรักษา](./th/treatments/astrodom-oxygen/) |
 | Ole Wave | 1 ครั้ง | KRW 200,000 | [การรักษา](./th/treatments/ole-wave/) |
 | Tiffany | 1 ครั้ง | KRW 150,000 | [การรักษา](./th/treatments/tiffany/) |
-| Velvet Therapy | 1 ครั้ง | KRW 150,000 | - |
-| Obagi Peel | 1 ครั้ง | KRW 150,000 | - |
-| Pink Peel | 1 ครั้ง | KRW 100,000 | - |
-| Pumpkin Peel | 1 ครั้ง | KRW 100,000 | - |
-| Black Peel | 1 ครั้ง | KRW 100,000 | - |
+| การบำบัด Velvet | 1 ครั้ง | KRW 150,000 | - |
+| ผลัดเซลล์ผิว Obagi | 1 ครั้ง | KRW 150,000 | - |
+| ผลัดเซลล์ผิว Pink | 1 ครั้ง | KRW 100,000 | - |
+| ผลัดเซลล์ผิว Pumpkin | 1 ครั้ง | KRW 100,000 | - |
+| ผลัดเซลล์ผิว Black | 1 ครั้ง | KRW 100,000 | - |
 | การรักษาสิว | 1 ครั้ง | KRW 100,000 | [การรักษา](./th/treatments/#care-inflammation-care) |
 | การดูแลเพื่อความกระจ่างใส | 1 ครั้ง | KRW 100,000 | - |
 | การบำบัดด้วยความเย็น | 1 ครั้ง | KRW 60,000 | - |

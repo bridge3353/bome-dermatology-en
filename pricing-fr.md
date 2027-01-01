@@ -67,9 +67,9 @@
 | Tiffany | 1 séance | KRW 150,000 | [Traitements](./fr/treatments/tiffany/) |
 | Soin Velours | 1 séance | KRW 150,000 | - |
 | Peeling Obagi | 1 séance | KRW 150,000 | - |
-| Pink Peel | 1 séance | KRW 100,000 | - |
+| Peeling rose | 1 séance | KRW 100,000 | - |
 | Peeling à la citrouille | 1 séance | KRW 100,000 | - |
-| Black Peel | 1 séance | KRW 100,000 | - |
+| Peeling noir | 1 séance | KRW 100,000 | - |
 | Traitement de l'acné | 1 séance | KRW 100,000 | [Traitements](./fr/treatments/#care-inflammation-care) |
 | Soin éclaircissant | 1 séance | KRW 100,000 | - |
 | Cryothérapie | 1 séance | KRW 60,000 | - |
