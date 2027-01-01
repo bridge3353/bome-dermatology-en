@@ -402,11 +402,6 @@
           "paragraphs": [
             "HydraFacial was developed in the United States more than 30 years ago and is widely regarded as the forerunner to conventional Aqua Peel in Korea. While both use solutions to soften sebum and surface buildup, conventional Aqua Peel can leave sensitive or barrier-impaired skin feeling flushed or stinging, which led Dr. Kwon to compare fluidic delivery and protocol structure closely."
           ],
-          "image": {
-            "src": "/images/journal/hydra/hydra-compare-en.jpg",
-            "alt": "Close-up comparison of a conventional Aqua Peel tip and a blue HydraFacial MD tip with comparison table.",
-            "caption": "Aqua Peel and HydraFacial MD tip and delivery comparison."
-          },
           "comparisonTable": {
             "caption": "HydraFacial MD vs. Conventional Aqua Peel",
             "headers": [
@@ -431,6 +426,10 @@
                 "Dr. Kwon observed flushing and irritation in some reactive skin"
               ]
             ]
+          },
+          "image": {
+            "alt": "Close-up comparison of a conventional Aqua Peel tip and a blue HydraFacial MD tip with comparison table.",
+            "caption": "Aqua Peel and HydraFacial MD tip and delivery comparison."
           }
         },
         {
@@ -439,7 +438,6 @@
             "More patients today present with easily flushed, reactive skin and prefer low-downtime care. Even though Dr. Kwon had watched the platform for years, high equipment, booster and single-use tip costs—along with intensive aesthetician hands-on care—kept her hesitant until she tested domestic alternatives and felt a clear difference in gentleness and finish."
           ],
           "image": {
-            "src": "/images/journal/hydra/hydra-device-en.jpg",
             "alt": "HydraFacial MD tower displayed on a limestone plinth at BOMÉ.",
             "caption": "The HydraFacial MD system introduced at BOMÉ Apgujeong."
           }
@@ -450,7 +448,6 @@
             "A session scales between three and five steps depending on skin condition. Step 1 hydrates the surface for gentle skin prep; Step 2 clears pore sebum and smooths texture; optional Step 3 applies a sensitive peel to loosen dead skin cells; Step 4 infuses antioxidant solution to support recovery; and optional Step 5 finishes with bespoke boosters for brightening, firming, glow or hydration."
           ],
           "image": {
-            "src": "/images/journal/hydra/hydra-steps-en.jpg",
             "alt": "Five HydraFacial Vortex tips above a diagram of steps 1 through 5 with optional labels on steps 3 and 5.",
             "caption": "Five Vortex tips and the customizable step 1–5 treatment flow."
           }
@@ -462,12 +459,10 @@
           ],
           "images": [
             {
-              "src": "/images/journal/hydra/hydra-ba-cheek.jpg",
               "alt": "Before and after close-up of the cheek and lower eyelid area following HydraFacial care.",
               "caption": "Cheek & periorbital texture reference (HydraFacial manufacturer case)."
             },
             {
-              "src": "/images/journal/hydra/hydra-ba-face.jpg",
               "alt": "Before and after facial view showing smoother complexion clarity following HydraFacial care.",
               "caption": "Full-face hydration and clarity reference (HydraFacial manufacturer case)."
             }
@@ -477,18 +472,6 @@
           "heading": "How is the three-step sequence paired with other procedures?",
           "paragraphs": [
             "When combining HydraFacial MD with energy or injectable procedures, BOMÉ splits the protocol into pre- and post-treatment stages: Steps 1 and 2 clear congestion and prep the skin surface beforehand, and Step 4 follows the main procedure to soothe redness and deliver antioxidants while omitting exfoliation."
-          ],
-          "images": [
-            {
-              "src": "/images/journal/hydra/hydra-ba-nose.jpg",
-              "alt": "Before and after lateral view of the nose showing reduced surface flaking and clearer pores.",
-              "caption": "Nasal wing debris clearing reference (HydraFacial manufacturer case)."
-            },
-            {
-              "src": "/images/journal/hydra/hydra-ba-pores.jpg",
-              "alt": "Paired macro photographs of the nasal tip and cheek pores before and after HydraFacial care.",
-              "caption": "Blackhead and pore-congestion reference (HydraFacial manufacturer case)."
-            }
           ],
           "comparisonTable": {
             "caption": "3-Step Pre/Post Pairing vs. 5-Step Standalone Full Recovery",
@@ -514,7 +497,17 @@
                 "Antioxidant solution and individualized booster"
               ]
             ]
-          }
+          },
+          "images": [
+            {
+              "alt": "Before and after lateral view of the nose showing reduced surface flaking and clearer pores.",
+              "caption": "Nasal wing debris clearing reference (HydraFacial manufacturer case)."
+            },
+            {
+              "alt": "Paired macro photographs of the nasal tip and cheek pores before and after HydraFacial care.",
+              "caption": "Blackhead and pore-congestion reference (HydraFacial manufacturer case)."
+            }
+          ]
         },
         {
           "heading": "When to choose five-step care and treatment cadence",
@@ -522,7 +515,6 @@
             "If you cannot afford any downtime or are not pairing another device, the full five-step full-recovery protocol delivers smoother texture, brighter radiance and noticeably smoother makeup application right away. Repeating sessions five to six times along your skin’s natural turnover cycle helps strengthen the skin barrier for a sustained natural glow."
           ],
           "image": {
-            "src": "/images/journal/hydra/hydra-glow-en.jpg",
             "alt": "Portrait illustrating healthier skin barrier and natural-glow skin care.",
             "caption": "Natural-glow skin maintenance through barrier-respecting intervals."
           }

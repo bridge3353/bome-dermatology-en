@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "Juli 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "Botox dan Filler",
+      "summary": "Neuromodulator dan filler asam hialuronat diberikan setelah dokter memeriksa otot dan kontur wajah secara langsung.",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox (Korea), Botox seluruh wajah",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox (Korea), Botox seluruh wajah",
+          "unit": "2 sesi"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin (Jerman), Botox seluruh wajah",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin (Jerman), Botox seluruh wajah",
+          "unit": "2 sesi"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "Filler bibir (Belotero)",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "Filler kerutan leher (Belotero)",
+          "unit": "Per garis"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "Pengencangan dengan Laser Premium",
+      "summary": "Dokter merencanakan perawatan berbasis energi untuk mengangkat dan mengencangkan kulit, terapi cahaya spektrum luas, serta stimulasi otot wajah sesuai kedalaman jaringan sasaran.",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "Ultherapy PRIME",
+          "unit": "100 tembakan"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "Ultherapy PRIME",
+          "unit": "600 tembakan"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "Ultherapy PRIME",
+          "unit": "1.000 tembakan"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "Eye Ultherapy PRIME",
+          "unit": "200 tembakan"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "Thermage FLX",
+          "unit": "600 tembakan"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "Eye Thermage FLX",
+          "unit": "450 tembakan"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "2 filter sesuai kebutuhan"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 tembakan"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 tembakan"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "Dahi dan kedua pipi (20 menit)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "Skin Booster",
+      "summary": "Sediaan suntik kolagen, polinukleotida, PDLLA, dan asam hialuronat untuk memperbaiki kualitas dermis dan menyamarkan garis halus.",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin",
+          "unit": "1 vial, injektor multijarum"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume",
+          "unit": "Per area"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 alat suntik"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "Injeksi Hidrasi",
+          "unit": "1 sesi"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "Terapi Khusus",
+      "summary": "Protokol regeneratif yang disiapkan di klinik dan infus antioksidan yang disesuaikan dengan kebutuhan pasien ditinjau oleh dokter spesialis kulit.",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "Terapi Sel Punca",
+          "unit": "Terapi kulit kepala, wajah, atau intravena"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "Terapi Antioksidan Intravena Individual",
+          "unit": "1 kali infus"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "Perawatan Kulit Medis",
+      "summary": "Terapi ultrasonografi untuk pemulihan, gelombang akustik, terapi oksigen, pengelupasan kimia terkontrol, dan perawatan khusus jerawat.",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "Terapi Oksigen Wajah Astrodom",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "Velvet Therapy",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "Obagi Peel",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "pink-peel",
+          "name": "Pink Peel",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "Pumpkin Peel",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "black-peel",
+          "name": "Black Peel",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "Perawatan Jerawat",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "Terapi Pencerahan Kulit",
+          "unit": "1 sesi"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "Krioterapi",
+          "unit": "1 sesi"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Apakah tarif untuk pasien internasional sudah termasuk PPN Korea sebesar 10%?",
+      "answer": "Ya. Semua tarif tercantum dalam won Korea (KRW) dan sudah termasuk pajak pertambahan nilai (PPN) sebesar 10%. Tidak ada biaya tambahan saat pembayaran untuk layanan standar yang tercantum."
+    },
+    {
+      "question": "Apakah saya akan menerima rincian biaya tertulis sebelum tindakan?",
+      "answer": "Ya. Setelah konsultasi langsung dengan dr. Hyun-jung Kwon atau dr. Soo-yi Choi, klinik akan mengonfirmasi secara tertulis alat atau sediaan yang dianjurkan, jumlah unit atau tembakan, dan total biaya dalam KRW sebelum Anda memutuskan untuk menjalani tindakan."
+    },
+    {
+      "question": "Bagaimana dokter menentukan jumlah tembakan Ultherapy PRIME atau Thermage FLX?",
+      "answer": "Jumlah tembakan bergantung pada luas permukaan wajah, ketebalan jaringan, serta apakah perawatan mencakup alis, wajah bagian bawah, area bawah dagu, atau kelopak mata. Ultherapy PRIME tersedia dalam pilihan 100, 600, dan 1.000 tembakan serta 200 tembakan untuk area mata. Thermage FLX tersedia dalam pilihan 600 tembakan serta 450 tembakan dengan aplikator khusus mata. Dokter baru akan menyarankan jumlah tembakan setelah pemeriksaan langsung."
+    },
+    {
+      "question": "Berapa biaya dan dosis Laetigen Eye?",
+      "answer": "Tarif internasional Laetigen Eye (atelokolagen tipe I Dmed dalam alat suntik 1,0 mL) adalah KRW 250,000 per 1 cc, termasuk PPN 10%. Dokter menilai ketebalan kulit, kecenderungan mengalami pembengkakan, dan riwayat suntikan untuk menentukan kesesuaiannya bagi area bawah mata atau garis halus."
+    },
+    {
+      "question": "Bagaimana jika tindakan seperti laser CO2, EXION, atau HydraFacial MD tidak tercantum dalam tabel?",
+      "answer": "Biaya tindakan yang bergantung pada jumlah lesi, urutan tahapan, atau luas area perawatan ditentukan secara individual setelah pemeriksaan. Contohnya meliputi pengangkatan lesi dengan laser CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine, dan HydraFacial MD. Untuk memperoleh perkiraan biaya, sampaikan area yang ingin Anda tangani kepada tim layanan pasien."
+    },
+    {
+      "question": "Mata uang apa yang digunakan dan dokumen apa yang saya terima saat pembayaran?",
+      "answer": "Pembayaran di klinik menggunakan won Korea (KRW). Petugas di meja layanan akan memberikan kuitansi berisi rincian tindakan dan PPN untuk arsip Anda. Sebelum bepergian, periksa ketentuan transaksi luar negeri dari penerbit kartu Anda."
+    }
+  ]
+}

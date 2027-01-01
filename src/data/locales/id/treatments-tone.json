@@ -1,0 +1,1919 @@
+{
+  "treatments": [
+    {
+      "slug": "zimmer-gps3",
+      "name": "Zimmer Biomet GPS 3 System",
+      "shortTagline": "Penyiapan plasma kaya trombosit di klinik",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, konsultasi PRP dimulai dengan membahas keluhan kulit Anda. Sebelum Anda menyetujui pengambilan darah, Dr. Kwon menilai manfaat tambahan yang mungkin diberikan oleh sediaan trombosit.",
+      "editorialHeadline": "Penyiapan PRP autolog di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa fungsi Zimmer GPS 3 dalam prosedur PRP?",
+        "answer": "Zimmer Biomet GPS 3 menggunakan sentrifus dan perangkat pemisah sekali pakai untuk menyiapkan plasma kaya trombosit (PRP) dari darah Anda sendiri di klinik. Alat ini tidak menyuntikkan PRP. Dokter spesialis kulit menilai secara terpisah apakah konsentrat tersebut sesuai dengan keluhan Anda dan bagaimana cara memberikannya. PRP bukan terapi sel punca.",
+        "quickFacts": [
+          {
+            "label": "Sumber",
+            "value": "Darah utuh Anda sendiri (autolog)"
+          },
+          {
+            "label": "Peralatan",
+            "value": "Sentrifus dan pemisah sekali pakai"
+          },
+          {
+            "label": "Hasil pemisahan",
+            "value": "Fraksi kaya trombosit dengan volume yang bergantung pada perangkat"
+          },
+          {
+            "label": "Keputusan klinis",
+            "value": "Cara pemberian dibahas dan disetujui secara terpisah"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit, bergantung pada area dan tujuan penggunaan",
+      "downtime": "Memar atau nyeri tekan di lokasi pengambilan darah atau pemberian PRP",
+      "anesthesia": "Penanganan nyeri disesuaikan dengan cara pemberian PRP",
+      "recommendedCycle": "Evaluasi respons terhadap tindakan sebelum mengulanginya",
+      "overview": [
+        "Jika Anda mempertimbangkan PRP untuk tekstur wajah, identifikasi terlebih dahulu perubahan yang dapat Anda amati dalam foto atau di rumah. Kerutan halus, bekas luka yang tertekan, dan perubahan kontur pipi menimbulkan pertanyaan yang berbeda tentang bukti.",
+        "Autolog berarti darah berasal dari orang yang menerima perawatan. Pengambilan darah masih memerlukan identifikasi dan penanganan aseptik yang cermat. Riwayat pingsan, perdarahan yang tidak biasa, atau gangguan trombosit dapat mengubah rencana sebelum kit dibuka.",
+        "Banyak penelitian PRP wajah menggunakan preparasi yang berbeda atau menggabungkan PRP dengan prosedur lain. Jika sebuah penelitian menguji kombinasi, mungkin sulit untuk menentukan kontribusi fraksi trombosit. Tanyakan apa yang diharapkan dari prosedur lain saja."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pilihan autolog",
+          "description": "Diskusikan mengapa Anda lebih memilih preparasi dari darah Anda sendiri."
+        },
+        {
+          "title": "Kualitas kulit wajah",
+          "description": "Sesuaikan penggunaan yang diusulkan dengan masalah yang dipelajari pada pasien."
+        },
+        {
+          "title": "Kesesuaian pengambilan darah",
+          "description": "Tinjau riwayat perdarahan, obat-obatan, dan kesulitan pengambilan sebelumnya."
+        },
+        {
+          "title": "Perencanaan pemulihan",
+          "description": "Izinkan adanya bekas luka yang terlihat di lengan dan area yang telah diolah."
+        }
+      ],
+      "mechanismTitle": "Pemisahan PRP di klinik",
+      "mechanismSubtitle": "Dari darah utuh menjadi konsentrat di tempat perawatan",
+      "mechanismDescription": "Saat darah disentrifugasi, komponennya terpisah berdasarkan massa jenis. Dengan pemisah sekali pakai, dokter dapat mengambil fraksi yang kaya trombosit dan sel darah putih. Trombosit dapat melepaskan protein pembawa sinyal, tetapi konsentrasi trombosit saja tidak dapat memprediksi perubahan yang akan terlihat pada kulit wajah.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Pengambilan",
+          "targetLayer": "Darah utuh",
+          "spec": "Perangkat penyiapan PRP di klinik",
+          "purpose": "Pertahankan identitas sampel selama pengambilan aseptik."
+        },
+        {
+          "label": "Pemisahan",
+          "targetLayer": "Fraksi darah",
+          "spec": "Sentrifus dan pemisah",
+          "purpose": "Pisahkan komponen berdasarkan kepadatan."
+        },
+        {
+          "label": "Pemulihan",
+          "targetLayer": "Fraksi kaya trombosit",
+          "spec": "Volume bergantung pada perangkat yang digunakan",
+          "purpose": "Kumpulkan konsentrasi untuk penggunaan klinis yang disepakati."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Sumber yang diketahui",
+          "description": "Pasien yang ingin menghindari jaringan donor dapat mendiskusikan opsi autologus."
+        },
+        {
+          "title": "Persiapan di tempat",
+          "description": "Proses pengambilan dan pemisahan dapat dilakukan pada kunjungan yang sama."
+        },
+        {
+          "title": "Pilihan perawatan yang berbeda",
+          "description": "Anda dapat mempertimbangkan beban tambahan akibat pengambilan sampel dibandingkan dengan manfaat yang diharapkan dari penggunaan PRP."
+        }
+      ],
+      "comparison": {
+        "title": "Bagaimana perbedaan antara GPS 3, Re2O, dan Rejuran?",
+        "subtitle": "Masing-masing dimulai dengan bahan yang berbeda dan memerlukan evaluasi kesesuaian khusus.",
+        "headers": [
+          "Keputusan",
+          "GPS 3 PRP",
+          "Elravie Re2O",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Sumber",
+            "Darah Anda",
+            "Dermis manusia yang disumbangkan",
+            "DNA Salmon"
+          ],
+          [
+            "Bahan",
+            "Konsentrat trombosit",
+            "Matriks tak seluler",
+            "Polinukleotida"
+          ],
+          [
+            "Pada kunjungan",
+            "Pengambilan dan pemisahan darah",
+            "Penempatan matriks yang terhidrasi",
+            "Suntikan pada kulit dengan dosis terukur"
+          ],
+          [
+            "Pertanyaan kunci",
+            "Apakah PRP memberikan manfaat di sini?",
+            "Apakah jaringan donor dapat diterima?",
+            "Seberapa baik Anda dapat mentolerir beberapa tusukan?"
+          ]
+        ],
+        "bottomLine": "GPS 3 dapat dipertimbangkan jika konsentrat trombosit memiliki manfaat yang relevan dengan rencana perawatan Anda. Cara pemberiannya tetap perlu dibahas secara terpisah."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Preferensi untuk darah Anda sendiri",
+            "detail": "Anda merasa nyaman dengan pengambilan darah dan ingin membahas perawatan autologus."
+          },
+          {
+            "title": "Kekhawatiran yang spesifik",
+            "detail": "Anda dapat mengidentifikasi area dan hasil tertentu untuk dinilai."
+          },
+          {
+            "title": "Kombinasi yang diusulkan",
+            "detail": "Anda ingin menimbang bukti untuk menambahkan PRP ke dalam rencana yang sudah ada."
+          },
+          {
+            "title": "Waktu yang fleksibel",
+            "detail": "Anda dapat menerima memar dan kembali untuk penilaian."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Kondisi darah atau platelet",
+            "detail": "Ungkapkan anemia, jumlah platelet yang rendah, atau gangguan perdarahan sebelum pengambilan."
+          },
+          {
+            "title": "Obat-obatan yang memengaruhi pembekuan darah",
+            "detail": "Bawalah daftar obat Anda. Jangan menghentikan resep sendiri."
+          },
+          {
+            "title": "Demam atau infeksi",
+            "detail": "Laporkan penyakit atau kulit yang meradang di salah satu lokasi sebelum kunjungan."
+          },
+          {
+            "title": "Riwayat pingsan sebelumnya atau kesulitan saat pengambilan sampel",
+            "detail": "Diskusikan posisi dan apakah pengambilan sampel disarankan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum pengambilan sampel",
+          "title": "Sepakati pertanyaan klinis",
+          "description": "Tinjau alternatif dan bukti untuk lokasi yang dimaksud."
+        },
+        {
+          "phase": "Saat pengambilan sampel",
+          "title": "Kumpulkan dan identifikasi sampel",
+          "description": "Beritahu staf segera jika Anda merasa pusing atau mual."
+        },
+        {
+          "phase": "Selama pemisahan",
+          "title": "Siapkan fraksi",
+          "description": "Sentrifuge memproses sampel sementara tim memeriksa rencana yang disepakati."
+        },
+        {
+          "phase": "Setelah kunjungan",
+          "title": "Tinjau kedua lokasi",
+          "description": "Pantau lengan secara terpisah dari respons terhadap aplikasi apa pun."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Tinjau riwayat",
+          "description": "Periksa perdarahan, obat-obatan, dan reaksi sebelumnya terhadap pengambilan sampel darah."
+        },
+        {
+          "title": "Konfirmasi persetujuan",
+          "description": "Diskusikan persiapan, rute yang diusulkan, dan risikonya sebelum pengambilan sampel darah."
+        },
+        {
+          "title": "Pertahankan identitas sampel",
+          "description": "Sesuaikan kit pengambilan sampel dengan pasien dan gunakan teknik aseptik selama pemisahan."
+        },
+        {
+          "title": "Catat penggunaan produk",
+          "description": "Dokumentasikan apakah konsentrat digunakan, di mana diaplikasikan, dan apa yang perlu dipantau."
+        }
+      ],
+      "specialistNote": "Sebelum menyarankan pengambilan darah untuk PRP, Dr. Kwon menilai bukti yang relevan dengan keluhan kulit dan tujuan perawatan pasien.",
+      "postCare": [
+        {
+          "title": "Lindungi lokasi pengambilan darah",
+          "guidance": "Berikan tekanan sesuai instruksi dan biarkan perban tetap berada di tempat selama periode yang disarankan."
+        },
+        {
+          "title": "Laporkan perdarahan yang terus-menerus",
+          "guidance": "Cari pertolongan medis segera jika perdarahan berlanjut meskipun setelah memberikan tekanan atau jika pembengkakan meningkat dengan cepat."
+        },
+        {
+          "title": "Ikuti instruksi pemberian",
+          "guidance": "Konfirmasikan kapan harus membersihkan, melanjutkan perawatan kulit aktif, dan mengaplikasikan tabir surya pada area yang telah diolah."
+        },
+        {
+          "title": "Waspadai infeksi",
+          "guidance": "Periksakan diri bila kemerahan meluas, nyeri bertambah, keluar cairan dari area tindakan, atau timbul demam."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Pengambilan darah dapat menyebabkan memar, nyeri setempat, atau rasa ingin pingsan. Pemberian konsentrat memiliki risiko tersendiri, termasuk perdarahan dan infeksi. Darah Anda sendiri tetap harus ditangani secara steril.",
+        "limitationsNote": "Menurut Zimmer Biomet, PRP yang disiapkan dengan perangkat ini belum dievaluasi untuk indikasi klinis. Tinjauan mengenai PRP wajah melaporkan tingkat kepastian bukti yang rendah untuk beberapa luaran. Perangkat ini sendiri tidak menetapkan indikasi estetika.",
+        "sources": [
+          {
+            "label": "Sistem konsentrasi trombosit GPS® III",
+            "publisher": "Zimmer Biomet",
+            "context": "Persiapan di tempat, komposisi konsentrat, dan batasan klaim perangkat."
+          },
+          {
+            "label": "Ikhtisar tinjauan sistematis tentang PRP wajah, PMID 38557322",
+            "publisher": "PubMed",
+            "context": "Evaluasi kualitas dan ketidakpastian tentang manfaat tambahan dalam prosedur gabungan."
+          },
+          {
+            "label": "Pemeriksaan darah",
+            "publisher": "NHS",
+            "context": "Apa yang dapat Anda harapkan di lokasi pengambilan darah setelah pengambilan darah?"
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah GPS 3 menyuntikkan PRP ke wajah saya?",
+          "answer": "Tidak. Perangkat ini memisahkan komponen darah. Sebelum menyetujui pengambilan darah, mintalah dokter spesialis kulit menjelaskan cara pemberian yang diusulkan, area sasaran, dan risiko tindakan tersebut."
+        },
+        {
+          "question": "Apakah plasma kaya trombosit merupakan terapi sel punca?",
+          "answer": "Tidak. PRP merupakan konsentrat trombosit dari sampel darah. Prosedur GPS 3 yang dibahas di sini tidak mengisolasi atau memberikan produk sel punca."
+        },
+        {
+          "question": "Apakah jumlah trombosit yang lebih tinggi berarti hasil yang lebih baik?",
+          "answer": "Jumlah trombosit menggambarkan karakteristik sampel. Angka ini tidak dapat memperkirakan seberapa banyak kerutan tertentu akan berubah. Bukti yang paling relevan membandingkan pasien, metode penyiapan, dan hasil perawatan yang sebanding."
+        },
+        {
+          "question": "Dapatkah saya menjalani konsultasi PRP saat mengonsumsi aspirin?",
+          "answer": "Sampaikan alasan Anda mengonsumsi aspirin dan siapa yang meresepkannya. Tim klinik mungkin perlu membahas risiko perdarahan dan fungsi trombosit dengan dokter yang meresepkan. Tetap ikuti resep kecuali dokter yang menangani Anda menganjurkan perubahan."
+        },
+        {
+          "question": "Berapa lama waktu yang perlu saya sisihkan sebelum sesi foto?",
+          "answer": "Tanyakan dahulu tindakan yang direncanakan. Memar di lengan mungkin mudah ditutupi, sedangkan bekas tusukan di wajah atau bekas tindakan pendamping dapat tetap terlihat. Sisihkan waktu lebih lama bila Anda mudah memar."
+        }
+      ]
+    },
+    {
+      "slug": "vectra-h2",
+      "name": "Vectra H2",
+      "shortTagline": "Fotografi wajah 3D dengan kamera genggam",
+      "headlineSummary": "Klinik Dermatologi BOMÉ menggunakan fotografi VECTRA H2 untuk mendokumentasikan bentuk wajah saat rileks, membandingkan asimetri, serta menilai perubahan proyeksi pipi atau garis rahang dari waktu ke waktu.",
+      "editorialHeadline": "Pencitraan kontur wajah dengan VECTRA H2 di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa yang dapat diukur dengan VECTRA H2 saat konsultasi wajah?",
+        "answer": "VECTRA H2 adalah kamera 3D genggam yang menggabungkan foto terkalibrasi menjadi model permukaan wajah. Di BOMÉ, dokter spesialis kulit dapat membandingkan asimetri yang tampak dan perubahan proyeksi wajah antarkunjungan. Kamera hanya merekam kontur luar sehingga tidak memperlihatkan kompartemen lemak, otot, atau lapisan SMAS di bawahnya.",
+        "quickFacts": [
+          {
+            "label": "Metode",
+            "value": "Stereofotografi dengan kamera genggam dari Canfield Scientific"
+          },
+          {
+            "label": "Hasil pencitraan",
+            "value": "Model permukaan wajah yang dapat diputar"
+          },
+          {
+            "label": "Perbandingan",
+            "value": "Gambar awal dan tindak lanjut yang telah diselaraskan"
+          },
+          {
+            "label": "Waktu kunjungan",
+            "value": "Sediakan 10–15 menit untuk pencitraan"
+          }
+        ]
+      },
+      "sessionTime": "10–15 menit untuk pengambilan gambar",
+      "downtime": "Fotografi umumnya tidak memerlukan masa pemulihan.",
+      "anesthesia": "Fotografi tidak memerlukan anestesi",
+      "recommendedCycle": "Pada pemeriksaan awal dan kunjungan tindak lanjut sesuai jadwal",
+      "overview": [
+        "Satu sisi pipi dapat terlihat lebih penuh jauh sebelum perawatan. Gambar diam yang diambil pada kunjungan pertama memberikan referensi bagi pasien dan dokter untuk mengidentifikasi perbedaan yang lebih jelas di kemudian hari.",
+        "Di BOMÉ di Apgujeong, Seoul, konsultasi dapat beralih dari tampilan depan ke tampilan miring dari model yang sama. Perubahan sudut ini sering membantu seseorang untuk menyoroti transisi yang tepat antara pipi dan wajah bagian bawah yang menjadi perhatian mereka.",
+        "Perbedaan antara hasil pencitraan memerlukan konteks. Senyuman kecil mengubah proyeksi pipi, dan mengangkat dagu mengubah garis di bawah dagu. Waktu juga penting, terutama jika prosedur baru-baru ini menyebabkan pembengkakan sementara."
+      ],
+      "targetIndications": [
+        {
+          "title": "Dokumentasi dasar",
+          "description": "Catat kontur wajah diam sebelum perawatan."
+        },
+        {
+          "title": "Asimetri yang terlihat",
+          "description": "Bandingkan kedua sisi dari sudut yang sesuai."
+        },
+        {
+          "title": "Perubahan volume yang tampak",
+          "description": "Identifikasi area di mana permukaan eksternal memproyeksikan lebih atau kurang."
+        },
+        {
+          "title": "Peninjauan berkala",
+          "description": "Tinjau kembali keluhan awal setelah pembengkakan awal mereda."
+        }
+      ],
+      "mechanismTitle": "Dari foto stereo menjadi model permukaan 3D",
+      "mechanismSubtitle": "Stereofotografi dan penyelarasan gambar antarkunjungan",
+      "mechanismDescription": "Kamera merekam bagian wajah yang sama dari sudut yang sedikit berbeda. Perangkat lunak menggunakan posisinya pada setiap gambar untuk memperkirakan letaknya dalam tiga dimensi, lalu menghubungkan titik-titik permukaan menjadi model jejaring. Saat evaluasi, model dari kunjungan yang berbeda diselaraskan berdasarkan titik acuan anatomi yang sama agar dokter dapat membandingkan area yang sama dari sudut yang sama.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Pengambilan gambar",
+          "targetLayer": "Permukaan wajah yang tampak",
+          "spec": "Stereofotografi dengan kamera genggam",
+          "purpose": "Kumpulkan tampilan yang dikalibrasi dengan ekspresi yang konsisten."
+        },
+        {
+          "label": "Rekonstruksi",
+          "targetLayer": "Kontur luar wajah",
+          "spec": "Model jejaring permukaan 3D",
+          "purpose": "Putar model untuk memeriksa transisi pipi dan profil."
+        },
+        {
+          "label": "Penataan ulang",
+          "targetLayer": "Titik acuan anatomi yang bersesuaian",
+          "spec": "Penyelarasan gambar antarkunjungan",
+          "purpose": "Bandingkan posisi area permukaan yang sesuai."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Catatan tentang asimetri yang ada",
+          "description": "Garis dasar dapat memperjelas apakah perbedaan sudah ada sebelum perawatan."
+        },
+        {
+          "title": "Beberapa sudut dari satu model",
+          "description": "Pasien dan klinisi dapat memeriksa bagian pipi yang sama dari depan dan samping."
+        },
+        {
+          "title": "Titik referensi yang dapat diulang",
+          "description": "Pemandangan yang sesuai memudahkan diskusi mengenai area tertentu di antara jadwal kunjungan."
+        }
+      ],
+      "comparison": {
+        "title": "Fotografi VECTRA H2 dan pencitraan Ultherapy PRIME",
+        "subtitle": "Perbandingan permukaan dan tampilan ultrasonografi langsung menjawab pertanyaan anatomi yang berbeda.",
+        "headers": [
+          "Pertanyaan klinis",
+          "VECTRA H2",
+          "Ultherapy PRIME DeepSEE"
+        ],
+        "rows": [
+          [
+            "Apa yang terlihat?",
+            "Bentuk eksternal dalam tiga dimensi",
+            "Potongan hidup di bawah probe"
+          ],
+          [
+            "Bagaimana cara mendapatkannya?",
+            "Pemandangan kamera yang dikalibrasi",
+            "Ekol ultrasonografi melalui gel pengikat"
+          ],
+          [
+            "Kapan ini bermanfaat?",
+            "Tinjauan kontur dasar dan interval",
+            "Memeriksa kedalaman dan kontak selama mengangkat"
+          ],
+          [
+            "Apa batasnya?",
+            "Tidak dapat mengidentifikasi jaringan yang menyebabkan benjolan",
+            "Menampilkan bagian jaringan lokal pada satu waktu"
+          ]
+        ],
+        "bottomLine": "VECTRA H2 membantu membandingkan garis kontur pipi. Bila tindakan bergantung pada letak lapisan jaringan yang lebih dalam, dokter perlu menilai anatomi area tersebut secara terpisah."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Konsultasi kontur pertama",
+            "detail": "Anda menginginkan referensi tertanggal sebelum memutuskan perawatan."
+          },
+          {
+            "title": "Asimetri yang sudah berlangsung lama",
+            "detail": "Pemandangan istirahat membantu menggambarkan perbedaan yang familiar antara kedua pipi."
+          },
+          {
+            "title": "Respon perawatan secara bertahap",
+            "detail": "Anda ingin membandingkan perubahan halus yang sulit diingat dari hari ke hari."
+          },
+          {
+            "title": "Area minat yang terdefinisi",
+            "detail": "Anda dapat mengidentifikasi sudut atau area yang paling penting bagi Anda."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Kelemahan wajah baru",
+            "detail": "Kejatuhan wajah mendadak memerlukan penilaian darurat. Jangan menunggu untuk mengambil foto."
+          },
+          {
+            "title": "Pembengkakan sementara",
+            "detail": "Kontur yang membengkak dapat didokumentasikan, tetapi mungkin tidak cocok sebagai dasar yang stabil."
+          },
+          {
+            "title": "Penempatan yang tidak konsisten",
+            "detail": "Nyeri atau kesulitan mempertahankan ekspresi netral dapat membatasi perbandingan yang andal."
+          },
+          {
+            "title": "Persetujuan fotografi yang belum diselesaikan",
+            "detail": "Diskusikan penyimpanan, akses, dan penggunaan yang dimaksud sebelum melanjutkan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi pertama",
+          "title": "Pilih tampilan referensi",
+          "description": "Tunjukkan area yang ingin Anda tinjau dan identifikasi setiap asimetri yang ada."
+        },
+        {
+          "phase": "Pengambilan gambar",
+          "title": "Tunjukkan ekspresi yang rileks",
+          "description": "Pertahankan pandangan, posisi bibir, dan sudut kepala yang sama di seluruh tampilan."
+        },
+        {
+          "phase": "Tinjauan gambar",
+          "title": "Periksa model bersama-sama",
+          "description": "Putar ke sudut yang paling baik menunjukkan kelainan dan periksa detail permukaan yang hilang."
+        },
+        {
+          "phase": "Kunjungan lanjutan",
+          "title": "Bandingkan kontur yang sesuai",
+          "description": "Sejajarkan gambar baru dengan referensi dan interpretasikan perbedaan tersebut bersamaan dengan pemeriksaan."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Konfirmasi persetujuan fotografi",
+          "description": "Jelaskan tujuan catatan dan tanggal perawatan terkini."
+        },
+        {
+          "title": "Perjelas garis wajah",
+          "description": "Pindahkan rambut atau kacamata dari area yang difoto."
+        },
+        {
+          "title": "Dapatkan tampilan standar",
+          "description": "Periksa jarak kamera, posisi kepala, dan ekspresi antara setiap pengambilan gambar."
+        },
+        {
+          "title": "Periksa keselarasan",
+          "description": "Tinjau titik referensi yang sebanding dan ulangi tampilan jika gerakan menghalangi area tersebut."
+        }
+      ],
+      "specialistNote": "Dr. Kwon menafsirkan setiap model permukaan 3D bersama dengan temuan pemeriksaan fisik langsung.",
+      "postCare": [
+        {
+          "title": "Lanjutkan perawatan kulit normal",
+          "guidance": "Fotografi saja tidak memerlukan perubahan pada pembersihan, riasan, atau perlindungan matahari."
+        },
+        {
+          "title": "Simpan tanggal referensi",
+          "guidance": "Catat kapan gambar pertama diambil terkait dengan prosedur tertentu."
+        },
+        {
+          "title": "Ulangi pose yang sama.",
+          "guidance": "Pada kunjungan lanjutan, cocokkan ekspresi sebelumnya dan sebutkan perubahan pembengkakan atau berat badan yang terjadi."
+        },
+        {
+          "title": "Bahas perubahan bersama dokter",
+          "guidance": "Tanyakan kepada dokter spesialis kulit perubahan mana pada foto yang sesuai dengan temuan pemeriksaan fisik."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Fotografi eksternal tidak melibatkan penyuntikan atau pemanasan jaringan. Foto wajah merupakan rekam medis yang dapat mengungkap identitas pasien. Bahas persetujuan dan siapa yang dapat mengakses foto sebelum pengambilan gambar.",
+        "limitationsNote": "Ekspresi, postur, titik acuan anatomi yang tertutup, dan keselarasan gambar memengaruhi hasil pengukuran. Perubahan volume permukaan tidak dapat membuktikan hilangnya lemak, menunjukkan kedalaman jaringan, atau menentukan penyebab asimetri.",
+        "sources": [
+          {
+            "label": "Brosur sistem pencitraan 3D VECTRA H2",
+            "publisher": "Canfield Scientific",
+            "context": "Kamera genggam, jarak pengambilan, dan kemampuan pencitraan wajah."
+          },
+          {
+            "label": "Validasi pengukuran area sekitar mata dengan VECTRA H2, PMID 35360740",
+            "publisher": "PubMed",
+            "context": "Ulangi pengukuran di sekitar mata dalam kondisi standar. Akurasi bervariasi berdasarkan wilayah dan pengukuran."
+          },
+          {
+            "label": "Informasi perawatan Ultherapy PRIME",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Gunakan fotografi dasar dan pencitraan DeepSEE langsung untuk pertanyaan klinis yang berbeda."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Dapatkah VECTRA H2 memperlihatkan SMAS?",
+          "answer": "Tidak. Sistem muskuloaponeurotik superfisial (SMAS) terletak di bawah permukaan yang terlihat. Ultrasonografi dapat memperlihatkan lapisan jaringan di dalam area tertentu. Memutar foto 3D hanya mengubah sudut pandang terhadap permukaan luar."
+        },
+        {
+          "question": "Dapatkah pemindaian membuktikan bahwa lemak pipi saya berkurang?",
+          "answer": "Pemindaian dapat memperlihatkan berkurangnya proyeksi pipi. Perubahan berat badan, perbedaan senyum, atau meredanya pembengkakan dapat menghasilkan tampilan serupa. Dokter spesialis kulit mempertimbangkan faktor-faktor tersebut dan memeriksa area pipi sebelum menafsirkan perbedaan volume."
+        },
+        {
+          "question": "Perlukah saya menghapus riasan sebelum pengambilan foto 3D?",
+          "answer": "Tanyakan kepada tim mengenai tujuan pencitraan. Riasan yang memantulkan cahaya atau produk yang menutupi titik acuan anatomi mungkin perlu dibersihkan. Menyingkirkan rambut dari garis rahang memudahkan perbandingan kontur."
+        },
+        {
+          "question": "Kapan pencitraan VECTRA H2 sebaiknya diulang setelah Ultherapy PRIME?",
+          "answer": "Untuk evaluasi Ultherapy PRIME, BOMÉ dapat mengulangi pengambilan gambar terstandar sekitar minggu ke-12. Foto saat pembengkakan awal masih ada memberikan informasi yang berbeda. Dokter akan memilih waktu yang sesuai dengan tindakan dan pemulihan Anda."
+        },
+        {
+          "question": "Apakah gambar 3D dapat memprediksi hasil akhir saya?",
+          "answer": "Gambar awal merekam wajah Anda pada hari pengambilan foto. Gambar tersebut tidak dapat memprediksi penyembuhan, respons jaringan, atau kontur wajah beberapa bulan kemudian. Pengambilan gambar ulang mendokumentasikan perubahan yang benar-benar terjadi."
+        }
+      ]
+    },
+    {
+      "slug": "dermashine-pro",
+      "name": "Dermashine Pro",
+      "shortTagline": "Injeksi multijarum dengan volume terukur",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, dokter terlebih dahulu mengevaluasi sediaan yang akan disuntikkan. Selanjutnya, dokter spesialis kulit menilai kesesuaian injektor multijarum dengan area tindakan, formulasi, dan kedalaman yang dituju.",
+      "editorialHeadline": "Pemberian sediaan intradermal dengan Dermashine Pro di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apakah Dermashine Pro merupakan skin booster atau alat injeksi?",
+        "answer": "Dermashine Pro adalah injektor multijarum bertenaga listrik yang menggunakan daya isap untuk mendekatkan kulit ke kartrid steril. Dokter mengatur kedalaman dan volume pada setiap aplikasi. Efek klinis bergantung pada sediaan yang dipilih. Manfaat, risiko, dan alternatif sediaan tersebut perlu dibahas sebelum Anda memberikan persetujuan.",
+        "quickFacts": [
+          {
+            "label": "Perangkat",
+            "value": "Injektor mesoterapi otomatis dari Huons Meditech"
+          },
+          {
+            "label": "Kartrid",
+            "value": "Ujung injektor steril dengan sembilan jarum"
+          },
+          {
+            "label": "Pengaturan",
+            "value": "Kedalaman jarum dan volume per aplikasi"
+          },
+          {
+            "label": "Persetujuan tindakan",
+            "value": "Sediaan yang akan disuntikkan dibahas secara terpisah"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit, bergantung pada area",
+      "downtime": "Bentol kecil, kemerahan, atau memar dapat timbul.",
+      "anesthesia": "Penanganan nyeri disesuaikan dengan tindakan",
+      "recommendedCycle": "Evaluasi respons sebelum mengulangi tindakan",
+      "overview": [
+        "Permintaan untuk \"injeksi air\" dapat merujuk pada beberapa produk. Di BOMÉ di Apgujeong, Seoul, konsultasi dimulai dengan nama dan bahan dari formulasi yang diusulkan serta apa yang mungkin diubah pada kulit kering atau kerutan halus.",
+        "Ketika produk yang kompatibel memerlukan deposisi kecil di area pipi yang luas, penempatan manual berulang adalah salah satu opsi. Injektor bertenaga menawarkan cara untuk mengukur pemberian pada beberapa titik masuk secara bersamaan. Kontur yang sempit atau tidak rata mungkin memerlukan pendekatan lain.",
+        "Dua orang yang diperlakukan dengan perangkat yang sama dapat memiliki hasil dan pemulihan yang berbeda. Sifat produk, jumlah yang ditempatkan, ketebalan kulit, dan kecenderungan untuk memar semuanya penting saat merencanakan kunjungan."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kulit yang terasa kering",
+          "description": "Periksa apakah injeksi tersebut sesuai setelah meninjau perawatan pelindung harian."
+        },
+        {
+          "title": "Kerutan superfisial",
+          "description": "Bedakan perubahan tekstur halus dari lipatan yang disebabkan oleh gerakan atau kehilangan volume."
+        },
+        {
+          "title": "Tekstur yang tidak rata",
+          "description": "Periksa adanya lesi yang meradang sebelum menentukan lokasi penyuntikan."
+        },
+        {
+          "title": "Pemberian dosis yang terukur",
+          "description": "Pertimbangkan penggunaan formulasi yang kompatibel dalam beberapa aplikasi kecil."
+        }
+      ],
+      "mechanismTitle": "Pemberian volume terukur melalui sembilan jarum",
+      "mechanismSubtitle": "Kontak dengan bantuan vakum dan kedalaman jarum yang dapat disesuaikan",
+      "mechanismDescription": "Daya isap menarik permukaan kulit ke arah ujung injektor. Pada mode otomatis, sensor tekanan mendeteksi kontak, lalu injektor mengeluarkan sediaan melalui rangkaian jarum. Dokter memilih kedalaman dan volume sesuai produk dan lokasi tindakan. Lengkung permukaan serta pergerakan kulit tetap dapat memengaruhi penempatan sediaan.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Sensor kontak",
+          "targetLayer": "Permukaan kulit",
+          "spec": "Deteksi tekanan vakum",
+          "purpose": "Deteksi kontak sebelum pemberian otomatis."
+        },
+        {
+          "label": "Cartridge",
+          "targetLayer": "Titik masuk jarum",
+          "spec": "Kartrid steril dengan sembilan jarum",
+          "purpose": "Sebarkan aplikasi pada beberapa titik."
+        },
+        {
+          "label": "Kontrol kedalaman",
+          "targetLayer": "Lapisan yang dituju untuk injeksi",
+          "spec": "Panjang penonjolan jarum dapat diatur",
+          "purpose": "Sesuaikan dengan persyaratan lokasi dan formulasi."
+        },
+        {
+          "label": "Pengukuran dosis",
+          "targetLayer": "Setiap area perawatan",
+          "spec": "Volume per aplikasi",
+          "purpose": "Rencanakan jumlah yang akan diberikan di seluruh area yang telah dipetakan."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Dispensing yang dapat diulang",
+          "description": "Volume yang dipilih memandu aplikasi berulang di area yang sesuai."
+        },
+        {
+          "title": "Umpan balik kontak",
+          "description": "Sensor tekanan membantu mengidentifikasi saat ujung bersentuhan dengan kulit."
+        },
+        {
+          "title": "Penyesuaian regional",
+          "description": "Klinisi dapat menilai kembali kedalaman saat pipi menjadi lebih tipis atau melengkung."
+        }
+      ],
+      "comparison": {
+        "title": "Dermashine Pro dan cara lain untuk mencapai tekstur halus",
+        "subtitle": "Rute pemberian menentukan apakah suatu produk masuk ke dalam kulit, tetap di permukaan, atau tidak diperlukan.",
+        "headers": [
+          "Keputusan",
+          "Dermashine Pro",
+          "HydraFacial MD",
+          "EXION Fractional RF"
+        ],
+        "rows": [
+          [
+            "Metode",
+            "Injeksi terukur",
+            "Pembersihan dengan bantuan cairan",
+            "Radiofrequency microneedling"
+          ],
+          [
+            "Peran ujung",
+            "Terapkan produk yang dipilih",
+            "Aplikasikan solusi dan bersihkan kotoran",
+            "Berikan energi melalui jarum"
+          ],
+          [
+            "Pertimbangan utama",
+            "Formulasi dan tingkat injeksi",
+            "Pembengkakan dan toleransi peeling",
+            "Pola bekas luka dan ketebalan jaringan"
+          ],
+          [
+            "Perencanaan pemulihan",
+            "Bekas luka dan memar",
+            "Potensi sensitivitas",
+            "Kemerahan dan penyembuhan setelah RF"
+          ]
+        ],
+        "bottomLine": "Tanyakan bahan yang akan disuntikkan dan alasan pemilihannya. Booster topikal dan tindakan radiofrekuensi dengan jarum memberikan paparan yang berbeda dan masing-masing memerlukan pembahasan sebelum Anda memberikan persetujuan."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Tujuan produk yang terdefinisi",
+            "detail": "Anda memahami apa yang dapat ditangani secara realistis oleh formulasi yang diusulkan."
+          },
+          {
+            "title": "Ruang lingkup perawatan yang luas",
+            "detail": "Area memungkinkan kontak cartridge yang stabil selama beberapa kali penempatan."
+          },
+          {
+            "title": "Kulit utuh",
+            "detail": "Area yang dimaksud bebas dari infeksi aktif dan lesi yang meradang."
+          },
+          {
+            "title": "Waktu untuk melihat bekas luka",
+            "detail": "Benjolan atau memar kecil dapat dikelola sebelum komitmen Anda berikutnya."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Bahan yang tidak jelas",
+            "detail": "Klarifikasi identitas produk dan kekhawatiran alergi sebelum persetujuan."
+          },
+          {
+            "title": "Penyakit kulit aktif",
+            "detail": "Tunda injeksi jika ada ruam, kulit terbuka, atau luka dingin."
+          },
+          {
+            "title": "Kecenderungan perdarahan",
+            "detail": "Tinjau riwayat memar dan obat-obatan dengan dokter. Pertahankan obat yang diresepkan kecuali jika diarahkan oleh dokter yang meresepkan."
+          },
+          {
+            "title": "Masalah injeksi sebelumnya",
+            "detail": "Nodul, pembengkakan, atau reaksi terhadap produk sebelumnya memerlukan pemeriksaan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi",
+          "title": "Sebutkan nama produk injeksi",
+          "description": "Klarifikasi mengenai bahan, efek yang diinginkan, dan alternatif sebelum membahas aplikasinya."
+        },
+        {
+          "phase": "Pada setiap penempatan",
+          "title": "Suction dan tusukan kecil",
+          "description": "Beritahukan kepada dokter jika sensasi menarik terasa sakit atau sensasi berubah secara tiba-tiba."
+        },
+        {
+          "phase": "Pemulihan awal",
+          "title": "Periksa lokasi penyuntikan",
+          "description": "Titik-titik kecil yang menonjol mungkin akan memudar sebelum memar hilang. Waktu pemulihan bervariasi tergantung pada produk."
+        },
+        {
+          "phase": "Tinjauan produk",
+          "title": "Evaluasi masalah awal",
+          "description": "Setelah pembengkakan mereda, bandingkan tekstur dan kenyamanan dengan kondisi sebelum perawatan."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Konfirmasi produk dan persetujuan",
+          "description": "Tinjau formulasi secara terpisah, termasuk alergi, risiko, dan prosedur sebelumnya."
+        },
+        {
+          "title": "Petakan area penyuntikan",
+          "description": "Identifikasi kulit tipis, kontur yang tidak beraturan, dan area yang harus dihindari."
+        },
+        {
+          "title": "Siapkan kartrid steril",
+          "description": "Bersihkan kulit dan periksa kompatibilitas, kontak, kedalaman, dan volume yang diukur."
+        },
+        {
+          "title": "Tinjau area yang telah diolah.",
+          "description": "Periksa warna kulit dan kenyamanan, serta jelaskan tanda-tanda peringatan khusus produk."
+        }
+      ],
+      "specialistNote": "Sebelum memilih ujung injektor dengan volume terukur, Dr. Kwon meninjau riwayat alergi dan memastikan sediaan yang akan disuntikkan.",
+      "postCare": [
+        {
+          "title": "Lindungi area penyuntikan.",
+          "guidance": "Hindari menggosok atau memencet benjolan. Ikuti instruksi produk untuk membersihkan dan menggunakan riasan."
+        },
+        {
+          "title": "Sederhanakan perawatan kulit.",
+          "guidance": "Gunakan pelembap dan pelindung matahari yang disetujui. Konfirmasikan kapan waktu yang tepat untuk memulai eksfoliasi."
+        },
+        {
+          "title": "Perhatikan tanda-tanda peradangan.",
+          "guidance": "Laporkan kemerahan, pembengkakan, keluarnya cairan, atau nodul yang terasa nyeri dengan segera ke BOMÉ."
+        },
+        {
+          "title": "Kenali gejala yang memerlukan pertolongan segera",
+          "guidance": "Segera cari pertolongan medis bila timbul nyeri yang tidak biasa, kulit tampak pucat atau kehitaman, penglihatan berubah, atau Anda sulit bernapas."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Tusukan jarum dan daya isap dapat menyebabkan kemerahan, memar, serta bentol. Risiko infeksi, alergi, dan komplikasi lain turut dipengaruhi oleh produk yang disuntikkan.",
+        "limitationsNote": "Spesifikasi perangkat menjelaskan cara pemberian sediaan. Bukti mengenai satu sediaan injeksi tidak dapat digunakan untuk memastikan efek atau keamanan produk lain yang diberikan melalui ujung injektor yang sama.",
+        "sources": [
+          {
+            "label": "Spesifikasi produk Dermashine PRO",
+            "publisher": "Huons Meditech",
+            "context": "Suntikan bertenaga, sensor tekanan, dan kartrid sembilan pin."
+          },
+          {
+            "label": "Informasi perawatan Dermashine Pro",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Tinjau formulasi, persetujuan terpisah, dan hasil yang diharapkan pada kulit."
+          },
+          {
+            "label": "Filler dermal (pengisi jaringan lunak)",
+            "publisher": "U.S. FDA",
+            "context": "Tanda-tanda peringatan darurat untuk injeksi filler. Risiko bervariasi tergantung pada produk yang dipilih."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apa isi suntikan Dermashine Pro?",
+          "answer": "Tidak ada formulasi khusus yang selalu digunakan dengan Dermashine. Tanyakan nama produk, bahan aktif, dan jumlah yang direncanakan. Anda dapat meninjau bukti yang tersedia dan menolak sediaan tersebut meskipun secara teknis dapat diberikan dengan injektor."
+        },
+        {
+          "question": "Apakah kartrid sembilan jarum menghasilkan kedalaman yang sama pada setiap suntikan?",
+          "answer": "Pengaturan kedalaman menentukan seberapa jauh jarum menonjol. Ketebalan dan kelengkungan kulit serta posisi ujung alat dapat memengaruhi penempatan sebenarnya. Dokter dapat menyesuaikan pengaturan atau melewati area yang tidak memungkinkan kontak stabil."
+        },
+        {
+          "question": "Apakah Dermashine Pro terasa lebih nyaman daripada injeksi manual?",
+          "answer": "Sebagian pasien lebih merasakan tarikan daripada tusukan jarum, sementara sebagian lainnya merasa tidak nyaman dengan kontak berulang. Lokasi, sediaan, dan sensitivitas pribadi memengaruhi rasa nyeri. Bahas kemungkinan jeda dan pilihan penanganan nyeri lokal sebelum tindakan."
+        },
+        {
+          "question": "Apakah injektor dapat menyiapkan plasma kaya trombosit?",
+          "answer": "Tidak. Perangkat seperti Zimmer Biomet GPS 3 memisahkan fraksi kaya trombosit dari darah. Apakah sediaan tersebut sesuai dan bagaimana cara memberikannya memerlukan keputusan klinis tersendiri."
+        },
+        {
+          "question": "Berapa lama bentol bertahan setelah Dermashine Pro?",
+          "answer": "Volume di setiap titik, jenis produk, dan lokasi memengaruhi waktu yang diperlukan agar bentol merata kembali. Mintalah perkiraan pemulihan untuk sediaan yang diusulkan. Hubungi klinik jika bentol makin merah, nyeri, atau keras."
+        }
+      ]
+    },
+    {
+      "slug": "ldm-med",
+      "name": "LDM MED",
+      "shortTagline": "Ultrasonografi terapeutik dua frekuensi untuk kulit reaktif",
+      "headlineSummary": "Untuk kulit kering dan reaktif atau kenyamanan pascatindakan, Klinik Dermatologi BOMÉ mempertimbangkan terapi ultrasonik kontak setelah dokter spesialis kulit menilai kondisi sawar kulit dan penyebab kemerahan.",
+      "editorialHeadline": "LDM MED untuk sawar kulit dan perawatan pascatindakan di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Untuk apa LDM MED digunakan di BOMÉ?",
+        "answer": "LDM MED menghantarkan gelombang ultrasonik dua frekuensi melalui aplikator yang bersentuhan langsung dengan kulit. BOMÉ mempertimbangkannya untuk mendukung fungsi sawar kulit, merawat kulit reaktif, dan menenangkan kulit setelah tindakan tertentu apabila kulit sudah dapat menerima kontak. Program alat dapat bergantian menggunakan frekuensi 3 dan 10 MHz. LDM MED tidak melakukan pengencangan dengan ultrasonik terfokus.",
+        "quickFacts": [
+          {
+            "label": "Aplikasi",
+            "value": "Ultrasonik kontak dengan medium penghantar"
+          },
+          {
+            "label": "Pasangan frekuensi",
+            "value": "3 / 10 MHz atau 1 / 3 MHz, bergantung pada kepala aplikator dan program"
+          },
+          {
+            "label": "Sebelum tindakan",
+            "value": "Periksa keutuhan kulit dan faktor pemicu sensitivitas"
+          },
+          {
+            "label": "Evaluasi",
+            "value": "Pantau kenyamanan kulit serta toleransi terhadap produk perawatan sehari-hari"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit, bergantung pada area",
+      "downtime": "Masa pemulihan bergantung pada kondisi kulit dan tindakan pendamping.",
+      "anesthesia": "Langkah untuk menjaga kenyamanan disesuaikan dengan tindakan",
+      "recommendedCycle": "Evaluasi respons sebelum mengulangi tindakan",
+      "overview": [
+        "Kulit reaktif dapat berarti kemerahan setelah mencuci, kekakuan pada cuaca kering, atau rasa sakit baru setelah prosedur. Waktu membantu dokter kulit untuk membedakan gangguan pada lapisan kulit dari rosacea, dermatitis, atau reaksi yang memerlukan penanganan segera.",
+        "Di BOMÉ di Apgujeong, Seoul, LDM MED adalah bagian opsional dari rencana yang lebih luas. Menghilangkan iritan baru, menyederhanakan rutinitas, atau mengobati kondisi yang mendasarinya mungkin merupakan langkah pertama yang paling bermanfaat.",
+        "Setelah prosedur ringan atau energi, dokter kulit memeriksa apakah kulit dapat mentolerir gel dan gerakan aplikator. Peningkatan rasa sakit, lepuh, atau keluarnya cairan mengubah tujuan kunjungan menjadi evaluasi medis."
+      ],
+      "targetIndications": [
+        {
+          "title": "Wajah yang reaktif",
+          "description": "Identifikasi pemicu untuk terbakar atau kemerahan, dan evaluasi toleransi kontak ringan."
+        },
+        {
+          "title": "Penenang setelah prosedur",
+          "description": "Periksa perawatan sebelumnya, waktu yang berlalu, dan integritas kulit."
+        },
+        {
+          "title": "Kulit kering dan kaku",
+          "description": "Tinjau kebiasaan membersihkan, retinoid, dan iritan lapisan kulit lainnya."
+        },
+        {
+          "title": "Dukungan lapisan kulit",
+          "description": "Putuskan apakah penggunaan ultrasonik kontak menambah nilai pada rencana perawatan saat ini."
+        }
+      ],
+      "mechanismTitle": "Gelombang ultrasonik dengan frekuensi bergantian",
+      "mechanismSubtitle": "Ultrasonik kontak dengan pasangan frekuensi pilihan dokter",
+      "mechanismDescription": "Medium penghantar membantu gelombang suara merambat dari kepala aplikator ke kulit. Di dalam jaringan, energi gelombang berfrekuensi lebih tinggi umumnya berkurang dalam jarak yang lebih pendek. Pergantian frekuensi mengubah distribusi energi akustik di area tindakan. Nilai MHz menyatakan frekuensi getaran suara dan tidak menunjukkan kedalaman tindakan dalam milimeter.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Kepala kontak",
+          "targetLayer": "Permukaan kontak dengan kulit",
+          "spec": "Aplikator dengan medium penghantar",
+          "purpose": "Memancarkan suara melalui lapisan gel yang kontinu."
+        },
+        {
+          "label": "Pasangan frekuensi yang lebih tinggi",
+          "targetLayer": "Medan akustik superfisial",
+          "spec": "3 / 10 MHz",
+          "purpose": "Menggunakan frekuensi bergantian di area kulit yang dipilih."
+        },
+        {
+          "label": "Opsi kepala tambahan",
+          "targetLayer": "Medan akustik yang lebih luas",
+          "spec": "1 / 3 MHz",
+          "purpose": "Sediakan kombinasi frekuensi lain jika sesuai."
+        },
+        {
+          "label": "Program",
+          "targetLayer": "Area perawatan yang telah dipetakan",
+          "spec": "Pengaturan dipilih oleh dokter",
+          "purpose": "Sesuaikan paparan sesuai dengan tujuan klinis dan toleransi kontak."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Aplikasi pada kulit utuh",
+          "description": "Kepala kontak tidak memerlukan penetrasi jarum atau tindakan pengelupasan."
+        },
+        {
+          "title": "Kontrol regional",
+          "description": "Area yang terasa nyeri atau baru di-treatment dapat diabaikan sementara area lain dinilai."
+        },
+        {
+          "title": "Kenyamanan dapat diperiksa selama perawatan.",
+          "description": "Klinisi dapat menghentikan perawatan segera setelah gel atau tekanan terasa perih."
+        }
+      ],
+      "comparison": {
+        "title": "LDM MED, Ultherapy PRIME, dan Astrodom oksigen wajah",
+        "subtitle": "Tujuan perawatan menentukan apakah kontak ultrasonik, prosedur mengangkat, atau perawatan permukaan sesuai.",
+        "headers": [
+          "Fitur",
+          "LDM MED",
+          "Ultherapy PRIME",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Aplikasi",
+            "Kontak ultrasonik bergantian",
+            "Ultrasonik terfokus yang dipandu gambar",
+            "Oksigen di permukaan wajah"
+          ],
+          [
+            "Tujuan",
+            "Dukungan dan kenyamanan",
+            "Pengangkatan bertahap pada area yang dipilih",
+            "Perawatan pemulihan yang diawasi"
+          ],
+          [
+            "Variabel perencanaan",
+            "Frekuensi dan toleransi kontak",
+            "Tingkat kedalaman jaringan dan fokus",
+            "Kesiapan untuk paparan permukaan"
+          ],
+          [
+            "Alasan untuk mempertimbangkan kembali",
+            "Sensitivitas terhadap gel atau tekanan",
+            "Tidak ada target jaringan yang sesuai",
+            "Nyeri atau ruam yang tidak jelas"
+          ]
+        ],
+        "bottomLine": "Jika pipi mudah bereaksi, cari tahu dahulu penyebab kemerahannya sebelum menambah tindakan. Bila tujuannya adalah pengencangan, derajat kekenduran dan kedalaman jaringan perlu dinilai secara terpisah."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Pemicu sensitivitas yang diketahui",
+            "detail": "Penyebab yang mungkin telah ditinjau dan gejala stabil."
+          },
+          {
+            "title": "Kulit yang utuh tetapi kering",
+            "detail": "Tidak ada area terbuka atau infeksi aktif di area yang diusulkan."
+          },
+          {
+            "title": "Pemeriksaan pemulihan yang meyakinkan",
+            "detail": "Dokter yang menang telah mengizinkan penggunaan gel dan kontak."
+          },
+          {
+            "title": "Tujuan yang berfokus pada kenyamanan",
+            "detail": "Anda ingin menilai ketegangan atau toleransi perawatan kulit sehari-hari."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Ruam aktif",
+            "detail": "Ruam atau erupsinya yang baru memerlukan diagnosis dan perawatan terlebih dahulu."
+          },
+          {
+            "title": "Kulit yang rusak",
+            "detail": "Tunda perawatan pada area yang terbuka, berbalut, atau mengeluarkan cairan hingga dinilai."
+          },
+          {
+            "title": "Pemulihan yang memburuk",
+            "detail": "Peningkatan panas, nyeri, pembengkakan, atau keluarnya cairan memerlukan evaluasi klinis segera."
+          },
+          {
+            "title": "Reaksi terhadap bahan kimia",
+            "detail": "Diskusikan riwayat reaksi gel sebelumnya, perubahan sensasi, atau ketidaknyamanan akibat tekanan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum kunjungan",
+          "title": "Identifikasi pemicu",
+          "description": "Catat kapan ruam dimulai dan apakah produk atau prosedur tertentu mendahuluinya."
+        },
+        {
+          "phase": "Selama kontak",
+          "title": "Evaluasi gel dan tekanan",
+          "description": "Laporkan sensasi terbakar atau nyeri segera setelah alat kontak bersentuhan dengan area yang sensitif."
+        },
+        {
+          "phase": "Setelah sesi",
+          "title": "Kembali ke rutinitas yang telah disepakati",
+          "description": "Amati bagaimana kulit terasa setelah membersihkan dan melembapkan pada malam hari."
+        },
+        {
+          "phase": "Penilaian ulang",
+          "title": "Perhatikan perubahan yang lebih mendalam",
+          "description": "Tinjau apakah kenyamanan yang meningkat tetap ada antara kunjungan sebelum menjadwalkan perawatan lebih lanjut."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Tinjau gejala dan tanggal perawatan",
+          "description": "Identifikasi prosedur, obat, dan produk yang terkait dengan iritasi."
+        },
+        {
+          "title": "Periksa fungsi pelindung",
+          "description": "Periksa adanya penyakit aktif atau komplikasi dan tentukan apakah kontak masih sesuai."
+        },
+        {
+          "title": "Pilih program kontak yang sesuai",
+          "description": "Pilih pasangan kepala dan frekuensi, aplikasikan media coupling, dan pantau toleransi."
+        },
+        {
+          "title": "Periksa kembali kondisi kulit.",
+          "description": "Bersihkan gel dengan lembut, evaluasi kemerahan, dan sepakati rutinitas perawatan di rumah."
+        }
+      ],
+      "specialistNote": "Sebelum melakukan terapi ultrasonik kontak, Dr. Kwon memastikan tidak ada penyakit kulit aktif atau komplikasi yang memerlukan penanganan.",
+      "postCare": [
+        {
+          "title": "Ikuti rencana prosedur utama.",
+          "guidance": "Simpan instruksi pemulihan asli setelah kunjungan gabungan."
+        },
+        {
+          "title": "Batasi penggunaan iritan baru.",
+          "guidance": "Gunakan produk lembut yang familiar dan konfirmasikan kapan untuk melanjutkan eksfoliasi atau penggunaan retinoid."
+        },
+        {
+          "title": "Lindungi area yang meradang.",
+          "guidance": "Gunakan tabir surya yang direkomendasikan untuk kondisi kulit Anda saat ini."
+        },
+        {
+          "title": "Pantau gejala yang tidak terduga",
+          "guidance": "Segera hubungi BOMÉ bila nyeri, kemerahan, atau pembengkakan bertambah, atau bila timbul lepuh."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kulit sensitif dapat bereaksi terhadap gel atau tekanan. Hentikan tindakan bila timbul nyeri atau rasa terbakar. Kemerahan yang menetap setelah tindakan lain mungkin memerlukan penanganan tersendiri.",
+        "limitationsNote": "Sebuah penelitian kecil mengenai ultrasonik dua frekuensi mengkaji kemerahan dan kehilangan air pada pasien rosasea atau jerawat. Hasilnya tidak dapat memprediksi pemulihan setelah BBL atau menentukan jadwal LDM yang berlaku untuk semua pasien.",
+        "sources": [
+          {
+            "label": "Data teknis LDM MED",
+            "publisher": "Wellcomet",
+            "context": "Tersedia kepala, pasangan frekuensi, dan proporsi frekuensi variabel."
+          },
+          {
+            "label": "Ultrasonik dua frekuensi untuk eritema wajah, PMID 33670631",
+            "publisher": "PubMed",
+            "context": "Studi pada 26 peserta yang mengukur kemerahan dan kehilangan air trans-epidermal."
+          },
+          {
+            "label": "Persiapan kulit reaktif sebelum tindakan",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Tinjau kembali kondisi kulit, integritas kulit, dan tanda-tanda peringatan selama pemulihan."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Dapatkah LDM MED mengencangkan garis rahang seperti ultrasonik terfokus?",
+          "answer": "Tidak. LDM MED menghantarkan gelombang ultrasonik melalui area kontak. Ultherapy PRIME memusatkan energi pada kedalaman fokus tertentu untuk pengencangan. Nilai MHz yang lebih tinggi pada program LDM tidak berarti efek pengencangan yang lebih kuat."
+        },
+        {
+          "question": "Dapatkah saya menjalani LDM MED pada hari yang sama dengan BBL HERO?",
+          "answer": "Keputusan bergantung pada respons kulit setelah terapi cahaya. Dokter memeriksa rasa hangat, nyeri tekan, dan keutuhan permukaan kulit. Jika kontak berpotensi memperburuk kondisi, sesi penunjang dapat ditunda atau ditiadakan."
+        },
+        {
+          "question": "Apakah LDM MED saja cukup untuk menangani rosasea?",
+          "answer": "Rosasea dapat menyebabkan wajah memerah, pembuluh darah terlihat jelas, benjolan meradang, atau gejala pada mata. Setiap keluhan dapat memerlukan penanganan berbeda. Ultrasonik kontak merupakan pilihan pendamping setelah pemeriksaan dan tidak menggantikan terapi rosasea yang telah diresepkan."
+        },
+        {
+          "question": "Apa yang biasanya terasa selama terapi ultrasonik kontak?",
+          "answer": "Anda mungkin merasakan gel yang sejuk dan gerakan aplikator. Beri tahu dokter jika timbul nyeri tajam, rasa terbakar, atau gatal di bawah gel agar tindakan dapat dihentikan dan kulit diperiksa."
+        },
+        {
+          "question": "Berapa sesi LDM yang diperlukan untuk kulit sensitif?",
+          "answer": "Tidak ada jumlah sesi yang sesuai untuk semua penyebab sensitivitas. BOMÉ menilai berapa lama kulit terasa lebih nyaman, apakah produk sehari-hari masih terasa perih, dan apakah pemicunya masih ada. Gejala yang menetap mungkin memerlukan evaluasi diagnosis atau terapi lain."
+        }
+      ]
+    },
+    {
+      "slug": "astrodom-oxygen",
+      "name": "Astrodom Facial Oxygen Therapy",
+      "shortTagline": "Aplikasi oksigen pada permukaan wajah selama pemulihan",
+      "headlineSummary": "Klinik Dermatologi BOMÉ menawarkan Astrodom sebagai perawatan permukaan wajah pilihan untuk meningkatkan kenyamanan. Pada kunjungan selama pemulihan, dokter terlebih dahulu memeriksa respons kulit terhadap tindakan sebelumnya.",
+      "editorialHeadline": "Perawatan oksigen wajah Astrodom di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apakah Astrodom sama dengan terapi oksigen hiperbarik?",
+        "answer": "Astrodom merupakan perawatan penunjang yang mengalirkan oksigen ke permukaan wajah. BOMÉ dapat mempertimbangkannya untuk kenyamanan setelah memeriksa pemulihan kulit. Pada terapi oksigen hiperbarik, pasien menghirup oksigen di dalam ruang bertekanan. Aplikasi pada wajah tidak dapat menggantikan terapi tersebut maupun terapi oksigen sistemik.",
+        "quickFacts": [
+          {
+            "label": "Paparan",
+            "value": "Oksigen diberikan dari luar ke permukaan wajah"
+          },
+          {
+            "label": "Tujuan",
+            "value": "Perawatan penunjang pilihan untuk kenyamanan, dengan pemantauan"
+          },
+          {
+            "label": "Ruang bertekanan",
+            "value": "Tidak ada paparan hiperbarik"
+          },
+          {
+            "label": "Waktu pemberian",
+            "value": "Setelah menilai gejala dan tindakan sebelumnya"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit, bergantung pada area",
+      "downtime": "Masa pemulihan bergantung pada tindakan sebelumnya.",
+      "anesthesia": "Langkah untuk menjaga kenyamanan disesuaikan dengan tindakan",
+      "recommendedCycle": "Evaluasi respons sebelum mengulangi tindakan",
+      "overview": [
+        "Wajah yang terasa hangat segera setelah prosedur dan wajah yang semakin sakit pada hari berikutnya memerlukan penilaian yang berbeda. Beritahukan kepada dokter kulit kapan sensasi dimulai, bagaimana perubahan, dan apa yang telah Anda gunakan sejak kunjungan.",
+        "Di BOMÉ di Apgujeong, Seoul, Astrodom adalah salah satu opsi ketika kulit stabil dan langkah pemanasan tambahan tidak diinginkan. Kunjungan juga memberikan waktu untuk meninjau pembersihan, pelembap, dan perlindungan dari sinar matahari saat kulit sedang pulih.",
+        "Paparan pada permukaan wajah memiliki tujuan yang terbatas. Merasa lebih nyaman selama sesi tidak berarti bahwa tingkat oksigen jaringan telah meningkat atau bahwa penyembuhan akan lebih cepat. Instruksi pemulihan untuk prosedur asli tetap berlaku."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kulit yang terasa sensitif",
+          "description": "Periksa adanya iritan baru dan identifikasi area yang terasa perih atau kencang."
+        },
+        {
+          "title": "Kenyamanan setelah prosedur",
+          "description": "Tinjau perkiraan jalannya pemulihan sebelum menawarkan perawatan permukaan."
+        },
+        {
+          "title": "Sensitivitas terhadap panas",
+          "description": "Diskusikan opsi pendukung yang menghindari perawatan pemanasan tambahan."
+        },
+        {
+          "title": "Peninjauan pemulihan",
+          "description": "Klarifikasi produk pembersih, pelembap, dan tabir surya mana yang sesuai saat ini."
+        }
+      ],
+      "mechanismTitle": "Lokasi aplikasi oksigen pada wajah",
+      "mechanismSubtitle": "Paparan setempat pada permukaan kulit",
+      "mechanismDescription": "Aplikator eksternal mengarahkan oksigen ke area wajah yang dipilih. Dokter memantau kenyamanan kulit dan dapat membatasi cakupan di sekitar area yang teriritasi. Metode ini tidak meningkatkan tekanan atmosfer di sekeliling tubuh dan tidak memberikan dosis oksigen inhalasi yang diresepkan.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Aplikasi wajah",
+          "targetLayer": "Permukaan kulit",
+          "spec": "Aplikasi oksigen dari luar",
+          "purpose": "Menyediakan paparan lokal pada wajah."
+        },
+        {
+          "label": "Area paparan",
+          "targetLayer": "Area wajah yang dipilih",
+          "spec": "Cakupan sesuai kebutuhan pasien",
+          "purpose": "Mempertimbangkan iritasi dan area perawatan sebelumnya."
+        },
+        {
+          "label": "Sesi yang diawasi",
+          "targetLayer": "Kenyamanan kulit",
+          "spec": "Kunjungan selama pemulihan",
+          "purpose": "Mengamati toleransi dan memeriksa gejala yang berubah."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Tidak ada perawatan panas tambahan",
+          "description": "Rencana dapat mengakomodasi pasien yang masih sensitif terhadap panas."
+        },
+        {
+          "title": "Tidak diperlukan eksfoliasi",
+          "description": "Perawatan oksigen permukaan dapat dipertimbangkan tanpa penggunaan suction, pengelupasan, atau penetrasi jarum."
+        },
+        {
+          "title": "Observasi selama pemulihan",
+          "description": "Perubahan kenyamanan dapat dinilai sebelum pasien meninggalkan tempat."
+        }
+      ],
+      "comparison": {
+        "title": "Astrodom, LDM MED, dan HydraFacial MD selama pemulihan",
+        "subtitle": "Pertimbangkan apa yang dapat ditoleransi oleh kulit sebelum menambahkan kontak, penyedotan, atau bahan topikal.",
+        "headers": [
+          "Fitur",
+          "Astrodom",
+          "LDM MED",
+          "HydraFacial MD"
+        ],
+        "rows": [
+          [
+            "Paparan kulit",
+            "Oksigen di permukaan",
+            "Ultrasonografi melalui gel",
+            "Larutan cair dan penyedotan"
+          ],
+          [
+            "Tujuan kunjungan",
+            "Perawatan kenyamanan yang diawasi",
+            "Dukungan untuk kulit yang meradang",
+            "Pembersihan dan hidrasi"
+          ],
+          [
+            "Hal yang perlu diperiksa",
+            "Jalannya gejala",
+            "Toleransi terhadap kontak",
+            "Toleransi terhadap penghalang dan bahan"
+          ],
+          [
+            "Alasan untuk menghentikan",
+            "Peningkatan ketidaknyamanan",
+            "Nyeri akibat tekanan",
+            "Kulit yang meradang atau rapuh"
+          ]
+        ],
+        "bottomLine": "Jika nyeri atau kemerahan memburuk, langkah berikutnya adalah pemeriksaan medis. Bila pemulihan berjalan sesuai harapan, perawatan sederhana di rumah mungkin sudah memadai."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Sensitivitas yang stabil",
+            "detail": "Gejala ringan dan dokter kulit telah meninjau penyebab yang mungkin."
+          },
+          {
+            "title": "Pemanasan setelah perawatan yang diharapkan",
+            "detail": "Area yang telah dirawat sedang pulih dan cocok untuk terpapar."
+          },
+          {
+            "title": "Keinginan untuk menghindari panas",
+            "detail": "Anda ingin mendiskusikan kunjungan tanpa prosedur termal tambahan."
+          },
+          {
+            "title": "Pertanyaan mengenai perawatan di rumah",
+            "detail": "Anda membutuhkan panduan dalam menggunakan produk yang familiar selama pemulihan."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Nyeri yang terus-menerus atau meningkat",
+            "detail": "Atur peninjauan segera terhadap prosedur sebelumnya sebelum sesi kenyamanan."
+          },
+          {
+            "title": "Ruam atau kemerahan yang menyebar",
+            "detail": "Periksa adanya reaksi atau infeksi, terutama jika pembengkakan meningkat."
+          },
+          {
+            "title": "Memar, drainase, atau kulit terbuka",
+            "detail": "Area tersebut mungkin memerlukan perawatan luka khusus dan tindak lanjut medis."
+          },
+          {
+            "title": "Kebutuhan akan oksigen medis",
+            "detail": "Ikuti instruksi dari tim yang meresepkan. Kesulitan bernapas yang akut memerlukan penanganan darurat."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum kedatangan",
+          "title": "Catat arah perubahan",
+          "description": "Catat apakah kemerahan dan ketidaknyamanan telah membaik atau menyebar sejak perawatan."
+        },
+        {
+          "phase": "Pemeriksaan klinis",
+          "title": "Konfirmasi penyembuhan yang diharapkan",
+          "description": "Dokter kulit meninjau prosedur awal dan memeriksa area yang bermasalah."
+        },
+        {
+          "phase": "Selama terpapar",
+          "title": "Periksa kenyamanan wajah",
+          "description": "Laporkan setiap sensasi terbakar, iritasi, atau ketidaknyamanan agar sesi dapat dihentikan."
+        },
+        {
+          "phase": "Di rumah",
+          "title": "Ikuti rencana pemulihan awal",
+          "description": "Terus pantau kulit yang telah diobati, meskipun terasa lebih tenang selama kunjungan."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Tinjau perawatan terkini",
+          "description": "Identifikasi tanggal perawatan, gejala saat ini, dan produk topikal baru."
+        },
+        {
+          "title": "Putuskan apakah akan melanjutkan",
+          "description": "Periksa rasa sakit, ruam, atau kemerahan yang menetap sebelum membahas paparan oksigen."
+        },
+        {
+          "title": "Pilih area wajah",
+          "description": "Posisi aplikator untuk area yang disepakati dan periksa toleransi selama proses."
+        },
+        {
+          "title": "Tetapkan instruksi tindak lanjut",
+          "description": "Tinjau apa yang dapat diaplikasikan di rumah dan kapan perubahan memerlukan pemeriksaan ulang."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memeriksa nyeri yang menetap atau kemerahan yang baru muncul sebelum memberikan perawatan penunjang untuk kenyamanan selama pemulihan.",
+      "postCare": [
+        {
+          "title": "Simpan instruksi awal",
+          "guidance": "Ikuti batasan untuk prosedur sebelumnya, termasuk perban atau perawatan yang diresepkan."
+        },
+        {
+          "title": "Periksa setiap produk topikal",
+          "guidance": "Konfirmasikan pembersih dan pelembap Anda sebelum memulai penggunaan asam, scrub, atau serum aktif."
+        },
+        {
+          "title": "Rencanakan perlindungan dari sinar matahari",
+          "guidance": "Gunakan tabir surya sesuai rekomendasi klinik untuk membantu penyembuhan kulit."
+        },
+        {
+          "title": "Laporkan bila pemulihan memburuk",
+          "guidance": "Segera hubungi BOMÉ bila nyeri bertambah, kemerahan meluas, timbul pembengkakan atau lepuh, atau keluar cairan dari kulit."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Beri tahu petugas bila timbul iritasi selama paparan oksigen. Keluhan yang menetap dapat menandakan reaksi terhadap tindakan sebelumnya atau produk perawatan pascatindakan dan perlu dievaluasi secara terpisah.",
+        "limitationsNote": "Bukti mengenai penggunaan oksigen topikal untuk tujuan kosmetik masih terbatas. Hasil penelitian terapi oksigen bertekanan tidak membuktikan bahwa Astrodom mempercepat penyembuhan, mencegah infeksi, atau mempersingkat masa pemulihan.",
+        "sources": [
+          {
+            "label": "Informasi perawatan oksigen wajah Astrodom",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Aplikasi lokal pada permukaan dan peran dukungan klinik."
+          },
+          {
+            "label": "Tinjauan sistematis mengenai oksigen topikal dan perawatan wajah lainnya, PMID 21533984",
+            "publisher": "PubMed",
+            "context": "Batasan bukti kosmetik yang diterbitkan. Tinjauan ini tidak mengevaluasi protokol BOMÉ."
+          },
+          {
+            "label": "Terapi oksigen hiperbarik",
+            "publisher": "Mayo Clinic",
+            "context": "Ruang bertekanan dan persyaratan oksigen inhalasi untuk perawatan hiperbarik medis."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah Astrodom meningkatkan kadar oksigen darah?",
+          "answer": "Di BOMÉ, Astrodom digunakan untuk memberikan paparan oksigen pada permukaan wajah. Tidak ada target kadar oksigen darah yang ditetapkan untuk sesi ini. Bila dokter meresepkan oksigen untuk kondisi medis, lanjutkan rencana tersebut bersama tim yang meresepkannya."
+        },
+        {
+          "question": "Dapatkah saya meminta perawatan oksigen wajah segera setelah BBL HERO?",
+          "answer": "Dokter terlebih dahulu memeriksa respons kulit terhadap pulsa cahaya. Rasa hangat ringan yang stabil berbeda penanganannya dari lepuh yang nyeri. Hasil pemeriksaan menentukan apakah perawatan permukaan wajah sesuai pada hari itu."
+        },
+        {
+          "question": "Apakah Astrodom akan menghilangkan kemerahan sebelum acara tertentu?",
+          "answer": "Perubahan kemerahan pada tanggal tertentu tidak dapat dijamin. Rencanakan jadwal berdasarkan perkiraan pemulihan tindakan utama dan beri tahu klinik bila acara penting berlangsung dalam periode tersebut."
+        },
+        {
+          "question": "Bolehkah saya lebih cepat menggunakan produk eksfoliasi atau retinoid bila kulit sudah terasa nyaman?",
+          "answer": "Rasa nyaman sementara tidak memastikan bahwa sawar kulit telah pulih. Ikuti jadwal penggunaan kembali yang disepakati bersama dokter. Mintalah evaluasi bila pelembap lembut sekalipun masih terasa perih."
+        },
+        {
+          "question": "Apakah saya memerlukan serangkaian sesi oksigen wajah?",
+          "answer": "BOMÉ menilai kebutuhan pada setiap kunjungan pemulihan. Bila kulit membaik dengan perawatan rutin pascatindakan, sesi tambahan mungkin tidak diperlukan. Nyeri yang menetap atau ruam yang berulang perlu dicari penyebabnya sebelum aplikasi berikutnya."
+        }
+      ]
+    },
+    {
+      "slug": "tiffany",
+      "name": "Tiffany",
+      "shortTagline": "Terapi energi sebagai perawatan penunjang dan evaluasi pemulihan",
+      "headlineSummary": "Klinik Dermatologi BOMÉ menawarkan Tiffany sebagai pilihan terapi energi penunjang. Dokter spesialis kulit memeriksa proses pemulihan kulit dan menjelaskan manfaat yang secara realistis dapat diharapkan dari konfigurasi alat yang tersedia.",
+      "editorialHeadline": "Pertimbangan penggunaan Tiffany selama pemulihan kulit di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apakah Tiffany memasukkan atau mengaktifkan sel punca?",
+        "answer": "BOMÉ mencantumkan Tiffany sebagai sistem seluler dengan 16 mode resonansi untuk terapi energi penunjang. Alat ini tidak memasukkan sel punca. Nama alat dan jumlah modenya bukan bukti regenerasi sel punca. Saat konsultasi, tanyakan konfigurasi perangkat, aplikator yang digunakan, dan bukti klinis untuk hasil spesifik yang Anda harapkan.",
+        "quickFacts": [
+          {
+            "label": "Keterangan klinik",
+            "value": "16 pilihan energi resonansi"
+          },
+          {
+            "label": "Peran",
+            "value": "Perawatan penunjang pilihan"
+          },
+          {
+            "label": "Cakupan",
+            "value": "Area setempat dipilih setelah pemeriksaan"
+          },
+          {
+            "label": "Sebelum penggunaan",
+            "value": "Pastikan mode, permukaan kontak alat, dan bukti klinisnya"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit, bergantung pada luas area perawatan",
+      "downtime": "Tanyakan reaksi kulit yang mungkin timbul sesuai dengan aplikasi yang dipilih",
+      "anesthesia": "Langkah untuk menjaga kenyamanan disesuaikan dengan mode dan area perawatan",
+      "recommendedCycle": "Evaluasi toleransi dan manfaat yang dirasakan sebelum menjadwalkan kunjungan berikutnya",
+      "overview": [
+        "Jika kulit masih terasa perih setelah prosedur, pertanyaan pertama adalah apakah penyembuhan berjalan sesuai rencana. Waktu dan intensitas rasa sakit, munculnya ruam baru, atau perubahan warna kulit dapat lebih penting daripada pilihan perangkat pemulihan.",
+        "Istilah \"seluler\" dalam daftar Tiffany dapat membingungkan. Tidak ada sel yang dikumpulkan atau diberikan selama aplikasi energi yang dijelaskan di sini. Perawatan berbasis sel akan memerlukan produk, penilaian, dan persetujuan terpisah.",
+        "Konsultasi yang bermanfaat diakhiri dengan tujuan tertentu, seperti melacak kenyamanan setelah membersihkan. Tanyakan bagaimana mode yang dipilih telah dipelajari untuk tujuan tersebut dan apa yang mungkin Anda harapkan dengan perawatan rutin saja. Observasi mungkin merupakan pilihan yang lebih disukai."
+      ],
+      "targetIndications": [
+        {
+          "title": "Peninjauan pemulihan",
+          "description": "Periksa apakah permukaan yang telah diobati telah sembuh sesuai harapan."
+        },
+        {
+          "title": "Kulit sensitif",
+          "description": "Cari paparan iritan atau dermatitis sebelum menambahkan energi."
+        },
+        {
+          "title": "Waktu antar prosedur",
+          "description": "Tinjau perawatan sebelumnya pada area yang sama."
+        },
+        {
+          "title": "Tinjauan bukti",
+          "description": "Identifikasi gejala dan tanyakan apa yang mendukung penggunaan yang diusulkan."
+        }
+      ],
+      "mechanismTitle": "Penggunaan mode resonansi",
+      "mechanismSubtitle": "Pemilihan mode, spesifikasi aplikator, dan area tindakan",
+      "mechanismDescription": "BOMÉ mencantumkan 16 pilihan resonansi. Untuk menjelaskan bagaimana energi mencapai area tertentu, dokter perlu mengetahui model perangkat yang terpasang, spesifikasi aplikator yang terdokumentasi, dan pengaturan yang dipilih. Jumlah mode saja tidak dapat memastikan kedalaman kerja atau suhu jaringan, maupun membuktikan efek pada sel.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Pemilihan energi",
+          "targetLayer": "Area perawatan",
+          "spec": "16 pilihan yang tercantum",
+          "purpose": "Identifikasi mode yang diusulkan oleh klinisi dan alasannya."
+        },
+        {
+          "label": "Antarmuka",
+          "targetLayer": "Area aplikasi",
+          "spec": "Dikonfirmasi saat kunjungan",
+          "purpose": "Periksa aplikator yang terpasang sesuai dengan dokumentasinya."
+        },
+        {
+          "label": "Cakupan",
+          "targetLayer": "Area kulit setempat",
+          "spec": "Area dipetakan oleh dokter",
+          "purpose": "Pertahankan area yang meradang atau tidak sesuai di luar area perawatan."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Kunjungan opsional",
+          "description": "Pemeriksaan pemulihan dapat diakhiri dengan perawatan di rumah jika gejala mulai membaik."
+        },
+        {
+          "title": "Perencanaan lokal",
+          "description": "Dokter kulit dapat mempertimbangkan satu area yang telah sembuh secara terpisah dari kulit sensitif di sekitarnya."
+        },
+        {
+          "title": "Gejala yang perlu diperhatikan",
+          "description": "Menyepakati ukuran kenyamanan tertentu membantu dalam pengambilan keputusan di masa depan."
+        }
+      ],
+      "comparison": {
+        "title": "Tiffany, LDM MED, atau Astrodom selama pemulihan?",
+        "subtitle": "Pilihan-pilihan ini menggunakan peralatan yang berbeda. Prosedur sebelumnya membantu menentukan apakah salah satu dari pilihan tersebut sesuai.",
+        "headers": [
+          "Pertimbangan",
+          "Tiffany",
+          "LDM MED",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Deskripsi klinik",
+            "Pilihan energi resonansi",
+            "Kontak ultrasonik",
+            "Aplikasi oksigen pada wajah"
+          ],
+          [
+            "Antarmuka",
+            "Verifikasi aplikator yang terpasang",
+            "Kepala dengan media coupling",
+            "Aplikator wajah eksternal"
+          ],
+          [
+            "Pertanyaan perencanaan",
+            "Bukti apa yang mendukung mode ini?",
+            "Apakah kulit dapat mentolerir kontak?",
+            "Apakah perawatan permukaan sesuai?"
+          ],
+          [
+            "Waktu",
+            "Periksa konfigurasi yang dipilih",
+            "Tinjau integritas kulit",
+            "Tinjau prosedur sebelumnya"
+          ]
+        ],
+        "bottomLine": "Bila nyeri atau kemerahan bertambah, periksakan area tersebut sebelum memilih perawatan penunjang."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Penyembuhan berjalan sesuai rencana",
+            "detail": "Seorang dokter telah memeriksa kulit dan tidak menemukan komplikasi yang memerlukan perawatan."
+          },
+          {
+            "title": "Masalah yang terbatas pada area tertentu",
+            "detail": "Anda dapat menjelaskan lokasi sensitivitas dan bagaimana perubahan tersebut."
+          },
+          {
+            "title": "Kunjungan pemulihan yang direncanakan",
+            "detail": "Anda memiliki tanggal, lokasi, dan detail prosedur Anda sebelumnya."
+          },
+          {
+            "title": "Tujuan yang jelas",
+            "detail": "Anda ingin mendiskusikan langkah kenyamanan opsional dengan batasan yang realistis."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Rasa sakit atau kemerahan yang memburuk",
+            "detail": "Atur pemeriksaan klinis segera sebelum aplikasi lainnya."
+          },
+          {
+            "title": "Dermatitis aktif",
+            "detail": "Identifikasi ruam atau pemicu iritasi baru terlebih dahulu."
+          },
+          {
+            "title": "Kulit yang terbuka atau mengeluarkan cairan",
+            "detail": "Periksa adanya infeksi dan biarkan permukaan untuk sembuh."
+          },
+          {
+            "title": "Pengaturan atau pengecualian yang tidak diverifikasi",
+            "detail": "Tunda hingga dokter dapat mengonfirmasi instruksi perangkat sesuai dengan riwayat Anda."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum kunjungan",
+          "title": "Bangun kembali periode pemulihan",
+          "description": "Catat kapan gejala dimulai dan perubahan dalam perawatan kulit."
+        },
+        {
+          "phase": "Pemeriksaan",
+          "title": "Periksa permukaan",
+          "description": "Dokter kulit membedakan sensitivitas yang diharapkan dari temuan yang memerlukan perhatian."
+        },
+        {
+          "phase": "Jika sesuai",
+          "title": "Diskusikan rencana paparan",
+          "description": "Konfirmasikan apa yang Anda rasakan dan kapan meminta jeda."
+        },
+        {
+          "phase": "Di rumah",
+          "title": "Ikuti gejala awal",
+          "description": "Catat apakah kenyamanan membaik, tetap sama, atau memburuk antara kunjungan."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Tinjau perawatan terkini",
+          "description": "Identifikasi prosedur sebelumnya, pengaturan jika diketahui, dan obat-obatan yang sedang dikonsumsi."
+        },
+        {
+          "title": "Verifikasi peralatan",
+          "description": "Konfirmasikan model, antarmuka, mode, dan tindakan pencegahan yang relevan."
+        },
+        {
+          "title": "Definisikan area",
+          "description": "Sepakati area yang akan dimasukkan atau dikecualikan dan cara memberi sinyal ketidaknyamanan."
+        },
+        {
+          "title": "Evaluasi ulang kulit",
+          "description": "Tinjau respons segera dan berikan instruksi khusus untuk prosedur awal."
+        }
+      ],
+      "specialistNote": "Dr. Kwon membedakan tujuan meningkatkan kenyamanan pascatindakan dari klaim regenerasi sel yang belum terbukti.",
+      "postCare": [
+        {
+          "title": "Pertahankan rencana perawatan awal",
+          "guidance": "Lanjutkan instruksi untuk prosedur sebelumnya kecuali jika dokter Anda mengubahnya."
+        },
+        {
+          "title": "Kurangi iritasi",
+          "guidance": "Konfirmasikan kapan melanjutkan penggunaan eksfoliator dan hindari memperkenalkan beberapa produk baru sekaligus."
+        },
+        {
+          "title": "Periksa perlindungan terhadap sinar matahari",
+          "guidance": "Gunakan indikator dan tanyakan kapan penggunaan tabir surya sesuai untuk area yang sedang sembuh."
+        },
+        {
+          "title": "Segera periksakan gejala yang memburuk",
+          "guidance": "Segera periksakan diri bila nyeri bertambah, kemerahan meluas, atau timbul pembengkakan atau lepuh."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Tindakan pencegahan dan sensasi yang mungkin Anda rasakan bergantung pada aplikator, mode yang dipilih, dan perawatan kulit terakhir. Mintalah dokter menjelaskannya sebelum tindakan dan segera laporkan bila timbul ketidaknyamanan.",
+        "limitationsNote": "Keterangan layanan klinik tidak membuktikan adanya aktivasi sel punca, percepatan penyembuhan, atau kedalaman kerja tertentu. Saat konsultasi, pastikan jenis peralatan dan bukti untuk indikasi yang dimaksud. Kunjungan evaluasi pemulihan tetap dapat dilakukan tanpa terapi energi.",
+        "sources": [
+          {
+            "label": "Keterangan layanan Tiffany",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Terminologi klinik, 16 opsi yang terdaftar, dan cakupan lokal. Deskripsi ini tidak menyediakan data hasil klinis."
+          },
+          {
+            "label": "Keterangan layanan LDM MED dan Astrodom",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Pertimbangan peralatan dan pemulihan untuk alternatif dalam perbandingan."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Mengapa Tiffany tercantum dalam kategori regeneratif dan sel punca?",
+          "answer": "Kategori tersebut mencakup beberapa layanan klinik. Tiffany merupakan perangkat berbasis energi dalam kelompok itu. Pengelompokan ini tidak berarti tindakan menggunakan produk sel atau memiliki efek yang terbukti pada sel punca."
+        },
+        {
+          "question": "Apakah saya akan menerima seluruh 16 mode dalam satu kunjungan?",
+          "answer": "Angka tersebut menunjukkan jumlah pilihan yang tercantum dalam layanan klinik. Tanyakan mode yang diusulkan, fungsi aplikator, serta alasan dokter memilih paparan tersebut untuk kulit Anda."
+        },
+        {
+          "question": "Dapatkah Tiffany dijadwalkan segera setelah tindakan laser?",
+          "answer": "Waktunya bergantung pada jenis laser, pengaturan, area tindakan, dan kondisi kulit saat ini. Bawalah rincian tindakan sebelumnya. Nyeri tekan yang memburuk perlu diperiksa sebelum tindakan tambahan."
+        },
+        {
+          "question": "Seberapa panas sensasi yang perlu saya antisipasi?",
+          "answer": "Istilah “resonansi” tidak menunjukkan suhu tertentu. Sebelum memulai, pastikan sensasi yang diharapkan dari konfigurasi yang digunakan. Minta dokter menghentikan tindakan jika sensasinya menjadi nyeri."
+        },
+        {
+          "question": "Bagaimana saya menilai apakah sesi kedua layak dijalani?",
+          "answer": "Bandingkan keluhan awal dengan pola pemulihan Anda setelah perawatan serupa. Perbaikan dapat terjadi secara alami selama penyembuhan. Bahas manfaat, ketidakpastian, dan beban kunjungan tambahan dengan dokter spesialis kulit."
+        }
+      ]
+    },
+    {
+      "slug": "hydrafacial",
+      "name": "HydraFacial MD",
+      "shortTagline": "Pembersihan berbantuan cairan dan hidrasi topikal",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, Dr. Kwon memilih rangkaian HydraFacial MD tiga tahap sebagai pendamping tindakan yang sesuai atau lima tahap sebagai sesi tersendiri. Pilihan bergantung pada sumbatan pori, sensitivitas, dan kondisi sawar kulit.",
+      "editorialHeadline": "HydraFacial MD sebagai perawatan tunggal atau kombinasi di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa perbedaan HydraFacial MD tiga tahap dan lima tahap?",
+        "answer": "HydraFacial MD menggunakan cairan dan daya isap untuk melonggarkan penumpukan pada permukaan kulit dan mengaplikasikan larutan topikal. Di BOMÉ, rangkaian tiga tahap menghidrasi kulit dan membersihkan pori secara lembut sebelum tindakan yang sesuai, dengan aplikasi antioksidan sesudahnya bila diperlukan. Sesi mandiri lima tahap menambahkan eksfoliasi untuk kulit sensitif sebelum antioksidan dan diakhiri dengan booster topikal sesuai kebutuhan kulit.",
+        "quickFacts": [
+          {
+            "label": "Teknologi",
+            "value": "Hidradermabrasi Vortex-Fusion"
+          },
+          {
+            "label": "Perawatan kombinasi",
+            "value": "Hidrasi dan ekstraksi sebelum tindakan, lalu antioksidan sesudahnya bila sesuai"
+          },
+          {
+            "label": "Perawatan mandiri",
+            "value": "Lima tahap, termasuk eksfoliasi untuk kulit sensitif dan booster topikal"
+          },
+          {
+            "label": "Pilihan booster",
+            "value": "Hidrasi, warna kulit, kekencangan, atau kecerahan"
+          }
+        ]
+      },
+      "sessionTime": "Ditentukan setelah pemeriksaan dan pemetaan area perawatan",
+      "downtime": "Sesi mandiri umumnya tidak memerlukan waktu istirahat khusus. Kulit dapat terasa sensitif atau tampak kemerahan untuk sementara.",
+      "anesthesia": "Umumnya tidak memerlukan anestesi",
+      "recommendedCycle": "Satu kunjungan sebagai pendamping tindakan lain atau serangkaian sesi mandiri sesuai kebutuhan",
+      "overview": [
+        "Hidung dan pipi yang tersumbat dan terasa perih setelah pembersihan dapat terjadi bersamaan. Di BOMÉ di Apgujeong, Seoul, Dr. Kwon mempertimbangkan setiap area secara terpisah sebelum memilih area mana yang akan menggunakan suction dan apakah kulit akan mentolerir eksfoliasi.",
+        "Untuk prosedur energi atau injeksi yang kompatibel, BOMÉ membagi tiga langkah perawatan di sekitar perawatan utama. Hidrasi dan ekstraksi lembut terlebih dahulu. Klinisi memeriksa kulit lagi sebelum mengaplikasikan solusi antioksidan dan menghilangkan eksfoliasi serta booster akhir.",
+        "Ketika HydraFacial MD adalah janji utama, urutan lima langkah memungkinkan eksfoliasi sensitif antara ekstraksi dan antioksidan. Booster topikal akhir dipilih sesuai dengan masalah. Iritasi aktif masih dapat menjadi alasan untuk menyederhanakan atau menunda perawatan."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pori-pori yang tersumbat",
+          "description": "Temukan sebum dan kotoran di permukaan di mana ekstraksi lembut mungkin sesuai."
+        },
+        {
+          "title": "Tekstur kusam dan tidak merata",
+          "description": "Evaluasi apakah penumpukan superfisial berkontribusi pada penampilan kasar."
+        },
+        {
+          "title": "Area kering di bawah riasan",
+          "description": "Tinjau kebutuhan hidrasi dan apakah langkah eksfoliasi akan mengiritasi area tersebut."
+        },
+        {
+          "title": "Sensitivitas selama perawatan kombinasi",
+          "description": "Periksa toleransi lapisan pelindung dan kompatibilitas dengan prosedur utama."
+        }
+      ],
+      "mechanismTitle": "Cara Vortex-Fusion membersihkan kulit",
+      "mechanismSubtitle": "Pembersihan berbantuan cairan, daya isap terkontrol, dan aplikasi topikal",
+      "mechanismDescription": "Larutan mengalir melalui gagang alat saat ujungnya digerakkan di atas kulit. Cairan melonggarkan penumpukan pada permukaan kulit, lalu daya isap mengangkat sisa kotoran dan larutan yang telah digunakan. Pada tahap berikutnya, bahan topikal diratakan di permukaan kulit. Eksfoliasi dan pilihan booster disesuaikan dengan rangkaian tindakan serta respons kulit.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Hidrasi",
+          "targetLayer": "Permukaan terluar kulit",
+          "spec": "Tahap 1 pada kedua protokol",
+          "purpose": "Melembapkan dan mempersiapkan permukaan untuk pembersihan."
+        },
+        {
+          "label": "Ekstraksi lembut",
+          "targetLayer": "Muara pori",
+          "spec": "Tahap 2 pada kedua protokol",
+          "purpose": "Membersihkan sebum yang sudah lepas sebelum prosedur utama yang kompatibel."
+        },
+        {
+          "label": "Peel sensitif",
+          "targetLayer": "Stratum korneum",
+          "spec": "Tahap 3 pada sesi mandiri",
+          "purpose": "Melonggarkan sel-sel mati superfisial sebelum aplikasi antioksidan."
+        },
+        {
+          "label": "Larutan finishing",
+          "targetLayer": "Permukaan kulit",
+          "spec": "Antioksidan, dilanjutkan dengan booster bila sesuai",
+          "purpose": "Gunakan antioksidan setelah perawatan yang sesuai atau lanjutkan dengan produk perawatan khusus setelahnya dalam rencana perawatan 5 langkah."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Pisahkan langkah persiapan dan langkah penyelesaian.",
+          "description": "Dokter dapat menilai kondisi kulit setelah prosedur utama sebelum mengaplikasikan antioksidan."
+        },
+        {
+          "title": "Eksfoliasi selektif.",
+          "description": "Urutan perawatan yang sesuai menghilangkan langkah peeling ketika prosedur lain direncanakan."
+        },
+        {
+          "title": "Pilihan produk penyelesaian topikal.",
+          "description": "Langkah penyelesaian tunggal dapat difokuskan pada hidrasi, penyeimbangan warna, kekencangan, atau kecerahan."
+        }
+      ],
+      "comparison": {
+        "title": "Urutan HydraFacial MD mana yang sesuai untuk kunjungan tersebut?",
+        "subtitle": "Bandingkan dua protokol BOMÉ dengan kunjungan ultrasonik kontak untuk kulit yang reaktif.",
+        "headers": [
+          "Keputusan",
+          "Tiga tahap sebagai perawatan kombinasi",
+          "Lima tahap sebagai sesi mandiri",
+          "LDM MED"
+        ],
+        "rows": [
+          [
+            "Tujuan utama.",
+            "Persiapkan perawatan yang sesuai.",
+            "Atasi kemerahan dan kekusam permukaan.",
+            "Dukung kenyamanan kulit."
+          ],
+          [
+            "Langkah awal.",
+            "Hidrasi dan ekstraksi lembut.",
+            "Hidrasi dan ekstraksi lembut.",
+            "Gel dan ultrasonik kontak."
+          ],
+          [
+            "Peel eksfoliasi.",
+            "Dihilangkan.",
+            "Eksfoliasi lembut setelah ekstraksi",
+            "Tidak ada eksfoliasi"
+          ],
+          [
+            "Selesai",
+            "Antioksidan setelah prosedur utama jika sesuai",
+            "Antioksidan diikuti dengan booster topikal",
+            "Bersihkan gel dan evaluasi toleransi"
+          ],
+          [
+            "Pemulihan tergantung pada",
+            "Prosedur utama",
+            "Suction, eksfoliasi, dan toleransi produk",
+            "Sensitivitas dasar dan perawatan lainnya"
+          ]
+        ],
+        "bottomLine": "Pilih sesi mandiri bila tujuan utama Anda adalah pembersihan dan perawatan topikal. Pada sesi kombinasi, dokter perlu memastikan kedua tindakan sesuai untuk dilakukan bersama. Bila kulit sedang teriritasi, ekstraksi mungkin perlu ditunda."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Penumpukan di permukaan",
+            "detail": "Minyak mengumpul di sekitar hidung atau dagu tanpa peradangan yang menyakitkan."
+          },
+          {
+            "title": "Kulit tampak kusam",
+            "detail": "Permukaan yang kasar memengaruhi pantulan cahaya atau aplikasi makeup."
+          },
+          {
+            "title": "Prosedur yang kompatibel",
+            "detail": "Dokter kulit yang menang telah meninjau waktu persiapan dan perawatan setelahnya."
+          },
+          {
+            "title": "Waktu pemulihan yang terbatas",
+            "detail": "Anda lebih memilih perawatan topikal mandiri dan dapat mengizinkan pembilasan singkat."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Kulit terbakar atau mengelupas",
+            "detail": "Luka bakar akibat sinar matahari, dermatitis, atau iritasi dari produk eksfoliasi di rumah dapat membuat proses ekstraksi dan peeling menjadi tidak nyaman."
+          },
+          {
+            "title": "Luka terbuka atau infeksi",
+            "detail": "Hindari ekstraksi pada luka, bisul, atau area yang meradang dan nyeri."
+          },
+          {
+            "title": "Perawatan resurfacing atau injeksi baru-baru ini",
+            "detail": "Konfirmasi apakah area yang telah dirawat dapat mentolerir ekstraksi dan bahan-bahan topikal."
+          },
+          {
+            "title": "Sensitivitas terhadap bahan",
+            "detail": "Tinjau reaksi sebelumnya terhadap asam, solusi antioksidan, dan bahan peningkat."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum kunjungan",
+          "title": "Tinjau riwayat eksfoliasi terbaru",
+          "description": "Cantumkan asam, retinoid, dan prosedur apa pun yang membuat kulit Anda sensitif."
+        },
+        {
+          "phase": "Langkah awal.",
+          "title": "Hidrasi dan mengurangi kemerahan",
+          "description": "Dokter memeriksa toleransi saat ujung alat bergerak dari area berminyak ke area yang lebih kering."
+        },
+        {
+          "phase": "Selama kunjungan",
+          "title": "Ikuti urutan yang telah disepakati",
+          "description": "Rencana perawatan terhenti untuk prosedur utama. Perawatan tambahan dengan peeling, antioksidan, dan peningkat dilanjutkan."
+        },
+        {
+          "phase": "Setelahnya",
+          "title": "Periksa bagaimana perasaan kulit Anda di rumah",
+          "description": "Permukaan mungkin terasa lebih halus, dengan potensi sensitisasi atau kemerahan sementara. Tinjau toleransi sebelum kunjungan berikutnya."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Pilih rencana",
+          "description": "Evaluasi lapisan kulit, riwayat bahan, dan perawatan apa pun yang dilakukan pada hari yang sama sebelum memilih rencana dengan tiga atau lima langkah."
+        },
+        {
+          "title": "Hidrasi, lalu ekstraksi",
+          "description": "Persiapkan permukaan dengan cairan dan bersihkan pori-pori yang sesuai secara lembut."
+        },
+        {
+          "title": "Tentukan tindakan selanjutnya setelah ekstraksi.",
+          "description": "Lanjutkan dengan perawatan yang disepakati atau gunakan peeling sensitif dalam urutan mandiri."
+        },
+        {
+          "title": "Selesaikan perawatan topikal.",
+          "description": "Periksa kesiapan untuk antioksidan. Lengkapi rencana lima langkah dengan booster topikal yang dipilih."
+        }
+      ],
+      "specialistNote": "Pada hari tindakan, Dr. Kwon menyesuaikan daya isap dan tahap eksfoliasi dengan toleransi sawar kulit.",
+      "postCare": [
+        {
+          "title": "Hormati rencana gabungan.",
+          "guidance": "Ikuti instruksi prosedur utama untuk membersihkan, riasan, dan produk topikal setelah perawatan berpasangan."
+        },
+        {
+          "title": "Hentikan eksfoliasi tambahan.",
+          "guidance": "Hindari scrub dan peeling di rumah saat kulit sensitif. Tanyakan kapan boleh melanjutkan penggunaan asam atau retinoid."
+        },
+        {
+          "title": "Pertahankan hidrasi.",
+          "guidance": "Gunakan pelembap dan tabir surya spektrum luas sesuai saran."
+        },
+        {
+          "title": "Periksakan sensitivitas yang menetap",
+          "guidance": "Segera hubungi BOMÉ bila kemerahan, pembengkakan, atau nyeri memburuk, atau bila timbul lepuh atau ruam yang gatal."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Daya isap dan larutan eksfoliasi dapat menyebabkan kemerahan sementara, rasa perih, atau iritasi. Bahan topikal juga dapat menimbulkan reaksi. Tindakan yang dikombinasikan dengan HydraFacial MD memiliki risiko dan waktu pemulihan tersendiri.",
+        "limitationsNote": "Permukaan kulit yang terasa lebih halus setelah tindakan dapat bersifat sementara. Hidradermabrasi tidak dapat mengubah anatomi pori secara permanen. Studi mengenai rangkaian tindakan lain tidak dapat memastikan hasil kedua protokol BOMÉ.",
+        "sources": [
+          {
+            "label": "Perbandingan HydraFacial MD dan Aqua Peel",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Kombinasi tiga langkah dari Dr. Kwon, urutan lima langkah mandiri, dan pilihan booster topikal."
+          },
+          {
+            "label": "Pertanyaan umum mengenai Hydrafacial",
+            "publisher": "Hydrafacial",
+            "context": "Ujung Vortex-Fusion, ekstraksi dengan bantuan cairan, dan hidrasi topikal."
+          },
+          {
+            "label": "Penelitian hidradermabrasi oleh Freedman, PMID 19146604",
+            "publisher": "Journal of Cosmetic Dermatology",
+            "context": "Studi klinis tentang hydradermabrasion dengan serum antioksidan sesuai protokol penelitian tertentu."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apa tambahan pada HydraFacial MD lima tahap?",
+          "answer": "Ada eksfoliasi untuk kulit sensitif setelah ekstraksi serta booster topikal setelah antioksidan. Eksfoliasi membantu melepaskan sel di permukaan kulit. Berdasarkan pemeriksaan kulit, larutan akhir dipilih untuk hidrasi, warna kulit, kekencangan, atau kecerahan."
+        },
+        {
+          "question": "Dapatkah HydraFacial MD dikombinasikan dengan BBL HERO atau tindakan injeksi?",
+          "answer": "Hanya jika dokter yang menangani memastikan keduanya sesuai untuk dikombinasikan. Di BOMÉ, hidrasi dan ekstraksi lembut dilakukan sebelum tindakan yang sesuai. Dokter kembali memeriksa kulit sebelum memberikan antioksidan. Kombinasi pada hari yang sama dapat ditunda bila sawar kulit rentan."
+        },
+        {
+          "question": "Apakah booster terakhir disuntikkan seperti Hilowave ID?",
+          "answer": "Tidak. Booster HydraFacial dioleskan pada permukaan kulit. Hilowave ID memberikan asam hialuronat melalui suntikan ke dermis atas sehingga memerlukan pemeriksaan, persetujuan tindakan, dan pembahasan pemulihan tersendiri."
+        },
+        {
+          "question": "Apa perbedaan HydraFacial MD dan Aqua Peel?",
+          "answer": "Keduanya dapat menggunakan cairan dan daya isap untuk membersihkan penumpukan pada permukaan kulit. HydraFacial MD menggunakan gagang Vortex-Fusion dan larutan khusus. Perangkat dan protokol Aqua Peel bervariasi. Jika kulit Anda sensitif, bandingkan bahan eksfoliasi, daya isap, dan produk akhir yang benar-benar digunakan."
+        },
+        {
+          "question": "Dapatkah HydraFacial MD mengecilkan pori atau mencegah komedo hitam secara permanen?",
+          "answer": "Membersihkan sumbatan pada muara pori dapat membuat pori tampak lebih samar untuk sementara. Sebum dapat kembali menumpuk. Komedo hitam yang berulang atau jerawat yang nyeri perlu dievaluasi sebelum mengandalkan ekstraksi berulang."
+        },
+        {
+          "question": "Berapa lama waktu pemulihan setelah sesi mandiri?",
+          "answer": "Kebanyakan sesi mandiri tidak memerlukan waktu istirahat khusus, meskipun kemerahan dan sensitivitas dapat timbul. Berikan kelonggaran waktu sebelum acara penting, terutama setelah eksfoliasi pertama. Untuk perawatan kombinasi, ikuti perkiraan pemulihan tindakan utama."
+        }
+      ]
+    }
+  ]
+}

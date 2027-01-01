@@ -1,13 +1,25 @@
-import { TREATMENT_DEVICES } from '@/data/treatments';
+import type { LocaleCode } from '@/i18n/locales';
+import { getClinicData, getTreatmentDevices } from '@/lib/i18nData';
 import type { TreatmentDevice } from '@/types/clinic';
 import type { LayerDevice } from './LayerExplorer';
-import { SKIN_LAYERS, devicesForLayer, type SkinLayerId } from './layers';
+import { devicesForLayer, type SkinLayerId } from './layers';
 
 /** Clinical intent: the anatomical layer each treatment is planned around. */
 export const LAYER_SLUGS: Record<SkinLayerId, string[]> = {
   mapping: ['vectra-h2'],
   epidermis: ['bbl-hero', 'tiffany', 'hydrafacial', 'hilowave-id'],
-  dermis: ['thermage-flx', 'alltite', 'dermashine-pro', 'ole-wave', 'exion', 're2o', 're2o-fine', 'laetigen-eye', 'emboless-rejuran', 'juvelook'],
+  dermis: [
+    'thermage-flx',
+    'alltite',
+    'dermashine-pro',
+    'ole-wave',
+    'exion',
+    're2o',
+    're2o-fine',
+    'laetigen-eye',
+    'emboless-rejuran',
+    'juvelook',
+  ],
   smas: ['ultherapy-prime', 'coolsoniq', 'hilowave'],
   muscle: ['emface', 'zimmer-gps3', 'ldm-med', 'astrodom-oxygen'],
 };
@@ -24,13 +36,16 @@ function toLayerDevice({ slug, name, image, shortTagline, modality, isNew }: Tre
 }
 
 /** Server-side: resolve each skin layer to the clinic's real treatments, trimmed for the client explorer. */
-export function buildLayerDeviceMap(): Record<SkinLayerId, LayerDevice[]> {
-  const bySlug = new Map(TREATMENT_DEVICES.map((d) => [d.slug, d]));
+export function buildLayerDeviceMap(locale: LocaleCode = 'en'): Record<SkinLayerId, LayerDevice[]> {
+  const devices = getTreatmentDevices(locale);
+  const { skinLayers } = getClinicData(locale);
+  const bySlug = new Map(devices.map((d) => [d.slug, d]));
   const map = {} as Record<SkinLayerId, LayerDevice[]>;
-  for (const layer of SKIN_LAYERS) {
-    const mapped = (LAYER_SLUGS[layer.id] ?? []).map((s) => bySlug.get(s)).filter((d): d is TreatmentDevice => Boolean(d));
-    // Text matching only fills a layer if its explicit slugs are missing from the data.
-    map[layer.id] = (mapped.length > 0 ? mapped : devicesForLayer(layer, TREATMENT_DEVICES)).map(toLayerDevice);
+  for (const layer of skinLayers) {
+    const mapped = (LAYER_SLUGS[layer.id] ?? [])
+      .map((s) => bySlug.get(s))
+      .filter((d): d is TreatmentDevice => Boolean(d));
+    map[layer.id] = (mapped.length > 0 ? mapped : devicesForLayer(layer, devices)).map(toLayerDevice);
   }
   return map;
 }

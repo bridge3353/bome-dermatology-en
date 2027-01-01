@@ -1,0 +1,347 @@
+{
+  "clinic": {
+    "tagline": "Beauty of Me —— 秉持 Balance（平衡）、Optimize（精准优化）、Mindful（细致关怀）与 Elegance（自然优雅）的诊疗之道。",
+    "acronymPillars": [
+      {
+        "letter": "B",
+        "word": "平衡（Balance）",
+        "summary": "统筹考量皮肤健康状态与面部整体比例。"
+      },
+      {
+        "letter": "O",
+        "word": "优化（Optimize）",
+        "summary": "严格依据临床诊断发现选择适配治疗。"
+      },
+      {
+        "letter": "M",
+        "word": "细致（Mindful）",
+        "summary": "充分顾及肌肤敏感度、个人诉求与可接受的恢复时间。"
+      },
+      {
+        "letter": "E",
+        "word": "优雅（Elegance）",
+        "summary": "保留并衬托每张面孔独有的原生特征。"
+      }
+    ],
+    "addressEnglish": "首尔特别市江南区论岘路 857 A857大厦 5层（新沙洞）",
+    "subway": "地铁3号线 狎鸥亭站（Apgujeong Station）4号出口 — 步行约 1 分钟",
+    "parking": "提供代客泊车服务（KRW 4,000，接受治疗患者免费）。",
+    "hours": [
+      {
+        "days": "周一 / 周四 / 周五",
+        "hours": "10:00 – 19:00"
+      },
+      {
+        "days": "周二",
+        "hours": "10:00 – 20:00"
+      },
+      {
+        "days": "周六",
+        "hours": "10:00 – 15:00"
+      },
+      {
+        "days": "工作日午休",
+        "hours": "13:00 – 14:00"
+      },
+      {
+        "days": "周三 / 周日 / 法定节假日",
+        "hours": "休诊"
+      }
+    ],
+    "hoursNotes": [
+      "挂号接待于营业结束前 30 分钟截止。"
+    ],
+    "specialistHighlight": {
+      "statLabel": "韩国全体医师中仅约 2% 为国家认证皮肤科专科医生",
+      "headline": "权贤贞 医学博士 & 崔秀伊 医学博士 —— 两位韩国皮肤科专科医生联合主诊",
+      "description": "由皮肤科专科医生亲自完成皮肤评估、制定并操作医师级诊疗项目，同时全程指导术后恢复管理。",
+      "guarantees": [
+        "专科医生亲自面诊评估",
+        "一人一案定制化治疗规划",
+        "规范化的术后随访管理"
+      ]
+    },
+    "interiorSpaces": [
+      {
+        "image": "/images/clinic/entrance-signage.png",
+        "title": "入口标识",
+        "caption": "古铜色立体字体清晰标识医院入口。"
+      },
+      {
+        "image": "/images/clinic/reception-wide.png",
+        "title": "接待前台",
+        "caption": "前台设于医院雕塑徽标下方，空间开阔静谧。"
+      },
+      {
+        "image": "/images/clinic/lounge-wide.png",
+        "title": "候诊休息区",
+        "caption": "温润中性石材墙面勾勒出沉静的候诊空间。"
+      },
+      {
+        "image": "/images/clinic/corridor.png",
+        "title": "诊疗走廊",
+        "caption": "柔和灯光沿各独立诊室间的通道延伸。"
+      },
+      {
+        "image": "/images/clinic/suite-detail.png",
+        "title": "独立诊疗室",
+        "caption": "私密独立治疗室内部细节展示。"
+      },
+      {
+        "image": "/images/clinic/wall-relief.png",
+        "title": "墙面石膏浮雕",
+        "caption": "立体浮雕衬托着 BO/ME 品牌徽标。"
+      },
+      {
+        "image": "/images/clinic/terrazzo-emblem.png",
+        "title": "水磨石徽标",
+        "caption": "嵌入水磨石肌理地面的医院徽标细节。"
+      },
+      {
+        "image": "/images/clinic/door-plaque.png",
+        "title": "诊室门牌",
+        "caption": "医院各功能区古铜质感门牌近景。"
+      },
+      {
+        "image": "/images/clinic/ceiling-arch.png",
+        "title": "穹顶拱形结构",
+        "caption": "优雅的拱形天花线条塑造出柔和的室内空间感。"
+      }
+    ],
+    "additionalMedicalCare": [
+      {
+        "id": "co2-laser",
+        "name": "CO2 激光皮肤肿物祛除",
+        "category": "激光皮肤科",
+        "summary": "针对经评估适宜治疗的浅表良性皮肤肿物实施精准 CO2 激光气化祛除。",
+        "clinicalScope": "皮肤科专科医生在必要时配合皮肤镜检查皮损性质，评估色素痣、疣体、粟丘疹等良性病变是否适合激光祛除。"
+      },
+      {
+        "id": "botox",
+        "name": "精准肉毒素注射",
+        "category": "注射诊疗",
+        "summary": "面向动态表情纹、咬肌轮廓调整或局部多汗症的个体化肉毒杆菌毒素治疗。",
+        "clinicalScope": "专科医生通过评估面部肌肉动态、下颌肌群解剖结构或多汗部位，精准设定注射位点与剂量。"
+      },
+      {
+        "id": "inflammation-care",
+        "name": "痤疮与炎症定点注射护理",
+        "category": "痤疮专科护理",
+        "summary": "针对特定急性炎症期痤疮结节或囊肿实施局部病灶内注射治疗。",
+        "clinicalScope": "由皮肤科医生评估局部注射的必要性，以缓解剧烈炎症反应并降低后期形成瘢痕的风险。"
+      },
+      {
+        "id": "hydrafacial",
+        "name": "海菲秀 HydraFacial MD",
+        "category": "新引进医学护肤",
+        "summary": "专利 Vortex-Fusion 涡旋水润技术，温和净澈毛孔、深层补水并导入抗氧化成分。",
+        "clinicalScope": "医生依据肌肤敏感度与屏障状态，在联合治疗前后选用 3 步精简方案，或单独安排 5 步完整护理流程。"
+      },
+      {
+        "id": "medical-skincare",
+        "name": "医用级屏障修护护肤",
+        "category": "皮肤屏障管理",
+        "summary": "由皮肤科医生指导的术后补水、舒缓镇定与屏障恢复医学护理。",
+        "clinicalScope": "医生结合皮肤敏感反应、屏障受损程度及所处恢复阶段，定制适配的保湿与修护步骤。"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "距离医院最近的地铁出口是哪一个？",
+        "answer": "请乘坐首尔地铁 3 号线至狎鸥亭站，从 4 号出口出站即达。"
+      },
+      {
+        "question": "可以通过哪些方式预约就诊？",
+        "answer": "您可通过 Naver 在线预约、医院官方 KakaoTalk 咨询，或致电 +82-2-514-1019 进行预约。"
+      },
+      {
+        "question": "医院是否提供代客泊车服务？",
+        "answer": "提供代客泊车，费用为 KRW 4,000，接受诊疗的患者可免费使用。"
+      }
+    ]
+  },
+  "doctors": [
+    {
+      "name": "权贤贞 医学博士（Dr. Hyun-jung Kwon, M.D.）",
+      "credentials": "韩国皮肤科专科医生",
+      "role": "代表院长兼创始人",
+      "headline": "以皮肤健康与个体解剖条件为依据的精准皮肤科诊疗",
+      "philosophyLead": "真正有效的治疗始于倾听患者诉求，并理解其肌肤随时间变化的客观规律。",
+      "greetingParagraphs": [
+        "面诊过程中会全面了解患者的皮肤困扰、自身肤质特点及既往治疗史，再共同明确合理的改善目标。",
+        "本院崇尚循序渐进的温和改变与持续性皮肤管理，充分尊重每位患者自身的面部特征与皮肤健康。"
+      ],
+      "highlights": [
+        "现任 KC 皮肤临床研究中心（KC Skin Clinical Research Center）首席研究员",
+        "前任 林二石主题皮肤科新沙店（Lim Ee-seok Thema Dermatology Sinsa）院长"
+      ],
+      "societies": [
+        "大韩皮肤科学会（Korean Dermatological Association）",
+        "大韩皮肤科医师会（Association of Korean Dermatologists）",
+        "大韩美容激光皮肤科学会（Korean Society for Aesthetic & Laser Dermatology）",
+        "韩国皮肤屏障学会（Korean Society for Skin Barrier Research）",
+        "韩国痤疮及玫瑰痤疮研究学会（Korean Society for Acne & Rosacea Research）",
+        "韩国皮肤表型研究学会（Korean Society of Skin Phenotype Research）",
+        "韩国皮肤抗衰老研究学会（Korean Skin Anti-Aging Research Society）"
+      ],
+      "formerRoles": [
+        "前任 林二石主题皮肤科新沙店（Lim Ee-seok Thema Dermatology Sinsa）院长"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "明确核心问题",
+          "description": "在选择任何设备前，先系统评估皮肤状态、既往病史及局部解剖结构。"
+        },
+        {
+          "title": "精准制定方案",
+          "description": "充分沟通治疗区域、预期改善幅度及恢复期安排后，再实施诊疗。"
+        },
+        {
+          "title": "跟踪评估恢复",
+          "description": "依据术后实际皮肤表现，判断何时恢复日常护肤或安排后续疗程。"
+        }
+      ]
+    },
+    {
+      "name": "崔秀伊 医学博士（Dr. Soo-yi Choi, M.D.）",
+      "credentials": "韩国皮肤科专科医生",
+      "role": "院长",
+      "specialtyFocus": "面部解剖分层提升、色素激光精细治疗及临床屏障皮肤医学",
+      "headline": "立足于面部解剖、色素深浅与皮肤屏障健康的临床治疗规划",
+      "philosophyLead": "我会首先明确引起您皮肤困扰的真正组织层次或皮肤病症，再以此诊断结果指导治疗方式、能量强度与时机选择。",
+      "greetingParagraphs": [
+        "我是 BOMÉ 皮肤科的皮肤科专科医生崔秀伊。在设计提拉抗衰方案前，我会仔细评估面部解剖结构；在选择激光前，则会重点判别色素深度与皮肤反应性。",
+        "所有医师操作项目均由我亲自评估与执行，并持续关注您的肌肤反馈。若存在炎症或高度敏感，我会先说明应当优先处理的护理重点及后续再评估的时间。"
+      ],
+      "highlights": [
+        "BOMÉ 皮肤科医院院长",
+        "韩国国家认证皮肤科专科医生"
+      ],
+      "societies": [
+        "大韩皮肤科学会 正式会员（대한피부과학회 정회원）",
+        "大韩皮肤科医师会 正式会员（대한피부과의사회 정회원）",
+        "大韩皮肤抗衰老学会 正式会员（대한피부항노화학회 정회원）",
+        "大韩皮肤激光学会 正式会员（대한피부레이저학회 정회원）",
+        "大韩临床皮肤治疗研究会 正式会员（대한임상피부치료연구회 정회원）"
+      ],
+      "formerRoles": [
+        "前 延世春光皮肤科院长（전) 연세봄빛피부과 원장）",
+        "前 盖勒利亚皮肤科江东松坡店院长（전) 갤러리아피부과 강동송파점 원장）"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "测绘面部解剖层次",
+          "description": "先评估组织厚度、轮廓曲线与表情肌运动，再确定提拉作用的靶点层次。"
+        },
+        {
+          "title": "溯源色素成因",
+          "description": "全面分析色素分布特征与肌肤耐受性后，再选定波长与治疗参数。"
+        },
+        {
+          "title": "前置恢复期规划",
+          "description": "术前确认屏障稳态，并以复诊时的客观皮肤表现作为下一阶段管理依据。"
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "slug": "bome-architecture-lift",
+      "name": "BOMÉ 结构化轮廓提升方案",
+      "subtitle": "影像引导的轮廓分层规划",
+      "focusArea": "下面部及颈部轮廓",
+      "summary": "针对轻中度可见松弛开展的分阶段评估与协同提升方案。",
+      "duration": "经面诊评估后确定",
+      "downtime": "视所选联合项目而定",
+      "idealFor": [
+        "清晰下颌缘线条",
+        "下面部软组织松弛"
+      ],
+      "clinicalRationale": "通过 3D 影像客观记录轮廓基线，并借助实时超声影像引导聚焦深度选择；单极射频则可协同改善表浅至真皮层的紧致度问题。"
+    },
+    {
+      "slug": "bome-needle-free-contour",
+      "name": "BOMÉ 无创轮廓紧致方案",
+      "subtitle": "皮肤与表情肌综合评估",
+      "focusArea": "全面部",
+      "summary": "针对核心轮廓诉求严选非侵入式体表能量方案。",
+      "duration": "经面诊评估后确定",
+      "downtime": "视所选联合项目而定",
+      "idealFor": [
+        "偏好无针无创面诊",
+        "面部紧致度与轮廓改善"
+      ],
+      "clinicalRationale": "依据面部表情运动模式与软组织厚度，评估是否适合采用肌肉电刺激、射频加热或体外声波技术。"
+    },
+    {
+      "slug": "bome-barrier-tone-reset",
+      "name": "BOMÉ 屏障修护与肤色重塑方案",
+      "subtitle": "面向敏感肌与色素不均的分阶段管理",
+      "focusArea": "肤色匀净度与皮肤屏障",
+      "summary": "坚持先诊断后施治，在评估光电干预前优先稳定肌肤泛红与刺激状态。",
+      "duration": "经面诊评估后确定",
+      "downtime": "视所选联合项目而定",
+      "idealFor": [
+        "肤色不均或色斑",
+        "易泛红高反应性肌肤"
+      ],
+      "clinicalRationale": "将色素沉着与血管性泛红分别评估；若皮肤正处于明显炎症或刺激状态，则需先调整或暂缓光热治疗。"
+    },
+    {
+      "slug": "bome-autologous-cellular",
+      "name": "BOMÉ 自体富血小板再生管理",
+      "subtitle": "床旁自体血小板浓缩液制备",
+      "focusArea": "肤质与组织修复",
+      "summary": "围绕患者自身血液制备富血小板浓缩成分的医学评估与咨询。",
+      "duration": "经面诊评估后确定",
+      "downtime": "视所选联合项目而定",
+      "idealFor": [
+        "关注自体来源修护方案",
+        "术后修复规划"
+      ],
+      "clinicalRationale": "面诊重点讨论 PRP 成分构成、对应适应症的临床循证依据以及辅助修护护理的合理时机。"
+    }
+  ],
+  "skinLayers": [
+    {
+      "id": "mapping",
+      "label": "3D 影像测绘",
+      "depth": "面部整体表层",
+      "target": "3D 面部立体表面测绘",
+      "rationale": "BOMÉ 皮肤科医生始终将面部视为精密地图进行整体判读。三维影像能够区分色素与血管泛红，并直观呈现容积变化趋势，使能量、深度与发数均基于客观依据而非经验习惯。",
+      "question": "我的皮肤究竟真正需要什么？"
+    },
+    {
+      "id": "epidermis",
+      "label": "表皮与肤色层",
+      "depth": "约 0.05 至 0.2 mm",
+      "target": "表皮色素与浅表泛红",
+      "rationale": "最外层的表皮集中了大部分可见色素与浅表红血丝。光电滤光片会根据个人肤质与季节严格校准，在改善肤色的同时降低反黑（炎症后色素沉着）风险——这一点对亚洲肤质尤为关键。",
+      "question": "为什么我的肤色看起来不够匀净？"
+    },
+    {
+      "id": "dermis",
+      "label": "真皮胶原基质层",
+      "depth": "约 1 至 3 mm",
+      "target": "真皮胶原密度与细腻度",
+      "rationale": "皮肤的紧致度与细腻纹理主要源于真皮层。受控热能或精准微剂量导入会促使成纤维细胞逐步新生胶原，因此该层次的改善通常以数周至数月为周期逐步显现。",
+      "question": "为什么感觉皮肤变薄、缺乏弹性？"
+    },
+    {
+      "id": "smas",
+      "label": "SMAS 筋膜层",
+      "depth": "约 3 至 4.5 mm",
+      "target": "深层 SMAS 结构支撑提升",
+      "rationale": "下颌缘模糊与面颊下垂往往源于真皮以下的深层支撑结构变化。聚焦超声可在无需切口的前提下于 SMAS 深度形成精准热凝点；而术前影像测绘有助于避开神经走向及脂肪过薄区域。",
+      "question": "为什么我的下颌线轮廓逐渐松弛？"
+    },
+    {
+      "id": "muscle",
+      "label": "肌肉与恢复层",
+      "depth": "SMAS 筋膜层以下",
+      "target": "肌肉支撑张力与术后屏障修复",
+      "rationale": "深层肌肉张力与稳定的术后修复共同构成完整方案。特定电刺激可锻炼维系面部轮廓的提拉肌群，而注氧、双频超声与镇静护理则能安抚屏障，使深层治疗效果平稳落地。",
+      "question": "如何让术后肌肤平稳且高质量地恢复？"
+    }
+  ]
+}

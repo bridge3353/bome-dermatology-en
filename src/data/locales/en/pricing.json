@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "July 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "Botox & Filler",
+      "summary": "Neuromodulators and hyaluronic acid fillers placed after in-person muscle and contour assessment.",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox (Korean), Full-Face Botox",
+          "unit": "1 session"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox (Korean), Full-Face Botox",
+          "unit": "2 sessions"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin (Germany), Full-Face Botox",
+          "unit": "1 session"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin (Germany), Full-Face Botox",
+          "unit": "2 sessions"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "Lip Filler (Belotero)",
+          "unit": "1 session"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "Neck Wrinkle Filler (Belotero)",
+          "unit": "Per line"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "Premium Laser Lifting",
+      "summary": "Energy-based lifting, tightening, broadband light and facial muscle systems planned by anatomical depth.",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "Ultherapy PRIME",
+          "unit": "100 shots"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "Ultherapy PRIME",
+          "unit": "600 shots"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "Ultherapy PRIME",
+          "unit": "1,000 shots"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "Eye Ultherapy PRIME",
+          "unit": "200 shots"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "Thermage FLX",
+          "unit": "600 shots"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "Eye Thermage FLX",
+          "unit": "450 shots"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "Customized 2 filters"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 shots"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 shots"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "Forehead and both cheeks (20 min)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "Skin Booster",
+      "summary": "Injectable collagen, polynucleotide, PDLLA and hyaluronic acid formulations for dermal quality and fine lines.",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin",
+          "unit": "1 vial, multi-needle injector"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume",
+          "unit": "Per area"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 syringe"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "Hydrating Injection",
+          "unit": "1 session"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "Specialized Therapy",
+      "summary": "Point-of-care regenerative protocols and customized intravenous antioxidant infusions reviewed by a dermatologist.",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "Stem Cell Therapy",
+          "unit": "Scalp, face or IV therapy"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "Customized IV Antioxidant Therapy",
+          "unit": "1 infusion"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "Medical Skin Care",
+      "summary": "Recovery ultrasound, acoustic wave, oxygen therapy, controlled chemical peels and targeted acne care.",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "1 session"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "Astrodom Facial Oxygen Therapy",
+          "unit": "1 session"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 session"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "1 session"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "Velvet Therapy",
+          "unit": "1 session"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "Obagi Peel",
+          "unit": "1 session"
+        },
+        {
+          "id": "pink-peel",
+          "name": "Pink Peel",
+          "unit": "1 session"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "Pumpkin Peel",
+          "unit": "1 session"
+        },
+        {
+          "id": "black-peel",
+          "name": "Black Peel",
+          "unit": "1 session"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "Acne Treatment",
+          "unit": "1 session"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "Brightening Therapy",
+          "unit": "1 session"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "Cryo Therapy",
+          "unit": "1 session"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Do these international fees include 10% Korean VAT?",
+      "answer": "Yes. Every amount published on this fee schedule is listed in Korean Won (KRW) and already includes 10% value-added tax (VAT). There is no separate surprise surcharge added at checkout for the standard listed items."
+    },
+    {
+      "question": "Will I receive a written quote before treatment begins?",
+      "answer": "Yes. Following your in-person consultation with Dr. Hyun-jung Kwon or Dr. Soo-yi Choi, the clinic confirms the recommended device or formulation, exact unit or shot count, and total KRW fee in writing before you decide whether to proceed."
+    },
+    {
+      "question": "How is the shot count chosen for Ultherapy PRIME or Thermage FLX?",
+      "answer": "Shot counts depend on facial surface area, tissue thickness and whether the brow, lower face, under-chin region or eyelids are included. Ultherapy PRIME is listed at 100, 600 and 1,000 shots (plus 200 shots for the eye area), and Thermage FLX at 600 shots (plus 450 shots for the eye tip). Your dermatologist recommends a count only after live assessment."
+    },
+    {
+      "question": "How is Laetigen Eye priced and dosed?",
+      "answer": "Laetigen Eye (Dmed Type I atelocollagen, 1.0 mL syringe) is listed at KRW 250,000 per 1 cc, 10% VAT included, on the international fee schedule. Suitability for the under-eye or fine-line area is confirmed after evaluating skin thickness, edema tendency and prior injections."
+    },
+    {
+      "question": "What if a treatment such as CO2 laser, EXION or HydraFacial MD is not on this table?",
+      "answer": "Procedures priced by lesion count, step sequence or custom treatment area, such as CO2 laser removal, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine or HydraFacial MD, are quoted individually after examination. Message our concierge with the area of concern for an approximate range."
+    },
+    {
+      "question": "What currency and documentation are provided for payment?",
+      "answer": "Clinic billing is settled in Korean Won (KRW). Itemized receipts showing the procedures performed and VAT are issued at the desk for your personal records. Confirm your card provider foreign-transaction terms before traveling."
+    }
+  ]
+}

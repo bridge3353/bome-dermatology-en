@@ -1,0 +1,669 @@
+{
+  "brand": {
+    "name": "BOMÉ Dermatologic Clinic",
+    "shortName": "BOMÉ Skin Clinic",
+    "homeAria": "BOMÉ Dermatologic Clinic, beranda",
+    "badgeAlt": "Tanda akreditasi resmi dokter spesialis kulit dan kelamin bersertifikat",
+    "badgeTitle": "피부과 전문의 · Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+    "badgeAria": "Akreditasi dokter spesialis kulit dan kelamin bersertifikat oleh Association of Korean Dermatologists"
+  },
+  "metadata": {
+    "defaultTitle": "BOMÉ Dermatologic Clinic | Dokter spesialis kulit dan kelamin bersertifikat di Apgujeong, Gangnam, Seoul",
+    "titleTemplate": "%s | BOMÉ Dermatologic Clinic, Seoul",
+    "defaultDescription": "BOMÉ Dermatologic Clinic di Apgujeong, Gangnam, Seoul dipimpin oleh dua dokter spesialis kulit dan kelamin bersertifikat, dr. Hyun-jung Kwon dan dr. Soo-yi Choi. Perawatan pengencangan, peningkatan kualitas kulit, dan terapi regeneratif berbasis diagnosis dengan {count} pilihan sistem medis dan skin booster.",
+    "aboutTitle": "Klinik dan metode B.O.M.E",
+    "aboutDescription": "BOMÉ Dermatologic Clinic di Apgujeong, Gangnam, Seoul mengutamakan diagnosis serta prinsip keseimbangan, optimalisasi, perhatian, dan keanggunan.",
+    "dermatologistTitle": "Dokter Spesialis Kulit dan Kelamin Bersertifikat di Korea | Pendidikan 11 Tahun dan Verifikasi",
+    "dermatologistDescription": "Kenali kualifikasi dokter spesialis kulit dan kelamin bersertifikat di Korea (피부과전문의), termasuk 11 tahun pendidikan kedokteran, magang, dan residensi, perbedaannya dengan dokter umum, serta cara memverifikasi akreditasi resmi AKD.",
+    "specialistTitle": "Dokter kami, dr. Hyun-jung Kwon dan dr. Soo-yi Choi",
+    "specialistDescription": "BOMÉ Dermatologic Clinic di Apgujeong, Seoul dipimpin oleh dua dokter spesialis kulit dan kelamin bersertifikat, dr. Hyun-jung Kwon dan dr. Soo-yi Choi, anggota perhimpunan dermatologi dan laser Korea.",
+    "treatmentsTitle": "Perawatan, alat medis, dan skin booster",
+    "treatmentsDescription": "BOMÉ Dermatologic Clinic di Seoul menyediakan {count} pilihan sistem medis dan skin booster untuk pengencangan dan kontur, kualitas dan warna kulit, perawatan regeneratif, diagnosis, serta pemulihan. Masing-masing disesuaikan oleh salah satu dari dua dokter spesialis kulit dan kelamin bersertifikat.",
+    "pricingTitle": "Daftar Tarif Internasional (KRW, Termasuk PPN 10%)",
+    "pricingDescription": "Daftar tarif internasional BOMÉ Dermatologic Clinic di Gangnam, Seoul memuat {count} tarif dalam KRW termasuk PPN 10% untuk Ultherapy PRIME, Thermage FLX, BBL HERO, EMFACE, Laetigen Eye, Rejuran, Juvelook, Botox, filler, dan perawatan kulit medis.",
+    "journalTitle": "Jurnal Dermatologi dari Seoul",
+    "journalDescription": "Kolom medis, teknologi alat, perawatan sawar kulit, dan kabar BOMÉ Dermatologic Clinic yang diterjemahkan dari bahasa Korea dan ditinjau oleh dokter spesialis kulit dan kelamin bersertifikat kami.",
+    "visitTitle": "Kunjungan, jam layanan, petunjuk dari Pintu Keluar 4 Stasiun Apgujeong, dan reservasi",
+    "visitDescription": "Jam layanan, petunjuk dari Pintu Keluar 4 Stasiun Apgujeong, parkir, dan pilihan reservasi BOMÉ Dermatologic Clinic di Seoul melalui KakaoTalk, Naver Reservation, telepon, atau formulir daring."
+  },
+  "nav": {
+    "skipToContent": "Lewati ke konten",
+    "primaryAria": "Utama",
+    "mobileAria": "Seluler",
+    "home": "Beranda",
+    "about": "Klinik",
+    "dermatologist": "Sertifikasi Spesialis",
+    "specialist": "Dokter Kami",
+    "treatments": "Perawatan",
+    "pricing": "Tarif",
+    "journal": "Jurnal",
+    "visit": "Kunjungan",
+    "bookCta": "Buat janji konsultasi",
+    "menuOpen": "Menu",
+    "menuClose": "Tutup",
+    "showAllTreatments": "Lihat semua perawatan",
+    "hideTreatments": "Sembunyikan daftar perawatan",
+    "signatureProtocols": "Protokol Unggulan BOMÉ",
+    "medicalCare": "Dermatologi Medis dan Perawatan Kulit",
+    "viewAllTreatments": "Lihat semua {count} perawatan",
+    "viewFees": "Lihat daftar tarif internasional",
+    "signatureAnchorLabel": "Protokol unggulan",
+    "internationalFeesShort": "Tarif internasional",
+    "languageLabel": "Bahasa",
+    "switchLanguageAria": "Ganti bahasa situs",
+    "newNote": "Baru",
+    "newlyIntroduced": "Baru Tersedia",
+    "careLabels": {
+      "co2-laser": "Laser CO2",
+      "botox": "Botox",
+      "inflammation-care": "Perawatan Terarah untuk Jerawat dan Peradangan",
+      "hydrafacial": "HydraFacial MD",
+      "medical-skincare": "Perawatan Medis Sawar Kulit"
+    }
+  },
+  "categories": {
+    "all": "Semua",
+    "Lifting & Contour": "Pengencangan dan Kontur",
+    "Skin Quality & Tone": "Kualitas dan Warna Kulit",
+    "Regenerative & Stem Cell": "Terapi Regeneratif dan Sel Punca",
+    "Diagnostics & Recovery": "Diagnostik dan Pemulihan"
+  },
+  "modalities": {
+    "Medical Device": "Alat Medis",
+    "Skin Booster": "Skin Booster",
+    "Medical Skincare": "Perawatan Kulit Medis"
+  },
+  "footer": {
+    "ariaLabel": "Bagian bawah halaman",
+    "links": {
+      "about": "Tentang klinik",
+      "dermatologist": "Pentingnya sertifikasi spesialis",
+      "specialist": "Dokter kami",
+      "treatments": "Perawatan dan alat",
+      "pricing": "Tarif internasional",
+      "journal": "Jurnal",
+      "visit": "Kunjungan dan jam layanan"
+    },
+    "kakaoConcierge": "Layanan pasien KakaoTalk",
+    "naverReservation": "Naver Reservation",
+    "koreanWebsite": "Situs bahasa Korea",
+    "copyrightNotice": "Nomor registrasi usaha {businessNumber}. Kesesuaian perawatan, hasil, dan pemulihan berbeda pada setiap pasien dan hanya dapat dinilai setelah diagnosis melalui pemeriksaan langsung."
+  },
+  "home": {
+    "hero": {
+      "posterAlt": "Resepsionis BOMÉ di Apgujeong dengan meja porselen melengkung di bawah relief gipsum bersayap dan lambang BO/ME",
+      "placeLabel": "Apgujeong Pintu Keluar 4 · Seoul",
+      "specialistPrefix": "Dua dokter spesialis kulit dan kelamin bersertifikat",
+      "specialistFallback": "Dokter spesialis kulit dan kelamin bersertifikat",
+      "topPrefix": "Atas",
+      "chaptersAria": "Bagian beranda",
+      "chapters": {
+        "philosophy": "Filosofi",
+        "optics": "Pencitraan",
+        "devices": "Alat",
+        "journal": "Jurnal"
+      },
+      "headline": "Dermatologi presisi untuk menjaga kesehatan alami kulit dalam jangka panjang",
+      "lead": "Setiap rencana dimulai dengan diagnosis oleh salah satu dari dua dokter spesialis kulit dan kelamin bersertifikat kami, dr. Hyun-jung Kwon atau dr. Soo-yi Choi. Dokter kemudian memilih perawatan sesuai kedalaman jaringan sasaran.",
+      "exploreTreatments": "Jelajahi {count} perawatan",
+      "receptionCaption": "Resepsionis, BOMÉ Apgujeong",
+      "playFilm": "Putar video",
+      "pauseFilm": "Jeda video"
+    },
+    "philosophy": {
+      "title": "Empat prinsip yang memandu setiap rencana",
+      "reliefAlt": "Pahatan sayap dari gipsum yang membingkai lambang BOMÉ",
+      "reliefCaption": "Relief gipsum di dinding resepsionis"
+    },
+    "optics": {
+      "title": "Empat kedalaman, satu diagnosis",
+      "intro": "Dari pemetaan 3D permukaan wajah hingga otot di bawahnya, setiap sistem digunakan sesuai kedalaman yang dirancang untuk dijangkaunya. Pilih kedalaman atau gulir ke bawah.",
+      "targetDepthPrefix": "Kedalaman sasaran:",
+      "withPrefix": "dengan",
+      "mobileSwitchAria": "Pilih kedalaman pada visualisasi",
+      "beats": [
+        {
+          "id": "mapping",
+          "title": "Pemetaan Diagnostik 3D",
+          "depth": "0,05 mm",
+          "layer": "Geometri permukaan serta peta melanin dan pembuluh darah",
+          "body": "Fotografi 3D terstandar merekam kontur, pigmentasi, dan kemerahan sebelum jenis energi dipilih. Setiap sesi berikutnya dapat dibandingkan dengan acuan awal yang sama.",
+          "imageAlt": "Ilustrasi anatomi tiga dimensi yang memperlihatkan kontur permukaan wajah dan garis pemetaan topografi"
+        },
+        {
+          "id": "lift",
+          "title": "Pengencangan Struktur pada Berbagai Kedalaman",
+          "depth": "1,5–4,5 mm",
+          "layer": "Dari dermis hingga lapisan SMAS",
+          "body": "Pencitraan ultrasonografi waktu nyata memandu penempatan titik fokus pada kedalaman 1,5, 3,0, dan 4,5 mm, sedangkan frekuensi radio monopolar memanaskan dermis secara merata di seluruh wajah.",
+          "imageAlt": "Ilustrasi penampang kulit yang memperlihatkan epidermis, anyaman kolagen dermis, dan fasia SMAS"
+        },
+        {
+          "id": "muscle",
+          "title": "Struktur Otot dan Terapi Akustik",
+          "depth": "Otot dan Fasia",
+          "layer": "Otot wajah dan jaringan ikat",
+          "body": "Stimulasi otot tanpa jarum yang disinkronkan dengan frekuensi radio dipadukan dengan gelombang kejut akustik untuk menangani kontur pada lapisan yang lebih dalam.",
+          "imageAlt": "Ilustrasi anatomi pipi dan garis rahang yang memperlihatkan otot wajah serta arah pengangkatan jaringan"
+        },
+        {
+          "id": "revival",
+          "title": "Pemulihan Sawar Kulit dan Sel",
+          "depth": "Pemulihan Sel",
+          "layer": "Sawar kulit, warna kulit, dan regenerasi",
+          "body": "Cahaya spektrum luas untuk warna kulit, konsentrat autologus yang disiapkan dengan sistem GPS III, dan ultrasonografi untuk menenangkan kulit setelah tindakan pada lapisan dalam.",
+          "imageAlt": "Ilustrasi makro sel sawar kulit yang utuh di atas riak gelombang ultrasonografi lembut"
+        }
+      ]
+    },
+    "depthExplorer": {
+      "title": "Lihat kedalaman sasaran setiap alat",
+      "intro": "Pilih lapisan wajah untuk melihat pertimbangan klinis dan alat BOMÉ yang disesuaikan dengan kedalaman tersebut.",
+      "tablistAria": "Kedalaman jaringan wajah",
+      "bands": {
+        "epidermis": "Epidermis",
+        "dermis": "Dermis",
+        "smas": "Lemak dan SMAS",
+        "muscle": "Otot"
+      },
+      "scaleCaption": "Kedalaman ini merupakan gambaran umum dan skalanya dapat berbeda pada setiap wajah.",
+      "targetDepthPrefix": "Kedalaman sasaran:",
+      "countLabel": "{count} perawatan untuk kedalaman ini",
+      "mappingFacts": [
+        {
+          "label": "Geometri permukaan",
+          "value": "Memetakan proyeksi pipi, kemiringan garis rahang, dan asimetri kedua sisi wajah."
+        },
+        {
+          "label": "Tampilan pigmen dan pembuluh darah",
+          "value": "Membedakan kedalaman melanin dari kemerahan yang menyebar sebelum pemilihan filter cahaya."
+        },
+        {
+          "label": "Pemantauan berkala",
+          "value": "Pencatatan posisi wajah secara terstandar membantu membandingkan pemulihan antarkunjungan."
+        }
+      ]
+    },
+    "specialist": {
+      "twoDoctors": "Dua",
+      "headlineSuffix": "dokter spesialis, satu standar",
+      "portraitAlt": "Potret {name}, {credentials}",
+      "signatureAlt": "Tanda tangan {name}",
+      "societyCountLine": "Anggota {count} perhimpunan dermatologi Korea",
+      "meetLink": "Kenali kedua dokter melalui profil lengkap, keanggotaan profesi, dan prinsip konsultasi",
+      "boardLink": "Pentingnya pendidikan 11 tahun untuk sertifikasi spesialis"
+    },
+    "devices": {
+      "title": "{count} sistem dan skin booster, satu diagnosis",
+      "intro": "Alat medis, skin booster suntik, dan perawatan kulit medis dipilih sesuai kedalaman sasarannya. Buka setiap perawatan untuk melihat parameter, protokol, dan perawatan setelah tindakan.",
+      "directoryLink": "Daftar lengkap perawatan",
+      "filterAria": "Saring perawatan menurut kategori",
+      "showingCount": "Menampilkan {count} perawatan",
+      "showingSingular": "Menampilkan 1 perawatan",
+      "viewProtocol": "Lihat protokol"
+    },
+    "protocols": {
+      "title": "Protokol unggulan berdasarkan kombinasi kedalaman",
+      "intro": "Penggunaan satu alat saja sering kali belum cukup. Setiap protokol memadukan perawatan pada lapisan yang saling menunjang. Dokter spesialis kulit dan kelamin bersertifikat menentukan urutannya dalam satu kunjungan.",
+      "focusLabel": "Fokus",
+      "visitLabel": "Kunjungan",
+      "downtimeLabel": "Masa pemulihan",
+      "consideredForPrefix": "Dipertimbangkan untuk "
+    },
+    "gallery": {
+      "homeTitle": "Nuansa gipsum dan cahaya di Apgujeong",
+      "homeIntro": "Warna batu kapur, papan nama perunggu, dan relief bersayap dengan lambang BO/ME menghiasi ruangan yang dirancang agar kunjungan terasa tenang.",
+      "aboutTitle": "Ruang untuk menjalani kunjungan dengan tenang"
+    },
+    "journalPreview": {
+      "title": "Dari ruang konsultasi di Korea",
+      "introBefore": "Dokter kami pertama kali menulis kolom ini dalam bahasa Korea untuk pasien di ",
+      "naverBlogLabel": "Naver Blog",
+      "introAfter": ", kemudian diadaptasi ke dalam {language} dan ditinjau secara medis sebelum diterbitkan di sini.",
+      "allLink": "Semua artikel jurnal",
+      "featuredColumnBadge": "Kolom Dokter Pilihan · Sinkronisasi Naver Blog · "
+    },
+    "visitFaq": {
+      "title": "Sebelum berkunjung",
+      "suiteAlt": "Ruang perawatan BOMÉ dengan gipsum dan porselen bernuansa hangat",
+      "plaqueAlt": "Pelat nama perunggu di pintu masuk klinik",
+      "addressLabel": "Alamat",
+      "gettingHereLabel": "Akses ke klinik",
+      "hoursLabel": "Jam layanan",
+      "directionsLink": "Petunjuk arah dan parkir"
+    },
+    "concierge": {
+      "ariaLabel": "Hubungi tim layanan pasien",
+      "title": "Akan segera ke Seoul?",
+      "lead": "Hubungi kami sebelum keberangkatan agar tim layanan pasien dapat menjadwalkan pemeriksaan sesuai tanggal perjalanan Anda.",
+      "emblemAlt": "Lambang BOMÉ yang tertanam di lantai teraso",
+      "prompt": "Bagaimana Anda ingin menghubungi kami?",
+      "kakao": "Layanan pasien KakaoTalk",
+      "naver": "Naver Reservation",
+      "inquiry": "Ajukan pertanyaan di sini",
+      "locationPrefix": "Apgujeong, Seoul."
+    }
+  },
+  "booking": {
+    "title": "Ajukan konsultasi",
+    "closeAria": "Tutup formulir konsultasi",
+    "closeIconAria": "Tutup",
+    "readyNotice": "Pesan Anda sudah siap dan belum dikirim. Pilih cara menghubungi tim layanan pasien, lalu tempelkan pesan bila diperlukan. Hanya klinik yang dapat mengonfirmasi janji temu.",
+    "copyButton": "Salin pesan",
+    "copiedButton": "Disalin ke papan klip",
+    "kakaoCta": "Buka kanal KakaoTalk",
+    "naverCta": "Buat janji melalui Naver Reservation",
+    "callPrefix": "Atau telepon",
+    "editNote": "Edit pesan",
+    "formIntro": "Setiap rencana dimulai dengan diagnosis melalui pemeriksaan langsung oleh dokter spesialis kulit dan kelamin bersertifikat. Berikan beberapa informasi agar kami dapat mempersiapkan kunjungan Anda.",
+    "nameLabel": "Nama Anda",
+    "channelLegend": "Saluran balasan yang diinginkan",
+    "channels": {
+      "KakaoTalk": "KakaoTalk",
+      "WhatsApp": "WhatsApp",
+      "Email": "Email",
+      "Phone": "Telepon"
+    },
+    "contactLabel": "Kontak {channel}",
+    "treatmentLabel": "Perawatan yang diminati",
+    "treatmentPlaceholder": "Belum yakin, mohon saran setelah diagnosis",
+    "datesLabel": "Tanggal Anda berada di Seoul (opsional)",
+    "datesPlaceholder": "misalnya 12 hingga 18 Maret",
+    "noteLabel": "Informasi tambahan (opsional)",
+    "submitButton": "Siapkan pesan saya",
+    "privacyNote": "Data Anda tetap tersimpan di peramban ini hingga Anda memilih saluran komunikasi.",
+    "errors": {
+      "name": "Masukkan nama panggilan yang Anda inginkan.",
+      "contactMissing": "Masukkan ID KakaoTalk, nomor WhatsApp, alamat email, atau nomor telepon.",
+      "contactEmail": "Alamat email tampaknya belum lengkap."
+    },
+    "noteTemplate": {
+      "header": "Permohonan konsultasi untuk {brand}",
+      "name": "Nama: {value}",
+      "replyVia": "Balas melalui {channel}: {contact}",
+      "interest": "Minat: {value}",
+      "interestFallback": "Belum yakin, mohon saran setelah diagnosis",
+      "dates": "Tanggal yang diinginkan: {value}",
+      "note": "Catatan: {value}"
+    }
+  },
+  "aboutPage": {
+    "heroTitle": "Klinik yang mengutamakan diagnosis setiap pasien",
+    "heroAlt": "Lambang BO/ME bercahaya di dinding lengkung pintu masuk dengan relief resepsionis di belakangnya",
+    "methodTitle": "Metode B.O.M.E",
+    "principlesTitle": "Alur konsultasi",
+    "meetDoctorsLink": "Kenali dokter kami",
+    "placeTitle": "Di samping Stasiun Apgujeong",
+    "loungeAlt": "Ruang tunggu BOMÉ dengan sentuhan gipsum, kayu ek, dan travertin",
+    "visitLink": "Jam layanan, petunjuk arah, dan parkir"
+  },
+  "specialistPage": {
+    "badgeLabel": "Dua Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+    "title": "Dokter kami",
+    "boardGuideLink": "Pelajari perbedaan dokter spesialis kulit dan kelamin bersertifikat dan dokter umum di Korea",
+    "careerHeading": "Riwayat karier",
+    "societiesHeading": "Keanggotaan perhimpunan profesi",
+    "bookWithDoctor": "Buat janji konsultasi dengan {name}",
+    "guaranteeTitle": "Setiap rencana ditetapkan oleh dokter spesialis kulit dan kelamin bersertifikat",
+    "treatmentsLink": "Lihat perawatan yang disesuaikan oleh dokter kami"
+  },
+  "dermatologistPage": {
+    "breadcrumbHome": "Beranda",
+    "breadcrumbCurrent": "Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+    "title": "Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+    "koreanSub": "11년의 수련 · 대한민국 의사 약 2%, 피부과전문의",
+    "heroLead": "Di Korea Selatan, sekitar 2% dokter berizin memiliki sertifikasi nasional spesialis dermatologi. Untuk memperolehnya, dokter harus menempuh enam tahun pendidikan kedokteran, satu tahun magang, empat tahun residensi dermatologi di rumah sakit, serta lulus ujian nasional spesialis.",
+    "bookCta": "Konsultasikan dengan dokter spesialis BOMÉ",
+    "meetDoctorsLink": "Kenali dr. Kwon dan dr. Choi",
+    "sealCaption": "Tanda Resmi Spesialis AKD",
+    "referencePrefix": "Rujukan:",
+    "referenceLinkText": "Association of Korean Dermatologists (akd.or.kr)",
+    "compareTitle": "Perbedaan dokter spesialis kulit dan dokter umum",
+    "compareLead": "Dokter umum di Korea dapat membuka klinik estetika. Sertifikasi spesialis mencakup kompetensi diagnosis penyakit kulit secara menyeluruh serta pengaturan alat estetika.",
+    "colCriterion": "Kriteria Klinis",
+    "colGeneral": "Dokter Umum (Nonspesialis)",
+    "colSpecialist": "Dokter Spesialis Kulit dan Kelamin Bersertifikat (BOMÉ)",
+    "comparisonRows": [
+      {
+        "criterion": "Izin Praktik Dokter",
+        "koreanLabel": "의사 면허",
+        "general": "Izin Praktik Dokter (MD)",
+        "specialist": "Izin Praktik Dokter dan Sertifikasi Nasional Spesialis Kulit dan Kelamin"
+      },
+      {
+        "criterion": "Pendidikan Pascasarjana",
+        "koreanLabel": "수련 과정",
+        "general": "6 tahun pendidikan kedokteran dan 1 tahun magang",
+        "specialist": "6 tahun pendidikan kedokteran, 1 tahun magang, dan 4 tahun residensi dermatologi (total 11 tahun)"
+      },
+      {
+        "criterion": "Sertifikasi Spesialis",
+        "koreanLabel": "전문의 자격",
+        "general": "Tidak ada (praktik kedokteran umum)",
+        "specialist": "Izin spesialis dermatologi dari Kementerian Kesehatan dan Kesejahteraan"
+      },
+      {
+        "criterion": "Lingkup Praktik",
+        "koreanLabel": "진료 가능 범위",
+        "general": "Tindakan estetika terbatas",
+        "specialist": "Penanganan menyeluruh penyakit kulit serta tindakan berbasis energi dan suntikan"
+      },
+      {
+        "criterion": "Diagnosis Penyakit Kulit",
+        "koreanLabel": "피부 질환 진단",
+        "general": "Diagnosis banding terbatas",
+        "specialist": "Diagnosis banding medis dan penanganan penyakit berbasis bukti"
+      },
+      {
+        "criterion": "Perencanaan Perawatan",
+        "koreanLabel": "치료 계획 수립",
+        "general": "Pendekatan umum berdasarkan gejala",
+        "specialist": "Rencana berdasarkan penyebab dan anatomi yang mengutamakan pemulihan sawar kulit"
+      }
+    ],
+    "pathwayTitle": "Sebelas tahun pendidikan untuk mendalami kesehatan kulit",
+    "pathwayLead": "Mengacu pada kurikulum resmi Association of Korean Dermatologists, pendidikan spesialis mencakup ilmu kedokteran, bedah, patologi, dan supervisi klinis berkelanjutan.",
+    "pathwaySteps": [
+      {
+        "step": "01 · 6 Tahun",
+        "sub": "의과대학 6년",
+        "title": "Pendidikan Kedokteran",
+        "detail": "Setelah lulus seleksi nasional yang kompetitif, calon dokter menempuh dua tahun pendidikan praklinis (anatomi, fisiologi, biokimia) dan empat tahun rotasi klinis di rumah sakit."
+      },
+      {
+        "step": "02 · KMLE",
+        "sub": "의사 국가시험",
+        "title": "Ujian Lisensi",
+        "detail": "Kelulusan Korean Medical Licensing Examination (KMLE) memberikan kewenangan hukum untuk menjalankan praktik kedokteran umum."
+      },
+      {
+        "step": "03 · 1 Tahun",
+        "sub": "인턴 1년",
+        "title": "Magang di Rumah Sakit",
+        "detail": "Rotasi selama satu tahun di bagian penyakit dalam, bedah, pediatri, gawat darurat, dan dermatologi di rumah sakit pendidikan terakreditasi."
+      },
+      {
+        "step": "04 · 4 Tahun",
+        "sub": "피부과 전공의 4년",
+        "title": "Residensi Dermatologi",
+        "detail": "Program spesialis empat tahun dengan seleksi ketat yang berfokus pada biologi kulit, dermatopatologi, penyakit inflamasi, bedah onkologi, dan fisika laser."
+      },
+      {
+        "step": "05 · Sekitar 2%",
+        "sub": "피부과 전문의 시험",
+        "title": "Sertifikasi Spesialis",
+        "detail": "Kelulusan ujian nasional spesialis memberikan kualifikasi resmi dokter spesialis dermatologi (피부과전문의) yang dimiliki sekitar 2% dokter di Korea."
+      }
+    ],
+    "verifyTitle": "Cara memverifikasi kualifikasi dokter spesialis",
+    "verifyLead": "Sembilan dari sepuluh pasien mencari dokter spesialis kulit, tetapi banyak papan nama klinik di Seoul tampak serupa. Periksa tiga penanda visual dan legal berikut sebelum menjalani tindakan laser atau suntikan.",
+    "verifyGuideLink": "Baca panduan verifikasi resmi AKD dalam bahasa Korea",
+    "verificationSteps": [
+      {
+        "title": "Periksa ketentuan penamaan klinik",
+        "detail": "Menurut hukum kedokteran Korea, klinik yang dibuka oleh dokter spesialis kulit dan kelamin bersertifikat mencantumkan \"피부과\" (dermatologi) langsung dalam nama klinik, seperti 보메피부과의원 (BOMÉ Dermatologic Clinic). Klinik estetika dokter umum di Korea harus menggunakan keterangan \"진료과목: 피부과\" (bidang layanan: dermatologi) atau nama umum klinik atau layanan estetika."
+      },
+      {
+        "title": "Cari tanda merah AKD",
+        "detail": "Anggota terdaftar Association of Korean Dermatologists (대한피부과의사회) menampilkan lambang resmi berbentuk persegi merah bertuliskan \"피부과 전문의\" seperti yang terlihat di sebelah logo BOMÉ di bagian atas situs kami."
+      },
+      {
+        "title": "Verifikasi sertifikasi spesialis",
+        "detail": "Pasien dapat memeriksa sertifikat nasional spesialis di klinik dan mencari data registrasi dokter melalui portal Association of Korean Dermatologists (akd.or.kr)."
+      }
+    ],
+    "pillarsTitle": "Tiga komitmen klinis",
+    "pillarsLead": "Kedua dokter BOMÉ Dermatologic Clinic menerapkan keahlian spesialis dalam setiap pemeriksaan di Apgujeong.",
+    "threePillars": [
+      {
+        "title": "Diagnosis oleh Dokter Spesialis",
+        "korean": "피부과전문의의 정확한 진단",
+        "detail": "Setiap keluhan kulit, mulai dari pembedaan jenis pigmentasi hingga peradangan jerawat atau kekenduran jaringan wajah bagian dalam, terlebih dahulu dinilai oleh salah satu dari dua dokter spesialis kulit dan kelamin bersertifikat BOMÉ."
+      },
+      {
+        "title": "Rencana Individual",
+        "korean": "개인별 맞춤 치료 설계",
+        "detail": "Lapisan jaringan, ketebalan dermis, dan kondisi sawar kulit menentukan parameter energi, pilihan skin booster, serta jeda pemulihan untuk setiap pasien."
+      },
+      {
+        "title": "Hasil Terdokumentasi",
+        "korean": "과정으로 증명되는 결과",
+        "detail": "Perkembangan perawatan dicatat secara objektif melalui citra VECTRA 3D terstandar dan indikator kemajuan klinis yang jelas."
+      }
+    ],
+    "viewProfileLink": "Lihat keanggotaan profesi dan profil",
+    "faqTitle": "Pertanyaan",
+    "faqLead": "Pertanyaan umum pasien internasional saat memilih dokter spesialis kulit di Gangnam dan Apgujeong.",
+    "faqs": [
+      {
+        "question": "Apa arti tanda merah \"피부과 전문의\" di samping logo BOMÉ?",
+        "answer": "Lambang persegi merah diterbitkan oleh Association of Korean Dermatologists (대한피부과의사회, AKD) untuk menandai klinik yang dipimpin dokter spesialis kulit dan kelamin bersertifikat nasional yang telah menyelesaikan 11 tahun pendidikan kedokteran, magang, dan residensi dermatologi."
+      },
+      {
+        "question": "Di Korea, apakah klinik tanpa dokter spesialis kulit boleh menawarkan laser dan suntikan?",
+        "answer": "Ya. Dokter umum berizin di Korea dapat melakukan tindakan estetika tanpa menyelesaikan residensi dermatologi selama empat tahun. Untuk mengenali klinik spesialis, periksa apakah nama terdaftarnya memuat \"피부과\" secara langsung dan apakah klinik menampilkan tanda resmi spesialis AKD."
+      },
+      {
+        "question": "Mengapa sertifikasi spesialis penting untuk penggunaan alat estetika seperti Ultherapy PRIME atau BBL HERO?",
+        "answer": "Diagnosis yang tepat sebelum tindakan membantu mengurangi risiko komplikasi seperti memburuknya melasma akibat panas dari terapi cahaya yang kurang sesuai, hilangnya volume secara tidak merata akibat tindakan berlebihan pada lapisan lemak tipis, atau luputnya ruam kulit yang mendasari keluhan sebelum terapi laser."
+      },
+      {
+        "question": "Apakah semua konsultasi dan tindakan di BOMÉ diawasi oleh dokter spesialis kulit dan kelamin bersertifikat?",
+        "answer": "Ya. dr. Hyun-jung Kwon, M.D. dan dr. Soo-yi Choi, M.D. merupakan dokter spesialis dermatologi bersertifikat nasional serta anggota penuh Korean Dermatological Association dan Association of Korean Dermatologists. Keduanya mengawasi proses diagnosis dan pengaturan energi."
+      }
+    ]
+  },
+  "treatmentsPage": {
+    "title": "Pemilihan perawatan berdasarkan kedalaman jaringan",
+    "lead": "{count} pilihan sistem medis dan skin booster disesuaikan dengan lapisan wajah yang dijangkau. Rencana Anda baru ditetapkan setelah pemeriksaan kulit secara langsung oleh dr. Hyun-jung Kwon atau dr. Soo-yi Choi, keduanya dokter spesialis kulit dan kelamin bersertifikat.",
+    "feesLink": "Lihat daftar tarif internasional (KRW, termasuk PPN)",
+    "directoryAria": "Daftar perawatan",
+    "depthTitle": "Mulai dari lapisan jaringan",
+    "medicalCareTitle": "Layanan dermatologi medis lainnya",
+    "medicalCareLead": "Dokter spesialis kulit dan kelamin bersertifikat memeriksa dan menangani lesi, kebutuhan suntikan, jerawat meradang, serta kulit dalam masa pemulihan.",
+    "viewProtocolCta": "Lihat protokol {name}"
+  },
+  "treatmentDetail": {
+    "breadcrumbRoot": "Perawatan",
+    "allDevicesLabel": "Semua {count} perawatan",
+    "session": "Sesi",
+    "downtime": "Masa pemulihan",
+    "comfort": "Kenyamanan",
+    "recommendedCycle": "Siklus yang dianjurkan",
+    "askAbout": "Tanyakan tentang {name}",
+    "reviewedByPrefix": "Ditinjau secara medis oleh",
+    "lastReviewedPrefix": "Terakhir ditinjau",
+    "overviewTitle": "Peran klinis dan indikasi",
+    "timelineTitle": "Perubahan yang dapat diharapkan dari waktu ke waktu",
+    "specTitle": "Kedalaman dan spesifikasi aplikator",
+    "specHeaders": {
+      "tip": "Ujung aplikator atau mode",
+      "layer": "Lapisan sasaran",
+      "spec": "Spesifikasi",
+      "purpose": "Tujuan"
+    },
+    "feesTitle": "Tarif internasional yang dipublikasikan",
+    "feesLead": "Semua tarif dalam won Korea (KRW) sudah termasuk PPN 10%. Jumlah tembakan, dosis, dan rencana kombinasi dikonfirmasi secara tertulis setelah pemeriksaan.",
+    "feeHeaders": {
+      "option": "Pilihan",
+      "unit": "Unit / Cakupan",
+      "fee": "Tarif (KRW, termasuk PPN)"
+    },
+    "viewFullFeesLink": "Lihat daftar lengkap tarif internasional",
+    "candidacyTitle": "Kesesuaian perawatan dan alasan penundaan",
+    "idealForTitle": "Siapa yang paling mungkin memperoleh manfaat",
+    "deferTitle": "Kapan BOMÉ menyesuaikan atau menunda tindakan",
+    "protocolTitle": "Urutan kunjungan",
+    "noteTitle": "Catatan dari {two}dokter spesialis kulit dan kelamin bersertifikat kami",
+    "twoWord": "kedua ",
+    "evidenceTitle": "Bukti klinis dan keamanan",
+    "sourcesTitle": "Sumber rujukan",
+    "aftercareTitle": "Perawatan setelah tindakan",
+    "faqTitle": "Pertanyaan",
+    "pairedTitle": "Perawatan pendamping",
+    "pairedLead": "Bila {name} perlu dipadukan dengan perawatan lain, metode pendamping dapat menyasar kedalaman jaringan yang berbeda, memperbaiki kualitas kulit, atau mendukung pemantauan 3D terstandar.",
+    "exploreAllLink": "Jelajahi semua perawatan",
+    "anatomy": {
+      "title": "Kaitan kedalaman ultrasonografi dengan lapisan wajah",
+      "lead": "Pilih kedalaman untuk menampilkan bidang fokus pada penampang. Dokter memastikan kedalaman sebenarnya melalui pencitraan langsung sebelum setiap lintasan.",
+      "tablistAria": "Kedalaman fokus",
+      "caption": "Ilustrasi penampang dan ekogram. Ketebalan jaringan, energi, dan jumlah garis berbeda menurut pasien dan area wajah.",
+      "resumeTour": "Lanjutkan tur otomatis",
+      "playMotion": "Putar animasi",
+      "pauseMotion": "Jeda animasi",
+      "statusPaused": "Dijeda",
+      "statusAutoTour": "Tur otomatis",
+      "statusSelected": "Kedalaman terpilih",
+      "statusOf": "dari",
+      "rows": {
+        "transducer": "Transduser",
+        "target": "Sasaran",
+        "rationale": "Pentingnya kedalaman",
+        "typicalZone": "Area umum",
+        "sensation": "Sensasi yang mungkin Anda rasakan"
+      },
+      "console": {
+        "badge": "Tampilan Langsung DeepSEE™",
+        "transducer": "Transduser",
+        "diagnosticScan": "Pemindaian diagnostik",
+        "imagingRange": "Rentang pencitraan",
+        "frequency": "Frekuensi",
+        "energy": "Energi",
+        "sampleEnergy": "Contoh energi",
+        "imagingOnly": "Hanya pencitraan"
+      }
+    }
+  },
+  "pricingPage": {
+    "heroTitle": "Daftar tarif internasional",
+    "heroLead": "Tarif standar bagi pasien internasional di BOMÉ Dermatologic Clinic, Gangnam, Seoul tercantum dalam won Korea (KRW) termasuk PPN 10%. Rencana akhir dan jumlah tembakan baru dikonfirmasi secara tertulis setelah pemeriksaan langsung.",
+    "heroAlt": "Ruang resepsionis BOMÉ Dermatologic Clinic di Apgujeong, Gangnam, Seoul",
+    "requestEstimateCta": "Minta perkiraan biaya tertulis",
+    "markdownTableLink": "Tabel tarif dalam teks biasa (.md)",
+    "summaryTitle": "Berapa biaya perawatan di BOMÉ bagi pasien internasional?",
+    "reviewedByPrefix": "Ditinjau secara medis oleh",
+    "effectivePrefix": "Berlaku sejak",
+    "lastUpdatedPrefix": "Terakhir diperbarui",
+    "summaryAnswer": "BOMÉ memublikasikan {count} tarif standar internasional dalam won Korea (KRW) termasuk PPN 10%. Tarif Ultherapy PRIME mulai dari KRW 400,000 (100 tembakan) dan KRW 2,000,000 (600 tembakan). Tarif Thermage FLX sebesar KRW 2,500,000 (600 tembakan) dan Laetigen Eye sebesar KRW 250,000 (1 cc).",
+    "facts": [
+      {
+        "label": "Mata uang dan pajak",
+        "value": "Won Korea (KRW), termasuk PPN 10%"
+      },
+      {
+        "label": "Tarif berlaku sejak",
+        "value": "{effective} (diperbarui {updated})"
+      },
+      {
+        "label": "Layanan yang tercantum",
+        "value": "{count} tindakan standar dalam {categories} kategori"
+      },
+      {
+        "label": "Konfirmasi",
+        "value": "Perkiraan biaya tertulis dalam KRW diberikan setelah diagnosis melalui pemeriksaan langsung"
+      }
+    ],
+    "directoryAria": "Tarif internasional yang dipublikasikan",
+    "filterAria": "Saring tarif menurut kategori",
+    "allCategories": "Semua",
+    "searchLabel": "Cari perawatan",
+    "searchPlaceholder": "misalnya Ultherapy, Rejuran, Laetigen",
+    "showingLine": "Menampilkan {visible} dari {total} tarif internasional (KRW, termasuk PPN 10%).",
+    "emptyTitle": "Tidak ada perawatan yang cocok dengan \"{query}\".",
+    "emptyHint": "Coba kata kunci yang lebih singkat atau hapus pencarian untuk melihat semua {total} tarif standar internasional.",
+    "resetFilter": "Atur ulang filter",
+    "tableHeaders": {
+      "procedure": "Tindakan",
+      "unit": "Unit / Cakupan",
+      "fee": "Tarif (KRW, termasuk PPN 10%)",
+      "inquiry": "Pertanyaan"
+    },
+    "inquireAction": "Tanyakan",
+    "policyTitle": "Diagnosis terlebih dahulu, rincian biaya tertulis sebelum tindakan",
+    "policyLead": "Kebutuhan setiap wajah berbeda meskipun satuan tarifnya sama. Jumlah tembakan, volume filler, dan lokasi penyuntikan skin booster baru ditentukan setelah dokter spesialis kulit dan kelamin bersertifikat memeriksa ketebalan kulit, gerakan wajah, dan riwayat kesehatan.",
+    "policyBody": "Untuk tindakan yang bergantung pada jumlah lesi atau protokol individual, termasuk pengangkatan lesi dengan laser CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine, dan HydraFacial MD, rincian biaya diberikan saat konsultasi.",
+    "askQuoteCta": "Tanyakan perkiraan biaya",
+    "browseTreatmentsLink": "Lihat semua perawatan",
+    "suiteAlt": "Ruang konsultasi dan perawatan privat di BOMÉ Dermatologic Clinic di Seoul",
+    "suiteCaption": "Ruang privat di lantai 5, A857 Tower, Pintu Keluar 4 Stasiun Apgujeong.",
+    "faqTitle": "Pertanyaan tentang tarif dan pembayaran",
+    "faqLead": "Jawaban atas pertanyaan umum pasien internasional yang merencanakan kunjungan ke Apgujeong, Gangnam-gu."
+  },
+  "journalPage": {
+    "introTitle": "Jurnal dari ruang konsultasi",
+    "introLead": "Kolom karya dokter spesialis kulit dan kelamin bersertifikat BOMÉ untuk pasien Korea, disajikan dalam terjemahan beserta judul asli setiap artikel.",
+    "entriesAria": "Artikel jurnal",
+    "filterAria": "Saring jurnal menurut kategori",
+    "filters": {
+      "all": "Semua",
+      "doctor-column": "Kolom Dokter",
+      "medical-column": "Kolom Medis",
+      "device-science": "Teknologi Alat Medis",
+      "barrier-recovery": "Sawar Kulit dan Pemulihan",
+      "clinic-updates": "Kabar Klinik"
+    },
+    "showingPlural": "Menampilkan {count} artikel",
+    "showingSingular": "Menampilkan 1 artikel",
+    "emptyNotice": "Belum ada artikel dalam kategori ini. Artikel akan ditambahkan pada sinkronisasi berikutnya.",
+    "doctorColumnTag": "Kolom Dokter · ",
+    "syncPanel": {
+      "title": "Proses penerbitan kolom berbahasa Korea di halaman ini",
+      "intro": "Dokter kami menulis untuk pasien dalam bahasa Korea. Sistem sinkronisasi mengumpulkan kolom baru untuk diterjemahkan. Setiap artikel baru diterbitkan setelah ditinjau secara medis.",
+      "dailyLabel": "Kolom Dokter Harian",
+      "dailyTextBefore": "Proses otomatis harian membaca ",
+      "dailyTextAfter": " dan memasukkan satu Kolom Dokter pilihan ke antrean {cadence}.",
+      "lastSynced": "Sinkronisasi terakhir",
+      "pipeline": "Alur pemrosesan",
+      "sourcesCaption": "Sumber jurnal yang dikonfigurasi",
+      "sourceCol": "Sumber",
+      "typeCol": "Jenis",
+      "statusCol": "Status",
+      "runLocally": "Jalankan secara lokal dengan"
+    },
+    "article": {
+      "breadcrumbJournal": "Jurnal",
+      "reviewedBy": "Ditinjau oleh",
+      "writtenBy": "Ditulis oleh",
+      "published": "Diterbitkan",
+      "readingTime": "Waktu baca",
+      "inShort": "Ringkasan",
+      "originalColumn": "Kolom asli:",
+      "syncedPrefix": "Tersinkronisasi",
+      "summaryTitle": "Ringkasan klinis 30 detik",
+      "questionsCovered": "Pertanyaan yang dibahas",
+      "faqTitle": "Pertanyaan umum",
+      "disclaimer": "Ditinjau secara medis oleh {name}, {credentials}. Kolom ini berisi informasi umum dan tidak menggantikan diagnosis melalui pemeriksaan langsung.",
+      "topicsPrefix": "Topik:",
+      "relatedTitle": "Perawatan yang dibahas",
+      "keepReadingTitle": "Baca selengkapnya"
+    }
+  },
+  "visitPage": {
+    "introTitle": "Lokasi BOMÉ di Apgujeong",
+    "introAlt": "Koridor gipsum melengkung di dalam BOMÉ Dermatologic Clinic",
+    "feesLink": "Daftar tarif internasional (KRW, termasuk PPN)",
+    "whereTitle": "Alamat dan akses",
+    "bySubway": "Dengan kereta bawah tanah",
+    "byCar": "Dengan mobil",
+    "phone": "Telepon",
+    "naverMap": "Buka di Naver Map",
+    "kakaoMap": "Buka di Kakao Map",
+    "signageAlt": "Lambang BO/ME bercahaya di pintu masuk klinik",
+    "signageCaption": "Cari lambang bercahaya di dinding melengkung.",
+    "hoursTitle": "Jam layanan",
+    "timezone": "Waktu Standar Korea (UTC+9)",
+    "hoursCaption": "Jam buka klinik",
+    "bookTitle": "Tiga cara membuat janji",
+    "bookLead": "Pilih saluran yang paling sesuai untuk Anda. Rencana perawatan baru dikonfirmasi setelah dokter spesialis kulit dan kelamin bersertifikat kami menetapkan diagnosis di klinik.",
+    "kakaoTitle": "KakaoTalk",
+    "kakaoBody": "Kirim pesan melalui kanal klinik dengan mencantumkan tanggal kunjungan dan keluhan yang ingin diperiksa.",
+    "kakaoCta": "Buka kanal KakaoTalk",
+    "naverTitle": "Naver Reservation",
+    "naverBody": "Pilih waktu konsultasi yang tersedia langsung di kalender reservasi Naver.",
+    "naverCta": "Buat janji di Naver",
+    "onlineTitle": "Pertanyaan daring",
+    "onlineBody": "Siapkan pesan singkat di sini dan kirim melalui saluran pilihan Anda.",
+    "onlineCta": "Tulis pertanyaan",
+    "faqTitle": "Sebelum kunjungan pertama Anda"
+  }
+}

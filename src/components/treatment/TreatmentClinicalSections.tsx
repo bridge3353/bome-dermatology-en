@@ -1,12 +1,14 @@
 import Link from 'next/link';
+import { localizedPath, type LocaleCode } from '@/i18n/locales';
+import { getPricingForTreatmentLocalized, getUi } from '@/lib/i18nData';
 import type { TreatmentDevice } from '@/types/clinic';
-import { formatKrw, getPricingForTreatment } from '@/data/pricing';
+import { formatKrw } from '@/data/pricing';
 import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from '@/components/MotionReveal';
 import MechanismMotionMedia from './MechanismMotionMedia';
 import { raisedClass, toneClass, uniqueParagraphs, type Tone } from './tone';
 
-type Section = { device: TreatmentDevice; tone: Tone };
+type Section = { device: TreatmentDevice; tone: Tone; locale?: LocaleCode };
 
 /** Dark chapter: how the energy works, the acoustic diagram when there is one, and what sets it apart. */
 export function MechanismChapter({ device }: { device: TreatmentDevice }) {
@@ -83,9 +85,14 @@ export function MechanismChapter({ device }: { device: TreatmentDevice }) {
   );
 }
 
-/** Clinical role: overview prose left; indications and, when present, the expected timeline right. */
-export function OverviewSection({ device, tone }: Section) {
-  const paragraphs = uniqueParagraphs(device.overview, [device.headlineSummary, device.mechanismDescription, device.specialistNote]);
+/** Clinical role: overview prose left; indications and expected timeline right. */
+export function OverviewSection({ device, tone, locale = 'en' }: Section) {
+  const td = getUi(locale).treatmentDetail;
+  const paragraphs = uniqueParagraphs(device.overview, [
+    device.headlineSummary,
+    device.mechanismDescription,
+    device.specialistNote,
+  ]);
   const stages = device.timelineStages ?? [];
 
   return (
@@ -93,7 +100,7 @@ export function OverviewSection({ device, tone }: Section) {
       <div className="page-grid items-start gap-y-14">
         <MotionReveal className="col-span-4 md:col-span-12 lg:col-span-5">
           <h2 id="overview-title" className="text-h2">
-            Clinical role and indications
+            {td.overviewTitle}
           </h2>
           {paragraphs.map((p) => (
             <p key={p.slice(0, 48)} className="mt-6 max-w-prose text-body text-muted">
@@ -114,7 +121,7 @@ export function OverviewSection({ device, tone }: Section) {
 
           {stages.length > 0 ? (
             <div className="mt-24">
-              <h3 className="text-h3">What to expect over time</h3>
+              <h3 className="text-h3">{td.timelineTitle}</h3>
               <MotionReveal as="ol" stagger className="mt-6 grid list-none gap-5 sm:grid-cols-2">
                 {stages.map((s) => (
                   <li key={s.phase} className={`${raisedClass(tone)} p-6`}>
@@ -133,14 +140,16 @@ export function OverviewSection({ device, tone }: Section) {
 }
 
 /** Specification table, then the cross-modality comparison when the device has one. */
-export function SpecificationSection({ device, tone }: Section) {
+export function SpecificationSection({ device, tone, locale = 'en' }: Section) {
+  const td = getUi(locale).treatmentDetail;
   const cmp = device.comparison;
-  const fees = getPricingForTreatment(device.slug);
+  const fees = getPricingForTreatmentLocalized(locale, device.slug);
+
   return (
     <section className={`${toneClass[tone]} py-section`} aria-labelledby="spec-title">
       <div className="page-grid gap-y-10">
         <h2 id="spec-title" className="col-span-4 text-h2 md:col-span-12 lg:col-span-4">
-          Depth and tip specification
+          {td.specTitle}
         </h2>
         <MotionReveal className="col-span-4 md:col-span-12 lg:col-span-8">
           <div className="flex flex-col gap-4 md:hidden">
@@ -151,11 +160,11 @@ export function SpecificationSection({ device, tone }: Section) {
                 </p>
                 <dl className="mt-3 flex flex-col gap-2 text-small">
                   <div>
-                    <dt className="font-medium text-ink">Target layer</dt>
+                    <dt className="font-medium text-ink">{td.specHeaders.layer}</dt>
                     <dd className="text-muted">{s.targetLayer}</dd>
                   </div>
                   <div>
-                    <dt className="font-medium text-ink">Purpose</dt>
+                    <dt className="font-medium text-ink">{td.specHeaders.purpose}</dt>
                     <dd className="text-muted">{s.purpose}</dd>
                   </div>
                 </dl>
@@ -166,10 +175,10 @@ export function SpecificationSection({ device, tone }: Section) {
             <table data-ui="spec-table" className="w-full table-fixed text-small lg:table-auto">
               <thead>
                 <tr className="text-label text-muted">
-                  <th scope="col" className="break-words font-medium">Tip or mode</th>
-                  <th scope="col" className="break-words font-medium">Target layer</th>
-                  <th scope="col" className="break-words font-medium">Specification</th>
-                  <th scope="col" className="break-words font-medium">Purpose</th>
+                  <th scope="col" className="break-words font-medium">{td.specHeaders.tip}</th>
+                  <th scope="col" className="break-words font-medium">{td.specHeaders.layer}</th>
+                  <th scope="col" className="break-words font-medium">{td.specHeaders.spec}</th>
+                  <th scope="col" className="break-words font-medium">{td.specHeaders.purpose}</th>
                 </tr>
               </thead>
               <tbody>
@@ -215,7 +224,9 @@ export function SpecificationSection({ device, tone }: Section) {
               </div>
               <div className="hidden md:block" role="region" aria-labelledby="comparison-title" tabIndex={0}>
                 <table data-ui="spec-table" className="w-full table-fixed text-small lg:table-auto">
-                  {cmp.caption ? <caption className="caption-bottom pt-4 text-left text-small text-muted">{cmp.caption}</caption> : null}
+                  {cmp.caption ? (
+                    <caption className="caption-bottom pt-4 text-start text-small text-muted">{cmp.caption}</caption>
+                  ) : null}
                   <thead>
                     <tr className="text-label text-muted">
                       {cmp.headers.map((h) => (
@@ -245,7 +256,9 @@ export function SpecificationSection({ device, tone }: Section) {
                 </table>
               </div>
             </MotionReveal>
-            <p className={`${raisedClass(tone)} col-span-4 p-6 text-lead text-ink md:col-span-12 lg:col-span-8`}>{cmp.bottomLine}</p>
+            <p className={`${raisedClass(tone)} col-span-4 p-6 text-lead text-ink md:col-span-12 lg:col-span-8`}>
+              {cmp.bottomLine}
+            </p>
           </>
         ) : null}
 
@@ -253,12 +266,9 @@ export function SpecificationSection({ device, tone }: Section) {
           <>
             <div className="col-span-4 mt-16 md:col-span-12 lg:col-span-8">
               <h2 id="treatment-fees-title" className="text-h3 md:text-h2">
-                Published international fees
+                {td.feesTitle}
               </h2>
-              <p className="mt-4 max-w-prose text-body text-muted">
-                All listed fees are in Korean Won (KRW) and include 10% VAT. Exact shot counts, dosing and combined plans
-                are confirmed in writing after examination.
-              </p>
+              <p className="mt-4 max-w-prose text-body text-muted">{td.feesLead}</p>
             </div>
             <MotionReveal className="col-span-4 md:col-span-12 lg:col-span-8">
               <div className="flex flex-col gap-4 md:hidden">
@@ -274,9 +284,9 @@ export function SpecificationSection({ device, tone }: Section) {
                 <table data-ui="spec-table" className="w-full text-small">
                   <thead>
                     <tr className="text-label text-muted">
-                      <th scope="col" className="font-medium">Option</th>
-                      <th scope="col" className="font-medium">Unit / Coverage</th>
-                      <th scope="col" className="pr-0 text-right font-medium">Fee (KRW, VAT incl.)</th>
+                      <th scope="col" className="font-medium">{td.feeHeaders.option}</th>
+                      <th scope="col" className="font-medium">{td.feeHeaders.unit}</th>
+                      <th scope="col" className="pe-0 text-end font-medium">{td.feeHeaders.fee}</th>
                     </tr>
                   </thead>
                   <tbody>
@@ -284,14 +294,14 @@ export function SpecificationSection({ device, tone }: Section) {
                       <tr key={fee.id}>
                         <th scope="row" className="font-medium text-ink">{fee.name}</th>
                         <td className="text-muted">{fee.unit}</td>
-                        <td className="tabular pr-0 text-right font-medium text-ink">{formatKrw(fee.priceKrw)}</td>
+                        <td className="tabular pe-0 text-end font-medium text-ink">{formatKrw(fee.priceKrw)}</td>
                       </tr>
                     ))}
                   </tbody>
                 </table>
               </div>
-              <Link href="/pricing/" className="link-quiet mt-6 inline-block text-small font-medium text-ink">
-                View full international fee schedule
+              <Link href={localizedPath(locale, '/pricing/')} className="link-quiet mt-6 inline-block text-small font-medium text-ink">
+                {td.viewFullFeesLink}
               </Link>
             </MotionReveal>
           </>
@@ -302,12 +312,13 @@ export function SpecificationSection({ device, tone }: Section) {
 }
 
 /** Candidacy (who benefits, when BOMÉ defers) above the visit sequence. */
-export function CandidacyProtocolSection({ device, tone }: Section) {
+export function CandidacyProtocolSection({ device, tone, locale = 'en' }: Section) {
+  const td = getUi(locale).treatmentDetail;
   const c = device.candidacy;
   const columns = c
     ? [
-        { id: 'ideal', title: 'Who benefits most', items: c.idealFor },
-        { id: 'defer', title: 'When BOMÉ modifies or defers', items: c.cautionOrDefer },
+        { id: 'ideal', title: td.idealForTitle, items: c.idealFor },
+        { id: 'defer', title: td.deferTitle, items: c.cautionOrDefer },
       ]
     : [];
 
@@ -317,7 +328,7 @@ export function CandidacyProtocolSection({ device, tone }: Section) {
         {c ? (
           <>
             <h2 id="candidacy-title" className="col-span-4 text-h2 md:col-span-12 lg:col-span-8">
-              Who it suits, and when we wait
+              {td.candidacyTitle}
             </h2>
             {columns.map((col) => (
               <MotionReveal key={col.id} className={`${raisedClass(tone)} col-span-4 p-7 md:col-span-6`}>
@@ -336,7 +347,7 @@ export function CandidacyProtocolSection({ device, tone }: Section) {
         ) : null}
 
         <h2 id="protocol-title" className={`col-span-4 text-h2 md:col-span-12 ${c ? 'mt-20' : ''}`}>
-          The visit, in order
+          {td.protocolTitle}
         </h2>
         <MotionReveal as="ol" stagger className="col-span-4 grid list-none gap-x-8 gap-y-10 sm:grid-cols-2 md:col-span-12 lg:grid-cols-4">
           {device.protocolSteps.map((step, i) => (

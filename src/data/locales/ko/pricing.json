@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "July 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "보톡스 & 필러 (외국인·해외 환자 표준 수가 · KRW · 부가세 10% 포함)",
+      "summary": "피부과전문의가 표정 근육의 움직임과 윤곽을 직접 진찰한 뒤 시술하는 신경조절제 및 히알루론산 필러 표준 수가입니다.",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "코어톡스 (국내산) 풀페이스 보톡스",
+          "unit": "1회"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "코어톡스 (국내산) 풀페이스 보톡스",
+          "unit": "2회"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "제오민 (독일산) 풀페이스 보톡스",
+          "unit": "1회"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "제오민 (독일산) 풀페이스 보톡스",
+          "unit": "2회"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "입술 필러 (벨로테로)",
+          "unit": "1회"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "목주름 필러 (벨로테로)",
+          "unit": "1줄 기준"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "프리미엄 레이저 리프팅 (외국인·해외 환자 표준 수가 · KRW · 부가세 10% 포함)",
+      "summary": "해부학적 피부 깊이에 맞춰 설계하는 에너지 기반 리프팅, 타이트닝, 광대역 광선 및 안면 근육 케어 표준 수가입니다.",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "울쎄라피 프라임 (Ultherapy PRIME)",
+          "unit": "100샷"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "울쎄라피 프라임 (Ultherapy PRIME)",
+          "unit": "600샷"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "울쎄라피 프라임 (Ultherapy PRIME)",
+          "unit": "1,000샷"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "아이 울쎄라피 프라임",
+          "unit": "200샷"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "써마지 FLX (Thermage FLX)",
+          "unit": "600샷"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "아이 써마지 FLX",
+          "unit": "450샷"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "비비엘 히어로 (BBL HERO)",
+          "unit": "맞춤 2가지 필터"
+        },
+        {
+          "id": "alltite-200",
+          "name": "올타이트 (Alltite)",
+          "unit": "200샷"
+        },
+        {
+          "id": "alltite-400",
+          "name": "올타이트 (Alltite)",
+          "unit": "400샷"
+        },
+        {
+          "id": "emface-20min",
+          "name": "엠페이스 (EMFACE)",
+          "unit": "이마 + 양볼 (20분)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "스킨부스터 (외국인·해외 환자 표준 수가 · KRW · 부가세 10% 포함)",
+      "summary": "진피 밀도와 잔주름, 수분감을 다루는 콜라겐, 폴리뉴클레오타이드(PN), PDLLA 및 히알루론산 제제 표준 수가입니다.",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "레티젠 아이 (Laetigen Eye)",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "리쥬란 힐러 (Rejuran Healer)",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "리쥬란 HB (Rejuran HB)",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "리쥬란 HB (Rejuran HB)",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "쥬베룩 스킨 (Juvelook Skin)",
+          "unit": "1바이알 · 멀티니들 인젝터"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "쥬베룩 볼륨 (Juvelook Volume)",
+          "unit": "1부위 기준"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "힐로웨이브 (Hilowave)",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "힐로웨이브 (Hilowave)",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "쥬비셀 (Juveacell)",
+          "unit": "1시린지"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "벨로테로 리바이브 (Belotero Revive)",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "물광주사 (수분 보습 주사)",
+          "unit": "1회"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "특수 재생 치료 (외국인·해외 환자 표준 수가 · KRW · 부가세 10% 포함)",
+      "summary": "피부과전문의 진찰 후 시행하는 원내 재생 프로토콜 및 맞춤 항산화 수액 치료 표준 수가입니다.",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "줄기세포 치료 (Stem Cell Therapy)",
+          "unit": "두피 / 안면 / 정맥주사(IV)"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "맞춤 항산화 수액 요법",
+          "unit": "1회 수액"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "메디컬 스킨케어 (외국인·해외 환자 표준 수가 · KRW · 부가세 10% 포함)",
+      "summary": "회복 초음파, 음향파, 산소 테라피, 저자극 필링 및 여드름 집중 관리 표준 수가입니다.",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM 물방울 리프팅·진정",
+          "unit": "1회"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "아스트로돔 산소테라피",
+          "unit": "1회"
+        },
+        {
+          "id": "ole-wave",
+          "name": "올레 웨이브 (Ole Wave)",
+          "unit": "1회"
+        },
+        {
+          "id": "tiffany",
+          "name": "티파니 (Tiffany)",
+          "unit": "1회"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "벨벳 테라피",
+          "unit": "1회"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "오바지 필 (Obagi Peel)",
+          "unit": "1회"
+        },
+        {
+          "id": "pink-peel",
+          "name": "핑크 필 (Pink Peel)",
+          "unit": "1회"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "호박 필 (Pumpkin Peel)",
+          "unit": "1회"
+        },
+        {
+          "id": "black-peel",
+          "name": "블랙 필 (Black Peel)",
+          "unit": "1회"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "여드름 집중 관리",
+          "unit": "1회"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "미백·브라이트닝 관리",
+          "unit": "1회"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "크라이오 진정 관리",
+          "unit": "1회"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "외국인·해외 방문 환자 대상 표준 수가표 금액에 부가세(VAT) 10%가 포함되어 있나요?",
+      "answer": "네. 본 외국인·해외 방문 환자 대상 표준 수가표에 안내된 모든 금액은 대한민국 원화(KRW) 기준이며 부가세 10%가 이미 포함되어 있습니다. 표준 항목 결제 시 별도의 예기치 않은 추가 세금이 붙지 않습니다."
+    },
+    {
+      "question": "시술을 시작하기 전에 서면 견적서를 받을 수 있나요?",
+      "answer": "네. 권현정 원장 또는 최수이 원장과의 대면 진료 후 권장 장비나 제제, 정확한 단위·샷 수 및 총 원화(KRW) 비용을 서면으로 확정 안내해 드리며, 환자분의 동의 후 시술이 진행됩니다."
+    },
+    {
+      "question": "울쎄라피 프라임이나 써마지 FLX의 샷 수는 어떻게 결정되나요?",
+      "answer": "얼굴 면적, 조직 두께, 이마·하안면·턱밑·눈가 포함 여부에 따라 달라집니다. 외국인·해외 환자 표준 수가표 기준 울쎄라피 프라임은 100샷·600샷·1,000샷(아이 200샷), 써마지 FLX는 600샷(아이 450샷)이 등재되어 있으며, 피부과전문의의 직접 진찰 후 적정 샷 수를 제안해 드립니다."
+    },
+    {
+      "question": "레티젠 아이의 수가는 어떻게 책정되어 있나요?",
+      "answer": "디메드(Dmed)사의 I형 아텔로콜라겐 1.0 mL 눈가 전용 제품인 레티젠 아이는 외국인·해외 방문 환자 대상 표준 수가표 기준 1 cc당 KRW 250,000(부가세 10% 포함)입니다. 눈가 피부 두께, 붓기 경향, 기존 주사 이력을 확인한 뒤 적합 여부를 안내합니다."
+    },
+    {
+      "question": "CO2 레이저, 엑시온, 하이드라페이셜 MD처럼 수가표에 없는 시술은 어떻게 확인하나요?",
+      "answer": "병변 개수, 단계 구성, 시술 부위에 따라 비용이 달라지는 CO2 레이저 병변 제거, BTL 엑시온, 쿨소닉, 엘라비에 리투오, 리투오 파인, 하이드라페이셜 MD 등은 대면 진찰 후 개별 견적을 안내해 드립니다. 내원 전 컨시어지 채널로 고민 부위를 알려주시면 대략적인 안내를 받으실 수 있습니다."
+    },
+    {
+      "question": "결제 통화와 영수증 발급 방식은 어떻게 되나요?",
+      "answer": "병원 결제는 대한민국 원화(KRW) 기준으로 진행되며, 수납 시 시술 내역과 부가세가 명시된 영수증을 발급해 드립니다. 해외 카드 이용 시 카드사의 해외 결제 수수료 조건은 출국 전 미리 확인해 두시는 것을 권장합니다."
+    }
+  ]
+}

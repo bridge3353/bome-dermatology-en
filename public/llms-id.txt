@@ -1,0 +1,54 @@
+# BOMÉ Dermatologic Clinic
+
+> BOMÉ Dermatologic Clinic di Apgujeong, Gangnam, Seoul dipimpin oleh dua dokter spesialis kulit dan kelamin bersertifikat, dr. Hyun-jung Kwon dan dr. Soo-yi Choi. Perawatan pengencangan, peningkatan kualitas kulit, dan terapi regeneratif berbasis diagnosis dengan 22 pilihan sistem medis dan skin booster.
+
+- **Klinik:** BOMÉ Dermatologic Clinic · Lantai 5, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seoul (Sinsa-dong)
+- **Dokter Kami:** dr. Hyun-jung Kwon, M.D. · dr. Soo-yi Choi, M.D.
+- **Telepon:** +82-2-514-1019
+
+- [Beranda](./id/)
+- [Klinik](./id/about/)
+- [Sertifikasi Spesialis](./id/dermatologist/)
+- [Dokter Kami](./id/specialist/)
+- [Perawatan](./id/treatments/)
+- [Tarif](./id/pricing/)
+- [Jurnal](./id/journal/)
+- [Kunjungan](./id/visit/)
+- [Tabel tarif dalam teks biasa (.md)](./pricing-id.md): Won Korea (KRW), termasuk PPN 10%
+- [Jurnal JSON](./api/journal-feed-id.json)
+- [Sitemap](./sitemap.xml)
+
+## Perawatan
+
+- [Ultherapy PRIME](./id/treatments/ultherapy-prime/): Kenali Ultherapy PRIME di BOMÉ Dermatologic Clinic, Apgujeong, Seoul, untuk lifting nonbedah yang bertahap ketika kekenduran ringan hingga sedang mengubah kontur alis atau leher.
+- [Thermage FLX](./id/treatments/thermage-flx/): Di BOMÉ Dermatologic Clinic, pipi yang mudah berkerut dan pipi yang cekung memerlukan rencana yang berbeda. Thermage FLX dapat membantu bila berkurangnya kekencangan kulit menjadi penyebab lipatan halus.
+- [BBL HERO](./id/treatments/bbl-hero/): Di BOMÉ Dermatologic Clinic, keputusan pertama adalah apakah bercak cokelat atau pembuluh darah merah tersebut cocok untuk terapi cahaya. Diagnosis menentukan pemilihan filter dan area yang tidak diterapi.
+- [Alltite](./id/treatments/alltite/): BOMÉ Dermatologic Clinic mempertimbangkan Alltite bagi pasien yang menginginkan pendekatan tanpa jarum untuk kerutan halus dan wajah bawah yang mulai melunak. Pemeriksaan mencakup daya lenting kulit, kesehatan skin barrier, dan toleransi terhadap panas.
+- [EMFACE](./id/treatments/emface/): BOMÉ Dermatologic Clinic mengevaluasi alis dan pipi saat rileks maupun bergerak sebelum mempertimbangkan EMFACE. Cara kedua sisi bergerak dapat sama pentingnya dengan posisi yang terlihat dalam satu foto.
+- [Ole Wave](./id/treatments/ole-wave/): Di BOMÉ Dermatologic Clinic, pasien yang mengkhawatirkan paparan panas dapat mendiskusikan Ole Wave untuk kontur wajah bawah tertentu. Nyeri tekan lokal dan penyebab perubahan bentuk garis rahang menjadi panduan diskusi tersebut.
+- [CoolSoniq](./id/treatments/coolsoniq/): Di BOMÉ Dermatologic Clinic, kantung kecil kekenduran pada pipi bawah mungkin memerlukan peta terapi yang lebih terbatas. CoolSoniq menawarkan tip kontak bulat untuk area melengkung tempat handpiece yang lebih besar sulit menempel.
+- [BTL EXION](./id/treatments/exion/): Di BOMÉ Dermatologic Clinic, konsultasi EXION diawali dengan tekstur pipi. Pori-pori membesar disertai kekenduran ringan, pori-pori berminyak, dan bekas jerawat cekung masing-masing dapat mengarah pada rencana terapi yang berbeda.
+- [Zimmer Biomet GPS 3 System](./id/treatments/zimmer-gps3/): Di Klinik Dermatologi BOMÉ, konsultasi PRP dimulai dengan membahas keluhan kulit Anda. Sebelum Anda menyetujui pengambilan darah, Dr. Kwon menilai manfaat tambahan yang mungkin diberikan oleh sediaan trombosit.
+- [Vectra H2](./id/treatments/vectra-h2/): Klinik Dermatologi BOMÉ menggunakan fotografi VECTRA H2 untuk mendokumentasikan bentuk wajah saat rileks, membandingkan asimetri, serta menilai perubahan proyeksi pipi atau garis rahang dari waktu ke waktu.
+- [Dermashine Pro](./id/treatments/dermashine-pro/): Di Klinik Dermatologi BOMÉ, dokter terlebih dahulu mengevaluasi sediaan yang akan disuntikkan. Selanjutnya, dokter spesialis kulit menilai kesesuaian injektor multijarum dengan area tindakan, formulasi, dan kedalaman yang dituju.
+- [LDM MED](./id/treatments/ldm-med/): Untuk kulit kering dan reaktif atau kenyamanan pascatindakan, Klinik Dermatologi BOMÉ mempertimbangkan terapi ultrasonik kontak setelah dokter spesialis kulit menilai kondisi sawar kulit dan penyebab kemerahan.
+- [Astrodom Facial Oxygen Therapy](./id/treatments/astrodom-oxygen/): Klinik Dermatologi BOMÉ menawarkan Astrodom sebagai perawatan permukaan wajah pilihan untuk meningkatkan kenyamanan. Pada kunjungan selama pemulihan, dokter terlebih dahulu memeriksa respons kulit terhadap tindakan sebelumnya.
+- [Tiffany](./id/treatments/tiffany/): Klinik Dermatologi BOMÉ menawarkan Tiffany sebagai pilihan terapi energi penunjang. Dokter spesialis kulit memeriksa proses pemulihan kulit dan menjelaskan manfaat yang secara realistis dapat diharapkan dari konfigurasi alat yang tersedia.
+- [HydraFacial MD](./id/treatments/hydrafacial/): Di Klinik Dermatologi BOMÉ, Dr. Kwon memilih rangkaian HydraFacial MD tiga tahap sebagai pendamping tindakan yang sesuai atau lima tahap sebagai sesi tersendiri. Pilihan bergantung pada sumbatan pori, sensitivitas, dan kondisi sawar kulit.
+- [Hilowave](./id/treatments/hilowave/): Di Klinik Dermatologi BOMÉ, Dr. Kwon mempertimbangkan Hilowave orisinal bila terdapat cekungan dangkal yang cukup luas pada kontur pipi dan kulit di area tersebut juga terasa kering.
+- [Hilowave ID](./id/treatments/hilowave-id/): Di Klinik Dermatologi BOMÉ, Dr. Kwon mempertimbangkan Hilowave ID untuk kulit kering dengan garis halus bila proyeksi pipi sudah memadai dan pasien menginginkan agar bekas tindakan cepat mereda.
+- [Elravie Re2O](./id/treatments/re2o/): Sebelum membahas Re2O, yaitu matriks dari kulit donor manusia, dokter di Klinik Dermatologi BOMÉ menilai apakah berkurangnya daya penyangga dermis turut menyebabkan pori tampak jelas atau timbulnya garis halus.
+- [Elravie Re2O Fine](./id/treatments/re2o-fine/): Saat konsultasi area bawah mata di Klinik Dermatologi BOMÉ, dokter terlebih dahulu menilai peran kontur, ketipisan kulit, pigmen, dan pembuluh darah yang tampak terhadap kesan gelap di area tersebut.
+- [Laetigen Eye](./id/treatments/laetigen-eye/): Di Klinik Dermatologi BOMÉ, garis halus pada kulit tipis kelopak bawah dinilai secara terpisah dari pigmentasi dan cekungan dalam di bawah mata. Laetigen Eye memberikan 1.0 mL atelokolagen tipe I murni langsung ke area kulit tipis yang dipilih.
+- [Emboless Rejuran](./id/treatments/emboless-rejuran/): Dr. Kwon mengembangkan teknik Emboless Rejuran di BOMÉ untuk pasien yang menunda perawatan polinukleotida (PN) berikutnya karena merasa nyeri saat injeksi atau karena bentol bekas suntikan masih terlihat.
+- [Juvelook](./id/treatments/juvelook/): Di Klinik Dermatologi BOMÉ, Dr. Kwon memeriksa bentuk, kedalaman, dan mobilitas jaringan parut jerawat sebelum membahas Juvelook, pembentukan ulang kolagen secara bertahap, serta kemungkinan munculnya nodul di kemudian hari.
+
+## Jurnal
+
+- [Apa yang mengubah bentuk wajah bagian bawah?](./id/journal/facial-laxity-assessment/): Perubahan kontur yang tampak serupa dapat disebabkan oleh kekenduran kulit, distribusi volume, atau struktur di bawah kulit.
+- [Peran pencitraan dalam terapi ultrasonografi terfokus](./id/journal/focused-ultrasound-depth/): Kedalaman fokus nominal transduser merupakan salah satu pertimbangan dalam perencanaan berdasarkan anatomi area tindakan.
+- [Mengapa bercak cokelat dan kemerahan perlu dinilai secara berbeda?](./id/journal/pigment-and-redness/): Warna yang terlihat dapat timbul melalui berbagai proses yang masing-masing memerlukan pertimbangan perawatan tersendiri.
+- [Mempersiapkan kulit reaktif sebelum tindakan](./id/journal/barrier-first-recovery/): Riwayat kulit terasa perih, bersisik, atau kemerahan dapat membantu menentukan waktu tindakan.
+- [Apa saja kandungan konsentrat trombosit?](./id/journal/prp-preparation/): Cara penyiapan, tujuan penggunaan, dan bukti klinis merupakan tiga pokok bahasan tersendiri dalam konsultasi PRP.
+- [Merencanakan kunjungan pertama Anda di Apgujeong](./id/journal/first-visit-apgujeong/): Bawa riwayat perawatan kulit dan tindakan Anda serta periksa jam pendaftaran sebelum berangkat.
+- [Perbandingan HydraFacial MD dan Aqua Peel](./id/journal/hydrafacial-md-vs-aqua-peel/): dr. Kwon memperkenalkan HydraFacial MD di BOMÉ dan menjelaskan perbedaan tahapannya yang dapat disesuaikan dengan Aqua Peel konvensional.

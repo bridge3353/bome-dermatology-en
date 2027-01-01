@@ -1,12 +1,8 @@
-import { CLINIC_PROFILE } from '@/data/clinic';
+import type { LocaleCode } from '@/i18n/locales';
+import { getClinicData, getUi } from '@/lib/i18nData';
 import { withBasePath } from '@/lib/assetPath';
 import MotionReveal from './MotionReveal';
 
-/**
- * Photographs placed like prints on a gallery wall: each at its own size, every edge on a
- * column line, offsets taken from a small set. On phones the unevenness survives as
- * alternating widths instead of a full-width stack.
- */
 const LANDSCAPE = [
   'md:col-span-6 md:col-start-7',
   'md:col-span-7 md:col-start-1',
@@ -19,18 +15,24 @@ const PORTRAIT = [
   'md:col-span-4 md:col-start-1',
   'md:col-span-3 md:col-start-6 md:mt-16',
 ];
-const MOBILE = ['w-full', 'w-[72%]', 'ml-auto w-[60%]'];
+const MOBILE = ['w-full', 'w-[72%]', 'ms-auto w-[60%]'];
 
 export default function ArchitecturalGallery({
-  title = 'Apgujeong, in plaster and light',
-  intro = 'Limestone tones, bronze signage and the winged relief that carries the BO/ME emblem. The rooms were built to slow a visit down.',
+  locale = 'en',
+  title,
+  intro,
   limit = 7,
 }: {
+  locale?: LocaleCode;
   title?: string;
   intro?: string;
   limit?: number;
 }) {
-  const spaces = CLINIC_PROFILE.interiorSpaces.slice(0, limit);
+  const { clinic } = getClinicData(locale);
+  const ui = getUi(locale);
+  const heading = title ?? ui.home.gallery.homeTitle;
+  const subcopy = intro ?? ui.home.gallery.homeIntro;
+  const spaces = clinic.interiorSpaces.slice(0, limit);
   let l = 0;
   let p = 0;
 
@@ -39,9 +41,9 @@ export default function ArchitecturalGallery({
       <div className="page-grid gap-y-6">
         <MotionReveal className="col-span-4 md:col-span-5 md:col-start-3">
           <h2 id="gallery-title" className="text-h2">
-            {title}
+            {heading}
           </h2>
-          <p className="mt-6 max-w-[40ch] text-body text-muted">{intro}</p>
+          <p className="mt-6 max-w-[40ch] text-body text-muted">{subcopy}</p>
         </MotionReveal>
       </div>
 
@@ -52,7 +54,7 @@ export default function ArchitecturalGallery({
             <MotionReveal
               key={s.image}
               as="figure"
-              className={`col-span-4 ${MOBILE[i % MOBILE.length]} md:ml-0 md:w-auto ${placement}`}
+              className={`col-span-4 ${MOBILE[i % MOBILE.length]} md:ms-0 md:w-auto ${placement}`}
             >
               {i === 0 ? (
                 <video

@@ -1,3 +1,5 @@
+import { LOCALE_META, type LocaleCode } from '@/i18n/locales';
+
 /** Surface rhythm for treatment pages: adjacent bands always differ in tone. */
 export type Tone = 'bg' | 'surface' | 'field';
 
@@ -40,8 +42,14 @@ export function uniqueParagraphs(paragraphs: string[], shownElsewhere: (string |
   });
 }
 
-export function formatReviewDate(iso: string): string {
+export function formatReviewDate(iso: string, locale: LocaleCode = 'en'): string {
   const date = new Date(`${iso}T00:00:00Z`);
   if (Number.isNaN(date.getTime())) return iso;
-  return date.toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'UTC' });
+  const intl = LOCALE_META[locale]?.intlLocale ?? 'en-GB';
+  return date.toLocaleDateString(intl === 'en-US' ? 'en-GB' : intl, {
+    day: 'numeric',
+    month: 'long',
+    year: 'numeric',
+    timeZone: 'UTC',
+  });
 }

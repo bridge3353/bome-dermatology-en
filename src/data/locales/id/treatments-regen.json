@@ -1,0 +1,1912 @@
+{
+  "treatments": [
+    {
+      "slug": "hilowave",
+      "name": "Hilowave",
+      "shortTagline": "Asam hialuronat dengan dua bobot molekul untuk menyangga pipi secara lembut",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, Dr. Kwon mempertimbangkan Hilowave orisinal bila terdapat cekungan dangkal yang cukup luas pada kontur pipi dan kulit di area tersebut juga terasa kering.",
+      "editorialHeadline": "Hilowave untuk cekungan pipi tengah dan hidrasi kulit di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa perbedaan Hilowave orisinal dan Hilowave ID?",
+        "answer": "Hilowave orisinal merupakan gel asam hialuronat dengan derajat ikatan silang rendah. Dr. Kwon menggunakan kanula untuk memberikan penyangga ringan pada cekungan dangkal di bagian tengah pipi sekaligus meningkatkan hidrasi. Hilowave ID menggunakan molekul asam hialuronat yang lebih kecil dan diberikan dalam jumlah kecil di dermis superfisial. BOMÉ mempertimbangkan ID bila keluhan utama adalah kulit kering dan kontur pipi sudah seimbang.",
+        "quickFacts": [
+          {
+            "label": "Formulasi",
+            "value": "Asam hialuronat (HA) dengan dua molekul"
+          },
+          {
+            "label": "Kandungan HA",
+            "value": "48 mg per 2 mL"
+          },
+          {
+            "label": "Penghubungan silang",
+            "value": "Sekitar 0,7%"
+          },
+          {
+            "label": "Durasi yang diamati",
+            "value": "Sekitar 3–4 bulan, berdasarkan pengalaman Dr. Kwon"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah pemetaan pipi dan lekukan di sekitarnya",
+      "downtime": "Pembengkakan, nyeri, atau memar sementara",
+      "anesthesia": "Rencana kenyamanan lokal setelah pemeriksaan area penyuntikan",
+      "recommendedCycle": "Evaluasi hidrasi dan kontur sekitar 3–4 bulan",
+      "overview": [
+        "Lekukan dangkal di bagian depan pipi sering terlihat berbeda di bawah cahaya overhead dan di siang hari. Membandingkan kontur saat istirahat dan saat tersenyum membantu menentukan apakah dukungan lembut kemungkinan akan mengubah transisi yang Anda perhatikan.",
+        "Dr. Kwon lebih memilih penggunaan jarum suntik untuk menyebarkan gel melalui lapisan jaringan lunak yang dipilih. Tujuannya adalah transisi yang lembut di area yang luas. Kerutan yang sempit, hilangnya proyeksi yang signifikan, atau kecenderungan untuk menahan cairan mungkin memerlukan pendekatan yang berbeda.",
+        "Hidrasi dan bentuk dapat berubah dengan kecepatan yang berbeda. Saat pemeriksaan lanjutan, pertimbangkan bagaimana kulit terasa setelah dicuci, serta bagaimana tampilan pipi dalam kondisi pencahayaan yang sama. Jika hanya kekeringan yang tersisa, menambahkan lebih banyak gel ke dalam lekukan mungkin tidak diperlukan."
+      ],
+      "targetIndications": [
+        {
+          "title": "Lekukan di bagian depan pipi",
+          "description": "Periksa lekukan dangkal di bagian depan pipi."
+        },
+        {
+          "title": "Transisi yang tidak merata",
+          "description": "Periksa di mana perubahan kontur memantulkan cahaya."
+        },
+        {
+          "title": "Kekeringan dengan perubahan volume",
+          "description": "Pisahkan kekhawatiran tentang hidrasi dari kebutuhan akan dukungan."
+        },
+        {
+          "title": "Asimetri ringan",
+          "description": "Bandingkan kedua pipi saat istirahat dan saat ekspresi."
+        }
+      ],
+      "mechanismTitle": "Dukungan HA lembut di dalam rongga",
+      "mechanismSubtitle": "Penyerapan dan distribusi air di seluruh lapisan jaringan yang dipilih",
+      "mechanismDescription": "Asam hialuronat menarik air. Ikatan antar rantai HA membantu membentuk gel. BOMÉ menggambarkan Hilowave sebagai campuran dua berat molekul dengan sekitar 0,7% ikatan silang. Jumlah yang digunakan, distribusinya, dan jaringan di atasnya semuanya memengaruhi kontur yang terlihat.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Campuran HA",
+          "targetLayer": "Area dukungan yang direncanakan",
+          "spec": "48 mg HA per 2 mL",
+          "purpose": "Jelaskan formulasi secara independen dari jumlah yang Anda butuhkan."
+        },
+        {
+          "label": "Struktur gel",
+          "targetLayer": "Transisi pipi",
+          "spec": "Sekitar 0,7% ikatan silang",
+          "purpose": "Berikan dukungan lembut di mana perubahan kontur kecil sesuai."
+        },
+        {
+          "label": "Penempatan jarum",
+          "targetLayer": "Lapisan jaringan lunak yang dipilih",
+          "spec": "Dipetakan ke anatomi lokal",
+          "purpose": "Sebarkan gel di dalam rongga dan tepinya."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Perencanaan kontur yang halus",
+          "description": "Area perawatan dapat mengikuti tepi depresi yang luas."
+        },
+        {
+          "title": "Komponen hidrasi",
+          "description": "Gel yang mengikat air juga dapat cocok untuk kulit yang terasa kering di area yang sama."
+        },
+        {
+          "title": "Titik evaluasi yang jelas",
+          "description": "Pemeriksaan kontur lebih lanjut membantu menghindari penambahan gel saat terjadi pembengkakan."
+        }
+      ],
+      "comparison": {
+        "title": "Hilowave, Hilowave ID, atau Emboless Rejuran?",
+        "subtitle": "Mulailah dengan apa yang Anda perhatikan paling banyak ketika kulit bersih dan wajah dalam keadaan rileks.",
+        "headers": [
+          "Fitur",
+          "Hilowave",
+          "Hilowave ID",
+          "Rejuran tanpa embolisasi"
+        ],
+        "rows": [
+          [
+            "Bahan",
+            "HA dengan dua ukuran molekul",
+            "HA dengan berat molekul rendah",
+            "Polinukleotida"
+          ],
+          [
+            "Masalah utama",
+            "Bekas luka dangkal dengan kekeringan",
+            "Dehidrasi yang merata",
+            "Kekeringan atau sensitivitas yang berulang"
+          ],
+          [
+            "Pemberian",
+            "Kateter pada jaringan yang telah dipetakan",
+            "Deposisi injeksi dermal",
+            "Mikro-injektor bertekanan negatif"
+          ],
+          [
+            "Pemulihan yang terlihat",
+            "Pembengkakan atau memar",
+            "Bekas luka atau kemerahan kecil",
+            "Bekas tusukan atau benjolan"
+          ]
+        ],
+        "bottomLine": "Pilih formulasi asli hanya jika perubahan bentuk kecil dapat diterima. Diskusikan ID untuk hidrasi superfisial dan Rejuran ketika sensitivitas berulang memicu penilaian baris."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Rongga yang lebar dan dangkal",
+            "detail": "Perubahan halus di bagian depan pipi akan mengatasi kekhawatiran Anda."
+          },
+          {
+            "title": "Bentuk pipi yang terjaga",
+            "detail": "Anda ingin memuluskan tepi sambil mempertahankan proporsi Anda yang ada."
+          },
+          {
+            "title": "Dua kekhawatiran yang terkait",
+            "detail": "Area yang terasa kering juga kekurangan dukungan."
+          },
+          {
+            "title": "Waktu untuk peninjauan ulang",
+            "detail": "Anda dapat menunggu pembengkakan mereda sebelum menilai simetri."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Pembengkakan berulang",
+            "detail": "Tinjau pembengkakan atau retensi cairan di sekitar pipi sebelum menambahkan HA."
+          },
+          {
+            "title": "Riwayat penggunaan filler yang tidak pasti",
+            "detail": "Sebutkan nama produk sebelumnya, tanggal, dan lokasi, terutama jika ada benjolan yang tersisa."
+          },
+          {
+            "title": "Situs injeksi yang meradang",
+            "detail": "Biarkan infeksi atau ruam aktif sembuh sebelum pemasangan."
+          },
+          {
+            "title": "Kehilangan volume yang signifikan",
+            "detail": "Gel lembut mungkin memberikan proyeksi yang kurang dari yang Anda harapkan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Baseline",
+          "title": "Identifikasi area yang cekung",
+          "description": "Bandingkan tampilan saat istirahat dan saat tersenyum dalam kondisi pencahayaan yang konsisten."
+        },
+        {
+          "phase": "Hari perawatan",
+          "title": "Berikan waktu untuk pengisian awal",
+          "description": "Gel dan pembengkakan lokal keduanya memengaruhi tampilan langsung."
+        },
+        {
+          "phase": "Ketika pembengkakan mereda",
+          "title": "Periksa kembali transisi",
+          "description": "Bandingkan tepi yang telah di-treatment dengan area pipi di sekitarnya sebelum mempertimbangkan dukungan lebih lanjut."
+        },
+        {
+          "phase": "Sekitar bulan 3–4",
+          "title": "Tinjau keberlanjutan",
+          "description": "Diskusikan hidrasi dan kontur secara terpisah. Durasi individu bervariasi."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Tinjau penempatan sebelumnya",
+          "description": "Periksa produk filler sebelumnya, pola pembengkakan, dan reaksi samping."
+        },
+        {
+          "title": "Petakan area pipi",
+          "description": "Sepakati transisi mana yang akan diredam dan area mana yang akan dipertahankan."
+        },
+        {
+          "title": "Rencanakan akses dengan jarum",
+          "description": "Pilih bidang dan langkah-langkah kenyamanan lokal sesuai anatomi."
+        },
+        {
+          "title": "Periksa kondisi kulit dan kontur",
+          "description": "Evaluasi warna, ketidaknyamanan, dan simetri, serta jelaskan tanda-tanda peringatan yang mendesak."
+        }
+      ],
+      "specialistNote": "Dr. Kwon meninjau hidrasi dan kontur pipi sekitar tiga hingga empat bulan setelah perawatan.",
+      "postCare": [
+        {
+          "title": "Hindari tekanan",
+          "guidance": "Biarkan pipi dalam keadaan tenang dan hindari pijatan yang kuat kecuali diarahkan oleh dokter yang menangani."
+        },
+        {
+          "title": "Mulai kembali perawatan kulit secara perlahan",
+          "guidance": "Konfirmasi kapan memulai eksfoliasi dan menggunakan perlindungan matahari pada kulit yang sudah sembuh."
+        },
+        {
+          "title": "Laporkan adanya benjolan baru",
+          "guidance": "Hubungi BOMÉ mengenai asimetri yang berkepanjangan, rasa hangat, pembengkakan yang memburuk, atau benjolan yang terasa sakit."
+        },
+        {
+          "title": "Mengenali keadaan darurat",
+          "guidance": "Cari pertolongan medis segera untuk nyeri yang tidak biasa, kulit yang pucat atau bervariasi, perubahan penglihatan, atau kelemahan tiba-tiba."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Penempatan HA dapat menyebabkan pembengkakan, nyeri, memar, infeksi, atau nodul. Jarum tidak dapat menghilangkan risiko penyumbatan pembuluh darah, yang dapat melukai kulit atau menyebabkan kehilangan penglihatan permanen.",
+        "limitationsNote": "Detail formulasi dan durasi mencerminkan deskripsi dan pengalaman klinis BOMÉ. Penelitian HA umum tidak dapat menetapkan hasil individu atau menunjukkan bahwa Hilowave bertahan lebih lama daripada ID.",
+        "sources": [
+          {
+            "label": "Hilowave, Hilowave ID and Rejuran Compared",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Pilihan teknik dan durasi yang diamati oleh Dr. Kwon."
+          },
+          {
+            "label": "Hyaluronic Acid Basics and Rheology, PMID 37169405",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Bagaimana HA mengikat air dan bagaimana sifat gel memengaruhi penempatan."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "Risiko injeksi umum dan gejala darurat. Panduan ini tidak menetapkan persetujuan produk."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Berapa banyak volume pipi yang dapat saya harapkan dari Hilowave?",
+          "answer": "Perubahan yang diinginkan bersifat halus. Depresi dangkal mungkin terlihat lebih lembut sementara bentuk pipi secara keseluruhan tetap familiar. Kedalaman rongga dan dukungan di sekitarnya lebih penting daripada volume paket."
+        },
+        {
+          "question": "Apakah 48 mg per 2 mL berarti saya membutuhkan 2 mL di setiap sisi?",
+          "answer": "Tidak. Angka tersebut menggambarkan kandungan HA dalam gel. Dokter menentukan berapa banyak, jika ada, yang diperlukan di setiap sisi setelah memeriksa asimetri dan perawatan sebelumnya."
+        },
+        {
+          "question": "Dapatkah jarum mencegah memar?",
+          "answer": "Jarum dapat menjangkau area yang luas dari sejumlah kecil titik masuk. Pembuluh darah kecil masih dapat terluka, dan pembengkakan atau memar mungkin terlihat pada foto."
+        },
+        {
+          "question": "Haruskah saya memilih Hilowave ID jika riasan menempel pada area kering?",
+          "answer": "ID mungkin cocok untuk dehidrasi ringan ketika kontur kulit sudah memuaskan. Kerusakan kulit dengan rasa gatal atau terbakar memerlukan pemeriksaan kulit sebelum pemberian suntikan."
+        },
+        {
+          "question": "Apakah sebaiknya saya mengulangi Hilowave setiap tiga bulan?",
+          "answer": "Pemeriksaan ulang sekitar tiga hingga empat bulan merupakan kesempatan untuk membandingkan kondisi pipi dengan kondisi awal. Jika transisi masih terlihat seimbang, pengulangan suntikan dapat menyebabkan efek kekenyalan yang tidak diinginkan."
+        }
+      ]
+    },
+    {
+      "slug": "hilowave-id",
+      "name": "Hilowave ID",
+      "shortTagline": "Asam hialuronat intradermal untuk hidrasi permukaan kulit",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, Dr. Kwon mempertimbangkan Hilowave ID untuk kulit kering dengan garis halus bila proyeksi pipi sudah memadai dan pasien menginginkan agar bekas tindakan cepat mereda.",
+      "editorialHeadline": "Hilowave ID sebagai skin booster untuk kulit dehidrasi di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa perbedaan Hilowave ID dan Hilowave orisinal?",
+        "answer": "Hilowave ID merupakan skin booster berbahan asam hialuronat (HA) berbobot molekul rendah yang diberikan dalam jumlah kecil di beberapa titik pada dermis atas untuk hidrasi menyeluruh. Dr. Kwon mempertimbangkan ID bila prioritas pasien adalah mengatasi tekstur kulit kering dan segera kembali beraktivitas. Hilowave orisinal juga dapat memberikan penyangga ringan pada cekungan pipi yang dangkal.",
+        "quickFacts": [
+          {
+            "label": "Penempatan",
+            "value": "Deposit intradermal kecil"
+          },
+          {
+            "label": "Tujuan klinis",
+            "value": "Hidrasi pada permukaan yang kering dan kasar"
+          },
+          {
+            "label": "Berat molekul",
+            "value": "Sekitar sepersepuluh dari Hilowave asli, menurut Dr. Kwon"
+          },
+          {
+            "label": "Pemberian",
+            "value": "Jarum suntik yang dikalibrasi dengan penyesuaian regional"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah penilaian dan pemetaan area perawatan",
+      "downtime": "Terdapat tanda-tanda kecil, kemerahan atau memar sementara mungkin terjadi.",
+      "anesthesia": "Tindakan kenyamanan lokal dipilih setelah evaluasi",
+      "recommendedCycle": "Tinjau respons dan pemulihan sebelum mengulangi",
+      "overview": [
+        "Produk alas yang menempel pada pipi yang kasar dapat menarik perhatian pada kerutan halus pada permukaan. Di BOMÉ di Apgujeong, Seoul, dokter kulit bertanya apakah kekasaran berubah dengan penggunaan pelembap, muncul setelah eksfoliasi, atau disertai dengan rasa terbakar yang dapat mengindikasikan dermatitis.",
+        "Dr. Kwon membandingkan ID dengan dua produk yang berbeda. Ia menjelaskan bahwa berat molekul HA pada ID sekitar sepersepuluh dari Hilowave asli. Dibandingkan dengan injeksi hidrasi konvensional, ia melaporkan konsentrasi HA yang lebih tinggi dan kandungan HA lebih dari dua kali lipat.",
+        "Sebuah benjolan dapat terlihat lebih gelap dalam cahaya overhead meskipun kulit di atasnya terasa halus. Jika benjolan adalah perhatian utama, Dr. Kwon menilai dukungan pipi secara terpisah dan mungkin membahas Hilowave asli. Penuhnya awal setelah injeksi ID dapat mencerminkan pembengkakan sementara."
+      ],
+      "targetIndications": [
+        {
+          "title": "Tekstur kering yang persisten",
+          "description": "Tinjau kekasaran yang berkelanjutan setelah rutinitas pelembapan yang lembut."
+        },
+        {
+          "title": "Pipu yang kusam",
+          "description": "Periksa apakah perubahan tekstur atau pigmen coklat memengaruhi cara cahaya dipantulkan."
+        },
+        {
+          "title": "Aplikasi alas yang tidak merata",
+          "description": "Temukan area di mana alas mengumpul pada kulit yang biasanya tenang."
+        },
+        {
+          "title": "Garis dehidrasi halus",
+          "description": "Evaluasi kerutan dangkal saat istirahat dan saat gerakan wajah."
+        }
+      ],
+      "mechanismTitle": "Hidrasi HA dosis rendah",
+      "mechanismSubtitle": "Asam hialuronat berbobot molekul rendah di lapisan dermis bagian atas",
+      "mechanismDescription": "Asam hialuronat mengikat air. Untuk Hilowave ID, injektor yang dikalibrasi menempatkan jumlah kecil di lapisan dermis bagian atas sehingga material dapat menyebar di dalam bidang yang diinginkan. Klinisi menyesuaikan penempatan berdasarkan wilayah untuk meminimalkan deposisi yang menonjol. Berat molekul menggambarkan ukuran rantai HA, sedangkan konsentrasi menggambarkan jumlah HA yang terkandung dalam volume tertentu.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Formulasi",
+          "targetLayer": "Lapisan dermis superfisial",
+          "spec": "Asam hialuronat berbobot molekul rendah",
+          "purpose": "Mendukung hidrasi pada area kulit kering."
+        },
+        {
+          "label": "Injektor yang dikalibrasi",
+          "targetLayer": "Lapisan dermis bagian atas",
+          "spec": "Deposisi dengan jumlah yang terkontrol",
+          "purpose": "Sebarkan HA secara merata dan minimalkan benjolan yang terlihat secara persisten."
+        },
+        {
+          "label": "Pemetaan regional",
+          "targetLayer": "Area kerutan halus",
+          "spec": "Penempatan yang spesifik untuk lokasi",
+          "purpose": "Perhatikan variasi ketebalan di seluruh pipi."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Tujuan hidrasi dengan kontur yang stabil",
+          "description": "Perawatan dapat difokuskan pada tekstur ketika proyeksi pipi tambahan tidak diinginkan."
+        },
+        {
+          "title": "Penempatan yang tersebar",
+          "description": "Aplikasi kecil menyebarkan jumlah yang direncanakan di seluruh area yang terkena."
+        },
+        {
+          "title": "Pemulihan sebagai faktor pemilihan",
+          "description": "Dokter dapat mempertimbangkan kemungkinan adanya bekas yang terlihat dibandingkan dengan suatu acara yang akan datang."
+        }
+      ],
+      "comparison": {
+        "title": "Hilowave ID, Hilowave asli dan Rejuran Tanpa Kateter",
+        "subtitle": "Pilihan tergantung pada apakah kekeringan, lubang, atau reaksi kulit merupakan hal yang paling penting.",
+        "headers": [
+          "Fitur",
+          "Hilowave ID",
+          "Hilowave",
+          "Rejuran tanpa embolisasi"
+        ],
+        "rows": [
+          [
+            "Bahan",
+            "Asam hialuronat berbobot molekul rendah",
+            "HA dual-molecular dengan penautan minimal",
+            "Polinukleotida (PN) yang berasal dari salmon"
+          ],
+          [
+            "Pendekatan BOMÉ",
+            "Deposit intradermal yang dikalibrasi",
+            "Kateter di sepanjang transisi yang dipilih",
+            "Mikro-injektor bertekanan negatif"
+          ],
+          [
+            "Diskusi utama",
+            "Hidrasi superfisial yang merata",
+            "Dukungan dan hidrasi yang lembut",
+            "Dukungan dan perlindungan lapisan kulit"
+          ],
+          [
+            "Hal yang perlu dievaluasi kembali",
+            "Tekstur setelah bekas merata",
+            "Proyeksi melintasi lubang",
+            "Kenyamanan dan durasi benjolan"
+          ]
+        ],
+        "bottomLine": "Pilih tujuan sebelum memilih formulasi. Lubang di pipi dapat tetap terlihat meskipun kulit di atasnya terasa lebih terhidrasi."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Kekasaran meskipun sudah menggunakan pelembap",
+            "detail": "Permukaan masih terasa kering setelah iritan ditangani."
+          },
+          {
+            "title": "Proyeksi pipi yang stabil",
+            "detail": "Anda ingin mempertahankan bentuk wajah Anda saat istirahat."
+          },
+          {
+            "title": "Tekstur halus yang merata",
+            "detail": "Beberapa area akan mendapat manfaat dari diskusi mengenai penempatan superfisial."
+          },
+          {
+            "title": "Preferensi untuk pemulihan yang singkat",
+            "detail": "Kembalinya yang cepat penting, dengan fleksibilitas untuk bekas luka atau memar."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Sensasi terbakar atau bersisik",
+            "detail": "Evaluasi kemungkinan dermatitis sebelum mengobati kekeringan dengan injeksi."
+          },
+          {
+            "title": "Area yang terbuka atau terinfeksi",
+            "detail": "Biarkan luka dan infeksi aktif sembuh sebelum mempertimbangkan penggunaan HA."
+          },
+          {
+            "title": "Reaksi atau benjolan sebelumnya",
+            "detail": "Tinjau produk HA sebelumnya, pembengkakan yang tertunda, dan alergi terhadap bahan."
+          },
+          {
+            "title": "Defisit kontur yang dalam",
+            "detail": "Penilaian struktural diperlukan jika adanya rongga yang jelas menjadi penyebab kekhawatiran."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum penempatan",
+          "title": "Bedakan tekstur dari kontur",
+          "description": "Periksa pipi pada berbagai pencahayaan dan tinjau bagaimana rasanya setelah dibersihkan."
+        },
+        {
+          "phase": "Hari perawatan",
+          "title": "Harapkan bekas luka kecil",
+          "description": "Bintik atau kemerahan sementara dapat membuat kulit terlihat tidak rata pada awalnya."
+        },
+        {
+          "phase": "Ketika pembengkakan mereda",
+          "title": "Periksa kenyamanan dan warna",
+          "description": "Memar dapat bertahan lebih lama dari bekas luka kecil. Laporkan reaksi yang memburuk dengan segera."
+        },
+        {
+          "phase": "Tindak Lanjut",
+          "title": "Evaluasi kekeringan dalam kehidupan sehari-hari",
+          "description": "Bandingkan bagaimana pelembap dan riasan menempel pada area yang sama sebelum memutuskan untuk kunjungan berikutnya."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Evaluasi fungsi pelindung kulit",
+          "description": "Diskusikan pembersihan, iritasi topikal, dan pola kekeringan."
+        },
+        {
+          "title": "Konfirmasi pilihan HA",
+          "description": "Bandingkan ID dengan Hilowave asli dan tinjau risiko injeksi serta persetujuan."
+        },
+        {
+          "title": "Rencanakan distribusi superfisial",
+          "description": "Petakan lokasi yang sesuai, persiapkan kulit, dan sesuaikan injektor untuk deposit kecil."
+        },
+        {
+          "title": "Periksa respons segera",
+          "description": "Periksa lokasi injeksi, warna kulit, dan ketidaknyamanan sebelum keluar."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memilih ID untuk hidrasi dermal superfisial ketika kontur pipi tidak memerlukan volume.",
+      "postCare": [
+        {
+          "title": "Biarkan deposit tidak terganggu",
+          "guidance": "Hindari menekan atau memijat area yang menonjol kecuali jika direkomendasikan oleh dokter kulit."
+        },
+        {
+          "title": "Gunakan produk yang lembut",
+          "guidance": "Ikuti rencana pembersihan dan tabir surya. Periksa kapan riasan dan eksfoliasi dapat dilanjutkan."
+        },
+        {
+          "title": "Pantau reaksi yang tertunda",
+          "guidance": "Hubungi BOMÉ jika terjadi kemerahan, pembengkakan, nyeri, atau benjolan yang persisten."
+        },
+        {
+          "title": "Bertindak atas perubahan warna atau penglihatan",
+          "guidance": "Cari pertolongan darurat untuk nyeri yang tidak biasa, bercak putih atau abu-abu, gejala visual yang tiba-tiba, atau kelemahan baru."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kemerahan sementara, tanda-tanda yang menonjol, pembengkakan, dan memar dapat terjadi setelah injeksi asam hialuronat. Infeksi dan nodul inflamasi yang tertunda mungkin terjadi. Komplikasi vaskular memerlukan evaluasi segera.",
+        "limitationsNote": "Perbandingan formulasi oleh Dr. Kwon tidak memprediksi peningkatan hidrasi yang proporsional atau waktu pemulihan yang tetap. Studi asam hialuronat umum tidak dapat menentukan berapa lama Hilowave ID bertahan.",
+        "sources": [
+          {
+            "label": "Hilowave ID and Hilowave treatment information",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Perbandingan berat molekul dan kandungan asam hialuronat, penempatan, dan pemilihan klinis oleh Dr. Kwon."
+          },
+          {
+            "label": "Injectable hyaluronic acid and facial skin quality, PMID 37038447",
+            "publisher": "PubMed",
+            "context": "Tinjauan sistematis terhadap berbagai formulasi asam hialuronat, tanpa perkiraan khusus untuk ID."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "Tanda-tanda peringatan umum terkait masalah vaskular setelah injeksi filler wajah. Referensi ini tidak menetapkan persetujuan untuk Hilowave ID."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah Hilowave ID akan menambah volume pada pipi saya?",
+          "answer": "Tujuan utamanya adalah hidrasi intradermal yang merata. Pembengkakan awal mungkin secara sementara mengubah kontur pipi. Jika Anda khawatir tentang pipi yang cekung, tanyakan apakah penggunaan Hilowave asli atau penilaian kontur terpisah akan sesuai."
+        },
+        {
+          "question": "Bagaimana molekul asam hialuronat bisa lebih kecil jika kandungan asam hialuronat lebih tinggi?",
+          "answer": "Ukuran rantai dan jumlah asam hialuronat dalam suntikan mengukur hal yang berbeda. Dr. Kwon membandingkan berat molekul dengan Hilowave asli dan kandungan asam hialuronat dengan injeksi hidrasi konvensional. Tidak ada angka yang memberi tahu Anda berapa banyak air yang akan ditahan oleh kulit Anda."
+        },
+        {
+          "question": "Bisakah saya memesan Hilowave ID sehari sebelumnya untuk foto?",
+          "answer": "Berikan margin untuk kemerahan, benjolan kecil, dan memar. Bahkan ketika rencana mendukung pemulihan yang singkat, dokter tidak dapat menjamin kulit yang bersih pada pagi berikutnya. Beritahukan tanggal sebelum memutuskan untuk melanjutkan."
+        },
+        {
+          "question": "Apakah saya harus menggunakan Hilowave ID jika pelembap terasa perih?",
+          "answer": "Perasaan perih dengan pelembap yang familiar dapat mengindikasikan adanya penghalang yang teriritasi. Bawa produk yang Anda gunakan ke konsultasi. Mengobati ruam atau menyesuaikan eksfoliasi dapat menyelesaikan kekeringan tanpa injeksi."
+        },
+        {
+          "question": "Apakah Hilowave ID mengikuti jadwal yang sama dengan Hilowave asli?",
+          "answer": "BOMÉ meninjau ID berdasarkan kenyamanan, tekstur, dan pemulihan kulit. Interval tiga hingga empat bulan yang dibahas oleh Dr. Kwon untuk Hilowave asli mencerminkan pengalamannya dengan formulasi tersebut dan tidak dapat ditransfer langsung ke ID."
+        }
+      ]
+    },
+    {
+      "slug": "re2o",
+      "name": "Elravie Re2O",
+      "shortTagline": "Matriks dermal dari donor untuk memperbaiki tekstur kulit",
+      "headlineSummary": "Sebelum membahas Re2O, yaitu matriks dari kulit donor manusia, dokter di Klinik Dermatologi BOMÉ menilai apakah berkurangnya daya penyangga dermis turut menyebabkan pori tampak jelas atau timbulnya garis halus.",
+      "editorialHeadline": "Elravie Re2O untuk kulit pipi tipis dan garis halus di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa itu Elravie Re2O dan apakah produk ini menambah volume wajah?",
+        "answer": "Elravie Re2O adalah matriks dermal aseluler manusia (hADM) yang diolah dari kulit donor. BOMÉ mempertimbangkannya untuk memperbaiki kualitas dan kepadatan dermis bila keluhan utama berupa kulit pipi tipis, garis halus, atau pori yang membesar. Dr. Kwon sering menggunakan kanula agar sebarannya lebih luas. Kebutuhan untuk mengembalikan volume pipi yang hilang dinilai secara terpisah.",
+        "quickFacts": [
+          {
+            "label": "Asal",
+            "value": "Donor dermis yang didekripsi manusia"
+          },
+          {
+            "label": "Proses",
+            "value": "AlloClean ®"
+          },
+          {
+            "label": "Matriks",
+            "value": "Tipe saya dan III kolagen, elastin, GAG dan protoglican"
+          },
+          {
+            "label": "Consent",
+            "value": "Diskusikan asal jaringan dan kemungkinan reaksi imun"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah pemetaan menyebar dan daerah fokus",
+      "downtime": "Memar, pembengkakan atau peningkatan deposito bervariasi dengan penempatan",
+      "anesthesia": "Langkah-langkah kenyamanan lokal yang dipilih untuk pendekatan pengiriman",
+      "recommendedCycle": "Ulasan tekstur dan pemulihan sebelum penempatan lebih lanjut",
+      "overview": [
+        "Pipi dapat menjaga bentuk keseluruhan sementara permukaan mengembangkan lipatan baik dan pori-pori terlihat lebih menonjol. Dr Kwon memeriksa kulit bergerak dan pada sisanya untuk melihat apakah tipis dermal mungkin berkontribusi. Oiliness, jerawat aktif dan lebih dalam bekas luka membutuhkan penilaian mereka sendiri.",
+        "Material persediaan Re2O dari matriks ekstrakular, jaringan yang mengelilingi sel dalam kulit. Proses menghapus sel donor, meninggalkan persiapan tissue- berasal. Pasien yang lebih memilih untuk menghindari manusia donor material dapat mendiskusikan pendekatan lain sebelum merencanakan injeksi.",
+        "Bentuk bidang pengobatan mempengaruhi teknik. Daerah pipi yang luas mungkin sesuai penempatan cannula melalui titik masuk yang lebih sedikit. Sekelompok kecil bekas luka atau pori-pori diperbesar mungkin menjamin terfokus tangan injeksi, dengan pola yang berbeda tanda terlihat sesudahnya."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kulit kurus.",
+          "description": "Naikkan dukungan permukaan secara terpisah dari volume pipi yang lebih dalam."
+        },
+        {
+          "title": "garis pipi halus",
+          "description": "Bandingkan crease selama tersenyum dan beristirahat."
+        },
+        {
+          "title": "Pori-pori yang telah ada",
+          "description": "Carilah sekitar lacrosse, minyak atau peradangan."
+        },
+        {
+          "title": "Depresi fokal",
+          "description": "Tergantung apakah bekas luka membutuhkan rencana pengobatan yang terpisah."
+        }
+      ],
+      "mechanismTitle": "Matriks dermal decollelarized",
+      "mechanismSubtitle": "Protein ekstrak dan komponen pengikatan air",
+      "mechanismDescription": "AlloClean ® memproses menghapus sel dari donor dermis. HADM yang dihasilkan berisi Tipe I dan III kolagen, elastin, glikosainoglican (GAG) dan protayglycan. Komponen ini berkontribusi untuk struktur dan keseimbangan air kulit. Bagaimana matriks dehidrasi mempengaruhi tekstur terlihat setelah penempatan bervariasi dengan situs dan pasien.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Persiapan Matrix",
+          "targetLayer": "Pesawat pendukung terencana dermal",
+          "spec": "HADM hidrated",
+          "purpose": "Siapkan matriks untuk distribusi yang dipilih."
+        },
+        {
+          "label": "Cannula",
+          "targetLayer": "Daerah pipi broad",
+          "spec": "Sedikit titik masukan",
+          "purpose": "Didistribusikan bahan sementara bertujuan untuk membatasi peningkatan deposito dan memar."
+        },
+        {
+          "label": "Suntik tangan",
+          "targetLayer": "Situs fokus yang dipilih",
+          "spec": "Penempatan individu",
+          "purpose": "Alamat bekas luka terisolasi atau cluster pori-pori terlihat ketika cocok."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Sebuah tujuan tekstur-spesifik",
+          "description": "Baik berderit dapat dinilai tanpa menetapkan target untuk proyeksi pipi."
+        },
+        {
+          "title": "Distribusi broad",
+          "description": "Sebuah cannula dapat menutupi area pipi yang lebih luas dari sejumlah kecil situs akses."
+        },
+        {
+          "title": "Alternatif Focal",
+          "description": "Sebuah rencana lokal yang terpisah dapat meluangkan kulit yang tidak terpengaruh di sekitar bekas luka kecil."
+        }
+      ],
+      "comparison": {
+        "title": "Bagaimana perbandingan Re2O dengan Re2O Fine dan Juvelook?",
+        "subtitle": "Sumber bahan dan ketebalan area perawatan membimbing diskusi.",
+        "headers": [
+          "Fitur",
+          "Re2O",
+          "Re2O Baik",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Materi",
+            "Matriks dermal Manusia",
+            "Matriks dermal manusia yang diMicronisasi",
+            "Porous PDLLA in HA"
+          ],
+          [
+            "Fokus khas",
+            "Tekstur pipi difuse",
+            "Kulit tinggi orbit",
+            "Bekas luka dan tekstur astrofik"
+          ],
+          [
+            "Prioritas perencanaan",
+            "penempatan broad atau focal",
+            "Mata anatomi dan pembengkakan",
+            "Scar ketik dan waktu renovasi"
+          ],
+          [
+            "Kekhawatiran khusus",
+            "Respon jaringan Donor",
+            "Respon Donor dan edema yang terlihat",
+            "Nodules yang tertunda"
+          ]
+        ],
+        "bottomLine": "Re2O dan Fine berbagi asal donor. Juvelook menawarkan bahan yang berbeda dan respon kolagen bertahap untuk kepentingan tekstur yang dipilih."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Kulit pipi tipis",
+            "detail": "Baik berderit terus-menerus bahkan ketika pipi santai."
+          },
+          {
+            "title": "Perubahan di sekitar pori-pori",
+            "detail": "Pemeriksaan menunjukkan mengurangi kontribusi dukungan terhadap penampilan mereka."
+          },
+          {
+            "title": "Perubahan tekstur broad",
+            "detail": "Anda lebih suka sedikit titik masuk di mana anatomi memungkinkan."
+          },
+          {
+            "title": "Pilihan jaringan yang terformat",
+            "detail": "Anda memahami asal donor dan menerima ketidakpastian yang tersisa."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Reaksi jaringan awal",
+            "detail": "Diskusikan reaksi cangkok sebelumnya, kondisi kekebalan tubuh dan obat-obatan yang relevan."
+          },
+          {
+            "title": "Akne aktif atau infeksi",
+            "detail": "Perlakukan daerah peradangan sebelum mempertimbangkan penempatan matriks."
+          },
+          {
+            "title": "Benjolan gigih",
+            "detail": "Memiliki materi yang jelas dari injeksi sebelumnya dinilai pertama."
+          },
+          {
+            "title": "Kesimpulan untuk menghindari jaringan donor",
+            "detail": "Tanyakan tentang pilihan sintetis atau device- berbasis untuk keprihatinan yang sama."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi",
+          "title": "Tentukan area perbandingan",
+          "description": "Pilih patch dari garis halus atau pori-pori terlihat untuk mengikuti dalam cahaya konsisten."
+        },
+        {
+          "phase": "Hari penempatan",
+          "title": "Mengharapkan kepenuhan sementara",
+          "description": "Bahan terhidrasi dan pembengkakan dapat mengubah permukaan segera."
+        },
+        {
+          "phase": "Pemulihan dini",
+          "title": "Periksa situs entri",
+          "description": "Memar dan meningkatkan daerah bervariasi dengan rute. Hubungi klinik jika mereka memburuk."
+        },
+        {
+          "phase": "Setelah menetap",
+          "title": "Tekstur Banding",
+          "description": "Tinjau daerah yang sama sekali residual pembengkakan tidak lagi obscures halus rincian."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Dukungan perakit",
+          "description": "Permukaan yang tak ternoda akibat kehilangan lemak atau bekas luka tertambat."
+        },
+        {
+          "title": "Diskusikan jaringan donor",
+          "description": "Pemrosesan ulang, penyaringan, resiko kekebalan tubuh dan alternatif sebelum persetujuan."
+        },
+        {
+          "title": "Pilih rute berdasarkan daerah",
+          "description": "Keseimbangan fokal akurasi terhadap jumlah tusukan dan kemungkinan nyata pemulihan."
+        },
+        {
+          "title": "Tinjau bidang yang diobati",
+          "description": "Periksa warna kulit, situs entri dan setiap deposito mengangkat sebelum debit."
+        }
+      ],
+      "specialistNote": "Dr Kwon mendukung penempatan cannula untuk dukungan dermal luas dan focal lulus untuk bekas luka.",
+      "postCare": [
+        {
+          "title": "Tinggalkan deposito sendiri",
+          "guidance": "Hindari meremas atau memijat daerah yang dinaikkan tanpa instruksi."
+        },
+        {
+          "title": "Lindungi situs entri",
+          "guidance": "Bersihkan pelan-pelan, pause produk menjengkelkan dan ikuti saran pada tabir surya sebagai penyembuhan kulit."
+        },
+        {
+          "title": "Trek reaksi tertunda",
+          "guidance": "Laporkan ketegasan, peningkatan kemerahan, kehangatan, pembengkakan atau demam segera."
+        },
+        {
+          "title": "Dapatkan bantuan mendesak",
+          "guidance": "Mencari perawatan darurat untuk rasa sakit parah, pengosongan kulit, perubahan penglihatan atau kesulitan bernapas."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Memar, pembengkakan, peningkatan deposito, infeksi dan inflamasi atau reaksi imun mungkin. Declalarisasi tidak menghapus setiap risiko yang terkait dengan jaringan donor. Tanyakan tentang pencitraan donor dan risiko transmisi sisa.",
+        "limitationsNote": "Sebuah studi kecil slit- wajah partikulat HADM diperiksa kasar pipi. Penemuannya tidak dapat memprediksi hasil individu, membangun penggantian volume abadi atau menentukan teknik pengiriman mana yang lebih baik.",
+        "sources": [
+          {
+            "label": "Bagaimana cara BOMBEN memilih Teknik Pengiriman Re2O",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Pilihan Cannula dan alasan untuk mempertimbangkan injeksi tangan focal."
+          },
+          {
+            "label": "Re2O dan Gouri untuk Kebutuhan Fasilitas Berbeda",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Kepadatan Dermal, asal jaringan manusia dan pertimbangan kekebalan tubuh."
+          },
+          {
+            "label": "Pemasangan wajah HADM, PMID 41828422",
+            "publisher": "PubMed",
+            "context": "Perbandingan dengan HA dalam 20 orang dewasa dengan kasar pipi."
+          },
+          {
+            "label": "Tissue dan Tissue Produk Pertanyaan dan Jawaban",
+            "publisher": "U.S. FDA",
+            "context": "Prinsip umum pencitraan donor dan resiko menular, status produk Korea yang independen."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah Re2O mengandung sel donor hidup?",
+          "answer": "Re2O menggunakan matriks acellular dermal diproses. Material ini berasal dari jaringan tubuh manusia yang disumbangkan bahkan setelah sel-sel dihapus. Jika jaringan asli penting untuk keputusan Anda, mendiskusikannya sebelum memilih teknik."
+        },
+        {
+          "question": "Apakah Re2O mengisi tengkurap tenggelam?",
+          "answer": "Tujuan utamanya adalah kualitas kulit. Sebuah lubang yang disebabkan oleh kehilangan volume yang lebih dalam membutuhkan penilaian kontur. Pembengkakan awal setelah Re2O sementara bisa menyamarkan depresi."
+        },
+        {
+          "question": "Mengapa Dr. Kwon memilih injeksi tangan daripada cannula?",
+          "answer": "Sekelompok kecil pori-pori atau bekas luka diskrit dapat menjamin penempatan individu. Untuk cakupan pipi yang luas, dia biasanya menyukai sebuah cannula untuk membatasi titik masuk, terlihat benjolan dan memar."
+        },
+        {
+          "question": "Bisakah Re2O menutup pori-pori secara permanen?",
+          "answer": "Pares adalah bukaan kulit normal. Visibilitas mereka bervariasi dengan produksi minyak, bekas luka, pencahayaan dan dukungan sekitarnya. Tujuan praktisnya adalah kemungkinan perubahan dalam penampilan dalam kondisi yang sebanding."
+        },
+        {
+          "question": "Apakah tempat yang kuat setelah Re2O reaksi imun?",
+          "answer": "Sebuah deposit yang dinaikkan, pembengkakan lokal, infeksi dan peradangan bisa terasa sama. Hubungi klinik untuk pemeriksaan jika ada tempat yang terus berlanjut, membesar atau menjadi lembut. Sebuah foto saja tidak dapat menetapkan penyebabnya."
+        }
+      ]
+    },
+    {
+      "slug": "re2o-fine",
+      "name": "Elravie Re2O Fine",
+      "shortTagline": "Matriks dermal termikronisasi untuk kulit tipis di sekitar mata",
+      "headlineSummary": "Saat konsultasi area bawah mata di Klinik Dermatologi BOMÉ, dokter terlebih dahulu menilai peran kontur, ketipisan kulit, pigmen, dan pembuluh darah yang tampak terhadap kesan gelap di area tersebut.",
+      "editorialHeadline": "Re2O Fine untuk garis halus dan bayangan di bawah mata di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apakah Elravie Re2O Fine dapat mengatasi semua jenis lingkaran gelap di bawah mata?",
+        "answer": "Tidak. Re2O Fine merupakan matriks dermal aseluler manusia yang dimikronisasi dengan ukuran partikel sekitar 50 μm. Dr. Kwon mempertimbangkannya untuk garis halus dan kulit tipis di sekitar mata yang dapat menimbulkan bayangan akibat struktur jaringan. Pigmentasi cokelat, pembuluh darah yang tampak, dan hilangnya volume di lapisan lebih dalam masing-masing memerlukan penilaian tersendiri.",
+        "quickFacts": [
+          {
+            "label": "Materi",
+            "value": "matrix dermal acellular (hADM) Donor- turunan manusia"
+          },
+          {
+            "label": "Ukuran partikel",
+            "value": "Kira-kira 50."
+          },
+          {
+            "label": "Area",
+            "value": "Kulit tipis yang dipilih di sekitar mata"
+          },
+          {
+            "label": "Bukti",
+            "value": "Pengamatan klinik awal untuk garis halus"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah memetakan daerah peri- orbital",
+      "downtime": "Pembengkakan sementara atau memar mungkin terlihat di sekitar mata",
+      "anesthesia": "Tindakan kenyamanan lokal dipilih setelah pemeriksaan area-mata",
+      "recommendedCycle": "Menyalakan garis mata dan pembengkakan sebelum mempertimbangkan sesi lain",
+      "overview": [
+        "Jika lingkaran bawah mata memudar di depan menghadap cahaya tapi kembali di bawah cahaya langit-langit, perubahan dalam kontur mungkin casting bayangan. Pengamatan adalah petunjuk yang berguna. Pigmen dan pembuluh yang terlihat dapat hidup berdampingan dengan berongga.",
+        "Ahli kulit memeriksa transisi pipi lid-to-, garis halus pada istirahat dan setiap perubahan ketika Anda tersenyum. Pagi bengkak, sebelumnya pengisi dan operasi kelopak mata dapat mengubah penampilan daerah kecil ini dan mempengaruhi keputusan untuk menunda.",
+        "Re2O Fine adalah baik donor- matriks persiapan dalam keluarga Re2O. Dr Kwon telah dijelaskan mendorong pengamatan awal di daerah-orbit kulit tipis. Sebuah perubahan tekstur kulit dapat meninggalkan saluran air mata yang lebih dalam atau hue biru vaskular terlihat."
+      ],
+      "targetIndications": [
+        {
+          "title": "Fine istirahat baris",
+          "description": "Kesulitan berderit halus dari lipatan yang muncul hanya ketika tersenyum."
+        },
+        {
+          "title": "Kulit tipis-penutup",
+          "description": "Periksa translupsi dan jaringan di bawahnya."
+        },
+        {
+          "title": "Bayangan struktural",
+          "description": "Mempersiapkan bagaimana lid- to-cheek kontur mempengaruhi cahaya dan bayangan."
+        },
+        {
+          "title": "Campuran lingkaran gelap",
+          "description": "Perkiraan fitur mana yang akan tetap setelah perubahan tekstur."
+        }
+      ],
+      "mechanismTitle": "Berapa 50 ukuran partikel yang dimaksud",
+      "mechanismSubtitle": "Ukuran partikel dan anatomi kelopak mata yang lebih rendah",
+      "mechanismDescription": "Micronisasi memecah donor matriks diproses menjadi partikel halus. Re2O Fine menggunakan partikel sekitar 50 mikrometer untuk jaringan halus. Pengukuran menjelaskan materi. Kedalaman penempatan tergantung pada anatomi individu, dan partikel-partikel kecil saja tidak dapat menetapkan keselamatan atau memprediksi perubahan warna bawah mata.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Baik persiapan",
+          "targetLayer": "Jaringan orbit yang dipilih",
+          "spec": "Kira-kira 50 haADM",
+          "purpose": "Pertimbangkan materi yang lebih halus untuk kulit tipis."
+        },
+        {
+          "label": "Penilaian baris",
+          "targetLayer": "Permukaan tutup-bawah",
+          "spec": "♪ Resting and smiling view ♪",
+          "purpose": "Identifikasi crease baik yang tetap beristirahat."
+        },
+        {
+          "label": "Penilaian Kontur",
+          "targetLayer": "Lid- to-cheek persimpangan",
+          "spec": "Frontal dan cahaya miring",
+          "purpose": "Distinuble cast shadows from persisten discooloration."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Pilihan matriks yang lebih baik",
+          "description": "Dokter dapat menilai daerah mata halus terpisah dari kulit pipi tebal."
+        },
+        {
+          "title": "Hati-hati - perencanaan khusus",
+          "description": "Sebuah pigment atau vaskular keprihatinan dapat diarahkan ke evaluasi sendiri."
+        },
+        {
+          "title": "Sebuah bidang perawatan terbatas",
+          "description": "Sebuah keputusan tentang satu lipatan baik-baik saja tidak perlu termasuk seluruh kelopak mata bawah."
+        }
+      ],
+      "comparison": {
+        "title": "Re2O Fine, asli Re2O atau Hilowave?",
+        "subtitle": "Semakin rendah kelopak mata dan pipi di bawahnya dapat berkontribusi berbeda dengan bayangan yang sama.",
+        "headers": [
+          "Pertanyaan",
+          "Re2O Baik",
+          "Re2O",
+          "Hilowave"
+        ],
+        "rows": [
+          [
+            "Apa yang ditempatkan?",
+            "HADM yang direkronisasi",
+            "HADM hidrated",
+            "Gel HA Lembut"
+          ],
+          [
+            "Dimana itu dipertimbangkan?",
+            "Kulit tinggi orbit",
+            "Daerah pipi broader",
+            "Rata-rata lengkungan pipi tengah"
+          ],
+          [
+            "Apa yang dinilai?",
+            "Garis mata yang baik.",
+            "Kualitas dan pori-pori Dermal",
+            "Dukungan kontur lembut"
+          ],
+          [
+            "Apa yang bisa membatasi penggunaan?",
+            "Pembengkakan mata.",
+            "Masalah jaringan Donor",
+            "Keberadaan penuh atau edema"
+          ]
+        ],
+        "bottomLine": "Sebuah lubang di pipi atas dan lipatan kelopak mata baik mungkin perlu pendekatan yang berbeda. Tak satu pun dari bahan-bahan ini langsung menargetkan pigmen atau pembuluh yang terlihat."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Delicate crease",
+            "detail": "Garis halus tetap terlihat ketika otot mata santai."
+          },
+          {
+            "title": "Kulit tipis dengan bayangan",
+            "detail": "Pemeriksaan menunjukkan kualitas kulit adalah salah satu bagian dari kekhawatiran."
+          },
+          {
+            "title": "Tujuan warna realistik",
+            "detail": "Anda memahami bahwa beberapa perubahan warna coklat atau biru mungkin bertahan."
+          },
+          {
+            "title": "Ruang untuk pemulihan terlihat",
+            "detail": "Jadwalmu memungkinkan pembengkakan area mata dan kunjungan peninjauan."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Edema edema etlid-recurrent",
+            "detail": "Menyelidiki tas berfluktuasi atau memperpanjang pembengkakan setelah prosedur sebelumnya."
+          },
+          {
+            "title": "Gejala mata atau kulit aktif",
+            "detail": "Kemerahan baru, rasa sakit, debit atau ruam kelopak mata perlu penilaian pertama."
+          },
+          {
+            "title": "Pembedahan atau isian sebelumnya",
+            "detail": "Ulasan mengubah anatomi, residual material dan komplikasi masa lalu."
+          },
+          {
+            "title": "Masalah material Donor",
+            "detail": "Diskusikan reaksi imun sebelumnya atau preferensi untuk menghindari jaringan manusia."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum pengobatan",
+          "title": "Pisahkan warna dari kontur",
+          "description": "Bandingkan kedua mata dalam cahaya yang sama dan catat baseline asimetri."
+        },
+        {
+          "phase": "Sama hari",
+          "title": "Periksa visi dan kenyamanan",
+          "description": "Laporkan setiap perubahan dalam visi segera, bahkan jika singkat."
+        },
+        {
+          "phase": "Pemulihan dini",
+          "title": "Ijinkan pembengkakan terlihat",
+          "description": "Memar dan cairan sementara dapat memperdalam penampilan lingkaran gelap."
+        },
+        {
+          "phase": "Setelah menetap",
+          "title": "Ulasan baris dan warna secara terpisah",
+          "description": "Ulangi pandangan aslinya sebelum menarik kesimpulan tentang kegelapan yang tersisa."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Ambil riwayat area mata",
+          "description": "Tinjau kejantanan, iritasi, operasi dan suntikan sebelumnya."
+        },
+        {
+          "title": "Periksa tutup bawah",
+          "description": "Pasang baris istirahat, kapal, pigmen dan kedalaman palung."
+        },
+        {
+          "title": "Putuskan apakah akan melanjutkan",
+          "description": "Jelaskan asal donor, resiko area mata dan batas pengamatan awal."
+        },
+        {
+          "title": "Konfirmasikan rencana keamanan",
+          "description": "Jika diobati, periksa area dan jelaskan di mana tempat perawatan darurat."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memisahkan lapisan rendah tipis dari pigmen coklat atau saluran air mata yang lebih dalam.",
+      "postCare": [
+        {
+          "title": "Hindari menggosok kelopak mata",
+          "guidance": "Menangani daerah dengan lembut dan meninggalkan materi yang jelas untuk tinjauan klinis."
+        },
+        {
+          "title": "Periksa sebelum menggunakan produk mata",
+          "guidance": "Tanyakan kapan makeup, krim mata aktif dan tabir surya dapat dilanjutkan dengan aman."
+        },
+        {
+          "title": "Monitor pembengkakan",
+          "guidance": "Hubungi klinik segera jika pembengkakan meningkat, menjadi satu sisi atau merasa panas dan lembut."
+        },
+        {
+          "title": "Perlakukan gejala visual sebagai keadaan darurat",
+          "guidance": "Cari perawatan darurat segera untuk setiap penglihatan, sakit mata parah atau pucat, kulit berbintik."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Memar terlihat, pembengkakan berkepanjangan, penyimpangan, infeksi dan reaksi imun terhadap material donor mungkin. Suntikan di dekat mata membawa risiko langka cedera pembuluh darah dan kehilangan penglihatan.",
+        "limitationsNote": "Pengalaman pertama dengan Re2O Fine tidak dapat menetapkan koreksi tahan lama dari lingkaran gelap. Penelitian pada tekstur pipi atau pada penyebab perubahan warna tidak menunjukkan keberhasilan di sekitar mata.",
+        "sources": [
+          {
+            "label": "Mengapa BOMBEN Memperkenalkan Re2O dan Re2O Fine",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon telah berpengalaman dengan kulit orbit tipis dan garis halus."
+          },
+          {
+            "label": "Review discolorasi Periorbital, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Pigmented, vaskular, struktural dan campuran penyebab kegelapan mata bawah."
+          },
+          {
+            "label": "Penjual Dermal (Penisian Tissues Lembut)",
+            "publisher": "U.S. FDA",
+            "context": "Tanda peringatan vaskular umum setelah suntikan wajah. Tidak ada frekuensi produksi-spesifik yang digunakan."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Bagaimana saya bisa tahu apakah lingkaran gelap saya adalah struktural?",
+          "answer": "Bayangan struktural sering bergeser dengan arah cahaya. Pigmentasi dan pembuluh terlihat sering tetap jelas dalam lebih dari satu posisi. Seorang dokter kulit memeriksa kontur dan warna bersama-sama karena penyebab campuran adalah umum."
+        },
+        {
+          "question": "Apa Re2O Fine seorang pengap air mata?",
+          "answer": "BOMBER menganggap Fine untuk kulit halus dan garis halus. Sebuah alur yang diucapkan dapat mencerminkan anatomi yang lebih dalam atau dukungan pipi. Konsultasi harus menetapkan apakah perubahan tekstur kulit akan mengatasi apa yang Anda lihat."
+        },
+        {
+          "question": "Apakah partikel 50 Celum berarti injeksi adalah 50 Celum dalam?",
+          "answer": "Tidak. Angka mengacu pada ukuran perkiraan dari partikel matriks. Ini tidak memberikan kedalaman penempatan dan tidak dapat menetapkan apakah jaringan di bawah mata Anda cocok."
+        },
+        {
+          "question": "Dapatkah saya memiliki Re2O Fine jika saya bangun dengan mata bengkak?",
+          "answer": "Membawa foto-foto dari pagi dan kemudian di hari. Fluctuating pembengkakan dapat mengubah kedalaman jelas palung. Ahli kulit Anda mungkin merekomendasikan mengevaluasi pembengkakan sebelum suntikan apapun."
+        },
+        {
+          "question": "Akankah foto 3D mengidentifikasi penyebab lingkaran gelapku?",
+          "answer": "Vectra H2 dapat mencatat kontur eksternal untuk perbandingan. Hal ini tidak dapat menetapkan pigment yang atau pembuluh account untuk perubahan warna. Perbedaan itu membutuhkan pemeriksaan klinis."
+        }
+      ]
+    },
+    {
+      "slug": "laetigen-eye",
+      "name": "Laetigen Eye",
+      "shortTagline": "Atelokolagen tipe I (1 cc) untuk kulit tipis di sekitar mata",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, garis halus pada kulit tipis kelopak bawah dinilai secara terpisah dari pigmentasi dan cekungan dalam di bawah mata. Laetigen Eye memberikan 1.0 mL atelokolagen tipe I murni langsung ke area kulit tipis yang dipilih.",
+      "editorialHeadline": "Laetigen Eye untuk garis halus di bawah mata di Gangnam, Seoul",
+      "directAnswer": {
+        "question": "Apa itu Laetigen Eye dan berapa biayanya?",
+        "answer": "Laetigen Eye (1.0 mL / 1 cc) merupakan skin booster injeksi atelokolagen tipe I kelas 4 buatan Dmed untuk kulit tipis di sekitar mata, yang telah mendapat izin dari MFDS Korea. Berbeda dari biostimulator yang hanya mengandalkan pembentukan kolagen baru secara bertahap, produk ini memberikan kolagen heliks rangkap tiga yang telah dimurnikan langsung ke dermis. Tarif standar untuk pasien internasional di BOMÉ adalah KRW 250,000 per 1 cc (termasuk PPN 10%).",
+        "quickFacts": [
+          {
+            "label": "Material aktif",
+            "value": "Tipe Purified I atelocollagen (porsine- turunan)"
+          },
+          {
+            "label": "Volume",
+            "value": "1.0 mL (1 cc) eye- spesifik jarum suntik"
+          },
+          {
+            "label": "Biaya diterbitkan",
+            "value": "KRW 250.000 per 1 cc (10% VAT incl.)"
+          },
+          {
+            "label": "Status regulasi",
+            "value": "Perangkat medis MFDS Korea Kelas 4"
+          }
+        ]
+      },
+      "sessionTime": "15: 30 menit setelah penilaian daerah",
+      "downtime": "Reness sementara, baik-baik saja tanda jarum atau memar ringan mungkin terjadi",
+      "anesthesia": "Krim mati rasa Topik dipilih untuk kenyamanan peri- orbital",
+      "recommendedCycle": "Biasanya ditinjau pada 4-minggu interval sebelum mengulangi",
+      "overview": [
+        "Garis halus di bawah kelopak mata yang lebih rendah berperilaku berbeda dari kehilangan volume pipi atau pigmen coklat. Stretching kulit lembut dan membandingkan wajah-wajah dan sudut pencahayaan membantu Dr Kwon memisahkan dermal tipis creatsing dari bayang-bayang air mata-trough atau pembuluh yang terlihat.",
+        "Mata Laetigen berisi porcine murni Tipe I atelocollagen dengan wilayah telopepasang imunnogenik dihapus selama proses. Hal ini dikemas dalam jarum suntik 1.0 mL disesuaikan dengan daerah sempit, halus seperti tutup mata yang lebih rendah atau crease perioral halus, berbeda dari standar jarum suntik mL Laetigen.",
+        "Karena penjumlahan kolagen target kualitas dermal daripada melanin atau bantalan lemak, tidak dapat menghapus pigmen lingkaran gelap atau kantong mata terkemuka hernia. Pemeriksaan mengkonfirmasi apakah suplemen dermal saja cocok dengan tujuan Anda."
+      ],
+      "targetIndications": [
+        {
+          "title": "Fine under- eye creases",
+          "description": "Periksa garis istirahat dangkal di mana makeup cenderung mengumpulkan."
+        },
+        {
+          "title": "Dermis tutup tipis",
+          "description": "Mempersiapkan kulit translude dan tekstur terpisah dari hollows dalam."
+        },
+        {
+          "title": "Garis halus Persenal",
+          "description": "Pertimbangkan volume kecil 1 cc di mana kulit halus menunjukkan crease awal."
+        },
+        {
+          "title": "Opsi kolagen langsung",
+          "description": "Bandingkan penempatan langsung tipe I kolagen terhadap biostimulator tertunda."
+        }
+      ],
+      "mechanismTitle": "Tipe Langsung I kolagen",
+      "mechanismSubtitle": "Mengapa kolagen langsung berbeda dari particle- berbasis stimulasi",
+      "mechanismDescription": "Kulit dermis terdiri sebagian besar dari kolagen Tipe Aku diatur dalam jaringan triple-helix. Dmed cleaning porcine collagen dan menghapus terminal telopeptures untuk imunogenity lebih rendah sambil mempertahankan struktur triple-helix dekat pH netral (sekitar 7.2). Ditempatkan dalam aliquots uppermal kecil, suplemen yang ada matriks secara langsung bukannya menunggu bulan untuk particle- diinduksi respon inflamasi.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Jarum Mata Laetigen",
+          "targetLayer": "Cakram ke mid- dermis",
+          "spec": "1.0 mL (1 cc) pre-filled",
+          "purpose": "Penempatan volume kecil dikalibrasi untuk kulit area eye- tipis."
+        },
+        {
+          "label": "Penghapusan Telopate",
+          "targetLayer": "Pemurnian biomaterial",
+          "spec": "Atelocollagen (Tipe I)",
+          "purpose": "Turunkan reaktivitas imun relatif terhadap kolagen asli yang tidak diproses."
+        },
+        {
+          "label": "Desain pH netral",
+          "targetLayer": "Antarmuka injeksi",
+          "spec": "pH ~ 7.2 penyangga fisiologis",
+          "purpose": "Dukung pengiriman yang nyaman dalam jaringan orbit."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Eye- spesifik volume 1 cc",
+          "description": "Size untuk kecil lower- tutup dan zona perioral tanpa membuka yang lebih besar full- wajah jarum suntik."
+        },
+        {
+          "title": "Pasokan kolagen langsung",
+          "description": "Tempat-tempat yang disucikan Tipe I kolagen langsung daripada mengandalkan gangguan polimer tertunda."
+        },
+        {
+          "title": "Low- stiffness merasa",
+          "description": "Formulasikan untuk jaringan tipis di mana beban berat filler terkait risiko terlihat benjolan atau tinting."
+        }
+      ],
+      "comparison": {
+        "title": "Mata Laetigen, Re2O Fine atau Juvelook?",
+        "subtitle": "Material sumber, mekanisme dan perilaku area-mata berbeda di seluruh pendorong dermal.",
+        "headers": [
+          "Pertanyaan",
+          "Laetigen Eye",
+          "Elravie Re2O Fine",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Materi",
+            "Tipe I atelocollagen (porcine)",
+            "ADM manusia yang disalahgunakan (~ 50 CLM)",
+            "PDLLA + HA pembawa"
+          ],
+          [
+            "Mekanisme",
+            "Pengisian kolagen langsung",
+            "Matriks Donor dermal scaffold",
+            "stimulasi collagen berurut"
+          ],
+          [
+            "Volume khas",
+            "1.0 mL (1 cc) eye sneapple",
+            "Fine peri- orbital aliquot;",
+            "Daerah tekstur dermal yang dipetakan"
+          ],
+          [
+            "Titik diskusi kunci",
+            "Porcine asal dan pemeriksaan alergi",
+            "Pendukung asal donor manusia",
+            "Resiko nodules tertunda"
+          ]
+        ],
+        "bottomLine": "Pasien memprioritaskan kolagen langsung tanpa partikel polimer sering membandingkan Laetigen Eye dengan merah-Re2O Fine. Sebuah trough air mata diucapkan atau kantong mata terkemuka mungkin panggilan untuk rencana klinis yang berbeda."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Garis tutup rendah shallow",
+            "detail": "Baik berderit terus-menerus bahkan ketika wajah santai."
+          },
+          {
+            "title": "Tipis, kulit rapuh",
+            "detail": "Anda lebih suka suplemen dermal lembut daripada pengisi volume."
+          },
+          {
+            "title": "Staged comfort preference",
+            "detail": "Anda ingin menilai jawaban setelah sesi 1 cc tunggal sebelum perencanaan lebih banyak."
+          },
+          {
+            "title": "Atur buffer",
+            "detail": "Anda dapat memungkinkan beberapa hari untuk pembengkakan halus atau tanda jarum kecil untuk menetap."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Porcine alergy atau preferensi",
+            "detail": "Mengabaikan alergi pada produk-produk porno atau keberatan agama dan pribadi sebelum pengobatan."
+          },
+          {
+            "title": "Mata aktif atau peradangan tutup",
+            "detail": "Defer suntikan selama conjunctivitis, styes, eczema flare atau infeksi kulit."
+          },
+          {
+            "title": "Persistent morning puffiniss",
+            "detail": "Evaluasi berfluktuasi edema kelopak mata atau lemak orbital terkemuka sebelum menambahkan produk."
+          },
+          {
+            "title": "Komplikasi utama atau isian",
+            "detail": "Tinjau masa lalu penebang air mata, operasi atau benjolan persisten selama konsultasi."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi",
+          "title": "Tekstur peta vs kontur",
+          "description": "Puaskan istirahat dan tersenyum rendah-menutup tampilan di bawah cahaya konsisten."
+        },
+        {
+          "phase": "Hari Pengobatan",
+          "title": "Ditempatkan penempatan 1 cc",
+          "description": "Numing Topik mendahului deposito dangkal kecil dalam zona yang dipilih."
+        },
+        {
+          "phase": "Pertama 2 sampai 5 hari",
+          "title": "Memungkinkan tanda untuk menetap",
+          "description": "Rekredness ringan, titik pembengkakan atau memar kecil dapat sebentar accentrate lipatan bawah mata."
+        },
+        {
+          "phase": "Sekitar 4 minggu",
+          "title": "Kepadatan dermal Uview",
+          "description": "Evaluasi baris istirahat dan elastisitas sebelum memutuskan apakah sesi lain berguna."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Sumber dan alergi layar",
+          "description": "Konfirmasi kenyamanan dengan tipe porcine I kolagen, reaksi sebelumnya dan sejarah mata."
+        },
+        {
+          "title": "Terpisah penyebab kegelapan",
+          "description": "Mempersiapkan garis halus, pigmentasi, pembuluh terlihat dan lid- lekuk pipi."
+        },
+        {
+          "title": "Kirim 1 cc secara konservatif",
+          "description": "Alihkan volume kecil secara merata saat memantau respon jaringan dan simetri."
+        },
+        {
+          "title": "Konfirmasi setelah perawatan dan tanda-tanda peringatan",
+          "description": "Tinjau instruksi pembersihan lembut dan tanda-tanda peringatan visual darurat."
+        }
+      ],
+      "specialistNote": "Dr Kwon memeriksa ketebalan kulit, edema dan sejarah alergi porcine sebelum menempatkan 1 cc.",
+      "postCare": [
+        {
+          "title": "Hindari menekan area mata",
+          "guidance": "Jangan menggosok, pijat atau menerapkan tekanan kuat ke tutup bawah setelah pengobatan."
+        },
+        {
+          "title": "Jaga baik-baik.",
+          "guidance": "Gunakan pembersihan ringan dan konfirmasi saat memakai penutup mata, retinoids dan tabir surya dapat dilanjutkan."
+        },
+        {
+          "title": "Jeda panas yang intens sebentar",
+          "guidance": "Tanyakan kapan sauna, latihan berat dan alkohol aman untuk restart."
+        },
+        {
+          "title": "Laporkan gejala visual atau penyebaran",
+          "guidance": "Cari perawatan darurat untuk perubahan penglihatan, sakit mata parah atau pucat, kulit berbintik."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kemerahan sementara, pembengkakan, memar, gatal atau benjolan kecil mungkin muncul di situs injeksi. Reaksi alergi terhadap porcine collagen dan infeksi mungkin. Suntikan di dekat orbit membawa risiko langka cedera pembuluh darah dan kehilangan penglihatan.",
+        "limitationsNote": "Suplemen kolagen langsung melunakkan permukaan halus Berkembang secara bertahap dan bervariasi dengan ketebalan kulit dan penuaan baseline. Mata Laetigen tidak menghapus kantong mata herniasi, pigmen gelap atau lubang rangka dalam.",
+        "sources": [
+          {
+            "label": "Informasi produk Laetigen (Tipe I atelocollagen)",
+            "publisher": "Dmed",
+            "context": "Komposisi, tiga-helix pemurnian dan MFDS Kelas 4 klasifikasi perangkat medis."
+          },
+          {
+            "label": "Review discolorasi Periorbital, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Pigmented, vaskular, struktural dan campuran penyebab bawah mata bayangan."
+          },
+          {
+            "label": "Penjual Dermal (Penisian Tissues Lembut)",
+            "publisher": "U.S. FDA",
+            "context": "Tanda-tanda peringatan vaskular berlaku untuk lama-orbital suntikan."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Berapa banyak Laetigen Eye di BOMBEN untuk pasien internasional?",
+          "answer": "Biaya internasional yang diterbitkan untuk Laetigen Eye adalah KRW 250.000 per 1 cc (1.0 mL jarum suntik), termasuk 10% VAT. Rencana perawatan akhir dan setiap sesi gabungan dikonfirmasi secara tertulis setelah pemeriksaan."
+        },
+        {
+          "question": "Bagaimana Laetigen Eye berbeda dari Laetigen biasa?",
+          "answer": "Standard Laetigen datang dalam jarum suntik mL 2.0 untuk area wajah yang lebih luas. Mata Laetigen diformulasikan dan dikemas dalam jarum suntik 1.0 mL (1 cc) yang ditujukan untuk zona tipis, halus seperti kelopak mata yang lebih rendah dan garis perioral halus."
+        },
+        {
+          "question": "Apakah Laetigen Eye vegan atau human- berasal?",
+          "answer": "Tidak. Mata Laetigen berisi porsine- murni Tipe l atelocollagen dengan telopeptide dihapus untuk mengurangi reaksi kekebalan tubuh. Pasien yang ingin menghindari produk animal- harus mengungkapkan hal ini selama konsultasi."
+        },
+        {
+          "question": "Akankah Mata Laetigen menghapus lingkaran gelap atau kantong bawah mata?",
+          "answer": "Tidak. Ini menargetkan tekstur kulit tipis dan baik crease. Brown pigmentasi, biru vaskular hue dan menonjol orbital lemak bantalan membutuhkan evaluasi terpisah dan tidak dapat diperbaiki oleh kolagen saja."
+        },
+        {
+          "question": "Berapa banyak sesi yang biasanya dibahas?",
+          "answer": "Clinicians umumnya meninjau daerah sekitar 4 minggu setelah 1 sesi cc pertama. Serangkaian tiga kunjungan terkadang didiskusikan untuk persisten crease, tapi mengulang tergantung pada respon terlihat dan kenyamanan."
+        }
+      ]
+    },
+    {
+      "slug": "emboless-rejuran",
+      "name": "Emboless Rejuran",
+      "shortTagline": "Mikroinjeksi polinukleotida Rejuran yang disesuaikan dengan area wajah",
+      "headlineSummary": "Dr. Kwon mengembangkan teknik Emboless Rejuran di BOMÉ untuk pasien yang menunda perawatan polinukleotida (PN) berikutnya karena merasa nyeri saat injeksi atau karena bentol bekas suntikan masih terlihat.",
+      "editorialHeadline": "Emboless Rejuran dan bentol yang tampak setelah injeksi di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Bagaimana teknik Emboless Rejuran membantu mengurangi bentol yang tampak setelah injeksi?",
+        "answer": "Emboless Rejuran adalah teknik Dr. Kwon untuk mendistribusikan sekitar 2 mL polinukleotida (PN) dari DNA salmon ke sejumlah titik di dermis atas wajah. Mikroinjektor bertekanan negatif memungkinkan kedalaman, tekanan, dan kecepatan disesuaikan dengan area wajah. Tujuannya adalah mengurangi ketidaknyamanan dan mempersingkat waktu munculnya bentol setelah injeksi. Bentol sementara dan kemerahan tetap dapat terjadi.",
+        "quickFacts": [
+          {
+            "label": "Produk",
+            "value": "Rejuran polynukleotide (PN)"
+          },
+          {
+            "label": "Protokol Klinik",
+            "value": "Sekitar 2 mL di wajah"
+          },
+          {
+            "label": "Pengiriman",
+            "value": "Negative- tekanan mikro- injektor"
+          },
+          {
+            "label": "Region yang dinilai",
+            "value": "Bagian depan, pipi, dagu dan area mata"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah memilih daerah wajah untuk pengobatan",
+      "downtime": "Kemerosotan sementara, benjolan kecil atau bekas tusukan bisa tetap",
+      "anesthesia": "Tindakan kenyamanan lokal dipilih setelah meninjau sensitivitas",
+      "recommendedCycle": "Respon review dan apakah interval 1 ñu2 bulan sesuai",
+      "overview": [
+        "Embossing Deskripsikan tanda-tanda kecil mengangkat di mana bahan yang tidak bisa disuntik duduk di bawah permukaan. Dr Kwon mendengar dari pasien yang menunda kunjungan kembali karena tanda-tanda telah berlangsung dua atau tiga hari setelah suntikan sebelumnya. Lainnya menemukan suntikan sulit untuk mentolerir.",
+        "Nama Emboless menjelaskan bagaimana BOMVE memberikan Rejuran. Ahli kulit membagi jumlah yang direncanakan di antara banyak situs kecil dan ulasan pengaturan sebagai perubahan ketebalan kulit. Daerah yang terganggu atau sangat sensitif dapat ditinggalkan.",
+        "Recurring dryness, menyengat atau kemerahan mungkin mendorong diskusi tentang dukungan penghalang. Gejala-gejala ini juga dapat mencerminkan dermatitis atau rutinitas skincare yang menjengkelkan. Diagnosa dan resimen rumah yang lebih sederhana mungkin mengambil prioritas lebih dari sebuah injectable."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kekeringan kembali",
+          "description": "Ulasan tificate setelah pembersihan dan respon terhadap pelembab."
+        },
+        {
+          "title": "Kulit reaktif",
+          "description": "Identifikasi pemicu untuk menyengat dan kemerahan sebelum mempertimbangkan PN."
+        },
+        {
+          "title": "Tanda yang terlihat terlalu lama",
+          "description": "Diskusikan di mana deposit yang sebelumnya dinaikkan yang paling terlihat."
+        },
+        {
+          "title": "Instruksi ketidaknyamanan",
+          "description": "Rencana untuk daerah sensitif dan jeda selama pengiriman."
+        }
+      ],
+      "mechanismTitle": "Regional PN micro- dosing",
+      "mechanismSubtitle": "Simpanan upperdermal kecil di seluruh area ketebalan yang berbeda",
+      "mechanismDescription": "injektor menggunakan tekanan negatif untuk membawa kulit ke dalam kontak dengan tip. klinik menyesuaikan kedalaman, tekanan dan kecepatan untuk mendistribusikan sejumlah kecil dari PN. Deposito kecil di setiap titik dapat membuat benjolan individu kurang mencolok. Pola injeksi dan efek biologis dari PN adalah pertanyaan yang terpisah.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Depan",
+          "targetLayer": "Dermis atas",
+          "spec": "Pemeriksaan kedalaman lokal",
+          "purpose": "Rekening untuk kulit tipis atas tulang yang mendasari."
+        },
+        {
+          "label": "Cheeks",
+          "targetLayer": "Dermis atas",
+          "spec": "Liput dan Jarak",
+          "purpose": "Menyebarkan deposito kecil di permukaan yang lebih luas."
+        },
+        {
+          "label": "Chin",
+          "targetLayer": "Kulit dagu yang dipilih",
+          "spec": "Ulasan Tekanan dan Kecepatan",
+          "purpose": "Sesuaikan dengan kontur dan kontak di ujung."
+        },
+        {
+          "label": "Area mata",
+          "targetLayer": "Kulit yang cukup terbatas.",
+          "spec": "Penilaian regional terpisah",
+          "purpose": "Sesuaikan untuk kulit halus atau menghilangkan daerah yang tidak cocok."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Deposito individu yang lebih kecil",
+          "description": "Membagi total tujuan untuk membatasi ketinggian benjolan terlihat."
+        },
+        {
+          "title": "Kontrol daerah",
+          "description": "Klinik dapat mengubah pengaturan ketika bergerak dari pipi ke dahi."
+        },
+        {
+          "title": "Perhatian terhadap toleransi",
+          "description": "Rasa sakit sebelumnya dan pemulihan terlihat membantu membentuk kunjungan berikutnya."
+        }
+      ],
+      "comparison": {
+        "title": "Emboless Rejuran, injeksi tangan atau ID Hilowave?",
+        "subtitle": "Mengubah teknik pengiriman dan mengubah bahan yang disuntikkan menjawab pertanyaan yang berbeda.",
+        "headers": [
+          "Fitur",
+          "Emboless Rejuran",
+          "Tangan-disuntikkan Rejuran",
+          "Hilowave ID"
+        ],
+        "rows": [
+          [
+            "Materi",
+            "PN",
+            "PN",
+            "HA"
+          ],
+          [
+            "Pengiriman",
+            "Negative- tekanan mikro- injektor",
+            "Penempatan jarum suntik individu",
+            "Injector kalibrasi"
+          ],
+          [
+            "Distribusi",
+            "Banyak deposito kecil.",
+            "Jumlah dan jarak bervariasi dengan tangan",
+            "Mengubah deposito upperdermal"
+          ],
+          [
+            "Prioritas",
+            "Toleransi dan pemulihan terlihat",
+            "Site-by-site control",
+            "Hidrasi dangkal"
+          ]
+        ],
+        "bottomLine": "Jika Anda ditoleransi PN tapi tidak menyukai benjolan, mendiskusikan metode pengiriman. Jika kekeringan adalah perhatian utama Anda, bandingkan alasan untuk memilih PN dengan tujuan hydration dari Hilowave ID."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Pengalaman di PN sebelumnya",
+            "detail": "Anda ingat manfaat tetapi menemukan pemulihan sulit untuk jadwal."
+          },
+          {
+            "title": "Membungkuk terlihat",
+            "detail": "Deposito individu yang lebih besar mencolok setelah kunjungan sebelumnya."
+          },
+          {
+            "title": "Kulit kering Stabil",
+            "detail": "Ahli kulit Anda telah menilai terus kekeringan dan mengeluarkan suar aktif."
+          },
+          {
+            "title": "Sensitivitas daerah",
+            "detail": "Anda dapat mengidentifikasi daerah-daerah di mana ketidaknyamanan sebelumnya terbatas pengobatan."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Ikan atau alergi produk",
+            "detail": "Diskusikan reaksi terhadap salmon, sebelumnya injectables atau anestesi sebelum paparan."
+          },
+          {
+            "title": "Suar aktif atau infeksi",
+            "detail": "Tusukan pos melalui patah, meradang atau kulit yang terinfeksi."
+          },
+          {
+            "title": "Tonjolan gigih yang tidak dapat dijelaskan",
+            "detail": "Atur pemeriksaan deposito lama sebelum suntikan lain."
+          },
+          {
+            "title": "Tidak ada waktu untuk tanda terlihat",
+            "detail": "Jadwalkan jika redness singkat atau memar kecil akan mengganggu acara."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum injeksi",
+          "title": "Tinjau sesi terakhir",
+          "description": "Jelaskan rasa sakit oleh daerah dan berapa lama setiap tanda tetap terlihat."
+        },
+        {
+          "phase": "Selama pengiriman",
+          "title": "Periksa kenyamanan antar daerah",
+          "description": "Katakan kepada dokter jika penyedot atau tusukan menjadi sulit untuk mentolerir."
+        },
+        {
+          "phase": "Pemulihan dini",
+          "title": "Perhatikan pola tusukan",
+          "description": "Kecil mengangkat bintik-bintik dan kemerahan mungkin terlihat bahkan dengan pengiriman bermetered."
+        },
+        {
+          "phase": "Pada 1: 2 bulan",
+          "title": "Diskusikan apakah untuk mengulangi",
+          "description": "Bandingkan dryness, toleransi dan pemulihan dengan pengalaman sebelumnya Anda."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Konfirmasikan formulasi",
+          "description": "Review asal salmon, alergi dan alasan untuk PN."
+        },
+        {
+          "title": "Ketebalan daerah peta",
+          "description": "Pasang dahi, pipi, dagu dan area mata secara individual."
+        },
+        {
+          "title": "Distribute jumlah yang direncanakan",
+          "description": "Atur tekanan, kedalaman dan kecepatan pada situs upperdermal yang dipilih."
+        },
+        {
+          "title": "Inspeksi respon",
+          "description": "Periksa redness dan mengangkat tanda dan setuju pada follow- up jika ada yang bertahan."
+        }
+      ],
+      "specialistNote": "Dr Kwon lagu kedalaman regional dan penyedot untuk mengurangi rasa sakit dan pendek terlihat benjolan.",
+      "postCare": [
+        {
+          "title": "Biarkan benjolan terganggu",
+          "guidance": "Hindari menekan atau menggaruk deposito individu."
+        },
+        {
+          "title": "Sederhanakan skincare",
+          "guidance": "Gunakan pembersihan lembut seperti yang diarahkan dan periksa kapan untuk melanjutkan exfoliants, makeup dan tabir surya."
+        },
+        {
+          "title": "Tanda persisten dokumen",
+          "guidance": "Perhatikan kapan dan di mana benjolan tetap. Kontak klinik untuk rasa sakit memburuk, kemerahan, kehangatan atau drainase."
+        },
+        {
+          "title": "Kenali reaksi mendesak",
+          "guidance": "Cari perawatan darurat untuk pernapasan, pembengkakan tenggorokan, penglihatan mendadak berubah atau rasa sakit yang tidak biasa."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Penghisap dan beberapa tusukan bisa meninggalkan sementara kemerahan, memar, pembengkakan dan kelembutan. Infeksi atau reaksi terhadap produk adalah mungkin. Diskusikan alergi sebelum dan setiap reaksi berkepanjangan.",
+        "limitationsNote": "Studi di PN bervariasi dalam teknik dan kualitas. Bukti tentang PN umumnya tidak dapat menetapkan bahwa protokol klinik ini mengurangi rasa sakit atau pemulihan waktu dibandingkan dengan injeksi tangan untuk setiap pasien.",
+        "sources": [
+          {
+            "label": "Bagaimana Bump Terlihat BoMBER Setelah Rejuran",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon secara rasionale, pengaturan regional dan jumlah wajah kira-kira penuh."
+          },
+          {
+            "label": "Pengumuman peluncuran HB REJURAN Plus di Singapura",
+            "publisher": "PharmaResearch",
+            "context": "Mengidentifikasi PN di Rejuran asli dan menjelaskan sumber DNA salmon. HB Plus adalah rumus yang berbeda."
+          },
+          {
+            "label": "Polynukleotides dalam obat estetika, PMID 39645667",
+            "publisher": "PubMed",
+            "context": "Ulasan sistematis sembilan studi kualitas rendah hingga moderat."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah Emboless berarti saya tidak akan memiliki benjolan?",
+          "answer": "Tidak. Nama mengacu pada mengurangi pembalseman yang terlihat. Sebuah deposit kecil mungkin masih dibesarkan, dan tusukan bisa meninggalkan tanda merah atau memar. Izinkan waktu pemulihan sebelum foto."
+        },
+        {
+          "question": "Apa ini sama seperti Rejuran yang disuntikkan dengan tangan?",
+          "answer": "The mendasari PN bisa sama. Berikut micro-injector membagi jumlah di berbagai titik rata-rata. Penempatan tangan dapat memusatkan jumlah yang lebih besar pada poin yang lebih sedikit, tergantung pada teknik."
+        },
+        {
+          "question": "Apa micro-injector butuh bebas atau tanpa rasa sakit?",
+          "answer": "Masih menggunakan jarum. Tekanan negatif membantu posisi kulit, dan Anda mungkin merasa dihisap, menyengat atau berulang menusuk-ulang. Katakan pada dokter daerah mana yang menyakitkan selama perawatan sebelumnya."
+        },
+        {
+          "question": "Apakah 2 mL digunakan di setiap daerah wajah?",
+          "answer": "Kira-kira 2 mL menggambarkan total di wajah dalam protokol Dr. Kwon Voles. Dokter merencanakan distribusi setelah memeriksa ketebalan kulit dan memutuskan daerah mana yang akan disertakan."
+        },
+        {
+          "question": "Apa aku harus kembali setiap bulan untuk dukungan penghalang?",
+          "answer": "Satu - dua interval bulan adalah titik diskusi. Tinjau apakah kekeringan atau ketidaknyamanan benar-benar berubah dan apakah Anda pulih dengan nyaman. Pembakaran paksa atau kemerahan layak diperbaiki sebelum sesi lain."
+        }
+      ]
+    },
+    {
+      "slug": "juvelook",
+      "name": "Juvelook",
+      "shortTagline": "Stimulasi kolagen dengan PDLLA untuk tekstur kulit yang tidak rata",
+      "headlineSummary": "Di Klinik Dermatologi BOMÉ, Dr. Kwon memeriksa bentuk, kedalaman, dan mobilitas jaringan parut jerawat sebelum membahas Juvelook, pembentukan ulang kolagen secara bertahap, serta kemungkinan munculnya nodul di kemudian hari.",
+      "editorialHeadline": "Juvelook untuk jaringan parut jerawat atrofik dan pori yang tampak jelas di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Bagaimana Juvelook bekerja pada jaringan parut dan pori yang tampak jelas?",
+        "answer": "Juvelook menggabungkan mikropartikel berpori poli-D,L-asam laktat (PDLLA) dengan bahan pembawa asam hialuronat tanpa ikatan silang. Partikel tersebut merangsang pembentukan kolagen tubuh secara bertahap. BOMÉ mempertimbangkan Juvelook untuk jaringan parut jerawat atrofik tertentu, pori yang tampak jelas, dan garis halus. Respons dipengaruhi oleh bentuk jaringan parut serta perlekatannya pada jaringan di bawahnya. Nodul dapat muncul sebagai komplikasi tertunda.",
+        "quickFacts": [
+          {
+            "label": "Biostimulator",
+            "value": "Partikel mikro PDLLA Porous"
+          },
+          {
+            "label": "Carrier",
+            "value": "Asam hyaluronik (HA) tak tertembus."
+          },
+          {
+            "label": "Tujuan pengobatan",
+            "value": "Perubahan ukuran dalam tekstur dermal"
+          },
+          {
+            "label": "Follow-up",
+            "value": "Laporkan benjolan baru bahkan setelah penyembuhan awal"
+          }
+        ]
+      },
+      "sessionTime": "Dikonfirmasi setelah pemetaan bekas luka dan tekstur",
+      "downtime": "Bekas suntikan, pembengkakan atau memar mungkin terlihat",
+      "anesthesia": "Pengukuran kenyamanan lokal dipilih bagi situs yang dipetakan",
+      "recommendedCycle": "Ulasan pemulihan dan perubahan bertahap tekstur sebelum mengulangi",
+      "overview": [
+        "Acne dapat meninggalkan tanda merah datar, depresi dangkal atau lubang sempit. Juvelook dianggap untuk depresi yang dipilih dimana renovasi dari dermis dapat membantu. Sebuah perubahan warna datar dan bekas luka diselenggarakan oleh sebuah band fibrous panggilan untuk rencana yang berbeda.",
+        "Dr Kwon memeriksa bagaimana perubahan permukaan ketika kulit bergerak atau lembut membentang. Dia juga memeriksa ketebalan sekitar bekas luka dan apakah jerawat aktif masih menciptakan lesi baru. Mengontrol peradangan bisa menjadi prioritas pertama.",
+        "Rumus Juvelook standar dibahas di sini berfokus pada tekstur. Volume Juvelook adalah formulasi terpisah yang dipertimbangkan untuk dukungan kontur dan volume. Konfirmasikan nama produk dan perubahan yang dimaksudkan sebelum persetujuan, terutama jika Anda telah memiliki biostimulator sebelumnya."
+      ],
+      "targetIndications": [
+        {
+          "title": "Bekas luka astrophic acne",
+          "description": "Peta depresi bekas luka dan cek untuk menambatkan."
+        },
+        {
+          "title": "Pores EnLarged",
+          "description": "Terlihat jelas bukaan folikel dari lubang jerawat kecil."
+        },
+        {
+          "title": "Fine istirahat baris",
+          "description": "Mempersiapkan ketebalan dermal lokal di mana crease halus bertahan."
+        },
+        {
+          "title": "Tekstur pipi tidak rata",
+          "description": "Mengidentifikasi daerah dangkal ketidakaturan dalam cahaya miring."
+        }
+      ],
+      "mechanismTitle": "Mengapa renovasi kolagen memakan waktu",
+      "mechanismSubtitle": "Kapal induk HA dan jaringan respon PDLLA berpori",
+      "mechanismDescription": "Bukan-silang HA membawa partikel PDLLA berpori melalui jaringan yang dipilih. Sebagai tubuh menanggapi partikel biodegradable, fibroblasts dapat deposit kolagen baru di sekitar mereka. Keseluruhan mencerminkan persiapan disuntikkan dan pembengkakan lokal. Perubahan permukaan tergantung pada penyembuhan dan arsitektur bekas luka yang mendasarinya.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Partikel PDLLA",
+          "targetLayer": "Target dermal terpilih",
+          "spec": "Porous polyd- D, asam L- laktat",
+          "purpose": "Menstimulasi formasi bertahap dari kolagen pasien sendiri."
+        },
+        {
+          "label": "HA carrier",
+          "targetLayer": "Medan perawatan yang sudah dipetakan",
+          "spec": "Tidak ada - crosslinked HA",
+          "purpose": "Distribute partikel dalam persiapan."
+        },
+        {
+          "label": "Penilaian Scar",
+          "targetLayer": "Scar base and adside dermis",
+          "spec": "Kedalaman dan mobilitas oleh situs",
+          "purpose": "Identifikasi tambatan dan area yang membutuhkan pendekatan lain."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Scar- by- scar perencanaan",
+          "description": "Sebuah depresi dangkal dapat dianggap terpisah dari lubang yang dalam tetangga."
+        },
+        {
+          "title": "Sebuah tujuan tekstur",
+          "description": "Rencana ini dapat fokus pada ketidakteraturan permukaan sementara melestarikan lekuk pipi secara keseluruhan."
+        },
+        {
+          "title": "Penilaian Staged",
+          "description": "Foto kemudian memungkinkan waktu untuk menilai respon sebelum menambahkan prosedur lain."
+        }
+      ],
+      "comparison": {
+        "title": "Juvelook, EXION Fractional RF atau Re2O untuk tekstur pipi?",
+        "subtitle": "Scar mobilitas, ketebalan kulit dan preferensi Anda tentang ditanamkan panduan bahan pilihan.",
+        "headers": [
+          "Fitur",
+          "Juvelook",
+          "RF Fraksional EXION",
+          "Elravie Re2O"
+        ],
+        "rows": [
+          [
+            "Pendekatan",
+            "PDLLA dalam kapal induk HA",
+            "RF energi melalui mikroneedles",
+            "Matriks dermal turunan Donor-"
+          ],
+          [
+            "Fokus klinis",
+            "Bekas luka atrophic dan garis halus yang dipilih",
+            "Pares atau bekas luka dengan lacrosse",
+            "Kulit tipis dan krim halus"
+          ],
+          [
+            "Variabel perencanaan",
+            "Arsitektur Scar",
+            "Kedalaman jarum dan energi",
+            "Distribusi matriks"
+          ],
+          [
+            "Perhatian Pemulihan",
+            "Memar dan benjolan tertunda",
+            "Kemungkinan micro- crusting selama 7 £14 hari",
+            "Menggosok atau menaikkan deposito"
+          ]
+        ],
+        "bottomLine": "Sebuah bekas luka ditambatkan mungkin memerlukan perawatan terpisah dari keterikatan fibrous. Diskusikan apa yang setiap pilihan bisa berubah sebelum menggabungkan prosedur."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Stabil depressed scars",
+            "detail": "Breakout aktif dikendalikan dan sisa depresi dapat dipetakan."
+          },
+          {
+            "title": "Pares dengan tekstur yang tidak rata",
+            "detail": "Pemeriksaan menunjukkan kontribusi dermal untuk pembukaan terlihat."
+          },
+          {
+            "title": "Denda creases statis",
+            "detail": "Anda ingin perubahan bertahap permukaan dengan sedikit penekanan pada proyeksi."
+          },
+          {
+            "title": "Lebih lama mengikuti-up",
+            "detail": "Anda dapat kembali untuk menilai renovasi dan melaporkan benjolan akhir."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Influmasi jerawat atau infeksi",
+            "detail": "Alamat luka aktif sebelum menempatkan partikel di daerah tersebut."
+          },
+          {
+            "title": "Noda sebelumnya atau bekas luka abnormal",
+            "detail": "Review reaksi tertunda, keloid dan sebelumnya biostimulator digunakan."
+          },
+          {
+            "title": "¶ Deep pits or tethered scars ¶",
+            "detail": "Suntikan saja dapat meninggalkan penyebab utama depresi tidak berubah."
+          },
+          {
+            "title": "Koreksi kontur langsung",
+            "detail": "Jelaskan apakah kehilangan volume atau tekstur permukaan adalah perhatian utama."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Dasar",
+          "title": "Rekam pola bekas luka",
+          "description": "Gunakan cahaya miring untuk depresinya dokumen secara terpisah dari tanda merah atau coklat."
+        },
+        {
+          "phase": "Hari pertama",
+          "title": "Mengharapkan perubahan permukaan",
+          "description": "Pembengkakan bisa membuat bekas luka terlihat lebih dangkal. Bekas tusukan atau memar mungkin terlihat."
+        },
+        {
+          "phase": "Setelah minggu",
+          "title": "Memungkinkan renovasi",
+          "description": "Carilah perubahan bertahap sebagai awal penuh memudar. Respon yang terlihat adalah variabel."
+        },
+        {
+          "phase": "Ulasan nanti",
+          "title": "Periksa tekstur dan kegigihan",
+          "description": "Bandingkan tampilan yang cocok dan periksa benjolan baru sebelum menentukan pada sesi lain."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "klasifikasi bekas luka",
+          "description": "Periksa bentuk, kedalaman, tambatan dan peradangan aktif."
+        },
+        {
+          "title": "Verifikasi formulasi",
+          "description": "Diskusikan standar Juvelook dan Juvelook Volume dalam kaitannya dengan tujuan yang dimaksudkan."
+        },
+        {
+          "title": "Rencana penempatan lokal",
+          "description": "Pilih daerah dermal yang cocok menurut ketebalan dan perawatan sebelumnya."
+        },
+        {
+          "title": "Atur mengikuti-up",
+          "description": "Jelaskan bagaimana cara melaporkan jadwal terlambat dan kapan harus membandingkan foto."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memisahkan tekstur bekas luka dari kerugian kontur sebelum memilih rencana PDLLA.",
+      "postCare": [
+        {
+          "title": "Melindungi situs tusukan",
+          "guidance": "Bersihkan dengan lembut dan tanyakan kapan produk aktif dan tabir surya dapat dilanjutkan."
+        },
+        {
+          "title": "Ikuti saran produkt- spesifik",
+          "guidance": "Hindari pijat perusahaan, meremas atau rumah perangkat panas kecuali klinik mengarahkan sebaliknya."
+        },
+        {
+          "title": "Laporkan gumpalan akhir",
+          "guidance": "Hubungi BOMBEN untuk setiap persisten atau perusahaan baru. Meningkatkan rasa sakit, kehangatan, kemerahan atau drainase kebutuhan penilaian cepat."
+        },
+        {
+          "title": "Bertindak pada gejala vaskular",
+          "guidance": "Cari perawatan darurat segera untuk rasa sakit yang tidak biasa, pemutih atau mottling kulit, atau perubahan visi."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Bekas suntikan, memar, pembengkakan dan kelembutan bisa terjadi. Infeksi, cedera pembuluh darah dan tengkuk inflamasi tertunda mungkin. Sebuah benjolan baru layak diperiksa bahkan jika kulit awalnya sembuh dengan baik.",
+        "limitationsNote": "Studi kecil menggabungkan Juvelook dengan luka rilis tidak dapat mengisolasi efek PDLLA. Sebuah laporan kasus nodu setelah suntikan PDLLA tidak dapat memperkirakan risiko untuk formulasi atau situs tertentu. Penghapusan bekas luka tidak mungkin.",
+        "sources": [
+          {
+            "label": "Brosur produk JUVELOOK",
+            "publisher": "VAIM Global",
+            "context": "Struktur partikel PDLLA, pembawa HA dan perbedaan antara Juvelook dan Volume Juvelook."
+          },
+          {
+            "label": "Kekurangan gas dengan PDLLA untuk bekas luka atrophic, PMID 42389218",
+            "publisher": "PubMed",
+            "context": "Lima - pasien seri pilot dengan pendek berikut-up dan intervensi gabungan."
+          },
+          {
+            "label": "Reaksi nodular setelah suntikan PDLLA, PMC111743236",
+            "publisher": "PubMed Central",
+            "context": "Sebuah laporan kasus air mata menggambarkan kemungkinan komplikasi di situs pengobatan yang berbeda."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Bagaimana Juvelook berbeda dari Volume Juvelook?",
+          "answer": "Standar Juvelook dibahas di sini untuk tekstur kulit, garis halus dan memilih bekas luka. Volume Juvelook dipertimbangkan ketika dukungan kontur adalah tujuan. Konfirmasi formulasi yang tepat, daerah perawatan dan diharapkan perubahan dengan klinik Anda."
+        },
+        {
+          "question": "Bisakah Juvelook melepaskan bekas luka jerawat?",
+          "answer": "Stimulasi kolagen tidak secara mekanis membagi band yang memegang bekas luka. Jika tethering menonjol, dokter kulit dapat mendiskusikan pendekatan terpisah untuk lampiran sebelum menilai depresi yang tersisa."
+        },
+        {
+          "question": "Kapan aku bisa menilai perubahan di pori-pori atau penampilan bekas luka?",
+          "answer": "Tunggu sampai pembengkakan telah diselesaikan, kemudian membandingkan foto selama berminggu-minggu berikutnya dan pada review yang disepakati. Cocok dengan pencahayaan, sudut dan ekspresi. Waktu ulang tergantung pada kekhawatiran dan respon."
+        },
+        {
+          "question": "Apa yang harus saya lakukan jika benjolan perusahaan muncul minggu kemudian?",
+          "answer": "Hubungi klinik perawatan bahkan jika benjolan tidak menyakitkan. Menyediakan nama produk, tanggal dan lokasi. Jangan memeras atau mencoba untuk membubarkan di rumah. Rasa sakit, kemerahan, drainase atau demam surat perintah prompt tinjauan medis."
+        },
+        {
+          "question": "Dapatkah saya menggabungkan Juvelook dengan EXION untuk bekas luka jerawat?",
+          "answer": "Jawabannya tergantung pada bekas luka mana yang membutuhkan perawatan, bagaimana kulit menyembuhkan dan applikator EXION yang diusulkan. RF fractional dapat meninggalkan kerak sementara. Ulasan pemulihan dan tujuan setiap langkah sebelum penjadwalan keduanya."
+        }
+      ]
+    }
+  ]
+}

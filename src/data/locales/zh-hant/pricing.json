@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "2026年7月",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "肉毒桿菌素與玻尿酸填充",
+      "summary": "經專科醫師親自評估肌肉動態與臉部輪廓比例後，精準規劃施打部位與劑量。",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox 全臉肉毒桿菌素（韓國）",
+          "unit": "1 次"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox 全臉肉毒桿菌素（韓國）",
+          "unit": "2 次"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin 全臉天使肉毒桿菌素（德國）",
+          "unit": "1 次"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin 全臉天使肉毒桿菌素（德國）",
+          "unit": "2 次"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "唇部玻尿酸填充（Belotero 保柔緹）",
+          "unit": "1 次"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "頸紋玻尿酸填充（Belotero 保柔緹）",
+          "unit": "每條紋路"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "頂級雷射光電拉提",
+      "summary": "依據臉部解剖深度規劃之超音波拉提、電波緊緻、寬頻光及臉部肌肉電刺激系統。",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "音波拉提 Ultherapy PRIME",
+          "unit": "100 發"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "音波拉提 Ultherapy PRIME",
+          "unit": "600 發"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "音波拉提 Ultherapy PRIME",
+          "unit": "1,000 發"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "眼周音波拉提 Eye Ultherapy PRIME",
+          "unit": "200 發"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "電波拉提 Thermage FLX",
+          "unit": "600 發"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "眼周電波拉提 Eye Thermage FLX",
+          "unit": "450 發"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO 寬頻光",
+          "unit": "客製化雙濾片"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 發"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 發"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE 菲斯波",
+          "unit": "額頭及雙頰（20 分鐘）"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "水光針劑與膠原增生",
+      "summary": "針對真皮品質、保水度與細紋設計之膠原蛋白、多核苷酸（PN）、PDLLA 及玻尿酸注射劑型。",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye 眼周去端膠原蛋白",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "麗珠蘭 Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "麗珠蘭水光雙效 Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "麗珠蘭水光雙效 Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin 喬雅露水光",
+          "unit": "1 瓶（搭配多針水光注射儀）"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume 喬雅露體積型",
+          "unit": "單一部位"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave 雙重分子玻尿酸",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave 雙重分子玻尿酸",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 支"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive 保柔緹素顏水光",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "保濕水光注射",
+          "unit": "1 次"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "再生醫學與進階點滴療程",
+      "summary": "經皮膚科專科醫師評估之高階組織再生療程與客製化抗氧化靜脈營養點滴。",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "幹細胞相關再生療程",
+          "unit": "頭皮、臉部或靜脈療程"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "客製化靜脈抗氧化營養點滴",
+          "unit": "1 次"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "醫學級皮膚護理",
+      "summary": "術後修復超音波、聲波震盪、活氧療法、醫師控管換膚與精準痘痘治療。",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM 雙頻超音波管理",
+          "unit": "1 次"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "Astrodom 面部活氧療法",
+          "unit": "1 次"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 次"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany 能量共振護理",
+          "unit": "1 次"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "絲絨膠原修復管理（Velvet Therapy）",
+          "unit": "1 次"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "Obagi 醫學煥膚",
+          "unit": "1 次"
+        },
+        {
+          "id": "pink-peel",
+          "name": "Pink Peel 粉紅煥膚",
+          "unit": "1 次"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "Pumpkin Peel 南瓜酵素煥膚",
+          "unit": "1 次"
+        },
+        {
+          "id": "black-peel",
+          "name": "Black Peel 黑醋煥膚",
+          "unit": "1 次"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "專業痘痘清創與抗發炎管理",
+          "unit": "1 次"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "淨白亮膚管理",
+          "unit": "1 次"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "Cryo 低溫鎮靜修復護理",
+          "unit": "1 次"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "外國人價目表上的金額是否已包含韓國 10% 增值稅？",
+      "answer": "是的。本外國人價目表公布之所有費用皆以韓元（KRW）計價，且已包含 10% 增值稅（VAT）。表列標準項目於結帳時不會另外加收預期之外的稅費。"
+    },
+    {
+      "question": "在正式接受治療前，診所會提供書面報價單嗎？",
+      "answer": "會的。在權賢貞醫師或崔秀伊醫師為您完成親自面診後，診所會在您決定是否進行療程前，以書面確認建議的儀器或針劑品項、精確發數或單位數，以及總計韓元費用。"
+    },
+    {
+      "question": "音波拉提 Ultherapy PRIME 或電波拉提 Thermage FLX 的發數如何決定？",
+      "answer": "發數取決於臉部治療面積、組織厚度，以及是否涵蓋額眉、下半臉、雙下巴或眼周區域。本院公開標準規格包含音波拉提 Ultherapy PRIME 100／600／1,000 發（另設眼周 200 發），以及電波拉提 Thermage FLX 600 發（另設眼周專用探頭 450 發）。專科醫師僅於現場實際觸診與影像檢查後才會建議具體發數。"
+    },
+    {
+      "question": "Laetigen Eye 眼周膠原蛋白的計價與劑量標準為何？",
+      "answer": "外國人價目表公開之 Laetigen Eye（Dmed I 型去端膠原蛋白，1.0 mL 針劑）標準收費為每 1 cc 250,000 韓元，已含 10% 增值稅。是否適合施打於眼下或細紋部位，須待醫師評估皮膚厚度、水腫傾向與過往注射史後方可確認。"
+    },
+    {
+      "question": "如果我想了解 CO2 雷射除痣、BTL EXION 或 HydraFacial MD 等未列於表內的項目怎麼辦？",
+      "answer": "凡依病灶顆數、步驟組合或客製化區域計價之項目（如 CO2 雷射病灶氣化、BTL EXION、CoolSoniq、Elravie Re2O、Re2O Fine 及 HydraFacial MD 海菲秀），皆須於面診評估後提供個別報價。您亦可先聯繫本院禮賓客服說明欲改善部位，以了解大致費用區間。"
+    },
+    {
+      "question": "付款幣別與單據開立方式為何？",
+      "answer": "診所帳務均以韓元（KRW）結算。櫃檯將開立載明實際施作項目與增值稅明細的正式收據供您留存。海外旅客出發前可先行向發卡銀行確認海外刷卡匯率與手續費規定。"
+    }
+  ]
+}

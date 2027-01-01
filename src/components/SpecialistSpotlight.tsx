@@ -1,22 +1,34 @@
 import Link from 'next/link';
-import { CLINIC_PROFILE, DOCTOR_PROFILES } from '@/data/clinic';
+import { localizedPath, type LocaleCode } from '@/i18n/locales';
+import { formatTemplate } from '@/i18n/types';
+import { getClinicData, getUi } from '@/lib/i18nData';
 import { withBasePath } from '@/lib/assetPath';
 import type { DoctorProfile } from '@/types/clinic';
 import MotionReveal from './MotionReveal';
 
 /** Career lines worth showing: current and former roles, without repeating the board credential. */
 export function careerLines(d: DoctorProfile): string[] {
-  return Array.from(new Set([...d.highlights, ...(d.formerRoles ?? [])])).filter((l) => !/^board-certified/i.test(l));
+  return Array.from(new Set([...d.highlights, ...(d.formerRoles ?? [])])).filter(
+    (l) => !/^board-certified/i.test(l) && l.trim().length > 0,
+  );
 }
 
 /**
- * Dark specialist chapter. Both dermatologists' transparent halo portraits sit straight on the warm
- * obsidian field, with no bright box behind them, each paired with an ivory-inverted signature.
+ * Dark specialist chapter.
  */
-export default function SpecialistSpotlight({ showLink = true }: { showLink?: boolean }) {
-  const h = CLINIC_PROFILE.specialistHighlight;
+export default function SpecialistSpotlight({
+  locale = 'en',
+  showLink = true,
+}: {
+  locale?: LocaleCode;
+  showLink?: boolean;
+}) {
+  const { clinic, doctors } = getClinicData(locale);
+  const ui = getUi(locale);
+  const sUi = ui.home.specialist;
+  const h = clinic.specialistHighlight;
   const pct = h.statLabel.match(/\d+(?:\.\d+)?\s?%/)?.[0];
-  const count = DOCTOR_PROFILES.length === 2 ? 'Two' : String(DOCTOR_PROFILES.length);
+  const countLabel = doctors.length === 2 ? sUi.twoDoctors : String(doctors.length);
 
   return (
     <section className="bg-field py-section text-field-ink" aria-labelledby="specialist-title">
@@ -30,29 +42,32 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
           <p className="mt-6 flex items-center gap-2.5 text-small font-medium text-field-ink">
             <img
               src={withBasePath('/images/brand/dermatologist-badge.png')}
-              alt="피부과 전문의 공식 인증 마크"
+              alt={ui.brand.badgeAlt}
               width={24}
               height={24}
               className="h-6 w-6 shrink-0 object-contain"
             />
-            <span>{count} Board-Certified Dermatologists{pct ? ` · Top ${pct}` : ''}</span>
+            <span>
+              {ui.specialistPage.badgeLabel}
+              {pct ? ` · ${ui.home.hero.topPrefix} ${pct}` : ''}
+            </span>
           </p>
           <p className="mt-2 max-w-[34ch] text-small text-field-muted">{h.statLabel}</p>
         </MotionReveal>
 
         <MotionReveal className="col-span-4 md:col-span-6 md:col-start-7 md:self-end">
           <h2 id="specialist-title" className="text-h2">
-            {count} specialists, one standard
+            {countLabel} {sUi.headlineSuffix}
           </h2>
           <p className="mt-7 max-w-[46ch] text-body text-field-ink/85">{h.description}</p>
         </MotionReveal>
 
         <MotionReveal as="ul" stagger className="col-span-4 grid gap-x-8 gap-y-20 md:col-span-12 md:grid-cols-2 lg:gap-x-16">
-          {DOCTOR_PROFILES.map((d, i) => (
-            <li key={d.name} className={i % 2 === 1 ? 'md:mt-24' : ''}>
+          {doctors.map((d, i) => (
+            <li key={d.koreanName} className={i % 2 === 1 ? 'md:mt-24' : ''}>
               <img
                 src={withBasePath(d.portraitImage)}
-                alt={`Portrait of ${d.name}, ${d.credentials}`}
+                alt={formatTemplate(sUi.portraitAlt, { name: d.name, credentials: d.credentials })}
                 width={945}
                 height={896}
                 loading="lazy"
@@ -72,7 +87,7 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
                 {d.signatureImage ? (
                   <img
                     src={withBasePath(d.signatureImage)}
-                    alt={`Signature of ${d.name}`}
+                    alt={formatTemplate(sUi.signatureAlt, { name: d.name })}
                     loading="lazy"
                     className="h-10 w-auto max-w-[9rem] shrink-0 brightness-0 invert opacity-80 lg:h-12"
                   />
@@ -88,7 +103,7 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
                   </li>
                 ))}
                 <li className="text-small leading-snug text-field-muted">
-                  Member of <span className="tabular">{d.societies.length}</span> Korean dermatological societies
+                  {formatTemplate(sUi.societyCountLine, { count: d.societies.length })}
                 </li>
               </ul>
             </li>
@@ -107,11 +122,11 @@ export default function SpecialistSpotlight({ showLink = true }: { showLink?: bo
 
         {showLink ? (
           <div className="col-span-4 flex flex-wrap gap-x-10 gap-y-4 md:col-span-12">
-            <Link href="/specialist/" className="link-quiet text-body">
-              Meet both dermatologists: full profiles, societies and consultation principles
+            <Link href={localizedPath(locale, '/specialist/')} className="link-quiet text-body">
+              {sUi.meetLink}
             </Link>
-            <Link href="/dermatologist/" className="link-quiet text-body text-field-ink/85">
-              Why the 11-year board-certified credential matters
+            <Link href={localizedPath(locale, '/dermatologist/')} className="link-quiet text-body text-field-ink/85">
+              {sUi.boardLink}
             </Link>
           </div>
         ) : null}

@@ -1,0 +1,1919 @@
+{
+  "treatments": [
+    {
+      "slug": "zimmer-gps3",
+      "name": "Zimmer Biomet GPS 3 System",
+      "shortTagline": "Point-of-Care Platelet-Rich Plasma Preparation",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, a PRP consultation starts with the skin concern. Dr. Kwon reviews what a platelet preparation might add before you agree to a blood draw.",
+      "editorialHeadline": "Preparing Autologous PRP in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "What does Zimmer GPS 3 do at a PRP visit?",
+        "answer": "Zimmer Biomet GPS 3 uses a centrifuge and a single-use separation kit to prepare platelet-rich plasma (PRP) from your own blood at the clinic. The system does not inject PRP. A dermatologist separately assesses whether and how to use the concentrate for your skin concern. PRP is not stem cell therapy.",
+        "quickFacts": [
+          {
+            "label": "Source",
+            "value": "Your own whole blood (autologous)"
+          },
+          {
+            "label": "Equipment",
+            "value": "Centrifuge and disposable separator"
+          },
+          {
+            "label": "Output",
+            "value": "Platelet-rich fraction, volume varies by kit"
+          },
+          {
+            "label": "Clinical decision",
+            "value": "A separate plan and consent for delivery"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min depending on the area and proposed use",
+      "downtime": "Bruising or tenderness at the draw or delivery site",
+      "anesthesia": "Comfort measures depend on the delivery method",
+      "recommendedCycle": "Review the response to the specific application before repeating",
+      "overview": [
+        "If you are considering PRP for facial texture, first identify a change you could recognize in a photograph or at home. Fine creasing, a depressed scar and a change in cheek contour raise different questions about the evidence.",
+        "Autologous means the blood comes from the person receiving care. Blood collection still needs careful identification and aseptic handling. A history of fainting, unusual bleeding or a platelet disorder can change the plan before the kit is opened.",
+        "Many facial PRP studies used different preparations or paired PRP with another procedure. If a study tested a combination, it can be difficult to tell how much the platelet fraction contributed. Ask what to expect from the other procedure alone."
+      ],
+      "targetIndications": [
+        {
+          "title": "Autologous options",
+          "description": "Discuss why you prefer a preparation from your own blood."
+        },
+        {
+          "title": "Facial skin quality",
+          "description": "Match the proposed use to the concern studied in patients."
+        },
+        {
+          "title": "Blood draw suitability",
+          "description": "Review bleeding history, medicines and previous collection difficulties."
+        },
+        {
+          "title": "Recovery planning",
+          "description": "Allow for visible marks at both the arm and any treated area."
+        }
+      ],
+      "mechanismTitle": "Point-of-care PRP separation",
+      "mechanismSubtitle": "From whole blood to a concentrate at the point of care",
+      "mechanismDescription": "During centrifugation, blood components separate according to density. The disposable separator allows the clinician to collect a fraction rich in platelets and white blood cells. Platelets can release signaling proteins, but the concentration alone cannot predict a visible change in facial skin.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Collection",
+          "targetLayer": "Whole blood",
+          "spec": "Point-of-care kit",
+          "purpose": "Maintain sample identity during aseptic collection."
+        },
+        {
+          "label": "Separation",
+          "targetLayer": "Blood fractions",
+          "spec": "Centrifuge and separator",
+          "purpose": "Separate components by density."
+        },
+        {
+          "label": "Recovery",
+          "targetLayer": "Platelet-rich fraction",
+          "spec": "Kit-dependent volume",
+          "purpose": "Collect the concentrate for the agreed clinical use."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "A known source",
+          "description": "Patients who wish to avoid donor tissue can discuss an autologous option."
+        },
+        {
+          "title": "On-site preparation",
+          "description": "The draw and separation can take place during the same visit."
+        },
+        {
+          "title": "Separate treatment choices",
+          "description": "You can weigh the added burden of a draw against the expected benefit of including PRP."
+        }
+      ],
+      "comparison": {
+        "title": "How do GPS 3, Re2O and Rejuran differ?",
+        "subtitle": "Each starts with a different source material and requires its own suitability review.",
+        "headers": [
+          "Decision",
+          "GPS 3 PRP",
+          "Elravie Re2O",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Source",
+            "Your blood",
+            "Donated human dermis",
+            "Salmon DNA"
+          ],
+          [
+            "Material",
+            "Platelet concentrate",
+            "Acellular matrix",
+            "Polynucleotides"
+          ],
+          [
+            "At the visit",
+            "Blood draw and separation",
+            "Hydrated matrix placement",
+            "Metered skin injections"
+          ],
+          [
+            "Key question",
+            "Does PRP add benefit here?",
+            "Is donor tissue acceptable?",
+            "How well do you tolerate multiple punctures?"
+          ]
+        ],
+        "bottomLine": "GPS 3 is relevant when a platelet preparation has a reason to be part of your plan. Choosing the equipment leaves the delivery decision open."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Preference for your own blood",
+            "detail": "You are comfortable with venipuncture and want to discuss autologous care."
+          },
+          {
+            "title": "A defined concern",
+            "detail": "You can identify a specific area and outcome to assess."
+          },
+          {
+            "title": "A proposed combination",
+            "detail": "You want to weigh the evidence for adding PRP to an existing plan."
+          },
+          {
+            "title": "Flexible timing",
+            "detail": "You can accommodate a bruise and return for an assessment."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Blood or platelet conditions",
+            "detail": "Disclose anemia, a low platelet count or a bleeding disorder before collection."
+          },
+          {
+            "title": "Medicines affecting clotting",
+            "detail": "Bring your medication list. Do not stop a prescription on your own."
+          },
+          {
+            "title": "Fever or infection",
+            "detail": "Report illness or inflamed skin at either site before the visit."
+          },
+          {
+            "title": "Past fainting or difficult draws",
+            "detail": "Discuss positioning and whether collection is advisable."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before collection",
+          "title": "Agree on the clinical question",
+          "description": "Review alternatives and the evidence for the intended site."
+        },
+        {
+          "phase": "At the draw",
+          "title": "Collect and identify the sample",
+          "description": "Tell staff immediately if you feel faint or nauseated."
+        },
+        {
+          "phase": "During separation",
+          "title": "Prepare the fraction",
+          "description": "The centrifuge processes the sample while the team checks the agreed plan."
+        },
+        {
+          "phase": "After the visit",
+          "title": "Review both sites",
+          "description": "Track the arm separately from the response to any application."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review the history",
+          "description": "Check bleeding, medication and prior reactions to blood collection."
+        },
+        {
+          "title": "Confirm consent",
+          "description": "Discuss preparation, the proposed route and its risks before drawing blood."
+        },
+        {
+          "title": "Maintain sample identity",
+          "description": "Match the collection kit to the patient and use aseptic technique through separation."
+        },
+        {
+          "title": "Record the application",
+          "description": "Document whether the concentrate was used, where it was applied and what to monitor."
+        }
+      ],
+      "specialistNote": "Dr. Kwon weighs the evidence for each skin goal before advising a PRP blood draw.",
+      "postCare": [
+        {
+          "title": "Protect the draw site",
+          "guidance": "Hold pressure as instructed and leave the dressing in place for the advised period."
+        },
+        {
+          "title": "Report persistent bleeding",
+          "guidance": "Seek prompt medical help if bleeding continues despite pressure or swelling expands quickly."
+        },
+        {
+          "title": "Follow the delivery instructions",
+          "guidance": "Confirm when to cleanse, resume active skincare and apply sunscreen to the treated site."
+        },
+        {
+          "title": "Watch for infection",
+          "guidance": "Seek assessment for spreading redness, increasing pain, drainage or fever."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "A blood draw can cause bruising, soreness or faintness. Any delivery procedure adds its own risks, including bleeding and infection. Using your own blood still requires sterile handling.",
+        "limitationsNote": "Zimmer Biomet states that PRP prepared by this device has not been evaluated for clinical indications. Reviews of facial PRP report low certainty for several outcomes. The kit does not establish an aesthetic indication.",
+        "sources": [
+          {
+            "label": "GPS® III Platelet Concentration System",
+            "publisher": "Zimmer Biomet",
+            "context": "Point-of-care preparation, concentrate composition and limits of device claims."
+          },
+          {
+            "label": "Facial PRP overview of systematic reviews, PMID 38557322",
+            "publisher": "PubMed",
+            "context": "Study quality and uncertainty about added benefit in combined procedures."
+          },
+          {
+            "label": "Blood tests",
+            "publisher": "NHS",
+            "context": "What to expect at the collection site after a blood draw."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does GPS 3 inject the PRP into my face?",
+          "answer": "No. The kit separates the blood. Ask the dermatologist to explain the proposed route, the intended area and the risks of delivery before agreeing to collection."
+        },
+        {
+          "question": "Is platelet-rich plasma a stem cell treatment?",
+          "answer": "No. PRP concentrates platelets from a blood sample. The GPS 3 procedure described here does not isolate or administer a stem cell product."
+        },
+        {
+          "question": "Does a higher platelet count mean a better result?",
+          "answer": "A count describes the sample. It cannot tell you how much a particular wrinkle will change. The most useful evidence compares similar patients, preparation methods and outcomes."
+        },
+        {
+          "question": "Can I have a PRP appointment while taking aspirin?",
+          "answer": "Tell the clinician why you take aspirin and who prescribed it. The team may need to discuss bleeding risk and platelet function with your prescriber. Continue prescribed treatment unless your treating clinician advises a change."
+        },
+        {
+          "question": "How much time should I allow before photographs?",
+          "answer": "Ask about the planned application first. An arm bruise may be easy to cover, while facial punctures or a paired procedure may remain visible. Allow extra time if you bruise easily."
+        }
+      ]
+    },
+    {
+      "slug": "vectra-h2",
+      "name": "Vectra H2",
+      "shortTagline": "Handheld 3D Facial Photography",
+      "headlineSummary": "BOMÉ Dermatologic Clinic uses VECTRA H2 photography to document resting facial shape, compare asymmetry and review changes in cheek or jawline projection over time.",
+      "editorialHeadline": "VECTRA H2 Facial Contour Imaging in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "What can VECTRA H2 measure in a facial consultation?",
+        "answer": "VECTRA H2 is a handheld 3D camera that combines calibrated photographs into a surface mesh of the face. At BOMÉ, the dermatologist can compare visible asymmetry and changes in projection between visits. The camera records the outer contour only. It cannot show fat compartments, muscles or the underlying SMAS.",
+        "quickFacts": [
+          {
+            "label": "Method",
+            "value": "Canfield Scientific handheld stereophotography"
+          },
+          {
+            "label": "Output",
+            "value": "Rotatable model of the visible facial surface"
+          },
+          {
+            "label": "Comparison",
+            "value": "Aligned baseline and follow-up captures"
+          },
+          {
+            "label": "Visit time",
+            "value": "Allow 10–15 minutes for imaging"
+          }
+        ]
+      },
+      "sessionTime": "10–15 min imaging",
+      "downtime": "Photography generally requires no recovery.",
+      "anesthesia": "None for photography",
+      "recommendedCycle": "Baseline and scheduled follow-up",
+      "overview": [
+        "A cheek can look fuller on one side long before any treatment. A resting image taken at the first visit gives both patient and dermatologist a reference when a difference becomes more noticeable later.",
+        "At BOMÉ in Apgujeong, Seoul, the consultation can move from a front view to an oblique view of the same model. That change of angle often helps someone point out the precise transition between cheek and lower face that concerns them.",
+        "A difference between scans needs context. A slight smile changes cheek projection, and raising the chin alters the line beneath the jaw. Timing also matters when a recent procedure has left temporary swelling."
+      ],
+      "targetIndications": [
+        {
+          "title": "Baseline documentation",
+          "description": "Record the resting facial contour before treatment."
+        },
+        {
+          "title": "Visible asymmetry",
+          "description": "Compare the two sides from corresponding angles."
+        },
+        {
+          "title": "Apparent volume change",
+          "description": "Locate areas where the external surface projects more or less."
+        },
+        {
+          "title": "Interval review",
+          "description": "Revisit the initial concern once early swelling has settled."
+        }
+      ],
+      "mechanismTitle": "From stereo views to 3D mesh",
+      "mechanismSubtitle": "Stereophotography and alignment across visits",
+      "mechanismDescription": "The camera captures a feature from slightly different viewpoints. Software uses its position in each view to estimate its location in three dimensions. Connecting these surface points creates a mesh. For follow-up, software aligns the models using corresponding landmarks so the clinician can compare the same region from the same angle.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Capture",
+          "targetLayer": "Visible facial surface",
+          "spec": "Handheld stereophotography",
+          "purpose": "Collect calibrated views with a consistent expression."
+        },
+        {
+          "label": "Reconstruction",
+          "targetLayer": "External contour",
+          "spec": "3D surface mesh",
+          "purpose": "Rotate the model to examine cheek and profile transitions."
+        },
+        {
+          "label": "Registration",
+          "targetLayer": "Corresponding landmarks",
+          "spec": "Serial image alignment",
+          "purpose": "Compare the position of matching surface regions."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "A record of existing asymmetry",
+          "description": "A baseline can clarify whether a difference was present before treatment."
+        },
+        {
+          "title": "Several angles from one model",
+          "description": "The patient and clinician can inspect the same cheek from the front and side."
+        },
+        {
+          "title": "A repeatable point of reference",
+          "description": "Matched views make it easier to discuss a specific area across appointments."
+        }
+      ],
+      "comparison": {
+        "title": "VECTRA H2 photography and Ultherapy PRIME imaging",
+        "subtitle": "A surface comparison and a live ultrasound view answer different anatomical questions.",
+        "headers": [
+          "Clinical question",
+          "VECTRA H2",
+          "Ultherapy PRIME DeepSEE"
+        ],
+        "rows": [
+          [
+            "What is visible?",
+            "External shape in three dimensions",
+            "A live cross-section beneath the probe"
+          ],
+          [
+            "How is it captured?",
+            "Calibrated camera views",
+            "Ultrasound echoes through coupling gel"
+          ],
+          [
+            "When is it useful?",
+            "Baseline and interval contour review",
+            "Checking depth and contact during lifting"
+          ],
+          [
+            "What is the limit?",
+            "Cannot identify the tissue causing a bulge",
+            "Shows a local section of tissue at a time"
+          ]
+        ],
+        "bottomLine": "Use VECTRA H2 to compare the outline of a cheek. If treatment depends on the position of a deeper layer, the clinician needs a separate anatomical assessment."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "A first contour consultation",
+            "detail": "You would like a dated reference before deciding about treatment."
+          },
+          {
+            "title": "Longstanding asymmetry",
+            "detail": "A resting view helps describe a familiar difference between the two cheeks."
+          },
+          {
+            "title": "A gradual treatment response",
+            "detail": "You want to compare subtle changes that are hard to recall from day to day."
+          },
+          {
+            "title": "A defined area of interest",
+            "detail": "You can identify the angle or region that matters most to you."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "New facial weakness",
+            "detail": "Sudden facial droop requires emergency assessment. Do not wait for photography."
+          },
+          {
+            "title": "Temporary swelling",
+            "detail": "A swollen contour can be documented, but may be unsuitable as a stable baseline."
+          },
+          {
+            "title": "Inconsistent positioning",
+            "detail": "Pain or difficulty holding a neutral expression can limit reliable comparison."
+          },
+          {
+            "title": "Unresolved photography consent",
+            "detail": "Discuss image storage, access and intended use before proceeding."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "First consultation",
+          "title": "Choose the reference view",
+          "description": "Point out the area you want to revisit and identify any existing asymmetry."
+        },
+        {
+          "phase": "Capture",
+          "title": "Hold a relaxed expression",
+          "description": "Maintain the same gaze, lip position and head angle across views."
+        },
+        {
+          "phase": "Image review",
+          "title": "Inspect the model together",
+          "description": "Rotate to the angle that best shows the concern and check for missing surface detail."
+        },
+        {
+          "phase": "Return visit",
+          "title": "Compare matched contours",
+          "description": "Align the new capture with baseline and interpret the difference alongside examination."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirm photography consent",
+          "description": "Clarify the purpose of the record and the dates of recent treatments."
+        },
+        {
+          "title": "Clear the facial outline",
+          "description": "Move hair or eyewear away from the area being photographed."
+        },
+        {
+          "title": "Acquire standardized views",
+          "description": "Check camera distance, head position and expression between captures."
+        },
+        {
+          "title": "Check alignment",
+          "description": "Review comparable landmarks and repeat views if movement obscures the region."
+        }
+      ],
+      "specialistNote": "Dr. Kwon reads every 3D surface model alongside a direct physical examination.",
+      "postCare": [
+        {
+          "title": "Resume normal skincare",
+          "guidance": "Photography alone requires no change to cleansing, makeup or sun protection."
+        },
+        {
+          "title": "Keep the baseline date",
+          "guidance": "Record when the first images were taken in relation to any procedure."
+        },
+        {
+          "title": "Repeat the same pose",
+          "guidance": "At follow-up, match the earlier expression and mention recent swelling or weight changes."
+        },
+        {
+          "title": "Review differences together",
+          "guidance": "Ask the dermatologist which visible changes agree with the physical examination."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "External photography involves no injection or tissue heating. Facial images are identifiable records. Discuss consent and access before capture.",
+        "limitationsNote": "Expression, posture, obscured landmarks and alignment affect estimates. A change in surface volume cannot establish fat loss, tissue depth or the cause of asymmetry.",
+        "sources": [
+          {
+            "label": "VECTRA H2 3D Imaging System brochure",
+            "publisher": "Canfield Scientific",
+            "context": "Handheld camera, capture distance and facial imaging capabilities."
+          },
+          {
+            "label": "VECTRA H2 periocular measurement validation, PMID 35360740",
+            "publisher": "PubMed",
+            "context": "Repeat measurements around the eyes under standardized conditions. Accuracy varies by region and measurement."
+          },
+          {
+            "label": "Ultherapy PRIME treatment information",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Use of baseline photography and live DeepSEE imaging for separate clinical questions."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Can VECTRA H2 see the SMAS?",
+          "answer": "No. The superficial musculoaponeurotic system (SMAS) lies beneath the visible surface. Ultrasound can show internal tissue planes in a selected region. Rotating a 3D photograph only changes your view of the exterior."
+        },
+        {
+          "question": "Can a scan prove that I lost cheek fat?",
+          "answer": "A scan can show reduced projection across the cheek. Weight changes, a different smile or resolution of swelling can produce a similar appearance. The dermatologist considers those factors and examines the area before interpreting a volume difference."
+        },
+        {
+          "question": "Do I need to remove makeup for 3D photographs?",
+          "answer": "Ask the team about the purpose of the capture. Reflective makeup or products that obscure landmarks may need to come off. Keeping hair away from the jawline makes the outline easier to compare."
+        },
+        {
+          "question": "When should I repeat VECTRA H2 after Ultherapy PRIME?",
+          "answer": "BOMÉ may repeat standardized views around week 12 for an Ultherapy PRIME review. A photograph taken during early swelling answers a different question. Your dermatologist will select a date appropriate to the procedure and recovery."
+        },
+        {
+          "question": "Does a 3D image predict my final result?",
+          "answer": "The baseline records your face on the day of capture. It cannot predict individual healing, tissue response or how the contour will look months later. A repeat capture documents the changes that actually occurred."
+        }
+      ]
+    },
+    {
+      "slug": "dermashine-pro",
+      "name": "Dermashine Pro",
+      "shortTagline": "Metered Multi-Needle Injection",
+      "headlineSummary": "BOMÉ Dermatologic Clinic assesses the proposed injectable first. The dermatologist then considers whether a powered multi-needle tip suits the treatment area, formulation and intended depth.",
+      "editorialHeadline": "Dermashine Pro for Intradermal Delivery in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Is Dermashine Pro a skin booster or an injector?",
+        "answer": "Dermashine Pro is a powered multi-needle injector that uses suction to bring skin into contact with a sterile cartridge. The clinician sets the depth and volume for each application. Clinical effects depend on the selected formulation, which requires a separate discussion of benefits, risks and alternatives before consent.",
+        "quickFacts": [
+          {
+            "label": "Device",
+            "value": "Huons Meditech automatic mesotherapy injector"
+          },
+          {
+            "label": "Cartridge",
+            "value": "Sterile nine-pin tip"
+          },
+          {
+            "label": "Controls",
+            "value": "Needle depth and volume per application"
+          },
+          {
+            "label": "Consent",
+            "value": "Separate review of the named injectable"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (region-dependent)",
+      "downtime": "Small raised marks, redness or bruising may occur.",
+      "anesthesia": "Comfort measures depend on the application",
+      "recommendedCycle": "Review response before repeating",
+      "overview": [
+        "A request for a “water injection” can refer to several products. At BOMÉ in Apgujeong, Seoul, the consultation starts with the name and ingredients of the proposed formulation and what it might change about dry or finely creased skin.",
+        "When a compatible product calls for small deposits over a broad cheek area, repeated manual placement is one option. A powered injector offers a way to meter delivery across several entry points at once. Narrow or uneven contours may need another approach.",
+        "Two people treated with the same handpiece can have different results and recovery. Product properties, the amount placed, skin thickness and the tendency to bruise all matter when planning a visit."
+      ],
+      "targetIndications": [
+        {
+          "title": "Dry-feeling skin",
+          "description": "Check whether an injectable is appropriate after reviewing everyday barrier care."
+        },
+        {
+          "title": "Superficial creasing",
+          "description": "Distinguish fine texture changes from folds caused by movement or volume loss."
+        },
+        {
+          "title": "Uneven texture",
+          "description": "Check for inflamed lesions before mapping a field of entry sites."
+        },
+        {
+          "title": "Metered delivery",
+          "description": "Consider repeated small applications of a compatible formulation."
+        }
+      ],
+      "mechanismTitle": "Metered nine-pin delivery",
+      "mechanismSubtitle": "Vacuum contact and adjustable needle placement",
+      "mechanismDescription": "Suction draws the surface toward the tip. In automatic mode a pressure sensor detects contact and the powered injector dispenses through the needle array. The clinician selects depth and volume according to the product and site. Curvature and skin movement can still affect placement.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Contact sensor",
+          "targetLayer": "Skin surface",
+          "spec": "Vacuum pressure detection",
+          "purpose": "Detect contact before automatic delivery."
+        },
+        {
+          "label": "Cartridge",
+          "targetLayer": "Entry sites",
+          "spec": "Sterile nine-pin array",
+          "purpose": "Distribute an application across multiple points."
+        },
+        {
+          "label": "Depth control",
+          "targetLayer": "Planned injection plane",
+          "spec": "Adjustable needle extension",
+          "purpose": "Match the site and formulation requirements."
+        },
+        {
+          "label": "Metering",
+          "targetLayer": "Individual treatment fields",
+          "spec": "Volume per application",
+          "purpose": "Plan the amount delivered across the mapped area."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Repeatable dispensing",
+          "description": "A selected volume guides successive applications across a suitable field."
+        },
+        {
+          "title": "Contact feedback",
+          "description": "Pressure sensing helps identify when the tip seats against the skin."
+        },
+        {
+          "title": "Regional adjustment",
+          "description": "The clinician can reassess depth as the cheek becomes thinner or more curved."
+        }
+      ],
+      "comparison": {
+        "title": "Dermashine Pro and other ways to approach fine texture",
+        "subtitle": "The delivery route determines whether a product enters the skin, stays on the surface or is unnecessary.",
+        "headers": [
+          "Decision",
+          "Dermashine Pro",
+          "HydraFacial MD",
+          "EXION Fractional RF"
+        ],
+        "rows": [
+          [
+            "Method",
+            "Metered injection",
+            "Fluid-assisted cleansing",
+            "Radiofrequency microneedling"
+          ],
+          [
+            "Role of the tip",
+            "Deposit a selected product",
+            "Apply solutions and remove debris",
+            "Deliver energy through needles"
+          ],
+          [
+            "Main consideration",
+            "Formulation and injection plane",
+            "Congestion and peel tolerance",
+            "Scar pattern and tissue thickness"
+          ],
+          [
+            "Recovery planning",
+            "Raised marks and bruising",
+            "Possible sensitivity",
+            "Redness and healing after RF"
+          ]
+        ],
+        "bottomLine": "Ask which substance would be injected and why. A topical booster and an RF needle treatment involve different exposures and consent decisions."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "A defined product goal",
+            "detail": "You understand what the proposed formulation can realistically address."
+          },
+          {
+            "title": "Broad treatment field",
+            "detail": "The area allows stable cartridge contact over several placements."
+          },
+          {
+            "title": "Intact skin",
+            "detail": "The intended sites are free of active infection and inflamed lesions."
+          },
+          {
+            "title": "Time for visible marks",
+            "detail": "Small bumps or bruises would be manageable before your next commitment."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Unclear ingredients",
+            "detail": "Resolve the identity of the product and any allergy concern before consent."
+          },
+          {
+            "title": "Active skin disease",
+            "detail": "Postpone injections through a rash, open skin or a cold sore."
+          },
+          {
+            "title": "Bleeding tendency",
+            "detail": "Review bruising history and medicines with the clinician. Keep prescribed medication unchanged unless advised by the prescriber."
+          },
+          {
+            "title": "Previous injection problems",
+            "detail": "Persistent nodules, swelling or a reaction to an earlier product need examination."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consultation",
+          "title": "Name the injectable",
+          "description": "Clarify ingredients, intended effect and alternatives before discussing the tip."
+        },
+        {
+          "phase": "At each placement",
+          "title": "Suction and brief pinpricks",
+          "description": "Tell the clinician if the pull feels painful or the sensation changes suddenly."
+        },
+        {
+          "phase": "Early recovery",
+          "title": "Check the entry sites",
+          "description": "Small raised points may settle before a bruise fades. Timing varies by product."
+        },
+        {
+          "phase": "Product review",
+          "title": "Assess the original concern",
+          "description": "Once swelling settles, compare texture and comfort with the pretreatment baseline."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirm product and consent",
+          "description": "Review the formulation separately, including allergies, risks and prior procedures."
+        },
+        {
+          "title": "Map the injection area",
+          "description": "Identify thin skin, irregular contours and sites to avoid."
+        },
+        {
+          "title": "Prepare the sterile cartridge",
+          "description": "Clean the skin and check compatibility, contact, depth and metered volume."
+        },
+        {
+          "title": "Review the treated sites",
+          "description": "Check skin color and comfort and explain product-specific warning signs."
+        }
+      ],
+      "specialistNote": "Dr. Kwon reviews allergies and the exact injectable before choosing a metered tip.",
+      "postCare": [
+        {
+          "title": "Protect the entry points",
+          "guidance": "Avoid rubbing or squeezing bumps. Follow the product instructions for cleansing and makeup."
+        },
+        {
+          "title": "Simplify skincare",
+          "guidance": "Use the approved moisturizer and sun protection. Confirm when to restart exfoliants."
+        },
+        {
+          "title": "Watch for inflammation",
+          "guidance": "Report increasing redness, swelling, discharge or tender nodules promptly to BOMÉ."
+        },
+        {
+          "title": "Recognize urgent symptoms",
+          "guidance": "Seek immediate medical care for unusual pain, pale or dusky skin, vision changes or breathing difficulty."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Needle entry and suction can leave redness, bruises and raised marks. Infection, allergy and other complications depend in part on the product injected.",
+        "limitationsNote": "Device specifications describe delivery. Evidence for one injectable cannot establish the effect or safety of another product delivered through the same tip.",
+        "sources": [
+          {
+            "label": "Dermashine PRO product specifications",
+            "publisher": "Huons Meditech",
+            "context": "Powered injection, pressure sensing and the nine-pin cartridge."
+          },
+          {
+            "label": "Dermashine Pro treatment information",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Formulation review, separate consent and expected skin marks."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "Urgent vascular warning signs for filler injections. Risks vary with the chosen injectable."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "What is in a Dermashine Pro injection?",
+          "answer": "There is no fixed Dermashine formula. Ask for the product name, active ingredients and planned amount. You can review the evidence and decline the formulation even if powered delivery is technically possible."
+        },
+        {
+          "question": "Does the nine-pin tip make every injection equally deep?",
+          "answer": "The depth setting controls needle extension. Skin thickness, curvature and the way the tip sits can change actual placement. The dermatologist may adjust the setting or leave out an area where contact is unreliable."
+        },
+        {
+          "question": "Does Dermashine Pro hurt less than hand injections?",
+          "answer": "Some patients notice suction more than the pinpricks. Others find repeated contact uncomfortable. The treatment site, formulation and personal sensitivity affect discomfort, so discuss breaks and local comfort measures beforehand."
+        },
+        {
+          "question": "Can the injector prepare platelet-rich plasma?",
+          "answer": "No. A system such as Zimmer Biomet GPS 3 separates a platelet-rich fraction from blood. Whether that preparation should be used, and which delivery method is appropriate, require a separate clinical decision."
+        },
+        {
+          "question": "How long will raised marks last after Dermashine Pro?",
+          "answer": "The size of each deposit, the product and the site affect how quickly marks flatten. Ask for a recovery estimate for the proposed formulation. Contact the clinic if a bump becomes increasingly red, painful or firm."
+        }
+      ]
+    },
+    {
+      "slug": "ldm-med",
+      "name": "LDM MED",
+      "shortTagline": "Dual-Frequency Ultrasound for Reactive Skin",
+      "headlineSummary": "BOMÉ Dermatologic Clinic considers contact ultrasound for dry, reactive skin and post-procedure comfort after a dermatologist checks the barrier and the cause of redness.",
+      "editorialHeadline": "LDM MED for Barrier Support and Post-Procedure Care in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "What is LDM MED used for at BOMÉ?",
+        "answer": "LDM MED delivers dual-frequency ultrasound through a handpiece in contact with the skin. BOMÉ considers it for barrier support, reactive skin and calming after selected procedures once the skin is ready for contact. Programs can alternate between 3 and 10 MHz. LDM MED does not perform a focused ultrasound lift.",
+        "quickFacts": [
+          {
+            "label": "Application",
+            "value": "Contact ultrasound through a coupling medium"
+          },
+          {
+            "label": "Frequency pairs",
+            "value": "3 / 10 MHz or 1 / 3 MHz, depending on the head and program"
+          },
+          {
+            "label": "Before treatment",
+            "value": "Check skin integrity and sensitivity triggers"
+          },
+          {
+            "label": "Review",
+            "value": "Track comfort and tolerance of routine skincare"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (region-dependent)",
+      "downtime": "Recovery depends on skin condition and accompanying treatment.",
+      "anesthesia": "Comfort measures depend on the application",
+      "recommendedCycle": "Review response before repeating",
+      "overview": [
+        "Reactive skin can mean a flush after washing, tightness in dry weather or a new sting after a procedure. The timing helps the dermatologist distinguish a disrupted barrier from rosacea, dermatitis or a reaction that needs prompt treatment.",
+        "At BOMÉ in Apgujeong, Seoul, LDM MED is an optional part of a wider plan. Removing a new irritant, simplifying a routine or treating an underlying condition may be the most useful first step.",
+        "After a light or energy procedure, the dermatologist checks whether the skin can tolerate gel and movement of the applicator. Increasing pain, blistering or discharge changes the purpose of the visit to medical evaluation."
+      ],
+      "targetIndications": [
+        {
+          "title": "Reactive cheeks",
+          "description": "Identify triggers for burning or flushing and assess tolerance of light contact."
+        },
+        {
+          "title": "Post-procedure calming",
+          "description": "Check the preceding treatment, elapsed time and skin integrity."
+        },
+        {
+          "title": "Dry, tight skin",
+          "description": "Review cleansing habits, retinoids and other potential barrier irritants."
+        },
+        {
+          "title": "Barrier support",
+          "description": "Decide whether contact ultrasound adds value to the current care plan."
+        }
+      ],
+      "mechanismTitle": "Alternating ultrasound waves",
+      "mechanismSubtitle": "A contact field with a clinician-selected frequency pair",
+      "mechanismDescription": "A coupling medium helps sound pass from the treatment head into the skin. Higher frequencies generally lose energy over a shorter distance in tissue. Alternating frequencies changes how acoustic energy is distributed across the field. The MHz values describe how rapidly the sound oscillates and cannot be read as a treatment depth in millimeters.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Contact head",
+          "targetLayer": "Skin interface",
+          "spec": "Coupled applicator",
+          "purpose": "Transmit sound through a continuous layer of gel."
+        },
+        {
+          "label": "Higher-frequency pair",
+          "targetLayer": "Superficial acoustic field",
+          "spec": "3 / 10 MHz",
+          "purpose": "Alternate frequencies across a selected skin area."
+        },
+        {
+          "label": "Additional head option",
+          "targetLayer": "Broader acoustic field",
+          "spec": "1 / 3 MHz",
+          "purpose": "Provide another frequency combination where appropriate."
+        },
+        {
+          "label": "Program",
+          "targetLayer": "Mapped treatment region",
+          "spec": "Clinician-selected settings",
+          "purpose": "Adjust exposure to the clinical goal and contact tolerance."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Intact-skin application",
+          "description": "The contact head requires no needle entry or exfoliating pass."
+        },
+        {
+          "title": "Regional control",
+          "description": "A tender or recently treated area can be left out while other sites are assessed."
+        },
+        {
+          "title": "Comfort can be checked during care",
+          "description": "The clinician can pause as soon as gel or pressure begins to sting."
+        }
+      ],
+      "comparison": {
+        "title": "LDM MED, Ultherapy PRIME and Astrodom facial oxygen",
+        "subtitle": "The treatment goal determines whether contact ultrasound, a lifting procedure or surface care is appropriate.",
+        "headers": [
+          "Feature",
+          "LDM MED",
+          "Ultherapy PRIME",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Application",
+            "Alternating contact ultrasound",
+            "Image-guided focused ultrasound",
+            "Oxygen at the facial surface"
+          ],
+          [
+            "Purpose",
+            "Barrier support and comfort",
+            "Gradual lifting in selected areas",
+            "Supervised recovery care"
+          ],
+          [
+            "Planning variable",
+            "Frequency pair and contact tolerance",
+            "Tissue plane and focal depth",
+            "Readiness for surface exposure"
+          ],
+          [
+            "Reason to reconsider",
+            "Tenderness with gel or pressure",
+            "No suitable tissue target",
+            "Unexplained pain or rash"
+          ]
+        ],
+        "bottomLine": "For a reactive cheek, establish why it is red before adding a procedure. If the goal is lifting, a separate assessment of laxity and tissue depth is needed."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Known sensitivity triggers",
+            "detail": "The likely cause has been reviewed and symptoms are stable."
+          },
+          {
+            "title": "Intact but dry skin",
+            "detail": "There is no open area or active infection in the proposed field."
+          },
+          {
+            "title": "A reassuring recovery check",
+            "detail": "The treating clinician has cleared the skin for gel and contact."
+          },
+          {
+            "title": "A comfort-focused goal",
+            "detail": "You want to assess everyday tightness or tolerance of skincare."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "An active flare",
+            "detail": "A new rash or painful eruption needs diagnosis and treatment first."
+          },
+          {
+            "title": "Broken skin",
+            "detail": "Defer over open, blistered or weeping areas until assessed."
+          },
+          {
+            "title": "Worsening recovery",
+            "detail": "Increasing heat, pain, swelling or discharge warrants urgent clinical review."
+          },
+          {
+            "title": "Contact intolerance",
+            "detail": "Discuss a prior gel reaction, altered sensation or discomfort with pressure."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before the visit",
+          "title": "Trace the trigger",
+          "description": "Note when flushing began and whether a product or procedure preceded it."
+        },
+        {
+          "phase": "During contact",
+          "title": "Assess gel and pressure",
+          "description": "Report burning or pain as soon as the handpiece touches a sensitive area."
+        },
+        {
+          "phase": "After the session",
+          "title": "Return to the agreed routine",
+          "description": "Observe how skin feels after cleansing and moisturizing that evening."
+        },
+        {
+          "phase": "Reassessment",
+          "title": "Look beyond a brief change",
+          "description": "Review whether improved comfort persists between visits before scheduling more care."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review symptoms and treatment dates",
+          "description": "Identify recent procedures, medicines and products associated with irritation."
+        },
+        {
+          "title": "Inspect the barrier",
+          "description": "Check for active disease or a complication and determine whether contact is appropriate."
+        },
+        {
+          "title": "Choose the contact program",
+          "description": "Select the head and frequency pair, apply coupling medium and monitor tolerance."
+        },
+        {
+          "title": "Recheck the skin",
+          "description": "Remove the gel gently, assess redness and agree on a home routine."
+        }
+      ],
+      "specialistNote": "Dr. Kwon rules out active skin disease and complications before contact ultrasound.",
+      "postCare": [
+        {
+          "title": "Follow the primary procedure plan",
+          "guidance": "Keep the original recovery instructions after a combined visit."
+        },
+        {
+          "title": "Limit new irritants",
+          "guidance": "Use familiar gentle products and confirm when to resume exfoliation or retinoids."
+        },
+        {
+          "title": "Protect reactive areas",
+          "guidance": "Use shade and the sunscreen advised for your current skin condition."
+        },
+        {
+          "title": "Track unexpected symptoms",
+          "guidance": "Contact BOMÉ promptly if pain, redness or swelling increases or the skin blisters."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Sensitive skin can react to gel or pressure. Stop for pain or burning. Persistent redness after another procedure may need treatment independent of LDM MED.",
+        "limitationsNote": "A small study of dual-frequency ultrasound examined redness and water loss in people with rosacea or acne. It cannot predict recovery after BBL or establish a universal LDM schedule.",
+        "sources": [
+          {
+            "label": "LDM MED technical data",
+            "publisher": "Wellcomet",
+            "context": "Available treatment heads, frequency pairs and variable frequency proportions."
+          },
+          {
+            "label": "Dual-frequency ultrasound for facial erythema, PMID 33670631",
+            "publisher": "PubMed",
+            "context": "Study of 26 participants measuring erythema and transepidermal water loss."
+          },
+          {
+            "label": "Preparing reactive skin for a procedure",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Trigger review, skin integrity and warning signs during recovery."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Can LDM MED lift my jawline like focused ultrasound?",
+          "answer": "No. LDM MED sends ultrasound through a contact field. Ultherapy PRIME concentrates energy at selected focal depths for lifting. A higher MHz value on an LDM program does not indicate a stronger lift."
+        },
+        {
+          "question": "Can I have LDM MED on the same day as BBL HERO?",
+          "answer": "The decision depends on the skin response after light treatment. The dermatologist checks warmth, tenderness and surface integrity. If contact could aggravate the area, the recovery visit can be delayed or omitted."
+        },
+        {
+          "question": "Will LDM MED treat rosacea on its own?",
+          "answer": "Rosacea can involve flushing, visible vessels, inflammatory bumps or eye symptoms. Each may need different care. Contact ultrasound is an optional adjunct after assessment and should not replace a prescribed rosacea plan."
+        },
+        {
+          "question": "What should contact ultrasound feel like?",
+          "answer": "You may notice cool gel and the movement of the applicator. Tell the clinician about sharp pain, burning or an itchy patch under the gel so the application can stop and the skin can be checked."
+        },
+        {
+          "question": "How many LDM sessions will I need for sensitive skin?",
+          "answer": "There is no fixed course for every cause of sensitivity. BOMÉ reviews how long relief lasts, whether normal skincare still stings and whether the original trigger remains. Persistent symptoms may call for a different diagnosis or treatment."
+        }
+      ]
+    },
+    {
+      "slug": "astrodom-oxygen",
+      "name": "Astrodom Facial Oxygen Therapy",
+      "shortTagline": "Facial Surface Oxygen for Recovery Visits",
+      "headlineSummary": "BOMÉ Dermatologic Clinic lists Astrodom as optional surface care for facial comfort. A recovery visit starts with an examination of how the skin has responded to the preceding procedure.",
+      "editorialHeadline": "Astrodom Facial Oxygen Care in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Is Astrodom the same as hyperbaric oxygen?",
+        "answer": "Astrodom Facial Oxygen Therapy is supportive skincare that exposes the facial surface to oxygen. BOMÉ may consider it for comfort after checking how the skin is healing. Hyperbaric oxygen therapy requires breathing oxygen inside a pressurized chamber. A facial application cannot substitute for that medical treatment or for systemic oxygen therapy.",
+        "quickFacts": [
+          {
+            "label": "Exposure",
+            "value": "External oxygen at the facial surface"
+          },
+          {
+            "label": "Purpose",
+            "value": "Optional comfort care under observation"
+          },
+          {
+            "label": "Pressure chamber",
+            "value": "No hyperbaric exposure"
+          },
+          {
+            "label": "Timing",
+            "value": "After review of symptoms and the preceding procedure"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (region-dependent)",
+      "downtime": "Expected recovery depends on the preceding procedure.",
+      "anesthesia": "Comfort measures depend on the application",
+      "recommendedCycle": "Review response before repeating",
+      "overview": [
+        "A cheek that feels warm immediately after a procedure and a cheek that grows more painful the next day need different assessments. Tell the dermatologist when the sensation began, how it has changed and what you have applied since the visit.",
+        "At BOMÉ in Apgujeong, Seoul, Astrodom is one option when the skin is stable and another heating step would be unwelcome. The visit also provides time to review cleansing, moisturizer and protection from sunlight while the skin settles.",
+        "Facial surface exposure has a limited purpose. Feeling more comfortable during a session does not establish that tissue oxygen levels have increased or that healing will finish sooner. The recovery instructions for the original procedure still apply."
+      ],
+      "targetIndications": [
+        {
+          "title": "Sensitive-feeling skin",
+          "description": "Check for new irritants and identify areas that sting or feel tight."
+        },
+        {
+          "title": "Post-procedure comfort",
+          "description": "Review the expected course of recovery before offering surface care."
+        },
+        {
+          "title": "Heat sensitivity",
+          "description": "Discuss supportive options that avoid another heating treatment."
+        },
+        {
+          "title": "Recovery review",
+          "description": "Clarify which cleanser, moisturizer and sunscreen are suitable now."
+        }
+      ],
+      "mechanismTitle": "Where facial oxygen is applied",
+      "mechanismSubtitle": "Local exposure at the skin surface",
+      "mechanismDescription": "An external applicator directs oxygen toward the selected facial area. The clinician checks how the exposed skin feels and can limit coverage around irritated regions. This application does not place the body under increased atmospheric pressure or deliver a prescribed inhaled oxygen dose.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Facial applicator",
+          "targetLayer": "Skin surface",
+          "spec": "External oxygen delivery",
+          "purpose": "Provide local exposure over the face."
+        },
+        {
+          "label": "Exposure field",
+          "targetLayer": "Selected facial region",
+          "spec": "Individual coverage",
+          "purpose": "Account for irritation and the preceding treatment area."
+        },
+        {
+          "label": "Supervised session",
+          "targetLayer": "Skin comfort",
+          "spec": "Recovery visit",
+          "purpose": "Observe tolerance and check for changing symptoms."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "No additional heat treatment",
+          "description": "The plan can accommodate patients who remain sensitive to warmth."
+        },
+        {
+          "title": "No exfoliation required",
+          "description": "Surface oxygen care can be considered without suction, peeling or needle entry."
+        },
+        {
+          "title": "Observation during recovery",
+          "description": "A change in comfort can be assessed before the patient leaves."
+        }
+      ],
+      "comparison": {
+        "title": "Astrodom, LDM MED and HydraFacial MD during recovery",
+        "subtitle": "Consider what the skin can tolerate before adding contact, suction or topical ingredients.",
+        "headers": [
+          "Feature",
+          "Astrodom",
+          "LDM MED",
+          "HydraFacial MD"
+        ],
+        "rows": [
+          [
+            "Skin exposure",
+            "Oxygen at the surface",
+            "Ultrasound through gel",
+            "Liquid solutions and suction"
+          ],
+          [
+            "Purpose of the visit",
+            "Supervised comfort care",
+            "Support for reactive skin",
+            "Cleansing and hydration"
+          ],
+          [
+            "What to check",
+            "Course of symptoms",
+            "Tolerance of contact",
+            "Barrier and ingredient tolerance"
+          ],
+          [
+            "Reason to pause",
+            "Increasing discomfort",
+            "Pain with pressure",
+            "Stinging or fragile skin"
+          ]
+        ],
+        "bottomLine": "If pain or redness is getting worse, the next step is a medical examination. Once recovery is on course, a simple home routine may be sufficient."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Stable sensitivity",
+            "detail": "Symptoms are mild and the dermatologist has reviewed the likely cause."
+          },
+          {
+            "title": "Expected post-treatment warmth",
+            "detail": "The treated area is settling and suitable for surface exposure."
+          },
+          {
+            "title": "Preference to avoid heat",
+            "detail": "You want to discuss a visit without an additional thermal procedure."
+          },
+          {
+            "title": "Questions about home care",
+            "detail": "You need guidance on using familiar products during recovery."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Persistent or increasing pain",
+            "detail": "Arrange prompt review of the preceding procedure before any comfort session."
+          },
+          {
+            "title": "New rash or spreading redness",
+            "detail": "Check for a reaction or infection, especially if swelling is increasing."
+          },
+          {
+            "title": "Blisters, drainage or open skin",
+            "detail": "The area may require specific wound care and medical follow-up."
+          },
+          {
+            "title": "A need for medical oxygen",
+            "detail": "Follow the prescribing team’s instructions. Acute breathing difficulty requires emergency care."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before arrival",
+          "title": "Note the direction of change",
+          "description": "Record whether redness and discomfort have improved or spread since treatment."
+        },
+        {
+          "phase": "Clinical check",
+          "title": "Confirm expected healing",
+          "description": "The dermatologist reviews the original procedure and examines symptomatic areas."
+        },
+        {
+          "phase": "During exposure",
+          "title": "Check facial comfort",
+          "description": "Report any new stinging, irritation or discomfort so the session can be paused."
+        },
+        {
+          "phase": "At home",
+          "title": "Follow the original recovery plan",
+          "description": "Continue to monitor the treated skin even if it felt calmer during the visit."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review recent care",
+          "description": "Identify treatment dates, current symptoms and new topical products."
+        },
+        {
+          "title": "Decide whether to proceed",
+          "description": "Examine persistent pain, rash or worsening redness before discussing oxygen exposure."
+        },
+        {
+          "title": "Select the facial field",
+          "description": "Position the applicator for the agreed area and check tolerance throughout."
+        },
+        {
+          "title": "Set follow-up instructions",
+          "description": "Review what may be applied at home and when a change warrants another examination."
+        }
+      ],
+      "specialistNote": "Dr. Kwon examines persistent pain or new redness before any recovery comfort visit.",
+      "postCare": [
+        {
+          "title": "Keep the original instructions",
+          "guidance": "Follow the restrictions for the preceding procedure, including any dressings or prescribed care."
+        },
+        {
+          "title": "Check each topical product",
+          "guidance": "Confirm your cleanser and moisturizer before restarting acids, scrubs or active serums."
+        },
+        {
+          "title": "Plan sun protection",
+          "guidance": "Use shade and follow the clinic’s advice on sunscreen for healing skin."
+        },
+        {
+          "title": "Report a change in course",
+          "guidance": "Contact BOMÉ promptly for worsening pain, spreading redness, swelling, blisters or discharge."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Report irritation during exposure. Persistent symptoms can reflect a reaction to earlier treatment or aftercare products and require separate evaluation.",
+        "limitationsNote": "Evidence for cosmetic topical oxygen is limited. Findings from pressurized oxygen treatments cannot establish faster healing, infection prevention or reduced downtime with Astrodom.",
+        "sources": [
+          {
+            "label": "Astrodom Facial Oxygen Therapy treatment information",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Local surface application and the clinic’s supportive care role."
+          },
+          {
+            "label": "Systematic review of topical oxygen and other facial treatments, PMID 21533984",
+            "publisher": "PubMed",
+            "context": "Limits of published cosmetic evidence. The review does not evaluate the BOMÉ protocol."
+          },
+          {
+            "label": "Hyperbaric oxygen therapy",
+            "publisher": "Mayo Clinic",
+            "context": "Pressurized chamber and inhaled oxygen requirements for medical hyperbaric treatment."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does Astrodom increase my blood oxygen level?",
+          "answer": "BOMÉ uses Astrodom for exposure at the facial surface. The session has no prescribed blood oxygen target. If a clinician has recommended oxygen for a medical condition, continue that plan with the prescribing team."
+        },
+        {
+          "question": "Can I request facial oxygen immediately after BBL HERO?",
+          "answer": "The dermatologist first checks how the skin responded to the pulses. Mild stable warmth and a painful blister require different care. The examination determines whether surface care is appropriate that day."
+        },
+        {
+          "question": "Will Astrodom make redness disappear before an event?",
+          "answer": "A predictable change in redness by a particular date cannot be promised. Plan around the expected recovery of the primary procedure and tell the clinic if an important event falls within that period."
+        },
+        {
+          "question": "Can I use a peel or retinoid sooner if my skin feels calmer?",
+          "answer": "A temporary change in comfort cannot confirm that the barrier has recovered. Keep the restart date agreed with the treating clinician and ask for a review if even a gentle moisturizer still stings."
+        },
+        {
+          "question": "Do I need a series of facial oxygen sessions?",
+          "answer": "BOMÉ reviews the reason for each recovery visit. If the skin is settling with routine aftercare, further sessions may be unnecessary. Ongoing pain or a recurring rash needs a diagnosis before any repeat application."
+        }
+      ]
+    },
+    {
+      "slug": "tiffany",
+      "name": "Tiffany",
+      "shortTagline": "Supportive Energy Care and Recovery Assessment",
+      "headlineSummary": "BOMÉ Dermatologic Clinic lists Tiffany as a supportive energy option. Your dermatologist checks how the skin is healing and explains what the available configuration can reasonably offer.",
+      "editorialHeadline": "Considering Tiffany During Skin Recovery in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Does Tiffany deliver or activate stem cells?",
+        "answer": "BOMÉ lists Tiffany as a 16-resonance cellular system for supportive energy applications. It does not deliver stem cells. The name and number of modes do not establish stem cell regeneration. At consultation, confirm the equipment configuration, applicator and clinical evidence for the specific outcome you want to address.",
+        "quickFacts": [
+          {
+            "label": "Clinic listing",
+            "value": "16 resonance energy options"
+          },
+          {
+            "label": "Role",
+            "value": "Optional supportive care"
+          },
+          {
+            "label": "Coverage",
+            "value": "Local area selected after examination"
+          },
+          {
+            "label": "Before use",
+            "value": "Verify the mode, interface and evidence"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min depending on the planned field",
+      "downtime": "Confirm the expected response for the selected application",
+      "anesthesia": "Comfort measures depend on the mode and area",
+      "recommendedCycle": "Review tolerance and any benefit before another visit",
+      "overview": [
+        "If skin still stings after a procedure, the first question is whether healing is on course. The timing of the discomfort, a new rash or a change in redness can matter more than the choice of a recovery device.",
+        "The term “cellular” in the Tiffany listing can be confusing. No cells are collected or administered during the energy application described here. Cell-based care would require a separate product, assessment and consent.",
+        "A useful consultation ends with a specific aim, such as tracking comfort after cleansing. Ask how the selected mode has been studied for that aim and what you might expect with routine aftercare alone. Observation may be the preferred course."
+      ],
+      "targetIndications": [
+        {
+          "title": "Recovery review",
+          "description": "Check whether the treated surface has healed as expected."
+        },
+        {
+          "title": "Sensitive skin",
+          "description": "Look for irritant exposure or dermatitis before adding energy."
+        },
+        {
+          "title": "Timing between procedures",
+          "description": "Review recent treatments on the same area."
+        },
+        {
+          "title": "Evidence review",
+          "description": "Identify a symptom and ask what supports the proposed use."
+        }
+      ],
+      "mechanismTitle": "Resonance modes in practice",
+      "mechanismSubtitle": "Mode selection, applicator specifications and the treatment field",
+      "mechanismDescription": "BOMÉ describes 16 resonance options. To explain how energy reaches a particular area, the clinician needs the installed model, documented applicator specifications and selected settings. The mode count alone gives no reliable treatment depth, tissue temperature or evidence of a cellular effect.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Energy selection",
+          "targetLayer": "Treatment field",
+          "spec": "16 listed options",
+          "purpose": "Identify which mode the clinician proposes and why."
+        },
+        {
+          "label": "Interface",
+          "targetLayer": "Application area",
+          "spec": "Confirm at the visit",
+          "purpose": "Check the fitted applicator against its documentation."
+        },
+        {
+          "label": "Coverage",
+          "targetLayer": "Local skin region",
+          "spec": "Clinician-mapped area",
+          "purpose": "Keep irritated or unsuitable areas outside the field."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "An optional visit",
+          "description": "A recovery check can end with home care alone if symptoms are settling."
+        },
+        {
+          "title": "Local planning",
+          "description": "The dermatologist can consider one healed region separately from adjacent sensitive skin."
+        },
+        {
+          "title": "A symptom to follow",
+          "description": "Agreeing on a specific measure of comfort helps guide any repeat decision."
+        }
+      ],
+      "comparison": {
+        "title": "Tiffany, LDM MED or Astrodom during recovery?",
+        "subtitle": "These options use different equipment. The preceding procedure helps determine whether any is appropriate.",
+        "headers": [
+          "Consideration",
+          "Tiffany",
+          "LDM MED",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Clinic description",
+            "Resonance energy options",
+            "Contact ultrasound",
+            "Facial oxygen application"
+          ],
+          [
+            "Interface",
+            "Verify installed applicator",
+            "Head with coupling medium",
+            "External facial applicator"
+          ],
+          [
+            "Planning question",
+            "What evidence supports this mode?",
+            "Can the skin tolerate contact?",
+            "Is surface care appropriate?"
+          ],
+          [
+            "Timing",
+            "Check the selected configuration",
+            "Review skin integrity",
+            "Review the preceding procedure"
+          ]
+        ],
+        "bottomLine": "If pain or redness is increasing, have the area examined before choosing among supportive treatments."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Healing on course",
+            "detail": "A clinician has checked the skin and found no complication requiring treatment."
+          },
+          {
+            "title": "A localized concern",
+            "detail": "You can describe where sensitivity remains and how it has changed."
+          },
+          {
+            "title": "A planned recovery visit",
+            "detail": "You have the date, site and details of your recent procedure."
+          },
+          {
+            "title": "A clear goal",
+            "detail": "You want to discuss an optional comfort measure with realistic limits."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Worsening pain or redness",
+            "detail": "Arrange prompt clinical assessment before another application."
+          },
+          {
+            "title": "Active dermatitis",
+            "detail": "Identify a new rash or irritant trigger first."
+          },
+          {
+            "title": "Broken or draining skin",
+            "detail": "Check for infection and allow the surface to heal."
+          },
+          {
+            "title": "Unverified settings or exclusions",
+            "detail": "Defer until the clinician can confirm the device instructions against your history."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before the visit",
+          "title": "Reconstruct the recovery period",
+          "description": "Note when symptoms began and any changes in skincare."
+        },
+        {
+          "phase": "Examination",
+          "title": "Check the surface",
+          "description": "The dermatologist distinguishes expected sensitivity from findings that need care."
+        },
+        {
+          "phase": "If appropriate",
+          "title": "Discuss the planned exposure",
+          "description": "Confirm what you may feel and when to ask for a pause."
+        },
+        {
+          "phase": "At home",
+          "title": "Follow the original symptom",
+          "description": "Record whether comfort improves, stays the same or worsens between visits."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review recent care",
+          "description": "Identify prior procedures, their settings if known and any ongoing medicines."
+        },
+        {
+          "title": "Verify the equipment",
+          "description": "Confirm the exact model, interface, mode and relevant precautions."
+        },
+        {
+          "title": "Define the field",
+          "description": "Agree on areas to include or omit and how to signal discomfort."
+        },
+        {
+          "title": "Reassess the skin",
+          "description": "Review the immediate response and give instructions specific to the original procedure."
+        }
+      ],
+      "specialistNote": "Dr. Kwon separates post-procedure comfort from unproven claims of cell regeneration.",
+      "postCare": [
+        {
+          "title": "Keep the original care plan",
+          "guidance": "Continue the instructions for your preceding procedure unless your clinician changes them."
+        },
+        {
+          "title": "Reduce irritation",
+          "guidance": "Confirm when to resume exfoliants and avoid introducing several new products at once."
+        },
+        {
+          "title": "Check sun protection",
+          "guidance": "Use shade and ask when sunscreen is appropriate for the healing surface."
+        },
+        {
+          "title": "Act on worsening symptoms",
+          "guidance": "Seek prompt medical review for increasing pain, spreading redness, swelling or blisters."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "The relevant precautions and expected sensations depend on the fitted applicator, selected mode and recent skin treatment. Ask the clinician to explain these before use and report discomfort immediately.",
+        "limitationsNote": "The clinic listing does not establish stem cell activation, faster healing or a specific depth of action. Confirm the equipment and indication-specific evidence at consultation. A recovery visit can proceed without energy exposure.",
+        "sources": [
+          {
+            "label": "Tiffany treatment listing",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Clinic terminology, 16 listed options and local coverage. This description supplies no clinical outcome data."
+          },
+          {
+            "label": "LDM MED and Astrodom treatment listings",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Equipment and recovery considerations for the alternatives in the comparison."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Why is Tiffany listed under Regenerative & Stem Cell?",
+          "answer": "The heading groups several clinic services. Tiffany is an energy device in that group. The category does not mean the session includes a cell product or has a proven effect on stem cells."
+        },
+        {
+          "question": "Will I receive all 16 modes in one visit?",
+          "answer": "The number describes available options in the clinic listing. Ask which mode is proposed, what the applicator does and how the clinician chose the exposure for your skin."
+        },
+        {
+          "question": "Can I schedule Tiffany immediately after a laser treatment?",
+          "answer": "Timing depends on the laser, settings, area and current skin condition. Bring the procedure details. Tenderness that is getting worse warrants examination before any additional treatment."
+        },
+        {
+          "question": "How much heat should I expect?",
+          "answer": "The term “resonance” does not specify a temperature. Confirm the expected sensation for the actual configuration before starting. Ask the clinician to stop if the sensation becomes painful."
+        },
+        {
+          "question": "How will I know whether a second session is worthwhile?",
+          "answer": "Compare the original symptom with how you normally recover from similar care. Improvement during healing can occur on its own. Review the benefit, uncertainty and burden of another visit with your dermatologist."
+        }
+      ]
+    },
+    {
+      "slug": "hydrafacial",
+      "name": "HydraFacial MD",
+      "shortTagline": "Fluid-Assisted Cleansing and Topical Hydration",
+      "headlineSummary": "Dr. Kwon selects a three-step HydraFacial MD sequence around a compatible procedure or a five-step standalone session at BOMÉ Dermatologic Clinic, depending on congestion, sensitivity and the condition of the skin barrier.",
+      "editorialHeadline": "HydraFacial MD in Apgujeong, Seoul, as a Paired or Standalone Visit",
+      "directAnswer": {
+        "question": "Three-step vs. five-step HydraFacial MD?",
+        "answer": "HydraFacial MD uses fluid and suction to loosen surface buildup and deliver topical solutions. At BOMÉ, the three-step sequence hydrates and gently clears pores before a compatible procedure, with antioxidants afterward when appropriate. The five-step standalone visit adds a sensitive peel before antioxidants and finishes with a personalized topical booster.",
+        "quickFacts": [
+          {
+            "label": "Technology",
+            "value": "Vortex-Fusion hydradermabrasion"
+          },
+          {
+            "label": "Paired care",
+            "value": "Hydration and extraction before, antioxidants afterward if suitable"
+          },
+          {
+            "label": "Standalone care",
+            "value": "Five steps including a sensitive peel and topical booster"
+          },
+          {
+            "label": "Booster options",
+            "value": "Hydration, tone, firmness or radiance"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "downtime": "Generally no planned downtime for standalone care. Temporary sensitivity or redness is possible.",
+      "anesthesia": "None routinely",
+      "recommendedCycle": "Single paired visit or an individualized standalone series",
+      "overview": [
+        "A congested nose and cheeks that sting after cleansing can occur together. At BOMÉ in Apgujeong, Seoul, Dr. Kwon considers each area separately before choosing where to use suction and whether the skin will tolerate exfoliation.",
+        "For a compatible energy or injectable procedure, BOMÉ divides the three skincare steps around the main treatment. Hydration and gentle extraction come first. The clinician checks the skin again before applying an antioxidant solution and omits the peel and finishing booster.",
+        "When HydraFacial MD is the main appointment, the five-step sequence allows a sensitive peel between extraction and antioxidants. A final topical booster is selected according to the concern. Active irritation can still be a reason to simplify or postpone care."
+      ],
+      "targetIndications": [
+        {
+          "title": "Congested pore openings",
+          "description": "Locate surface sebum and debris where gentle extraction may be appropriate."
+        },
+        {
+          "title": "Dull, uneven texture",
+          "description": "Assess whether superficial buildup is contributing to a rough appearance."
+        },
+        {
+          "title": "Dry patches under makeup",
+          "description": "Review hydration needs and whether an exfoliating step would irritate the area."
+        },
+        {
+          "title": "Sensitivity during combination care",
+          "description": "Check barrier tolerance and compatibility with the main procedure."
+        }
+      ],
+      "mechanismTitle": "How Vortex-Fusion cleanses skin",
+      "mechanismSubtitle": "Fluid-assisted cleansing, controlled suction and topical delivery",
+      "mechanismDescription": "Solution flows through the handpiece as the tip moves across the skin. Fluid helps loosen material at the surface and suction removes debris and used solution. Later passes distribute topical ingredients over the outer skin. Exfoliation and booster selection depend on the planned sequence and the skin response.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Hydration",
+          "targetLayer": "Outer skin surface",
+          "spec": "Step 1 in both plans",
+          "purpose": "Moisten and prepare the surface for cleansing."
+        },
+        {
+          "label": "Gentle extraction",
+          "targetLayer": "Pore openings",
+          "spec": "Step 2 in both plans",
+          "purpose": "Clear loosened sebum before any compatible main procedure."
+        },
+        {
+          "label": "Sensitive peel",
+          "targetLayer": "Stratum corneum",
+          "spec": "Standalone step 3",
+          "purpose": "Loosen superficial dead cells before antioxidant application."
+        },
+        {
+          "label": "Finishing solutions",
+          "targetLayer": "Skin surface",
+          "spec": "Antioxidants, then optional booster",
+          "purpose": "Use antioxidants after compatible paired care or follow them with a concern-specific booster in the five-step plan."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Separate preparation and finishing steps",
+          "description": "The clinician can reassess skin after the main procedure before applying antioxidants."
+        },
+        {
+          "title": "Selective exfoliation",
+          "description": "The paired sequence omits the peel when another procedure is planned."
+        },
+        {
+          "title": "A choice of topical finishes",
+          "description": "The final standalone step can focus on hydration, tone, firmness or radiance."
+        }
+      ],
+      "comparison": {
+        "title": "Which HydraFacial MD sequence fits the visit?",
+        "subtitle": "Compare the two BOMÉ protocols with a contact ultrasound visit for reactive skin.",
+        "headers": [
+          "Decision",
+          "Three-step paired",
+          "Five-step standalone",
+          "LDM MED"
+        ],
+        "rows": [
+          [
+            "Primary goal",
+            "Prepare for compatible care",
+            "Address surface congestion and dullness",
+            "Support skin comfort"
+          ],
+          [
+            "Opening steps",
+            "Hydration and gentle extraction",
+            "Hydration and gentle extraction",
+            "Gel and contact ultrasound"
+          ],
+          [
+            "Exfoliating peel",
+            "Omitted",
+            "Sensitive peel after extraction",
+            "No peel"
+          ],
+          [
+            "Finish",
+            "Antioxidants after the main procedure if appropriate",
+            "Antioxidants followed by a topical booster",
+            "Remove gel and review tolerance"
+          ],
+          [
+            "Recovery depends on",
+            "The main procedure",
+            "Suction, peel and product tolerance",
+            "Baseline sensitivity and other care"
+          ]
+        ],
+        "bottomLine": "Choose a standalone visit when cleansing and topical care are the main goals. A paired visit requires a compatibility check, and active irritation may justify postponing extraction altogether."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Surface congestion",
+            "detail": "Sebum collects around the nose or chin without painful inflammation."
+          },
+          {
+            "title": "Dullness on intact skin",
+            "detail": "A rough surface affects light reflection or makeup application."
+          },
+          {
+            "title": "A compatible procedure",
+            "detail": "The treating dermatologist has reviewed the timing of both preparation and aftercare."
+          },
+          {
+            "title": "Limited time for recovery",
+            "detail": "You prefer standalone topical care and can allow for a brief flush."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Burning or peeling skin",
+            "detail": "Sunburn, dermatitis or irritation from home exfoliants can make suction and peels uncomfortable."
+          },
+          {
+            "title": "Open lesions or infection",
+            "detail": "Avoid extraction over wounds, cold sores or inflamed painful areas."
+          },
+          {
+            "title": "Recent resurfacing or injections",
+            "detail": "Confirm when the treated area can tolerate suction and topical ingredients."
+          },
+          {
+            "title": "Ingredient sensitivity",
+            "detail": "Review previous reactions to acids, antioxidant solutions and booster ingredients."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before the visit",
+          "title": "Review recent exfoliation",
+          "description": "List home acids, retinoids and any procedure that left the skin sensitive."
+        },
+        {
+          "phase": "Opening steps",
+          "title": "Hydrate and clear congestion",
+          "description": "The clinician checks tolerance as the tip moves from oily areas to drier ones."
+        },
+        {
+          "phase": "During the visit",
+          "title": "Follow the agreed sequence",
+          "description": "The paired plan pauses for the main procedure. Standalone care continues with the peel, antioxidants and booster."
+        },
+        {
+          "phase": "Afterward",
+          "title": "Check how skin feels at home",
+          "description": "The surface may feel smoother, with temporary sensitivity or redness. Review tolerance before another visit."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Select the plan",
+          "description": "Assess the barrier, ingredient history and any same-day treatment before choosing three or five steps."
+        },
+        {
+          "title": "Hydrate, then extract",
+          "description": "Prepare the surface with fluid and gently clear suitable pore openings."
+        },
+        {
+          "title": "Decide what follows extraction",
+          "description": "Proceed with the agreed compatible treatment or use the sensitive peel in the standalone sequence."
+        },
+        {
+          "title": "Complete topical care",
+          "description": "Check readiness for antioxidants. Finish the five-step plan with a selected topical booster."
+        }
+      ],
+      "specialistNote": "Dr. Kwon adapts suction and peel steps to barrier tolerance on the day of care.",
+      "postCare": [
+        {
+          "title": "Respect the combined plan",
+          "guidance": "Follow the main procedure’s instructions for cleansing, makeup and topical products after paired care."
+        },
+        {
+          "title": "Pause extra exfoliation",
+          "guidance": "Avoid scrubs and home peels while sensitive. Ask when to resume acids or retinoids."
+        },
+        {
+          "title": "Maintain hydration",
+          "guidance": "Use a tolerated moisturizer and broad-spectrum sunscreen as advised."
+        },
+        {
+          "title": "Check persistent sensitivity",
+          "guidance": "Contact BOMÉ promptly for worsening redness, swelling, pain, blistering or an itchy rash."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Suction and peel solutions can cause temporary flushing, stinging or irritation. Topical ingredients may cause a reaction. A combined procedure has its own risks and recovery time.",
+        "limitationsNote": "A smoother surface can be temporary. Hydradermabrasion cannot permanently change pore anatomy. Published studies of other sequences do not determine the outcome of either BOMÉ protocol.",
+        "sources": [
+          {
+            "label": "HydraFacial MD vs. Aqua Peel",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon’s three-step pairing, standalone five-step sequence and topical booster choices."
+          },
+          {
+            "label": "Hydrafacial frequently asked questions",
+            "publisher": "Hydrafacial",
+            "context": "Vortex-Fusion tips, fluid-assisted extraction and topical hydration."
+          },
+          {
+            "label": "Freedman, hydradermabrasion study, PMID 19146604",
+            "publisher": "Journal of Cosmetic Dermatology",
+            "context": "Clinical study of hydradermabrasion with an antioxidant serum under a specific research protocol."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "What does the five-step HydraFacial MD add?",
+          "answer": "It adds a sensitive peel after extraction and a topical booster after antioxidants. The peel loosens surface cells. The final solution is selected for hydration, tone, firmness or radiance according to the skin assessment."
+        },
+        {
+          "question": "Can I combine HydraFacial MD with BBL HERO or an injectable?",
+          "answer": "Only if the treating dermatologist confirms compatibility. At BOMÉ, hydration and gentle extraction precede a suitable procedure. The clinician reassesses the treated skin before any antioxidant application. A same-day pairing can be declined if the barrier is vulnerable."
+        },
+        {
+          "question": "Is the final booster injected like Hilowave ID?",
+          "answer": "No. A HydraFacial booster is applied topically. Hilowave ID places hyaluronic acid in the upper dermis through injections and requires its own assessment, consent and recovery discussion."
+        },
+        {
+          "question": "How is HydraFacial MD different from an Aqua Peel?",
+          "answer": "Both can use liquid and suction to clear surface buildup. HydraFacial MD uses the Vortex-Fusion handpiece and specific solutions. Aqua Peel equipment and protocols vary, so compare the actual exfoliants, suction and finishing products if you have sensitive skin."
+        },
+        {
+          "question": "Can HydraFacial MD shrink pores or prevent blackheads permanently?",
+          "answer": "Clearing material from pore openings may make them less conspicuous for a time. Sebum can accumulate again. Recurrent blackheads or painful breakouts warrant an acne assessment before relying on repeated extraction."
+        },
+        {
+          "question": "How much downtime should I allow after a standalone visit?",
+          "answer": "Most standalone visits require no planned downtime, although redness and sensitivity can occur. Allow some flexibility before an important event, especially after a first peel. For paired care, use the recovery estimate for the main procedure."
+        }
+      ]
+    }
+  ]
+}

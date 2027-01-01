@@ -1,0 +1,1919 @@
+{
+  "treatments": [
+    {
+      "slug": "zimmer-gps3",
+      "name": "Sistema Zimmer Biomet GPS 3",
+      "shortTagline": "Preparação de plasma rico em plaquetas no ponto de atendimento",
+      "headlineSummary": "Na Clínica Dermatológica BOMÉ, uma consulta sobre PRP começa pela avaliação da queixa cutânea. A Dra. Kwon analisa o que uma preparação plaquetária poderá acrescentar antes de o paciente aceitar a colheita de sangue.",
+      "editorialHeadline": "Preparação de PRP autólogo em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "O que faz o sistema Zimmer GPS 3 numa consulta de PRP?",
+        "answer": "O Zimmer Biomet GPS 3 utiliza uma centrifugadora e um kit descartável de separação para preparar plasma rico em plaquetas (PRP) a partir do próprio sangue do paciente, na clínica. O sistema não injeta o PRP. Uma dermatologista avalia separadamente se e como utilizar o concentrado para a sua preocupação cutânea. O PRP não é terapia com células estaminais.",
+        "quickFacts": [
+          {
+            "label": "Origem",
+            "value": "O seu próprio sangue total (autólogo)"
+          },
+          {
+            "label": "Equipamento",
+            "value": "Centrifugadora e separador descartável"
+          },
+          {
+            "label": "Resultado",
+            "value": "Fração rica em plaquetas, cujo volume varia consoante o kit"
+          },
+          {
+            "label": "Decisão clínica",
+            "value": "Plano e consentimento separados para a aplicação"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min consoante a zona e a utilização proposta",
+      "downtime": "Equimoses ou sensibilidade no local da colheita ou da aplicação",
+      "anesthesia": "Medidas de conforto consoante o método de aplicação",
+      "recommendedCycle": "Avaliar a resposta à aplicação específica antes de repetir",
+      "overview": [
+        "Se está a ponderar realizar PRP para melhorar a textura facial, identifique primeiro uma alteração que consiga reconhecer numa fotografia ou em casa. Rugas finas, uma cicatriz deprimida e uma alteração no contorno da bochecha levantam questões distintas quanto à evidência clínica.",
+        "Autólogo significa que o sangue provém da própria pessoa que recebe os cuidados. A colheita de sangue exige igualmente identificação rigorosa e manuseamento assético. Antecedentes de desmaios, hemorragia anómala ou alterações plaquetárias podem alterar o plano antes mesmo de o kit ser aberto.",
+        "Muitos estudos sobre PRP facial utilizaram preparações diferentes ou combinaram o PRP com outro procedimento. Quando um estudo avalia uma associação de técnicas, torna-se difícil determinar qual foi o contributo exato da fração plaquetária. Pergunte o que pode esperar apenas com o outro procedimento."
+      ],
+      "targetIndications": [
+        {
+          "title": "Opções autólogas",
+          "description": "Analise os motivos pelos quais prefere uma preparação obtida a partir do seu próprio sangue."
+        },
+        {
+          "title": "Qualidade da pele facial",
+          "description": "Adeque a utilização proposta à queixa efetivamente estudada em pacientes."
+        },
+        {
+          "title": "Aptidão para colheita de sangue",
+          "description": "Reveja antecedentes hemorrágicos, medicação habitual e dificuldades anteriores em colheitas."
+        },
+        {
+          "title": "Planeamento da recuperação",
+          "description": "Tenha em conta marcas visíveis tanto no braço como em qualquer zona tratada."
+        }
+      ],
+      "mechanismTitle": "Separação de PRP no ponto de atendimento",
+      "mechanismSubtitle": "Do sangue total a um concentrado no local de atendimento",
+      "mechanismDescription": "Durante a centrifugação, os componentes do sangue separam-se de acordo com a densidade. O separador descartável permite ao médico recolher uma fração rica em plaquetas e glóbulos brancos. As plaquetas podem libertar proteínas de sinalização, mas a concentração por si só não permite prever uma alteração visível na pele do rosto.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Colheita",
+          "targetLayer": "Sangue total",
+          "spec": "Kit de ponto de atendimento",
+          "purpose": "Manter a identificação da amostra durante a colheita assética."
+        },
+        {
+          "label": "Separação",
+          "targetLayer": "Frações sanguíneas",
+          "spec": "Centrifugadora e separador",
+          "purpose": "Separar os componentes por densidade."
+        },
+        {
+          "label": "Recolha",
+          "targetLayer": "Fração rica em plaquetas",
+          "spec": "Volume dependente do kit",
+          "purpose": "Recolher o concentrado para a utilização clínica acordada."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Uma origem conhecida",
+          "description": "Os pacientes que pretendam evitar tecido de dador podem discutir uma opção autóloga."
+        },
+        {
+          "title": "Preparação na clínica",
+          "description": "A colheita e a separação podem ser realizadas durante a mesma consulta."
+        },
+        {
+          "title": "Decisões de tratamento separadas",
+          "description": "Pode ponderar o incómodo adicional de uma colheita face ao benefício esperado da inclusão do PRP."
+        }
+      ],
+      "comparison": {
+        "title": "Em que diferem o GPS 3, o Re2O e o Rejuran?",
+        "subtitle": "Cada opção parte de um material de origem distinto e requer uma avaliação própria de adequação.",
+        "headers": [
+          "Decisão",
+          "GPS 3 PRP",
+          "Elravie Re2O",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Origem",
+            "O seu sangue",
+            "Derme humana de dador",
+            "ADN de salmão"
+          ],
+          [
+            "Material",
+            "Concentrado plaquetário",
+            "Matriz acelular",
+            "Polinucleótidos"
+          ],
+          [
+            "Na consulta",
+            "Colheita de sangue e separação",
+            "Aplicação da matriz hidratada",
+            "Injeções cutâneas doseadas"
+          ],
+          [
+            "Questão-chave",
+            "O PRP acrescenta benefício neste caso?",
+            "O tecido de dador é aceitável para si?",
+            "Como tolera múltiplas picadas?"
+          ]
+        ],
+        "bottomLine": "O GPS 3 é pertinente quando uma preparação plaquetária tem razão clínica para integrar o seu plano. A escolha do equipamento deixa em aberto a decisão sobre o método de aplicação."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Preferência pelo próprio sangue",
+            "detail": "Sente-se confortável com a punção venosa e pretende discutir cuidados autólogos."
+          },
+          {
+            "title": "Uma preocupação definida",
+            "detail": "Consegue identificar uma zona específica e um resultado concreto a avaliar."
+          },
+          {
+            "title": "Uma associação proposta",
+            "detail": "Pretende ponderar a evidência de associar PRP a um plano já existente."
+          },
+          {
+            "title": "Horário flexível",
+            "detail": "Pode gerir uma eventual equimose e regressar para avaliação."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Alterações sanguíneas ou plaquetárias",
+            "detail": "Informe sobre anemia, contagem baixa de plaquetas ou perturbações da coagulação antes da colheita."
+          },
+          {
+            "title": "Medicamentos que afetam a coagulação",
+            "detail": "Traga a lista da sua medicação. Não interrompa nenhum fármaco prescrito por iniciativa própria."
+          },
+          {
+            "title": "Febre ou infeção",
+            "detail": "Comunique qualquer doença aguda ou inflamação cutânea em qualquer dos locais antes da consulta."
+          },
+          {
+            "title": "Desmaios anteriores ou colheitas difíceis",
+            "detail": "Discuta o posicionamento e avalie se a colheita é aconselhável."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes da colheita",
+          "title": "Definir a questão clínica",
+          "description": "Analise alternativas e a evidência disponível para a zona pretendida."
+        },
+        {
+          "phase": "Na colheita",
+          "title": "Colher e identificar a amostra",
+          "description": "Informe imediatamente a equipa se sentir tonturas ou náuseas."
+        },
+        {
+          "phase": "Durante a separação",
+          "title": "Preparar a fração",
+          "description": "A centrifugadora processa a amostra enquanto a equipa confirma o plano acordado."
+        },
+        {
+          "phase": "Após a consulta",
+          "title": "Avaliar ambos os locais",
+          "description": "Acompanhe o braço separadamente da resposta a qualquer aplicação facial."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Rever os antecedentes",
+          "description": "Verificar antecedentes hemorrágicos, medicação e reações prévias a colheitas de sangue."
+        },
+        {
+          "title": "Confirmar o consentimento",
+          "description": "Explicar a preparação, a via de aplicação proposta e os respetivos riscos antes da colheita."
+        },
+        {
+          "title": "Manter a identidade da amostra",
+          "description": "Associar o kit de colheita ao paciente e manter técnica assética durante toda a separação."
+        },
+        {
+          "title": "Registar a aplicação",
+          "description": "Documentar se o concentrado foi utilizado, onde foi aplicado e o que vigiar."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon pondera a evidência para cada objetivo cutâneo antes de recomendar uma colheita de sangue para PRP.",
+      "postCare": [
+        {
+          "title": "Proteger o local da colheita",
+          "guidance": "Mantenha pressão conforme indicado e conserve o penso durante o período recomendado."
+        },
+        {
+          "title": "Comunicar hemorragia persistente",
+          "guidance": "Procure assistência médica imediata se a hemorragia continuar apesar da pressão ou se o inchaço aumentar rapidamente."
+        },
+        {
+          "title": "Seguir as instruções da aplicação",
+          "guidance": "Confirme quando pode lavar o rosto, retomar cuidados ativos e aplicar protetor solar na zona tratada."
+        },
+        {
+          "title": "Vigiar sinais de infeção",
+          "guidance": "Solicite avaliação perante vermelhidão em expansão, dor crescente, drenagem ou febre."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "A colheita de sangue pode causar equimoses, sensibilidade local ou sensação de desmaio. Qualquer procedimento de aplicação acrescenta os seus próprios riscos, incluindo hemorragia e infeção. A utilização do próprio sangue continua a exigir manuseamento estéril.",
+        "limitationsNote": "A Zimmer Biomet declara que o PRP preparado por este dispositivo não foi avaliado para indicações clínicas. Revisões sobre PRP facial apontam baixo grau de certeza para vários resultados. O kit não estabelece uma indicação estética.",
+        "sources": [
+          {
+            "label": "GPS® III Platelet Concentration System",
+            "publisher": "Zimmer Biomet",
+            "context": "Preparação no ponto de atendimento, composição do concentrado e limites das alegações do dispositivo."
+          },
+          {
+            "label": "Facial PRP overview of systematic reviews, PMID 38557322",
+            "publisher": "PubMed",
+            "context": "Qualidade dos estudos e incerteza quanto ao benefício adicional em procedimentos combinados."
+          },
+          {
+            "label": "Blood tests",
+            "publisher": "NHS",
+            "context": "O que esperar no local da punção após uma colheita de sangue."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O GPS 3 injeta o PRP no meu rosto?",
+          "answer": "Não. O kit separa o sangue. Peça à dermatologista que explique a via de aplicação proposta, a zona prevista e os riscos da administração antes de aceitar a colheita."
+        },
+        {
+          "question": "O plasma rico em plaquetas é um tratamento com células estaminais?",
+          "answer": "Não. O PRP concentra plaquetas a partir de uma amostra de sangue. O procedimento GPS 3 aqui descrito não isola nem administra um produto de células estaminais."
+        },
+        {
+          "question": "Uma contagem de plaquetas mais elevada significa um melhor resultado?",
+          "answer": "A contagem descreve a amostra. Não permite saber quanto irá alterar-se uma ruga específica. A evidência mais útil compara pacientes semelhantes, métodos de preparação e resultados clínicos."
+        },
+        {
+          "question": "Posso fazer uma consulta de PRP enquanto tomo aspirina?",
+          "answer": "Informe a médica do motivo pelo qual toma aspirina e de quem a prescreveu. A equipa poderá ter de avaliar o risco hemorrágico e a função plaquetária com o médico prescritor. Mantenha a medicação prescrita, salvo indicação clínica em contrário."
+        },
+        {
+          "question": "Quanto tempo devo reservar antes de fotografias?",
+          "answer": "Pergunte primeiro sobre a aplicação prevista. Uma equimose no braço pode ser fácil de disfarçar, enquanto picadas faciais ou um procedimento associado podem permanecer visíveis. Reserve tempo adicional se tiver tendência para equimoses."
+        }
+      ]
+    },
+    {
+      "slug": "vectra-h2",
+      "name": "Vectra H2",
+      "shortTagline": "Fotografia facial 3D portátil",
+      "headlineSummary": "A Clínica Dermatológica BOMÉ utiliza a fotografia VECTRA H2 para documentar o contorno facial em repouso, comparar assimetrias e acompanhar alterações na projeção das bochechas ou da linha mandibular ao longo do tempo.",
+      "editorialHeadline": "Imagem 3D do contorno facial VECTRA H2 em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "O que permite medir o VECTRA H2 numa consulta facial?",
+        "answer": "O VECTRA H2 é uma câmara 3D portátil que combina fotografias calibradas numa malha superficial do rosto. Na BOMÉ, a dermatologista pode comparar assimetrias visíveis e alterações de projeção entre consultas. A câmara regista apenas o contorno externo; não permite visualizar compartimentos adiposos, músculos nem o SMAS subjacente.",
+        "quickFacts": [
+          {
+            "label": "Método",
+            "value": "Estereofotografia portátil Canfield Scientific"
+          },
+          {
+            "label": "Resultado",
+            "value": "Modelo rotativo da superfície facial visível"
+          },
+          {
+            "label": "Comparação",
+            "value": "Captações iniciais e de seguimento alinhadas"
+          },
+          {
+            "label": "Tempo de consulta",
+            "value": "Reserve 10–15 minutos para a captação"
+          }
+        ]
+      },
+      "sessionTime": "10–15 min de captação",
+      "downtime": "A fotografia não exige, em regra, tempo de recuperação.",
+      "anesthesia": "Nenhuma para a fotografia",
+      "recommendedCycle": "Registo inicial e seguimento programado",
+      "overview": [
+        "Uma bochecha pode parecer mais cheia de um lado muito antes de qualquer tratamento. Uma imagem em repouso obtida na primeira consulta oferece ao paciente e à dermatologista uma referência objetiva caso uma diferença se torne mais notória mais tarde.",
+        "Na BOMÉ, em Apgujeong, Seul, a consulta pode passar de uma vista frontal para uma vista oblíqua do mesmo modelo. Essa mudança de ângulo ajuda frequentemente o paciente a apontar a transição exata entre a bochecha e o terço inferior do rosto que lhe causa preocupação.",
+        "Qualquer diferença entre captações exige interpretação clínica. Um ligeiro sorriso altera a projeção malar e elevar o queixo modifica a linha sob a mandíbula. O momento da fotografia também importa quando um procedimento recente deixou inchaço temporário."
+      ],
+      "targetIndications": [
+        {
+          "title": "Documentação inicial",
+          "description": "Registar o contorno facial em repouso antes de qualquer tratamento."
+        },
+        {
+          "title": "Assimetria visível",
+          "description": "Comparar ambos os lados a partir de ângulos correspondentes."
+        },
+        {
+          "title": "Alteração aparente de volume",
+          "description": "Localizar áreas em que a superfície externa apresenta maior ou menor projeção."
+        },
+        {
+          "title": "Reavaliação periódica",
+          "description": "Rever a queixa inicial depois de o inchaço precoce ter estabilizado."
+        }
+      ],
+      "mechanismTitle": "Das vistas estéreo à malha 3D",
+      "mechanismSubtitle": "Estereofotografia e alinhamento entre consultas",
+      "mechanismDescription": "A câmara capta um traço facial a partir de pontos de vista ligeiramente distintos. O software utiliza a sua posição em cada imagem para estimar a localização tridimensional. A ligação desses pontos de superfície cria uma malha. No seguimento, o software alinha os modelos através de pontos de referência correspondentes para que a médica possa comparar a mesma região sob o mesmo ângulo.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Captação",
+          "targetLayer": "Superfície facial visível",
+          "spec": "Estereofotografia portátil",
+          "purpose": "Recolher vistas calibradas com expressão consistente."
+        },
+        {
+          "label": "Reconstrução",
+          "targetLayer": "Contorno externo",
+          "spec": "Malha de superfície 3D",
+          "purpose": "Rodar o modelo para analisar as transições da bochecha e do perfil."
+        },
+        {
+          "label": "Registo",
+          "targetLayer": "Pontos de referência correspondentes",
+          "spec": "Alinhamento seriado de imagens",
+          "purpose": "Comparar a posição de regiões de superfície equivalentes."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Registo de assimetrias prévias",
+          "description": "Uma captação inicial esclarece se determinada diferença já existia antes do tratamento."
+        },
+        {
+          "title": "Vários ângulos num único modelo",
+          "description": "O paciente e a médica podem observar a mesma bochecha de frente e de perfil."
+        },
+        {
+          "title": "Um ponto de referência reprodutível",
+          "description": "Vistas alinhadas facilitam a análise de uma zona específica ao longo das consultas."
+        }
+      ],
+      "comparison": {
+        "title": "Fotografia VECTRA H2 e ecografia Ultherapy PRIME",
+        "subtitle": "Uma comparação de superfície e uma imagem ecográfica em tempo real respondem a questões anatómicas diferentes.",
+        "headers": [
+          "Questão clínica",
+          "VECTRA H2",
+          "Ultherapy PRIME DeepSEE"
+        ],
+        "rows": [
+          [
+            "O que é visível?",
+            "Forma externa em três dimensões",
+            "Secção transversal em tempo real sob a sonda"
+          ],
+          [
+            "Como é captado?",
+            "Vistas fotográficas calibradas",
+            "Ecos de ultrassons através de gel de acoplamento"
+          ],
+          [
+            "Quando é útil?",
+            "Avaliação inicial e seguimento do contorno",
+            "Verificação da profundidade e do contacto durante o lifting"
+          ],
+          [
+            "Qual é o limite?",
+            "Não identifica o tecido responsável por uma saliência",
+            "Mostra uma secção local do tecido de cada vez"
+          ]
+        ],
+        "bottomLine": "Utilize o VECTRA H2 para comparar o contorno de uma bochecha. Se o tratamento depender da posição de uma camada mais profunda, a médica necessita de uma avaliação anatómica separada."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Primeira consulta de contorno",
+            "detail": "Pretende dispor de uma referência datada antes de decidir sobre o tratamento."
+          },
+          {
+            "title": "Assimetria de longa data",
+            "detail": "Uma imagem em repouso ajuda a descrever uma diferença habitual entre as duas bochechas."
+          },
+          {
+            "title": "Resposta gradual ao tratamento",
+            "detail": "Quer comparar alterações subtis difíceis de recordar no dia a dia."
+          },
+          {
+            "title": "Uma zona de interesse definida",
+            "detail": "Consegue indicar o ângulo ou a região mais importante para si."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Fraqueza facial recente",
+            "detail": "Uma queda súbita da face exige avaliação de urgência. Não aguarde por fotografias."
+          },
+          {
+            "title": "Inchaço temporário",
+            "detail": "Um contorno edemaciado pode ser documentado, mas pode ser inadequado como referência estável."
+          },
+          {
+            "title": "Posicionamento inconsistente",
+            "detail": "Dor ou dificuldade em manter uma expressão neutra podem limitar a fiabilidade da comparação."
+          },
+          {
+            "title": "Consentimento fotográfico pendente",
+            "detail": "Esclareça o armazenamento, acesso e utilização prevista das imagens antes de avançar."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Primeira consulta",
+          "title": "Escolher a vista de referência",
+          "description": "Indique a zona que pretende reavaliar e assinale qualquer assimetria existente."
+        },
+        {
+          "phase": "Captação",
+          "title": "Manter uma expressão descontraída",
+          "description": "Mantenha o mesmo olhar, posição dos lábios e ângulo da cabeça entre as captações."
+        },
+        {
+          "phase": "Revisão da imagem",
+          "title": "Analisar o modelo em conjunto",
+          "description": "Rode até ao ângulo que melhor mostra a queixa e verifique se falta pormenor de superfície."
+        },
+        {
+          "phase": "Consulta de retorno",
+          "title": "Comparar contornos alinhados",
+          "description": "Alinhe a nova captação com a inicial e interprete a diferença em conjunto com o exame clínico."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirmar o consentimento fotográfico",
+          "description": "Esclarecer a finalidade do registo e as datas de tratamentos recentes."
+        },
+        {
+          "title": "Desimpedir o contorno facial",
+          "description": "Afastar o cabelo ou os óculos da zona a fotografar."
+        },
+        {
+          "title": "Adquirir vistas padronizadas",
+          "description": "Verificar a distância da câmara, a posição da cabeça e a expressão entre captações."
+        },
+        {
+          "title": "Verificar o alinhamento",
+          "description": "Rever os pontos de referência comparáveis e repetir vistas se o movimento obscurecer a região."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon interpreta cada modelo 3D de superfície em conjunto com o exame físico direto.",
+      "postCare": [
+        {
+          "title": "Retomar a rotina habitual",
+          "guidance": "A fotografia por si só não exige alterações na limpeza, maquilhagem ou proteção solar."
+        },
+        {
+          "title": "Guardar a data de referência",
+          "guidance": "Registe quando foram obtidas as primeiras imagens relativamente a qualquer procedimento."
+        },
+        {
+          "title": "Repetir a mesma pose",
+          "guidance": "No seguimento, mantenha a expressão inicial e mencione inchaço recente ou variações de peso."
+        },
+        {
+          "title": "Analisar as diferenças em conjunto",
+          "guidance": "Pergunte à dermatologista quais as alterações visíveis que concordam com o exame físico."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "A fotografia externa não envolve injeções nem aquecimento dos tecidos. As imagens faciais são registos identificáveis; discuta o consentimento e o acesso antes da captação.",
+        "limitationsNote": "A expressão, a postura, pontos de referência ocultos e o alinhamento influenciam as estimativas. Uma alteração no volume de superfície não permite comprovar perda adiposa, profundidade tecidular nem a causa da assimetria.",
+        "sources": [
+          {
+            "label": "VECTRA H2 3D Imaging System brochure",
+            "publisher": "Canfield Scientific",
+            "context": "Câmara portátil, distância de captação e capacidades de imagem facial."
+          },
+          {
+            "label": "VECTRA H2 periocular measurement validation, PMID 35360740",
+            "publisher": "PubMed",
+            "context": "Medições repetidas na região periocular em condições padronizadas; a exatidão varia consoante a região e a medição."
+          },
+          {
+            "label": "Ultherapy PRIME treatment information",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Utilização da fotografia inicial e da imagem DeepSEE em tempo real para questões clínicas distintas."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O VECTRA H2 consegue visualizar o SMAS?",
+          "answer": "Não. O sistema musculoaponeurótico superficial (SMAS) situa-se abaixo da superfície visível. A ecografia pode mostrar planos internos numa região selecionada. Rodar uma fotografia 3D altera apenas a perspetiva do exterior."
+        },
+        {
+          "question": "Uma imagem 3D prova que perdi gordura nas bochechas?",
+          "answer": "A captação pode mostrar menor projeção na bochecha. Variações de peso, um sorriso distinto ou a resolução de inchaço podem produzir um aspeto semelhante. A dermatologista considera esses fatores e examina a zona antes de interpretar uma diferença de volume."
+        },
+        {
+          "question": "Preciso de retirar a maquilhagem para as fotografias 3D?",
+          "answer": "Pergunte à equipa qual a finalidade da captação. Maquilhagem refletora ou produtos que ocultem pontos de referência poderão ter de ser removidos. Manter o cabelo afastado da linha mandibular facilita a comparação do contorno."
+        },
+        {
+          "question": "Quando devo repetir o VECTRA H2 após o Ultherapy PRIME?",
+          "answer": "A BOMÉ pode repetir vistas padronizadas por volta da semana 12 para avaliação do Ultherapy PRIME. Uma fotografia tirada durante o inchaço precoce responde a uma questão diferente. A dermatologista indicará uma data adequada ao procedimento e à recuperação."
+        },
+        {
+          "question": "Uma imagem 3D prevê o meu resultado final?",
+          "answer": "O registo inicial documenta o seu rosto no dia da captação. Não permite prever a cicatrização individual, a resposta dos tecidos nem o aspeto do contorno meses depois. Uma nova captação documenta as alterações que efetivamente ocorreram."
+        }
+      ]
+    },
+    {
+      "slug": "dermashine-pro",
+      "name": "Dermashine Pro",
+      "shortTagline": "Injeção multiagulhas doseada",
+      "headlineSummary": "A Clínica Dermatológica BOMÉ avalia primeiro o produto injetável proposto. A dermatologista analisa depois se uma ponteira motorizada de múltiplas agulhas se adequa à zona a tratar, à formulação e à profundidade pretendida.",
+      "editorialHeadline": "Dermashine Pro para administração intradérmica em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "O Dermashine Pro é um skin booster ou um injetor?",
+        "answer": "O Dermashine Pro é um injetor motorizado de múltiplas agulhas que utiliza sucção para colocar a pele em contacto com um cartucho estéril. A médica define a profundidade e o volume para cada aplicação. Os efeitos clínicos dependem da formulação selecionada, o que exige uma discussão separada sobre benefícios, riscos e alternativas antes do consentimento.",
+        "quickFacts": [
+          {
+            "label": "Dispositivo",
+            "value": "Injetor automático de mesoterapia Huons Meditech"
+          },
+          {
+            "label": "Cartucho",
+            "value": "Ponteira estéril de nove agulhas"
+          },
+          {
+            "label": "Controlos",
+            "value": "Profundidade da agulha e volume por aplicação"
+          },
+          {
+            "label": "Consentimento",
+            "value": "Revisão separada do injetável específico"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (consoante a região)",
+      "downtime": "Podem ocorrer pequenas pápulas, vermelhidão ou equimoses.",
+      "anesthesia": "Medidas de conforto consoante a aplicação",
+      "recommendedCycle": "Avaliar a resposta antes de repetir",
+      "overview": [
+        "Um pedido de «injeção hidratante» pode referir-se a vários produtos distintos. Na BOMÉ, em Apgujeong, Seul, a consulta começa pelo nome e pelos ingredientes da formulação proposta e pelo que esta poderá melhorar numa pele seca ou com rugas finas.",
+        "Quando um produto compatível requer pequenos depósitos ao longo de uma área ampla da bochecha, a aplicação manual repetida é uma opção. Um injetor motorizado permite dosear a administração através de vários pontos de entrada em simultâneo. Contornos estreitos ou irregulares podem exigir outra abordagem.",
+        "Duas pessoas tratadas com a mesma peça de mão podem apresentar resultados e recuperações diferentes. As propriedades do produto, a quantidade administrada, a espessura da pele e a tendência para formar equimoses influenciam o planeamento da consulta."
+      ],
+      "targetIndications": [
+        {
+          "title": "Sensação de pele seca",
+          "description": "Verificar se um injetável é adequado após rever os cuidados diários da barreira cutânea."
+        },
+        {
+          "title": "Rugas finas superficiais",
+          "description": "Distinguir alterações finas de textura de pregas causadas pelo movimento ou perda de volume."
+        },
+        {
+          "title": "Textura irregular",
+          "description": "Verificar a existência de lesões inflamatórias antes de mapear um campo de pontos de entrada."
+        },
+        {
+          "title": "Administração doseada",
+          "description": "Considerar pequenas aplicações repetidas de uma formulação compatível."
+        }
+      ],
+      "mechanismTitle": "Administração doseada de nove agulhas",
+      "mechanismSubtitle": "Contacto por vácuo e profundidade ajustável da agulha",
+      "mechanismDescription": "A sucção atrai a superfície cutânea em direção à ponteira. Em modo automático, um sensor de pressão deteta o contacto e o injetor motorizado liberta o produto através da matriz de agulhas. A médica seleciona a profundidade e o volume de acordo com o produto e a região. A curvatura e o movimento da pele podem ainda influenciar a colocação.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Sensor de contacto",
+          "targetLayer": "Superfície cutânea",
+          "spec": "Deteção de pressão por vácuo",
+          "purpose": "Detetar o contacto antes da administração automática."
+        },
+        {
+          "label": "Cartucho",
+          "targetLayer": "Pontos de entrada",
+          "spec": "Matriz estéril de nove agulhas",
+          "purpose": "Distribuir uma aplicação por múltiplos pontos."
+        },
+        {
+          "label": "Controlo de profundidade",
+          "targetLayer": "Plano de injeção previsto",
+          "spec": "Extensão ajustável da agulha",
+          "purpose": "Adequar às exigências do local e da formulação."
+        },
+        {
+          "label": "Doseamento",
+          "targetLayer": "Campos individuais de tratamento",
+          "spec": "Volume por aplicação",
+          "purpose": "Planear a quantidade administrada na área mapeada."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Administração reprodutível",
+          "description": "Um volume selecionado orienta aplicações sucessivas ao longo de um campo adequado."
+        },
+        {
+          "title": "Retorno de contacto",
+          "description": "A deteção de pressão ajuda a identificar quando a ponteira assenta corretamente na pele."
+        },
+        {
+          "title": "Ajuste regional",
+          "description": "A médica pode reavaliar a profundidade à medida que a bochecha se torna mais fina ou mais curva."
+        }
+      ],
+      "comparison": {
+        "title": "Dermashine Pro e outras abordagens para a textura fina",
+        "subtitle": "A via de administração determina se um produto entra na pele, permanece à superfície ou é desnecessário.",
+        "headers": [
+          "Decisão",
+          "Dermashine Pro",
+          "HydraFacial MD",
+          "EXION Radiofrequência Fracionada"
+        ],
+        "rows": [
+          [
+            "Método",
+            "Injeção doseada",
+            "Limpeza assistida por fluido",
+            "Microagulhamento com radiofrequência"
+          ],
+          [
+            "Função da ponteira",
+            "Depositar um produto selecionado",
+            "Aplicar soluções e remover resíduos",
+            "Emitir energia através de agulhas"
+          ],
+          [
+            "Consideração principal",
+            "Formulação e plano de injeção",
+            "Congestão dos poros e tolerância ao peeling",
+            "Padrão de cicatrizes e espessura tecidular"
+          ],
+          [
+            "Planeamento da recuperação",
+            "Pápulas elevadas e equimoses",
+            "Possível sensibilidade",
+            "Vermelhidão e cicatrização após RF"
+          ]
+        ],
+        "bottomLine": "Pergunte qual a substância que seria injetada e porquê. Um booster tópico e um tratamento com agulhas de RF implicam exposições e decisões de consentimento distintas."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Objetivo definido para o produto",
+            "detail": "Compreende o que a formulação proposta pode realisticamente abordar."
+          },
+          {
+            "title": "Campo de tratamento amplo",
+            "detail": "A zona permite um contacto estável do cartucho em várias aplicações."
+          },
+          {
+            "title": "Pele íntegra",
+            "detail": "Os locais previstos estão livres de infeção ativa e lesões inflamadas."
+          },
+          {
+            "title": "Margem para marcas visíveis",
+            "detail": "Pequenas saliências ou equimoses seriam geríveis antes do seu próximo compromisso."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Ingredientes pouco claros",
+            "detail": "Esclareça a identidade do produto e qualquer risco alérgico antes do consentimento."
+          },
+          {
+            "title": "Doença cutânea ativa",
+            "detail": "Adie injeções através de erupções cutâneas, pele lesionada ou herpes labial ativo."
+          },
+          {
+            "title": "Tendência hemorrágica",
+            "detail": "Reveja antecedentes de equimoses e medicação com a médica. Mantenha a medicação prescrita inalterada, salvo indicação do médico prescritor."
+          },
+          {
+            "title": "Problemas prévios com injeções",
+            "detail": "Nódulos persistentes, inchaço ou reação a um produto anterior requerem avaliação clínica."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consulta",
+          "title": "Identificar o injetável",
+          "description": "Esclareça ingredientes, efeito pretendido e alternativas antes de abordar a ponteira."
+        },
+        {
+          "phase": "Em cada aplicação",
+          "title": "Sucção e picadas breves",
+          "description": "Informe a médica se a tração for dolorosa ou se a sensação mudar subitamente."
+        },
+        {
+          "phase": "Recuperação inicial",
+          "title": "Vigiar os pontos de entrada",
+          "description": "Pequenos pontos elevados podem assentar antes de uma equimose desaparecer; o tempo varia consoante o produto."
+        },
+        {
+          "phase": "Revisão do produto",
+          "title": "Avaliar a queixa inicial",
+          "description": "Depois de o inchaço ceder, compare a textura e o conforto com o registo pré-tratamento."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirmar produto e consentimento",
+          "description": "Rever a formulação separadamente, incluindo alergias, riscos e procedimentos prévios."
+        },
+        {
+          "title": "Mapear a zona de injeção",
+          "description": "Identificar pele fina, contornos irregulares e locais a evitar."
+        },
+        {
+          "title": "Preparar o cartucho estéril",
+          "description": "Limpar a pele e verificar compatibilidade, contacto, profundidade e volume doseado."
+        },
+        {
+          "title": "Reavaliar os locais tratados",
+          "description": "Verificar a coloração e o conforto da pele e explicar os sinais de alerta específicos do produto."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon revê alergias e o produto injetável exato antes de selecionar uma ponteira doseada.",
+      "postCare": [
+        {
+          "title": "Proteger os pontos de entrada",
+          "guidance": "Evite esfregar ou espremer saliências. Siga as instruções do produto para limpeza e maquilhagem."
+        },
+        {
+          "title": "Simplificar a rotina de pele",
+          "guidance": "Utilize o hidratante e o protetor solar aprovados. Confirme quando retomar esfoliantes."
+        },
+        {
+          "title": "Vigiar sinais de inflamação",
+          "guidance": "Comunique de imediato à BOMÉ vermelhidão crescente, inchaço, exsudado ou nódulos dolorosos."
+        },
+        {
+          "title": "Reconhecer sintomas urgentes",
+          "guidance": "Procure cuidados médicos imediatos perante dor invulgar, pele pálida ou arroxeada, alterações visuais ou dificuldade respiratória."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "A entrada de agulhas e a sucção podem deixar vermelhidão, equimoses e marcas elevadas. O risco de infeção, alergia e outras complicações depende em parte do produto injetado.",
+        "limitationsNote": "As especificações do dispositivo descrevem o método de administração. A evidência de um produto injetável não comprova o efeito nem a segurança de outro produto administrado com a mesma ponteira.",
+        "sources": [
+          {
+            "label": "Dermashine PRO product specifications",
+            "publisher": "Huons Meditech",
+            "context": "Injeção motorizada, deteção de pressão e cartucho de nove agulhas."
+          },
+          {
+            "label": "Dermashine Pro treatment information",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Avaliação da formulação, consentimento separado e marcas cutâneas esperadas."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "Sinais de alerta vasculares urgentes para injeções de preenchimento. Os riscos variam conforme o injetável escolhido."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O que contém uma injeção de Dermashine Pro?",
+          "answer": "Não existe uma fórmula fixa Dermashine. Peça o nome do produto, os ingredientes ativos e a quantidade prevista. Pode analisar a evidência e recusar a formulação mesmo quando a administração motorizada é tecnicamente possível."
+        },
+        {
+          "question": "A ponteira de nove agulhas faz com que todas as injeções fiquem à mesma profundidade?",
+          "answer": "A regulação de profundidade controla a extensão das agulhas. A espessura da pele, a curvatura e a forma como a ponteira assenta podem alterar a colocação real. A dermatologista pode ajustar a regulação ou excluir uma zona onde o contacto não seja fiável."
+        },
+        {
+          "question": "O Dermashine Pro dói menos do que injeções manuais?",
+          "answer": "Alguns pacientes notam mais a sucção do que as picadas; outros consideram o contacto repetido desconfortável. O local tratado, a formulação e a sensibilidade individual influenciam o desconforto, pelo que convém combinar pausas e medidas de conforto locais antecipadamente."
+        },
+        {
+          "question": "O injetor pode preparar plasma rico em plaquetas?",
+          "answer": "Não. Um sistema como o Zimmer Biomet GPS 3 separa uma fração rica em plaquetas a partir do sangue. Decidir se essa preparação deve ser utilizada e qual o método de aplicação adequado exige uma decisão clínica separada."
+        },
+        {
+          "question": "Quanto tempo duram as marcas elevadas após o Dermashine Pro?",
+          "answer": "O tamanho de cada depósito, o produto e o local tratado influenciam a rapidez com que as marcas assentam. Peça uma estimativa de recuperação para a formulação proposta e contacte a clínica se alguma saliência ficar progressivamente mais vermelha, dolorosa ou dura."
+        }
+      ]
+    },
+    {
+      "slug": "ldm-med",
+      "name": "LDM MED",
+      "shortTagline": "Ultrassons de dupla frequência para pele reativa",
+      "headlineSummary": "A Clínica Dermatológica BOMÉ considera os ultrassons de contacto para pele seca e reativa e para conforto após procedimentos, depois de uma dermatologista avaliar a barreira cutânea e a causa da vermelhidão.",
+      "editorialHeadline": "LDM MED para apoio à barreira cutânea e cuidados pós-procedimento em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "Para que é utilizado o LDM MED na BOMÉ?",
+        "answer": "O LDM MED emite ultrassons de dupla frequência através de uma peça de mão em contacto com a pele. A BOMÉ considera-o para apoio à barreira cutânea, pele reativa e efeito calmante após procedimentos selecionados, assim que a pele esteja apta para o contacto. Os programas podem alternar entre 3 e 10 MHz. O LDM MED não realiza um lifting por ultrassons focalizados.",
+        "quickFacts": [
+          {
+            "label": "Aplicação",
+            "value": "Ultrassons de contacto através de meio de acoplamento"
+          },
+          {
+            "label": "Pares de frequências",
+            "value": "3 / 10 MHz ou 1 / 3 MHz, consoante o cabeçote e o programa"
+          },
+          {
+            "label": "Antes do tratamento",
+            "value": "Verificar a integridade cutânea e os desencadeantes de sensibilidade"
+          },
+          {
+            "label": "Revisão",
+            "value": "Acompanhar o conforto e a tolerância aos cuidados diários"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (consoante a região)",
+      "downtime": "A recuperação depende do estado da pele e do tratamento associado.",
+      "anesthesia": "Medidas de conforto consoante a aplicação",
+      "recommendedCycle": "Avaliar a resposta antes de repetir",
+      "overview": [
+        "Pele reativa pode significar rubor após a limpeza, repuxamento em tempo seco ou uma sensação recente de ardor após um procedimento. A evolução temporal ajuda a dermatologista a distinguir uma barreira alterada de rosácea, dermatite ou de uma reação que exija tratamento imediato.",
+        "Na BOMÉ, em Apgujeong, Seul, o LDM MED é uma componente opcional dentro de um plano mais amplo. Remover um novo agente irritante, simplificar a rotina ou tratar uma condição subjacente pode ser o primeiro passo mais útil.",
+        "Após um procedimento com luz ou energia, a dermatologista verifica se a pele tolera gel e o movimento do aplicador. Dor crescente, formação de bolhas ou exsudado alteram o objetivo da consulta para uma avaliação médica."
+      ],
+      "targetIndications": [
+        {
+          "title": "Bochechas reativas",
+          "description": "Identificar desencadeantes de ardor ou rubor e avaliar a tolerância ao contacto ligeiro."
+        },
+        {
+          "title": "Ação calmante pós-procedimento",
+          "description": "Verificar o tratamento anterior, o tempo decorrido e a integridade da pele."
+        },
+        {
+          "title": "Pele seca e repuxada",
+          "description": "Rever hábitos de limpeza, retinoides e outros potenciais irritantes da barreira."
+        },
+        {
+          "title": "Apoio à barreira cutânea",
+          "description": "Decidir se os ultrassons de contacto acrescentam valor ao plano de cuidados atual."
+        }
+      ],
+      "mechanismTitle": "Ondas ultrassónicas alternadas",
+      "mechanismSubtitle": "Um campo de contacto com um par de frequências selecionado pela médica",
+      "mechanismDescription": "Um meio de acoplamento facilita a passagem do som do cabeçote de tratamento para a pele. Frequências mais elevadas tendem a perder energia numa distância mais curta no interior do tecido. A alternância de frequências modifica a forma como a energia acústica é distribuída no campo. Os valores em MHz descrevem a rapidez de oscilação do som e não podem ser interpretados como profundidade de tratamento em milímetros.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Cabeçote de contacto",
+          "targetLayer": "Interface cutânea",
+          "spec": "Aplicador acoplado",
+          "purpose": "Transmitir som através de uma camada contínua de gel."
+        },
+        {
+          "label": "Par de frequência mais alta",
+          "targetLayer": "Campo acústico superficial",
+          "spec": "3 / 10 MHz",
+          "purpose": "Alternar frequências numa área cutânea selecionada."
+        },
+        {
+          "label": "Opção adicional de cabeçote",
+          "targetLayer": "Campo acústico mais amplo",
+          "spec": "1 / 3 MHz",
+          "purpose": "Disponibilizar outra combinação de frequências quando indicado."
+        },
+        {
+          "label": "Programa",
+          "targetLayer": "Região de tratamento mapeada",
+          "spec": "Parâmetros selecionados pela médica",
+          "purpose": "Ajustar a exposição ao objetivo clínico e à tolerância ao contacto."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Aplicação sobre pele íntegra",
+          "description": "O cabeçote de contacto não requer punção com agulhas nem passagem esfoliante."
+        },
+        {
+          "title": "Controlo regional",
+          "description": "Uma zona sensível ou recentemente tratada pode ser excluída enquanto outras áreas são cuidadas."
+        },
+        {
+          "title": "Conforto verificável durante a sessão",
+          "description": "A médica pode interromper assim que o gel ou a pressão comecem a causar ardor."
+        }
+      ],
+      "comparison": {
+        "title": "LDM MED, Ultherapy PRIME e oxigenoterapia facial Astrodom",
+        "subtitle": "O objetivo do tratamento determina se são indicados ultrassons de contacto, um procedimento de lifting ou cuidados de superfície.",
+        "headers": [
+          "Característica",
+          "LDM MED",
+          "Ultherapy PRIME",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Aplicação",
+            "Ultrassons de contacto alternados",
+            "Ultrassons focalizados guiados por imagem",
+            "Oxigénio à superfície facial"
+          ],
+          [
+            "Finalidade",
+            "Apoio à barreira e conforto",
+            "Lifting gradual em zonas selecionadas",
+            "Cuidados de recuperação supervisionados"
+          ],
+          [
+            "Variável de planeamento",
+            "Par de frequências e tolerância ao contacto",
+            "Plano tecidular e profundidade focal",
+            "Aptidão para exposição superficial"
+          ],
+          [
+            "Motivo para reconsiderar",
+            "Sensibilidade ao gel ou à pressão",
+            "Ausência de alvo tecidular adequado",
+            "Dor inexplicada ou erupção cutânea"
+          ]
+        ],
+        "bottomLine": "Numa bochecha reativa, identifique primeiro porque está vermelha antes de acrescentar um procedimento. Se o objetivo for o lifting, é necessária uma avaliação separada da flacidez e da profundidade dos tecidos."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Desencadeantes de sensibilidade conhecidos",
+            "detail": "A causa provável já foi avaliada e os sintomas encontram-se estáveis."
+          },
+          {
+            "title": "Pele íntegra mas seca",
+            "detail": "Não existem feridas abertas nem infeção ativa na zona prevista."
+          },
+          {
+            "title": "Avaliação tranquilizadora da recuperação",
+            "detail": "A médica assistente confirmou que a pele está apta para gel e contacto."
+          },
+          {
+            "title": "Objetivo focado no conforto",
+            "detail": "Pretende melhorar o repuxamento diário ou a tolerância aos cuidados de pele."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Crise ativa",
+            "detail": "Uma erupção recente ou dolorosa requer primeiro diagnóstico e tratamento."
+          },
+          {
+            "title": "Pele não íntegra",
+            "detail": "Adiar sobre zonas abertas, com bolhas ou exsudativas até avaliação clínica."
+          },
+          {
+            "title": "Agravamento na recuperação",
+            "detail": "Aumento de calor, dor, inchaço ou drenagem justifica revisão clínica urgente."
+          },
+          {
+            "title": "Intolerância ao contacto",
+            "detail": "Informe sobre reação prévia a gel, sensibilidade alterada ou desconforto à pressão."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes da consulta",
+          "title": "Identificar o desencadeante",
+          "description": "Registe quando começou o rubor e se algum produto ou procedimento o antecedeu."
+        },
+        {
+          "phase": "Durante o contacto",
+          "title": "Avaliar gel e pressão",
+          "description": "Comunique ardor ou dor assim que o aplicador tocar numa zona sensível."
+        },
+        {
+          "phase": "Após a sessão",
+          "title": "Regressar à rotina acordada",
+          "description": "Observe como a pele reage após a limpeza e hidratação nessa noite."
+        },
+        {
+          "phase": "Reavaliação",
+          "title": "Observar além de uma melhoria breve",
+          "description": "Verifique se o alívio se mantém entre consultas antes de agendar mais sessões."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Rever sintomas e datas de tratamento",
+          "description": "Identificar procedimentos recentes, medicamentos e produtos associados a irritação."
+        },
+        {
+          "title": "Inspecionar a barreira cutânea",
+          "description": "Despistar doença ativa ou complicações e confirmar se o contacto é adequado."
+        },
+        {
+          "title": "Selecionar o programa de contacto",
+          "description": "Escolher cabeçote e par de frequências, aplicar meio de acoplamento e vigiar a tolerância."
+        },
+        {
+          "title": "Reavaliar a pele",
+          "description": "Remover o gel suavemente, avaliar a vermelhidão e acordar uma rotina domiciliária."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon exclui doença cutânea ativa e complicações antes dos ultrassons de contacto.",
+      "postCare": [
+        {
+          "title": "Seguir o plano do procedimento principal",
+          "guidance": "Mantenha as instruções originais de recuperação após uma consulta combinada."
+        },
+        {
+          "title": "Limitar novos irritantes",
+          "guidance": "Utilize produtos suaves habituais e confirme quando retomar esfoliantes ou retinoides."
+        },
+        {
+          "title": "Proteger zonas reativas",
+          "guidance": "Procure sombra e utilize o protetor solar indicado para o estado atual da sua pele."
+        },
+        {
+          "title": "Vigiar sintomas inesperados",
+          "guidance": "Contacte de imediato a BOMÉ se a dor, vermelhidão ou inchaço aumentarem ou surgirem bolhas."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Pele sensível pode reagir ao gel ou à pressão. Interrompa perante dor ou ardor. Vermelhidão persistente após outro procedimento pode exigir tratamento independente do LDM MED.",
+        "limitationsNote": "Um pequeno estudo sobre ultrassons de dupla frequência avaliou a vermelhidão e a perda de água em pessoas com rosácea ou acne. Não permite prever a recuperação após BBL nem estabelecer um calendário universal para LDM.",
+        "sources": [
+          {
+            "label": "LDM MED technical data",
+            "publisher": "Wellcomet",
+            "context": "Cabeçotes disponíveis, pares de frequências e proporções variáveis de frequência."
+          },
+          {
+            "label": "Dual-frequency ultrasound for facial erythema, PMID 33670631",
+            "publisher": "PubMed",
+            "context": "Estudo com 26 participantes que mediu o eritema e a perda transepidérmica de água."
+          },
+          {
+            "label": "Preparing reactive skin for a procedure",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Revisão de desencadeantes, integridade cutânea e sinais de alerta durante a recuperação."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O LDM MED consegue elevar a minha linha mandibular como os ultrassons focalizados?",
+          "answer": "Não. O LDM MED transmite ultrassons através de um campo de contacto. O Ultherapy PRIME concentra energia em profundidades focais selecionadas para efeito lifting. Um valor mais elevado de MHz num programa LDM não significa um lifting mais intenso."
+        },
+        {
+          "question": "Posso fazer LDM MED no mesmo dia que o BBL HERO?",
+          "answer": "A decisão depende da resposta da pele após o tratamento com luz. A dermatologista verifica calor, sensibilidade e integridade da superfície. Se o contacto puder agravar a zona, a sessão de recuperação pode ser adiada ou dispensada."
+        },
+        {
+          "question": "O LDM MED trata a rosácea por si só?",
+          "answer": "A rosácea pode envolver rubor, vasos visíveis, pápulas inflamatórias ou sintomas oculares, e cada componente pode exigir cuidados diferentes. Os ultrassons de contacto são um complemento opcional após avaliação e não devem substituir um plano prescrito para a rosácea."
+        },
+        {
+          "question": "Qual é a sensação dos ultrassons de contacto?",
+          "answer": "Poderá sentir o gel fresco e o movimento do aplicador. Comunique à médica qualquer dor aguda, ardor ou zona com comichão sob o gel para interromper a aplicação e examinar a pele."
+        },
+        {
+          "question": "De quantas sessões de LDM vou precisar para pele sensível?",
+          "answer": "Não existe um número fixo de sessões para todas as causas de sensibilidade. A BOMÉ avalia quanto tempo dura o alívio, se os cuidados habituais continuam a arder e se o desencadeante original persiste. Sintomas persistentes podem exigir outro diagnóstico ou tratamento."
+        }
+      ]
+    },
+    {
+      "slug": "astrodom-oxygen",
+      "name": "Oxigenoterapia facial Astrodom",
+      "shortTagline": "Oxigénio à superfície facial para consultas de recuperação",
+      "headlineSummary": "A Clínica Dermatológica BOMÉ disponibiliza o Astrodom como cuidado superficial opcional para conforto facial. Uma consulta de recuperação começa pela avaliação de como a pele respondeu ao procedimento anterior.",
+      "editorialHeadline": "Cuidados com oxigénio facial Astrodom em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "O Astrodom é o mesmo que oxigenoterapia hiperbárica?",
+        "answer": "A Oxigenoterapia facial Astrodom é um cuidado de suporte que expõe a superfície do rosto a oxigénio. A BOMÉ pode considerá-lo para maior conforto após verificar como a pele está a recuperar. A oxigenoterapia hiperbárica implica respirar oxigénio no interior de uma câmara pressurizada; uma aplicação facial não substitui esse tratamento médico nem a oxigenoterapia sistémica.",
+        "quickFacts": [
+          {
+            "label": "Exposição",
+            "value": "Oxigénio externo à superfície facial"
+          },
+          {
+            "label": "Finalidade",
+            "value": "Cuidado opcional de conforto sob observação"
+          },
+          {
+            "label": "Câmara de pressão",
+            "value": "Sem exposição hiperbárica"
+          },
+          {
+            "label": "Momento",
+            "value": "Após revisão dos sintomas e do procedimento anterior"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min (consoante a região)",
+      "downtime": "A recuperação esperada depende do procedimento anterior.",
+      "anesthesia": "Medidas de conforto consoante a aplicação",
+      "recommendedCycle": "Avaliar a resposta antes de repetir",
+      "overview": [
+        "Uma bochecha que se sente quente logo após um procedimento e uma bochecha que fica mais dolorosa no dia seguinte exigem avaliações diferentes. Informe a dermatologista sobre quando começou a sensação, como evoluiu e o que aplicou desde a consulta.",
+        "Na BOMÉ, em Apgujeong, Seul, o Astrodom é uma opção quando a pele está estável e uma etapa adicional de aquecimento seria indesejável. A consulta também permite rever a limpeza, o hidratante e a proteção solar enquanto a pele recupera.",
+        "A exposição superficial no rosto tem uma finalidade limitada. Sentir maior conforto durante a sessão não demonstra que os níveis tecidulares de oxigénio aumentaram nem que a cicatrização terminará mais cedo. Continuam a aplicar-se as instruções de recuperação do procedimento original."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pele com sensação de sensibilidade",
+          "description": "Verificar novos irritantes e identificar zonas que ardem ou repuxam."
+        },
+        {
+          "title": "Conforto pós-procedimento",
+          "description": "Avaliar a evolução esperada da recuperação antes de propor cuidados de superfície."
+        },
+        {
+          "title": "Sensibilidade ao calor",
+          "description": "Discutir opções de suporte que evitem outro tratamento térmico."
+        },
+        {
+          "title": "Revisão da recuperação",
+          "description": "Esclarecer qual o produto de limpeza, hidratante e protetor solar adequados neste momento."
+        }
+      ],
+      "mechanismTitle": "Onde é aplicado o oxigénio facial",
+      "mechanismSubtitle": "Exposição local à superfície da pele",
+      "mechanismDescription": "Um aplicador externo direciona oxigénio para a zona facial selecionada. A médica verifica como a pele exposta se sente e pode limitar a cobertura em torno de zonas irritadas. Esta aplicação não submete o organismo a pressão atmosférica aumentada nem administra uma dose prescrita de oxigénio inalado.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Aplicador facial",
+          "targetLayer": "Superfície cutânea",
+          "spec": "Administração externa de oxigénio",
+          "purpose": "Proporcionar exposição local sobre o rosto."
+        },
+        {
+          "label": "Campo de exposição",
+          "targetLayer": "Região facial selecionada",
+          "spec": "Cobertura individualizada",
+          "purpose": "Ter em conta irritações e a zona do tratamento anterior."
+        },
+        {
+          "label": "Sessão supervisionada",
+          "targetLayer": "Conforto cutâneo",
+          "spec": "Consulta de recuperação",
+          "purpose": "Observar a tolerância e detetar alterações nos sintomas."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Sem tratamento térmico adicional",
+          "description": "O plano adapta-se a pacientes que permanecem sensíveis ao calor."
+        },
+        {
+          "title": "Sem necessidade de esfoliação",
+          "description": "O cuidado com oxigénio superficial pode ser considerado sem sucção, peeling ou picadas."
+        },
+        {
+          "title": "Observação durante a recuperação",
+          "description": "Qualquer alteração no conforto pode ser avaliada antes de o paciente sair da clínica."
+        }
+      ],
+      "comparison": {
+        "title": "Astrodom, LDM MED e HydraFacial MD durante a recuperação",
+        "subtitle": "Considere o que a pele consegue tolerar antes de adicionar contacto, sucção ou ingredientes tópicos.",
+        "headers": [
+          "Característica",
+          "Astrodom",
+          "LDM MED",
+          "HydraFacial MD"
+        ],
+        "rows": [
+          [
+            "Exposição da pele",
+            "Oxigénio à superfície",
+            "Ultrassons através de gel",
+            "Soluções líquidas e sucção"
+          ],
+          [
+            "Objetivo da consulta",
+            "Cuidado de conforto supervisionado",
+            "Apoio à pele reativa",
+            "Limpeza e hidratação"
+          ],
+          [
+            "O que verificar",
+            "Evolução dos sintomas",
+            "Tolerância ao contacto",
+            "Barreira e tolerância aos ingredientes"
+          ],
+          [
+            "Motivo para suspender",
+            "Aumento do desconforto",
+            "Dor à pressão",
+            "Ardor ou pele fragilizada"
+          ]
+        ],
+        "bottomLine": "Se a dor ou a vermelhidão estiverem a piorar, o passo seguinte é um exame médico. Quando a recuperação segue o curso previsto, uma rotina domiciliária simples pode ser suficiente."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Sensibilidade estável",
+            "detail": "Os sintomas são ligeiros e a dermatologista já avaliou a causa provável."
+          },
+          {
+            "title": "Calor esperado após o tratamento",
+            "detail": "A zona tratada está a estabilizar e apta para exposição superficial."
+          },
+          {
+            "title": "Preferência por evitar calor",
+            "detail": "Pretende discutir uma consulta sem um procedimento térmico adicional."
+          },
+          {
+            "title": "Dúvidas sobre cuidados em casa",
+            "detail": "Precisa de orientação sobre como usar os seus produtos habituais durante a recuperação."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Dor persistente ou crescente",
+            "detail": "Marque revisão célere do procedimento anterior antes de qualquer sessão de conforto."
+          },
+          {
+            "title": "Erupção recente ou vermelhidão em expansão",
+            "detail": "Despiste uma reação ou infeção, sobretudo se o inchaço estiver a aumentar."
+          },
+          {
+            "title": "Bolhas, exsudado ou pele aberta",
+            "detail": "A zona pode exigir cuidados específicos de ferida e seguimento médico."
+          },
+          {
+            "title": "Necessidade de oxigénio médico",
+            "detail": "Siga as instruções da equipa prescritora. Dificuldade respiratória aguda exige cuidados de emergência."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes da chegada",
+          "title": "Registar a direção da evolução",
+          "description": "Anote se a vermelhidão e o desconforto melhoraram ou se alastraram desde o tratamento."
+        },
+        {
+          "phase": "Verificação clínica",
+          "title": "Confirmar cicatrização esperada",
+          "description": "A dermatologista revê o procedimento original e examina as zonas sintomáticas."
+        },
+        {
+          "phase": "Durante a exposição",
+          "title": "Verificar o conforto facial",
+          "description": "Comunique qualquer novo ardor, irritação ou desconforto para que a sessão possa ser pausada."
+        },
+        {
+          "phase": "Em casa",
+          "title": "Seguir o plano original de recuperação",
+          "description": "Continue a vigiar a pele tratada mesmo que tenha ficado mais calma durante a consulta."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Rever cuidados recentes",
+          "description": "Identificar datas de tratamento, sintomas atuais e novos produtos tópicos."
+        },
+        {
+          "title": "Decidir se deve avançar",
+          "description": "Examinar dor persistente, erupção ou agravamento da vermelhidão antes de propor oxigénio."
+        },
+        {
+          "title": "Selecionar o campo facial",
+          "description": "Posicionar o aplicador na zona acordada e verificar a tolerância ao longo da sessão."
+        },
+        {
+          "title": "Definir instruções de seguimento",
+          "description": "Rever o que pode ser aplicado em casa e quando uma alteração justifica nova observação."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon examina dor persistente ou nova vermelhidão antes de qualquer consulta de conforto.",
+      "postCare": [
+        {
+          "title": "Manter as instruções originais",
+          "guidance": "Siga as restrições do procedimento anterior, incluindo pensos ou cuidados prescritos."
+        },
+        {
+          "title": "Confirmar cada produto tópico",
+          "guidance": "Confirme o produto de limpeza e hidratante antes de retomar ácidos, esfoliantes ou séruns ativos."
+        },
+        {
+          "title": "Planear a proteção solar",
+          "guidance": "Procure sombra e siga a recomendação da clínica sobre protetor solar em pele em recuperação."
+        },
+        {
+          "title": "Comunicar alteração da evolução",
+          "guidance": "Contacte de imediato a BOMÉ perante agravamento da dor, vermelhidão em expansão, inchaço, bolhas ou drenagem."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Comunique qualquer irritação durante a exposição. Sintomas persistentes podem refletir uma reação ao tratamento prévio ou a produtos pós-cuidado e exigem avaliação separada.",
+        "limitationsNote": "A evidência para oxigénio tópico estético é limitada. Os resultados de tratamentos com oxigénio pressurizado não comprovam cicatrização mais rápida, prevenção de infeções nem redução do tempo de recuperação com o Astrodom.",
+        "sources": [
+          {
+            "label": "Astrodom Facial Oxygen Therapy treatment information",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Aplicação local à superfície e função de cuidado de suporte da clínica."
+          },
+          {
+            "label": "Systematic review of topical oxygen and other facial treatments, PMID 21533984",
+            "publisher": "PubMed",
+            "context": "Limites da evidência estética publicada. A revisão não avalia o protocolo da BOMÉ."
+          },
+          {
+            "label": "Hyperbaric oxygen therapy",
+            "publisher": "Mayo Clinic",
+            "context": "Requisitos de câmara pressurizada e oxigénio inalado para tratamento médico hiperbárico."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O Astrodom aumenta o meu nível de oxigénio no sangue?",
+          "answer": "A BOMÉ utiliza o Astrodom para exposição à superfície facial. A sessão não tem qualquer objetivo de oxigénio sanguíneo prescrito. Se um médico lhe recomendou oxigénio para uma doença, mantenha esse plano com a equipa prescritora."
+        },
+        {
+          "question": "Posso pedir oxigénio facial imediatamente após o BBL HERO?",
+          "answer": "A dermatologista verifica primeiro como a pele respondeu aos disparos de luz. Um calor ligeiro e estável e uma bolha dolorosa exigem cuidados diferentes. O exame determina se os cuidados de superfície são adequados nesse dia."
+        },
+        {
+          "question": "O Astrodom faz desaparecer a vermelhidão antes de um evento?",
+          "answer": "Não é possível prometer uma alteração previsível da vermelhidão até determinada data. Planeie em função da recuperação esperada do procedimento principal e informe a clínica se tiver um evento importante nesse período."
+        },
+        {
+          "question": "Posso usar um peeling ou retinoide mais cedo se a pele parecer mais calma?",
+          "answer": "Uma melhoria temporária no conforto não confirma que a barreira recuperou totalmente. Mantenha a data de retoma acordada com a médica assistente e peça reavaliação se até um hidratante suave continuar a arder."
+        },
+        {
+          "question": "Preciso de uma série de sessões de oxigenoterapia facial?",
+          "answer": "A BOMÉ avalia o motivo de cada consulta de recuperação. Se a pele estiver a estabilizar com os cuidados de rotina, sessões adicionais podem ser desnecessárias. Dor contínua ou erupção recorrente exigem diagnóstico antes de repetir a aplicação."
+        }
+      ]
+    },
+    {
+      "slug": "tiffany",
+      "name": "Tiffany",
+      "shortTagline": "Cuidados energéticos de suporte e avaliação da recuperação",
+      "headlineSummary": "A Clínica Dermatológica BOMÉ disponibiliza o sistema Tiffany como opção energética de suporte. A sua dermatologista verifica como a pele está a recuperar e explica o que a configuração disponível pode realisticamente oferecer.",
+      "editorialHeadline": "Ponderação do sistema Tiffany durante a recuperação cutânea em Apgujeong, Seul",
+      "directAnswer": {
+        "question": "O Tiffany administra ou ativa células estaminais?",
+        "answer": "A BOMÉ apresenta o Tiffany como um sistema celular de 16 ressonâncias para aplicações energéticas de suporte. Não administra células estaminais. A designação e o número de modos não comprovam regeneração por células estaminais. Em consulta, confirme a configuração do equipamento, o aplicador e a evidência clínica para o objetivo específico que pretende abordar.",
+        "quickFacts": [
+          {
+            "label": "Registo clínico",
+            "value": "16 opções energéticas de ressonância"
+          },
+          {
+            "label": "Função",
+            "value": "Cuidado de suporte opcional"
+          },
+          {
+            "label": "Cobertura",
+            "value": "Zona local selecionada após exame"
+          },
+          {
+            "label": "Antes de utilizar",
+            "value": "Verificar o modo, a interface e a evidência"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min consoante o campo previsto",
+      "downtime": "Confirmar a resposta esperada para a aplicação selecionada",
+      "anesthesia": "Medidas de conforto consoante o modo e a zona",
+      "recommendedCycle": "Avaliar a tolerância e eventual benefício antes de outra consulta",
+      "overview": [
+        "Se a pele continuar a arder após um procedimento, a primeira questão é saber se a cicatrização decorre conforme o esperado. O momento do desconforto, uma nova erupção ou uma alteração da vermelhidão podem ser mais importantes do que a escolha de um dispositivo de recuperação.",
+        "O termo «celular» na designação do Tiffany pode gerar dúvidas. Não são colhidas nem administradas células durante a aplicação energética aqui descrita. Cuidados baseados em células exigiriam um produto, avaliação e consentimento distintos.",
+        "Uma consulta útil termina com um objetivo específico, como acompanhar o conforto após a limpeza. Pergunte de que forma o modo selecionado foi estudado para esse fim e o que pode esperar apenas com os cuidados pós-procedimento de rotina. A observação clínica pode ser a conduta preferida."
+      ],
+      "targetIndications": [
+        {
+          "title": "Revisão da recuperação",
+          "description": "Verificar se a superfície tratada cicatrizou conforme o previsto."
+        },
+        {
+          "title": "Pele sensível",
+          "description": "Procurar exposição a irritantes ou dermatite antes de aplicar energia."
+        },
+        {
+          "title": "Intervalo entre procedimentos",
+          "description": "Rever tratamentos recentes realizados na mesma zona."
+        },
+        {
+          "title": "Análise da evidência",
+          "description": "Identificar um sintoma e perguntar o que sustenta a utilização proposta."
+        }
+      ],
+      "mechanismTitle": "Modos de ressonância na prática",
+      "mechanismSubtitle": "Seleção do modo, especificações do aplicador e campo de tratamento",
+      "mechanismDescription": "A BOMÉ descreve 16 opções de ressonância. Para explicar como a energia alcança determinada zona, a médica necessita de confirmar o modelo instalado, as especificações documentadas do aplicador e os parâmetros escolhidos. O número de modos, por si só, não fornece uma profundidade de tratamento fiável, temperatura tecidular nem evidência de efeito celular.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Seleção de energia",
+          "targetLayer": "Campo de tratamento",
+          "spec": "16 opções listadas",
+          "purpose": "Identificar qual o modo proposto pela médica e porquê."
+        },
+        {
+          "label": "Interface",
+          "targetLayer": "Zona de aplicação",
+          "spec": "Confirmar na consulta",
+          "purpose": "Conferir o aplicador acoplado face à respetiva documentação."
+        },
+        {
+          "label": "Cobertura",
+          "targetLayer": "Região cutânea local",
+          "spec": "Área mapeada pela médica",
+          "purpose": "Manter zonas irritadas ou inadequadas fora do campo."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Uma consulta opcional",
+          "description": "Uma verificação de recuperação pode terminar apenas com cuidados domiciliários se os sintomas estiverem a ceder."
+        },
+        {
+          "title": "Planeamento local",
+          "description": "A dermatologista pode abordar uma região cicatrizada separadamente da pele sensível adjacente."
+        },
+        {
+          "title": "Um sintoma para acompanhar",
+          "description": "Definir um parâmetro concreto de conforto ajuda a orientar a decisão de repetir ou não."
+        }
+      ],
+      "comparison": {
+        "title": "Tiffany, LDM MED ou Astrodom durante a recuperação?",
+        "subtitle": "Estas opções recorrem a equipamentos distintos. O procedimento anterior ajuda a determinar se alguma é adequada.",
+        "headers": [
+          "Critério",
+          "Tiffany",
+          "LDM MED",
+          "Astrodom"
+        ],
+        "rows": [
+          [
+            "Descrição clínica",
+            "Opções energéticas de ressonância",
+            "Ultrassons de contacto",
+            "Aplicação de oxigénio facial"
+          ],
+          [
+            "Interface",
+            "Verificar o aplicador instalado",
+            "Cabeçote com meio de acoplamento",
+            "Aplicador facial externo"
+          ],
+          [
+            "Questão de planeamento",
+            "Que evidência sustenta este modo?",
+            "A pele tolera o contacto?",
+            "São adequados cuidados de superfície?"
+          ],
+          [
+            "Momento",
+            "Verificar a configuração selecionada",
+            "Avaliar a integridade cutânea",
+            "Rever o procedimento anterior"
+          ]
+        ],
+        "bottomLine": "Se a dor ou a vermelhidão estiverem a aumentar, faça examinar a zona antes de escolher entre tratamentos de suporte."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Cicatrização conforme o esperado",
+            "detail": "Uma médica observou a pele e não encontrou complicações que exijam tratamento."
+          },
+          {
+            "title": "Queixa localizada",
+            "detail": "Consegue descrever onde persiste a sensibilidade e como evoluiu."
+          },
+          {
+            "title": "Consulta de recuperação planeada",
+            "detail": "Dispõe da data, local e pormenores do seu procedimento recente."
+          },
+          {
+            "title": "Objetivo claro",
+            "detail": "Pretende discutir uma medida opcional de conforto com limites realistas."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Agravamento de dor ou vermelhidão",
+            "detail": "Providencie avaliação clínica célere antes de qualquer nova aplicação."
+          },
+          {
+            "title": "Dermatite ativa",
+            "detail": "Identifique primeiro uma nova erupção ou agente irritante."
+          },
+          {
+            "title": "Pele aberta ou com exsudado",
+            "detail": "Despiste infeção e aguarde pela cicatrização da superfície."
+          },
+          {
+            "title": "Parâmetros ou exclusões por confirmar",
+            "detail": "Adie até a médica confirmar as instruções do dispositivo face ao seu historial clínico."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes da consulta",
+          "title": "Reconstituir o período de recuperação",
+          "description": "Registe quando começaram os sintomas e quaisquer alterações nos cuidados de pele."
+        },
+        {
+          "phase": "Exame clínico",
+          "title": "Avaliar a superfície",
+          "description": "A dermatologista distingue sensibilidade esperada de achados que requerem tratamento."
+        },
+        {
+          "phase": "Se adequado",
+          "title": "Discutir a exposição prevista",
+          "description": "Confirme o que poderá sentir e quando pedir uma pausa."
+        },
+        {
+          "phase": "Em casa",
+          "title": "Acompanhar o sintoma inicial",
+          "description": "Registe se o conforto melhora, permanece igual ou piora entre consultas."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Rever cuidados recentes",
+          "description": "Identificar procedimentos anteriores, parâmetros se conhecidos e medicação em curso."
+        },
+        {
+          "title": "Verificar o equipamento",
+          "description": "Confirmar o modelo exato, a interface, o modo e as precauções aplicáveis."
+        },
+        {
+          "title": "Definir o campo",
+          "description": "Acordar as áreas a incluir ou excluir e como sinalizar desconforto."
+        },
+        {
+          "title": "Reavaliar a pele",
+          "description": "Verificar a resposta imediata e entregar instruções específicas para o procedimento original."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon distingue o conforto pós-procedimento de alegações não comprovadas de regeneração celular.",
+      "postCare": [
+        {
+          "title": "Manter o plano original",
+          "guidance": "Continue as instruções do procedimento anterior, salvo alteração pela sua médica."
+        },
+        {
+          "title": "Reduzir a irritação",
+          "guidance": "Confirme quando retomar esfoliantes e evite introduzir vários produtos novos em simultâneo."
+        },
+        {
+          "title": "Verificar a proteção solar",
+          "guidance": "Procure sombra e pergunte quando o protetor solar é adequado para a superfície em cicatrização."
+        },
+        {
+          "title": "Agir perante agravamento",
+          "guidance": "Solicite revisão médica rápida em caso de dor crescente, vermelhidão em expansão, inchaço ou bolhas."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "As precauções aplicáveis e as sensações esperadas dependem do aplicador acoplado, do modo selecionado e do tratamento cutâneo recente. Peça à médica que os explique antes de iniciar e comunique de imediato qualquer desconforto.",
+        "limitationsNote": "A listagem clínica não comprova ativação de células estaminais, cicatrização mais rápida nem uma profundidade de ação específica. Confirme o equipamento e a evidência para a indicação em consulta. Uma consulta de recuperação pode decorrer sem exposição energética.",
+        "sources": [
+          {
+            "label": "Tiffany treatment listing",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Terminologia clínica, 16 opções listadas e cobertura local. Esta descrição não fornece dados de resultados clínicos."
+          },
+          {
+            "label": "LDM MED and Astrodom treatment listings",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Considerações sobre equipamento e recuperação para as alternativas da comparação."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Porque é que o Tiffany aparece na secção de Terapias Regenerativas e Celulares?",
+          "answer": "O título agrupa vários serviços da clínica. O Tiffany é um dispositivo de energia incluído nesse grupo. A categoria não significa que a sessão inclua um produto celular nem que tenha efeito comprovado sobre células estaminais."
+        },
+        {
+          "question": "Vou receber todos os 16 modos numa única consulta?",
+          "answer": "O número refere-se às opções disponíveis no registo da clínica. Pergunte qual é o modo proposto, o que faz o aplicador e como a médica selecionou a exposição para a sua pele."
+        },
+        {
+          "question": "Posso marcar o Tiffany imediatamente após um tratamento a laser?",
+          "answer": "O momento adequado depende do laser, dos parâmetros, da zona e do estado atual da pele. Traga os detalhes do procedimento. Uma sensibilidade em agravamento exige exame médico antes de qualquer tratamento adicional."
+        },
+        {
+          "question": "Quanto calor devo esperar sentir?",
+          "answer": "O termo «ressonância» não especifica uma temperatura. Confirme a sensação esperada para a configuração efetiva antes de começar. Peça à médica para parar se a sensação se tornar dolorosa."
+        },
+        {
+          "question": "Como saberei se vale a pena fazer uma segunda sessão?",
+          "answer": "Compare o sintoma inicial com a forma como normalmente recupera de cuidados semelhantes. A melhoria durante a cicatrização pode ocorrer espontaneamente. Avalie o benefício, a incerteza e o encargo de outra consulta com a sua dermatologista."
+        }
+      ]
+    },
+    {
+      "slug": "hydrafacial",
+      "name": "HydraFacial MD",
+      "shortTagline": "Limpeza assistida por fluido e hidratação tópica",
+      "headlineSummary": "Na Clínica Dermatológica BOMÉ, a Dra. Kwon seleciona uma sequência HydraFacial MD de três etapas em associação a um procedimento compatível ou uma sessão autónoma de cinco etapas, consoante a congestão, a sensibilidade e o estado da barreira cutânea.",
+      "editorialHeadline": "HydraFacial MD em Apgujeong, Seul, em consulta associada ou autónoma",
+      "directAnswer": {
+        "question": "HydraFacial MD de três etapas ou de cinco etapas?",
+        "answer": "O HydraFacial MD utiliza fluido e sucção para soltar resíduos superficiais e aplicar soluções tópicas. Na BOMÉ, a sequência de três etapas hidrata e limpa suavemente os poros antes de um procedimento compatível, com antioxidantes depois quando indicado. A sessão autónoma de cinco etapas acrescenta um peeling suave antes dos antioxidantes e termina com um booster tópico personalizado.",
+        "quickFacts": [
+          {
+            "label": "Tecnologia",
+            "value": "Hidrodermoabrasão Vortex-Fusion"
+          },
+          {
+            "label": "Cuidado associado",
+            "value": "Hidratação e extração antes; antioxidantes depois, se adequado"
+          },
+          {
+            "label": "Cuidado autónomo",
+            "value": "Cinco etapas incluindo peeling suave e booster tópico"
+          },
+          {
+            "label": "Opções de booster",
+            "value": "Hidratação, tom, firmeza ou luminosidade"
+          }
+        ]
+      },
+      "sessionTime": "Confirmado após avaliação e mapeamento da área de tratamento",
+      "downtime": "Em regra, sem tempo de recuperação previsto no cuidado autónomo. É possível sensibilidade ou vermelhidão temporária.",
+      "anesthesia": "Nenhuma por rotina",
+      "recommendedCycle": "Sessão única associada ou série autónoma individualizada",
+      "overview": [
+        "Um nariz congestionado e bochechas que ardem após a limpeza podem ocorrer em simultâneo. Na BOMÉ, em Apgujeong, Seul, a Dra. Kwon avalia cada zona separadamente antes de decidir onde utilizar sucção e se a pele tolera esfoliação.",
+        "Num procedimento compatível de energia ou injetável, a BOMÉ divide as três etapas de cuidado em torno do tratamento principal. A hidratação e a extração suave vêm primeiro. A médica volta a observar a pele antes de aplicar uma solução antioxidante e omite o peeling e o booster final.",
+        "Quando o HydraFacial MD é o tratamento principal da consulta, a sequência de cinco etapas permite um peeling suave entre a extração e os antioxidantes. É selecionado um booster tópico final de acordo com a queixa. Irritação ativa pode ainda justificar simplificar ou adiar o cuidado."
+      ],
+      "targetIndications": [
+        {
+          "title": "Poros congestionados",
+          "description": "Localizar sebo superficial e resíduos onde uma extração suave possa ser adequada."
+        },
+        {
+          "title": "Textura baça e irregular",
+          "description": "Avaliar se a acumulação superficial contribui para um aspeto áspero."
+        },
+        {
+          "title": "Zonas secas sob a maquilhagem",
+          "description": "Rever necessidades de hidratação e se uma etapa esfoliante irritaria a região."
+        },
+        {
+          "title": "Sensibilidade em cuidados combinados",
+          "description": "Verificar a tolerância da barreira e a compatibilidade com o procedimento principal."
+        }
+      ],
+      "mechanismTitle": "Como o Vortex-Fusion limpa a pele",
+      "mechanismSubtitle": "Limpeza assistida por fluido, sucção controlada e aplicação tópica",
+      "mechanismDescription": "A solução flui através da peça de mão à medida que a ponteira desliza sobre a pele. O fluido ajuda a soltar material à superfície e a sucção remove resíduos e solução utilizada. Passagens posteriores distribuem ingredientes tópicos sobre a camada externa da pele. A esfoliação e a escolha do booster dependem da sequência planeada e da resposta cutânea.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Hidratação",
+          "targetLayer": "Superfície externa da pele",
+          "spec": "Etapa 1 em ambos os planos",
+          "purpose": "Humedecer e preparar a superfície para a limpeza."
+        },
+        {
+          "label": "Extração suave",
+          "targetLayer": "Orifícios dos poros",
+          "spec": "Etapa 2 em ambos os planos",
+          "purpose": "Limpar o sebo solto antes de qualquer procedimento principal compatível."
+        },
+        {
+          "label": "Peeling suave",
+          "targetLayer": "Estrato córneo",
+          "spec": "Etapa 3 no plano autónomo",
+          "purpose": "Soltar células mortas superficiais antes da aplicação de antioxidantes."
+        },
+        {
+          "label": "Soluções finais",
+          "targetLayer": "Superfície cutânea",
+          "spec": "Antioxidantes, seguidos de booster opcional",
+          "purpose": "Aplicar antioxidantes após cuidado associado compatível ou completá-los com um booster específico para a queixa no plano de cinco etapas."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Etapas separadas de preparação e acabamento",
+          "description": "A médica pode reavaliar a pele após o procedimento principal antes de aplicar antioxidantes."
+        },
+        {
+          "title": "Esfoliação seletiva",
+          "description": "A sequência associada omite o peeling quando está previsto outro procedimento."
+        },
+        {
+          "title": "Escolha de acabamentos tópicos",
+          "description": "A etapa final autónoma pode focar-se em hidratação, tom, firmeza ou luminosidade."
+        }
+      ],
+      "comparison": {
+        "title": "Qual a sequência HydraFacial MD mais adequada à consulta?",
+        "subtitle": "Compare os dois protocolos da BOMÉ com uma sessão de ultrassons de contacto para pele reativa.",
+        "headers": [
+          "Decisão",
+          "Associado (3 etapas)",
+          "Autónomo (5 etapas)",
+          "LDM MED"
+        ],
+        "rows": [
+          [
+            "Objetivo principal",
+            "Preparar para cuidado compatível",
+            "Tratar congestão superficial e falta de viço",
+            "Apoiar o conforto cutâneo"
+          ],
+          [
+            "Etapas iniciais",
+            "Hidratação e extração suave",
+            "Hidratação e extração suave",
+            "Gel e ultrassons de contacto"
+          ],
+          [
+            "Peeling esfoliante",
+            "Omitido",
+            "Peeling suave após extração",
+            "Sem peeling"
+          ],
+          [
+            "Finalização",
+            "Antioxidantes após o procedimento principal, se indicado",
+            "Antioxidantes seguidos de booster tópico",
+            "Remover o gel e avaliar tolerância"
+          ],
+          [
+            "A recuperação depende de",
+            "O procedimento principal",
+            "Sucção, peeling e tolerância aos produtos",
+            "Sensibilidade basal e outros cuidados"
+          ]
+        ],
+        "bottomLine": "Escolha uma sessão autónoma quando a limpeza e os cuidados tópicos forem os objetivos principais. Uma sessão associada exige verificação de compatibilidade, e a irritação ativa pode justificar adiar por completo a extração."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Congestão superficial",
+            "detail": "Acumulação de sebo no nariz ou queixo sem inflamação dolorosa."
+          },
+          {
+            "title": "Falta de luminosidade em pele íntegra",
+            "detail": "Uma superfície áspera prejudica o reflexo da luz ou a aplicação de maquilhagem."
+          },
+          {
+            "title": "Procedimento compatível",
+            "detail": "A dermatologista assistente reviu o momento ideal da preparação e do pós-cuidado."
+          },
+          {
+            "title": "Pouco tempo para recuperação",
+            "detail": "Prefere cuidados tópicos autónomos e consegue gerir um rubor breve."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Pele a arder ou a descamar",
+            "detail": "Queimadura solar, dermatite ou irritação por esfoliantes caseiros podem tornar desconfortáveis a sucção e os peelings."
+          },
+          {
+            "title": "Lesões abertas ou infeção",
+            "detail": "Evite extração sobre feridas, herpes labial ou zonas inflamadas e dolorosas."
+          },
+          {
+            "title": "Resurfacing ou injeções recentes",
+            "detail": "Confirme quando a zona tratada pode tolerar sucção e ingredientes tópicos."
+          },
+          {
+            "title": "Sensibilidade a ingredientes",
+            "detail": "Reveja reações prévias a ácidos, soluções antioxidantes e ingredientes de boosters."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes da consulta",
+          "title": "Rever esfoliações recentes",
+          "description": "Indique ácidos domiciliários, retinoides e qualquer procedimento que tenha deixado a pele sensível."
+        },
+        {
+          "phase": "Etapas iniciais",
+          "title": "Hidratar e desobstruir",
+          "description": "A médica verifica a tolerância à medida que a ponteira passa de zonas mais oleosas para outras mais secas."
+        },
+        {
+          "phase": "Durante a consulta",
+          "title": "Seguir a sequência acordada",
+          "description": "O plano associado faz uma pausa para o procedimento principal; o cuidado autónomo prossegue com peeling, antioxidantes e booster."
+        },
+        {
+          "phase": "Depois",
+          "title": "Observar a pele em casa",
+          "description": "A superfície pode parecer mais lisa, com sensibilidade ou vermelhidão temporária. Avalie a tolerância antes de repetir."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Selecionar o plano",
+          "description": "Avaliar a barreira, o historial de ingredientes e qualquer tratamento no mesmo dia antes de optar por três ou cinco etapas."
+        },
+        {
+          "title": "Hidratar e extrair",
+          "description": "Preparar a superfície com fluido e limpar suavemente os orifícios dos poros adequados."
+        },
+        {
+          "title": "Decidir o passo seguinte",
+          "description": "Avançar com o tratamento compatível acordado ou realizar o peeling suave na sequência autónoma."
+        },
+        {
+          "title": "Concluir o cuidado tópico",
+          "description": "Confirmar aptidão para antioxidantes e finalizar o plano de cinco etapas com um booster tópico selecionado."
+        }
+      ],
+      "specialistNote": "A Dra. Kwon adapta a sucção e as etapas de peeling à tolerância da barreira no próprio dia.",
+      "postCare": [
+        {
+          "title": "Respeitar o plano combinado",
+          "guidance": "Siga as instruções do procedimento principal para limpeza, maquilhagem e produtos tópicos após cuidado associado."
+        },
+        {
+          "title": "Suspender esfoliação adicional",
+          "guidance": "Evite esfoliantes físicos e peelings caseiros enquanto houver sensibilidade. Pergunte quando retomar ácidos ou retinoides."
+        },
+        {
+          "title": "Manter a hidratação",
+          "guidance": "Use um hidratante bem tolerado e protetor solar de largo espetro conforme recomendado."
+        },
+        {
+          "title": "Vigiar sensibilidade persistente",
+          "guidance": "Contacte de imediato a BOMÉ perante agravamento da vermelhidão, inchaço, dor, bolhas ou erupção com comichão."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. e Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "A sucção e as soluções de peeling podem causar rubor temporário, ardor ou irritação. Ingredientes tópicos podem desencadear reação. Um procedimento combinado comporta os seus próprios riscos e tempo de recuperação.",
+        "limitationsNote": "Uma superfície mais lisa pode ser temporária. A hidrodermoabrasão não altera permanentemente a anatomia dos poros. Estudos publicados sobre outras sequências não determinam o resultado de nenhum dos protocolos da BOMÉ.",
+        "sources": [
+          {
+            "label": "HydraFacial MD vs. Aqua Peel",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Associação em três etapas, sequência autónoma de cinco etapas e opções de booster tópico da Dra. Kwon."
+          },
+          {
+            "label": "Hydrafacial frequently asked questions",
+            "publisher": "Hydrafacial",
+            "context": "Ponteiras Vortex-Fusion, extração assistida por fluido e hidratação tópica."
+          },
+          {
+            "label": "Freedman, hydradermabrasion study, PMID 19146604",
+            "publisher": "Journal of Cosmetic Dermatology",
+            "context": "Estudo clínico sobre hidrodermoabrasão com sérum antioxidante num protocolo de investigação específico."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "O que acrescenta o HydraFacial MD de cinco etapas?",
+          "answer": "Acrescenta um peeling suave após a extração e um booster tópico após os antioxidantes. O peeling solta células superficiais e a solução final é escolhida para hidratação, tom, firmeza ou luminosidade de acordo com a avaliação cutânea."
+        },
+        {
+          "question": "Posso combinar o HydraFacial MD com BBL HERO ou um injetável?",
+          "answer": "Apenas se a dermatologista assistente confirmar compatibilidade. Na BOMÉ, a hidratação e a extração suave antecedem um procedimento adequado. A médica reavalia a pele tratada antes de qualquer aplicação antioxidante. A associação no mesmo dia pode ser recusada se a barreira estiver vulnerável."
+        },
+        {
+          "question": "O booster final é injetado como o Hilowave ID?",
+          "answer": "Não. O booster do HydraFacial é aplicado topicamente. O Hilowave ID coloca ácido hialurónico na derme superficial através de injeções e exige avaliação, consentimento e discussão de recuperação próprios."
+        },
+        {
+          "question": "Em que difere o HydraFacial MD de um Aqua Peel?",
+          "answer": "Ambos podem utilizar líquido e sucção para remover acumulação superficial. O HydraFacial MD recorre à peça de mão Vortex-Fusion e a soluções específicas. Os equipamentos e protocolos de Aqua Peel variam, pelo que convém comparar os esfoliantes efetivos, a sucção e os produtos finais se tiver pele sensível."
+        },
+        {
+          "question": "O HydraFacial MD reduz os poros ou previne pontos negros permanentemente?",
+          "answer": "Remover material dos orifícios dos poros pode torná-los menos evidentes durante algum tempo. O sebo pode voltar a acumular-se. Pontos negros recorrentes ou lesões dolorosas justificam avaliação de acne antes de confiar em extrações repetidas."
+        },
+        {
+          "question": "De quanto tempo de recuperação preciso após uma sessão autónoma?",
+          "answer": "A maioria das sessões autónomas não requer tempo de recuperação previsto, embora possa ocorrer vermelhidão e sensibilidade. Deixe alguma margem antes de um evento importante, sobretudo após um primeiro peeling. Em cuidados associados, utilize a estimativa de recuperação do procedimento principal."
+        }
+      ]
+    }
+  ]
+}

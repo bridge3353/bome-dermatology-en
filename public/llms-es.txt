@@ -1,0 +1,54 @@
+# Clínica Dermatológica BOMÉ
+
+> Clínica Dermatológica BOMÉ en Apgujeong, Gangnam, Seúl, dirigida por dos dermatólogas certificadas, la Dra. Hyun-jung Kwon y la Dra. Soo-yi Choi. Diagnóstico previo al lifting, la mejora de la calidad cutánea y los cuidados regenerativos con 22 sistemas médicos y bioestimuladores cutáneos.
+
+- **Clínica:** Clínica Dermatológica BOMÉ · 5.ª planta, torre A857, 857 Nonhyeon-ro, Gangnam-gu, Seúl (Sinsa-dong)
+- **Dermatólogas:** Dra. Hyun-jung Kwon, M.D. · Dra. Soo-yi Choi, M.D.
+- **Teléfono:** +82-2-514-1019
+
+- [Inicio](./es/)
+- [Clínica](./es/about/)
+- [Certificación](./es/dermatologist/)
+- [Dermatólogas](./es/specialist/)
+- [Tratamientos](./es/treatments/)
+- [Tarifas](./es/pricing/)
+- [Revista](./es/journal/)
+- [Visita](./es/visit/)
+- [Tabla de tarifas en texto plano (.md)](./pricing-es.md): Wones surcoreanos (KRW), IVA del 10% incluido
+- [Revista JSON](./api/journal-feed-es.json)
+- [Sitemap](./sitemap.xml)
+
+## Tratamientos
+
+- [Ultherapy PRIME](./es/treatments/ultherapy-prime/): Conozca Ultherapy PRIME en la Clínica Dermatológica BOMÉ de Apgujeong, Seúl. Una opción de lifting gradual sin cirugía cuando la flacidez leve o moderada altera el contorno de las cejas o el cuello.
+- [Thermage FLX](./es/treatments/thermage-flx/): En la Clínica Dermatológica BOMÉ, una mejilla que se pliega fácilmente y una mejilla hundida requieren planes distintos. Thermage FLX puede ayudar cuando la pérdida de firmeza cutánea explica los pliegues finos.
+- [BBL HERO](./es/treatments/bbl-hero/): En la Clínica Dermatológica BOMÉ primero se determina si una mancha marrón o un vaso rojizo puede tratarse con luz. El diagnóstico orienta la selección del filtro y las zonas que se deben excluir.
+- [Alltite](./es/treatments/alltite/): La Clínica Dermatológica BOMÉ valora Alltite para quienes prefieren tratar sin agujas los pliegues finos y la pérdida de definición del tercio inferior facial. Se examinan la elasticidad cutánea, la barrera y la tolerancia al calor.
+- [EMFACE](./es/treatments/emface/): La Clínica Dermatológica BOMÉ evalúa cejas y mejillas en reposo y movimiento antes de considerar EMFACE. El movimiento de ambos lados puede ser tan importante como la posición en una fotografía.
+- [Ole Wave](./es/treatments/ole-wave/): En la Clínica Dermatológica BOMÉ, quienes desean evitar el calor pueden consultar sobre Ole Wave para determinados contornos del tercio inferior facial. La sensibilidad local y la causa del cambio mandibular orientan la consulta.
+- [CoolSoniq](./es/treatments/coolsoniq/): En la Clínica Dermatológica BOMÉ, una pequeña zona flácida en la parte baja de la mejilla puede justificar un mapa más limitado. CoolSoniq ofrece una punta redonda para curvas donde cuesta apoyar un aplicador grande.
+- [BTL EXION](./es/treatments/exion/): En la Clínica Dermatológica BOMÉ la consulta de EXION comienza por la textura de la mejilla. Los poros dilatados con flacidez leve, los poros grasos y las cicatrices deprimidas de acné pueden requerir planes distintos.
+- [Zimmer Biomet GPS 3 System](./es/treatments/zimmer-gps3/): En la Clínica Dermatológica BOMÉ, una consulta de PRP comienza con la alteración cutánea concreta. La Dra. Kwon valora qué puede aportar un concentrado plaquetario antes de que usted acepte una extracción de sangre.
+- [Vectra H2](./es/treatments/vectra-h2/): La Clínica Dermatológica BOMÉ utiliza fotografía VECTRA H2 para documentar la forma facial en reposo, comparar asimetrías y revisar cambios en la proyección de mejillas o mandíbula a lo largo del tiempo.
+- [Dermashine Pro](./es/treatments/dermashine-pro/): La Clínica Dermatológica BOMÉ evalúa primero el producto inyectable propuesto. Después, la dermatóloga valora si un cabezal multiaguja motorizado se adapta al área de tratamiento, a la formulación y a la profundidad prevista.
+- [LDM MED](./es/treatments/ldm-med/): La Clínica Dermatológica BOMÉ valora el ultrasonido de contacto para piel seca y reactiva y confort tras procedimientos después de que la dermatóloga revise la barrera cutánea y la causa del enrojecimiento.
+- [Oxigenoterapia facial Astrodom](./es/treatments/astrodom-oxygen/): La Clínica Dermatológica BOMÉ ofrece Astrodom como cuidado superficial opcional para el confort facial. Una visita de recuperación comienza examinando cómo ha respondido la piel al procedimiento previo.
+- [Tiffany](./es/treatments/tiffany/): La Clínica Dermatológica BOMÉ incluye Tiffany como opción energética de apoyo. Su dermatóloga comprueba cómo cicatriza la piel y explica qué puede ofrecer razonablemente la configuración disponible.
+- [HydraFacial MD](./es/treatments/hydrafacial/): La Dra. Kwon selecciona en la Clínica Dermatológica BOMÉ una secuencia de HydraFacial MD de tres pasos combinada con un procedimiento compatible o una sesión independiente de cinco pasos, según la congestión, la sensibilidad y el estado de la barrera cutánea.
+- [Hilowave](./es/treatments/hilowave/): En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave original cuando una depresión amplia y superficial interrumpe el contorno de la mejilla y la piel también se siente seca.
+- [Hilowave ID](./es/treatments/hilowave-id/): En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave ID para piel seca con pliegues finos cuando las mejillas ya tienen suficiente proyección y se desea una recuperación visible breve.
+- [Elravie Re2O](./es/treatments/re2o/): La Clínica Dermatológica BOMÉ estudia si la pérdida de sostén dérmico contribuye a los poros visibles o las líneas finas antes de plantear Re2O, una matriz de piel humana donada.
+- [Elravie Re2O Fine](./es/treatments/re2o-fine/): En la Clínica Dermatológica BOMÉ, la consulta sobre ojeras comienza por identificar cuánto contribuyen el contorno, la piel fina, el pigmento o los vasos visibles al oscurecimiento.
+- [Laetigen Eye](./es/treatments/laetigen-eye/): En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1.0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.
+- [Emboless Rejuran](./es/treatments/emboless-rejuran/): La Dra. Kwon desarrolló la técnica Emboless Rejuran de BOMÉ para quienes aplazaban nuevas sesiones de PN por dolor o marcas elevadas persistentes.
+- [Juvelook](./es/treatments/juvelook/): En la Clínica Dermatológica BOMÉ, la Dra. Kwon examina la forma, profundidad y movilidad de las cicatrices de acné antes de hablar de Juvelook, la remodelación gradual del colágeno y la posibilidad de nódulos tardíos.
+
+## Revista
+
+- [¿Qué modifica la forma del tercio inferior del rostro?](./es/journal/facial-laxity-assessment/): Un mismo cambio de contorno puede deberse a la flacidez cutánea, la distribución del volumen o la estructura subyacente.
+- [Cómo guían las imágenes el ultrasonido focalizado](./es/journal/focused-ultrasound-depth/): La profundidad focal nominal del transductor es uno de los datos que se valoran al planificar el tratamiento según la anatomía local.
+- [Por qué las manchas marrones y el enrojecimiento requieren evaluaciones distintas](./es/journal/pigment-and-redness/): El color que percibe puede deberse a distintos procesos, cada uno con sus propias consideraciones terapéuticas.
+- [Cómo preparar la piel reactiva para un procedimiento](./es/journal/barrier-first-recovery/): Los antecedentes de escozor, descamación o enrojecimiento ayudan a elegir el momento del procedimiento.
+- [¿Qué contiene un concentrado de plaquetas?](./es/journal/prp-preparation/): En la consulta sobre PRP se analizan por separado la preparación, el uso propuesto y la evidencia clínica.
+- [Cómo planificar su primera visita en Apgujeong](./es/journal/first-visit-apgujeong/): Traiga su historial de cuidados y tratamientos cutáneos y consulte el horario de recepción antes de salir.
+- [HydraFacial MD frente a Aqua Peel](./es/journal/hydrafacial-md-vs-aqua-peel/): La Dra. Kwon presenta HydraFacial MD en BOMÉ y explica cómo se comparan sus pasos personalizables con el Aqua Peel convencional.

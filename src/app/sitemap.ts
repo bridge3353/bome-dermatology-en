@@ -1,7 +1,8 @@
 import type { MetadataRoute } from 'next';
 import { getAllTreatmentSlugs } from '../data/treatments';
 import { getAllJournalArticles } from '../lib/journal';
-import { publicSiteUrl } from '../lib/seo';
+import { LOCALE_CODES } from '../i18n/locales';
+import { buildLocaleAlternates } from '../lib/seo';
 
 export const dynamic = 'force-static';
 
@@ -19,5 +20,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/visit/',
   ];
 
-  return paths.map((path) => ({ url: publicSiteUrl(path) }));
+  return paths.flatMap((path) => LOCALE_CODES.map((locale) => {
+    const { canonical, languages } = buildLocaleAlternates(locale, path);
+    return { url: canonical, alternates: { languages } };
+  }));
 }

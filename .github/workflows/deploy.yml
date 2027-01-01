@@ -25,6 +25,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: node scripts/generate_geo_assets.mjs
+        env:
+          NEXT_PUBLIC_BASE_PATH: /bome-dermatology-en
+          NEXT_PUBLIC_SITE_URL: https://bridge3353.github.io
       - run: npm run build
         env:
           NEXT_PUBLIC_BASE_PATH: /bome-dermatology-en

@@ -1,0 +1,347 @@
+{
+  "clinic": {
+    "tagline": "Beauty of Me — Buscamos el equilibrio, optimizamos cada tratamiento, cuidamos con atención y preservamos la elegancia.",
+    "acronymPillars": [
+      {
+        "letter": "B",
+        "word": "Equilibrio",
+        "summary": "Valoramos conjuntamente la salud de la piel y las proporciones faciales."
+      },
+      {
+        "letter": "O",
+        "word": "Optimización",
+        "summary": "Elegimos el tratamiento según los hallazgos clínicos."
+      },
+      {
+        "letter": "M",
+        "word": "Atención",
+        "summary": "Tenemos en cuenta la sensibilidad, las prioridades y el tiempo de recuperación."
+      },
+      {
+        "letter": "E",
+        "word": "Elegancia",
+        "summary": "Preservamos los rasgos que distinguen a cada rostro."
+      }
+    ],
+    "addressEnglish": "5.ª planta, torre A857, 857 Nonhyeon-ro, Gangnam-gu, Seúl (Sinsa-dong)",
+    "subway": "Estación de Apgujeong (línea 3), salida 4, a 1 minuto a pie",
+    "parking": "Servicio de aparcacoches disponible (KRW 4,000, gratuito para pacientes que se sometan a un procedimiento).",
+    "hours": [
+      {
+        "days": "Lun / Jue / Vie",
+        "hours": "10:00 – 19:00"
+      },
+      {
+        "days": "Mar",
+        "hours": "10:00 – 20:00"
+      },
+      {
+        "days": "Sáb",
+        "hours": "10:00 – 15:00"
+      },
+      {
+        "days": "Pausa de mediodía entre semana",
+        "hours": "13:00 – 14:00"
+      },
+      {
+        "days": "Mié / Dom / Festivos",
+        "hours": "Cerrado"
+      }
+    ],
+    "hoursNotes": [
+      "La recepción cierra 30 minutos antes del cierre de la clínica."
+    ],
+    "specialistHighlight": {
+      "statLabel": "Alrededor del 2% de los médicos de Corea son dermatólogos certificados",
+      "headline": "Dra. Hyun-jung Kwon y Dra. Soo-yi Choi, dos dermatólogas certificadas",
+      "description": "Una dermatóloga certificada evalúa personalmente su piel, planifica y realiza los procedimientos médicos y le orienta durante la recuperación.",
+      "guarantees": [
+        "Valoración por una especialista",
+        "Plan de tratamiento individualizado",
+        "Seguimiento tras el tratamiento"
+      ]
+    },
+    "interiorSpaces": [
+      {
+        "image": "/images/clinic/entrance-signage.png",
+        "title": "Rótulo de entrada",
+        "caption": "Letras de bronce señalan la entrada a la clínica."
+      },
+      {
+        "image": "/images/clinic/reception-wide.png",
+        "title": "Recepción",
+        "caption": "El mostrador se encuentra bajo el emblema de la clínica."
+      },
+      {
+        "image": "/images/clinic/lounge-wide.png",
+        "title": "Sala de espera",
+        "caption": "Superficies de piedra en tonos neutros rodean la zona de descanso."
+      },
+      {
+        "image": "/images/clinic/corridor.png",
+        "title": "Pasillo",
+        "caption": "Una luz tenue recorre el pasillo entre las salas."
+      },
+      {
+        "image": "/images/clinic/suite-detail.png",
+        "title": "Sala de tratamiento",
+        "caption": "Detalle del interior de una sala de tratamiento."
+      },
+      {
+        "image": "/images/clinic/wall-relief.png",
+        "title": "Relieve mural",
+        "caption": "Un relieve escultórico enmarca el emblema BO/ME."
+      },
+      {
+        "image": "/images/clinic/terrazzo-emblem.png",
+        "title": "Emblema en terrazo",
+        "caption": "El emblema se integra en una superficie de piedra moteada."
+      },
+      {
+        "image": "/images/clinic/door-plaque.png",
+        "title": "Placa de la puerta",
+        "caption": "Detalle de la señalización de las salas de la clínica."
+      },
+      {
+        "image": "/images/clinic/ceiling-arch.png",
+        "title": "Techo abovedado",
+        "caption": "El arco del techo define el espacio interior."
+      }
+    ],
+    "additionalMedicalCare": [
+      {
+        "id": "co2-laser",
+        "name": "Eliminación de lesiones con láser de CO2",
+        "category": "Dermatología láser",
+        "summary": "Ablación localizada con láser de CO2 para determinadas lesiones cutáneas superficiales.",
+        "clinicalScope": "La dermatóloga evalúa las lesiones mediante dermatoscopia cuando está indicada y determina si conviene eliminar con láser ciertos lunares, verrugas, quistes de milium u otras lesiones benignas."
+      },
+      {
+        "id": "botox",
+        "name": "Neuromodulación de precisión",
+        "category": "Tratamiento inyectable",
+        "summary": "Tratamiento personalizado con toxina botulínica para líneas de expresión, contorno mandibular o sudoración excesiva.",
+        "clinicalScope": "La dermatóloga evalúa el movimiento facial, la anatomía de la musculatura mandibular o la zona afectada por la sudoración excesiva para elegir los puntos de inyección y la dosis."
+      },
+      {
+        "id": "inflammation-care",
+        "name": "Tratamiento localizado del acné y la inflamación",
+        "category": "Atención del acné",
+        "summary": "Inyección intralesional para determinados nódulos o quistes de acné con inflamación aguda.",
+        "clinicalScope": "La dermatóloga valora si conviene aplicar una inyección para reducir la inflamación local, que puede favorecer la formación de cicatrices."
+      },
+      {
+        "id": "hydrafacial",
+        "name": "HydraFacial MD",
+        "category": "Novedad en cuidados dermatológicos",
+        "summary": "Tecnología Vortex-Fusion para limpiar los poros con suavidad, hidratar y aportar antioxidantes.",
+        "clinicalScope": "Según la sensibilidad y el estado de la barrera cutánea, la dermatóloga elige una secuencia de tres pasos combinada con procedimientos compatibles o un protocolo independiente de cinco pasos."
+      },
+      {
+        "id": "medical-skincare",
+        "name": "Cuidado médico de la barrera cutánea",
+        "category": "Cuidado de la barrera cutánea",
+        "summary": "Cuidados bajo supervisión dermatológica para hidratar, aliviar molestias y favorecer la recuperación tras un procedimiento.",
+        "clinicalScope": "La dermatóloga adapta la hidratación y los cuidados calmantes a la sensibilidad de la piel, el estado de la barrera y la fase de recuperación."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "¿Qué salida del metro queda más cerca?",
+        "answer": "Tome la salida 4 de la estación de Apgujeong, línea 3."
+      },
+      {
+        "question": "¿Cómo puedo pedir cita?",
+        "answer": "Reserve a través de Naver, contacte con la clínica por KakaoTalk o llame al +82-2-514-1019."
+      },
+      {
+        "question": "¿Hay servicio de aparcacoches?",
+        "answer": "Cuesta KRW 4,000 y es gratuito para los pacientes que se sometan a un procedimiento."
+      }
+    ]
+  },
+  "doctors": [
+    {
+      "name": "Dra. Hyun-jung Kwon, M.D.",
+      "credentials": "Dermatóloga certificada",
+      "role": "Directora médica y fundadora",
+      "headline": "Dermatología basada en la salud cutánea y la anatomía individual",
+      "philosophyLead": "La atención comienza por escuchar al paciente y comprender cómo evoluciona su piel.",
+      "greetingParagraphs": [
+        "Antes de definir un objetivo, en consulta se revisan las inquietudes del paciente, las características de su piel y los tratamientos previos.",
+        "La clínica prioriza los cambios graduales y los cuidados continuos que respetan los rasgos del paciente y la salud de su piel."
+      ],
+      "highlights": [
+        "Investigadora principal en KC Skin Clinical Research Center en la actualidad",
+        "Exdirectora de Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "societies": [
+        "Asociación Coreana de Dermatología",
+        "Asociación de Dermatólogos de Corea",
+        "Sociedad Coreana de Dermatología Estética y Láser",
+        "Sociedad Coreana de Investigación de la Barrera Cutánea",
+        "Sociedad Coreana de Investigación del Acné y la Rosácea",
+        "Sociedad Coreana de Investigación del Fenotipo Cutáneo",
+        "Sociedad Coreana de Investigación del Envejecimiento Cutáneo"
+      ],
+      "formerRoles": [
+        "Exdirectora de Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Evaluar el motivo de consulta",
+          "description": "Revisar el estado de la piel, los antecedentes médicos y la anatomía antes de elegir un dispositivo."
+        },
+        {
+          "title": "Ajustar el plan",
+          "description": "Hablar sobre la zona que se va a tratar, los cambios esperados y la recuperación antes de proceder."
+        },
+        {
+          "title": "Revisar la recuperación",
+          "description": "La evolución tras el tratamiento orienta la decisión de cuándo retomar los cuidados de la piel o valorar otra sesión."
+        }
+      ]
+    },
+    {
+      "name": "Dra. Soo-yi Choi, M.D.",
+      "credentials": "Dermatóloga certificada",
+      "role": "Directora",
+      "specialtyFocus": "Lifting según la anatomía, láser de precisión para manchas y dermatología clínica de la barrera cutánea",
+      "headline": "Planificación basada en la anatomía, la pigmentación y la salud de la barrera cutánea",
+      "philosophyLead": "Primero identifico la capa de tejido o la afección cutánea que explica su preocupación. Ese diagnóstico orienta el tratamiento, su intensidad y el momento de aplicarlo.",
+      "greetingParagraphs": [
+        "Soy Soo-yi Choi, dermatóloga certificada de BOMÉ. Examino la anatomía facial antes de planificar un lifting y valoro la profundidad del pigmento y la reactividad cutánea antes de elegir un láser.",
+        "Evalúo y realizo personalmente los procedimientos médicos y reviso cómo responde su piel. Si la inflamación o la sensibilidad obligan a modificar el plan, le explico qué cuidados conviene priorizar y cuándo podemos volver a evaluar su piel."
+      ],
+      "highlights": [
+        "Directora de la Clínica Dermatológica BOMÉ",
+        "Dermatóloga certificada"
+      ],
+      "societies": [
+        "Miembro de pleno derecho de la Asociación Coreana de Dermatología (대한피부과학회 정회원)",
+        "Miembro de pleno derecho de la Asociación de Dermatólogos de Corea (대한피부과의사회 정회원)",
+        "Miembro de pleno derecho de la Asociación Coreana de Dermatología Antienvejecimiento (대한피부항노화학회 정회원)",
+        "Miembro de pleno derecho de la Sociedad Coreana de Cirugía Dermatológica Láser (대한피부레이저학회 정회원)",
+        "Miembro de pleno derecho de la Sociedad Coreana de Dermatología Clínica Terapéutica (대한임상피부치료연구회 정회원)"
+      ],
+      "formerRoles": [
+        "Exdirectora de la Clínica Dermatológica Yonsei Bombit (전) 연세봄빛피부과 원장)",
+        "Exdirectora de la Clínica Dermatológica Galleria, Gangdong-Songpa (전) 갤러리아피부과 강동송파점 원장)"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Estudiar la anatomía",
+          "description": "Evaluar el grosor de los tejidos, el contorno y el movimiento facial antes de elegir la zona del lifting."
+        },
+        {
+          "title": "Identificar el origen de la pigmentación",
+          "description": "Revisar el patrón pigmentario y la reactividad de la piel antes de elegir la longitud de onda o los parámetros."
+        },
+        {
+          "title": "Planificar la recuperación",
+          "description": "Examinar la barrera cutánea antes del tratamiento y orientar la siguiente visita según los hallazgos del seguimiento."
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "slug": "bome-architecture-lift",
+      "name": "Lifting arquitectónico BOMÉ",
+      "subtitle": "Planificación del contorno mediante imágenes",
+      "focusArea": "Tercio inferior del rostro y cuello",
+      "summary": "Plan de evaluación y tratamiento por etapas para la flacidez visible.",
+      "duration": "Se confirma tras la valoración",
+      "downtime": "Depende de los procedimientos elegidos",
+      "idealFor": [
+        "Definición mandibular",
+        "Flacidez del tercio inferior del rostro"
+      ],
+      "clinicalRationale": "Las imágenes 3D documentan el contorno y la ecografía en tiempo real guía la elección de la profundidad focal. Si también preocupa la firmeza cutánea, puede valorarse la radiofrecuencia."
+    },
+    {
+      "slug": "bome-needle-free-contour",
+      "name": "Contorno sin agujas BOMÉ",
+      "subtitle": "Evaluación de la piel y la musculatura",
+      "focusArea": "Rostro",
+      "summary": "Opciones de aplicación superficial según el principal motivo de consulta.",
+      "duration": "Se confirma tras la valoración",
+      "downtime": "Depende de los procedimientos elegidos",
+      "idealFor": [
+        "Consulta sobre opciones sin agujas",
+        "Inquietudes sobre el contorno facial"
+      ],
+      "clinicalRationale": "El movimiento facial y el grosor de los tejidos orientan la valoración de la estimulación muscular, la radiofrecuencia o las ondas acústicas."
+    },
+    {
+      "slug": "bome-barrier-tone-reset",
+      "name": "BOMÉ para la barrera y el tono cutáneos",
+      "subtitle": "Cuidados por etapas para la sensibilidad y las alteraciones del color",
+      "focusArea": "Tono y barrera cutánea",
+      "summary": "Plan basado en la exploración que aborda la irritación antes de valorar el uso de luz.",
+      "duration": "Se confirma tras la valoración",
+      "downtime": "Depende de los procedimientos elegidos",
+      "idealFor": [
+        "Tono irregular",
+        "Piel reactiva"
+      ],
+      "clinicalRationale": "La pigmentación y el enrojecimiento se evalúan por separado. La irritación activa puede modificar la indicación de un tratamiento con luz."
+    },
+    {
+      "slug": "bome-autologous-cellular",
+      "name": "Terapia celular autóloga BOMÉ",
+      "subtitle": "Preparación de plaquetas autólogas",
+      "focusArea": "Calidad de la piel",
+      "summary": "Consulta sobre la preparación de concentrado plaquetario a partir de la propia sangre del paciente.",
+      "duration": "Se confirma tras la valoración",
+      "downtime": "Depende de los procedimientos elegidos",
+      "idealFor": [
+        "Interés en tratamientos autólogos",
+        "Planificación de la recuperación"
+      ],
+      "clinicalRationale": "Se analiza la composición del PRP, la evidencia disponible para el uso previsto y el momento adecuado para los cuidados complementarios."
+    }
+  ],
+  "skinLayers": [
+    {
+      "id": "mapping",
+      "label": "Mapeo 3D",
+      "depth": "Superficie de todo el rostro",
+      "target": "Mapeo tridimensional de la superficie facial",
+      "rationale": "Las dermatólogas de BOMÉ comienzan por elaborar un mapa facial. Las imágenes tridimensionales distinguen la pigmentación del enrojecimiento y muestran los cambios de distribución del volumen. Estos datos permiten decidir la energía, la profundidad y el número de pasadas.",
+      "question": "¿Qué necesita realmente mi piel?"
+    },
+    {
+      "id": "epidermis",
+      "label": "Epidermis y tono",
+      "depth": "Aproximadamente de 0.05 a 0.2 mm",
+      "target": "Pigmentación y tono superficial",
+      "rationale": "En la capa más externa se aprecia gran parte de la pigmentación visible y del enrojecimiento superficial. El tratamiento con luz se ajusta al tipo de piel y la estación del año para mejorar el tono y reducir el riesgo de hiperpigmentación posinflamatoria, especialmente en pieles asiáticas.",
+      "question": "¿Por qué tengo el tono desigual?"
+    },
+    {
+      "id": "dermis",
+      "label": "Matriz dérmica",
+      "depth": "Aproximadamente de 1 a 3 mm",
+      "target": "Colágeno y textura fina",
+      "rationale": "La firmeza y la textura fina dependen de la dermis. El calor controlado o la microadministración precisa estimulan a los fibroblastos para que regeneren colágeno poco a poco. Por eso, los resultados se valoran a lo largo de semanas y meses.",
+      "question": "¿Por qué noto la piel más fina?"
+    },
+    {
+      "id": "smas",
+      "label": "Fascia del SMAS",
+      "depth": "Aproximadamente de 3 a 4.5 mm",
+      "target": "Lifting estructural profundo del SMAS",
+      "rationale": "El descenso de las mejillas y del contorno mandibular comienza bajo la dermis. El ultrasonido focalizado genera puntos térmicos precisos a la profundidad del SMAS para tensar la capa de sostén sin incisiones. El mapeo previo permite evitar los nervios y las zonas de poco grosor.",
+      "question": "¿Por qué pierde definición mi mandíbula?"
+    },
+    {
+      "id": "muscle",
+      "label": "Músculos y recuperación",
+      "depth": "Por debajo del SMAS",
+      "target": "Tono muscular y recuperación",
+      "rationale": "El soporte muscular y una recuperación tranquila completan el plan. La estimulación puede fortalecer los músculos que sostienen el contorno facial. El oxígeno, los ultrasonidos y el enfriamiento ayudan a calmar la piel y favorecen la recuperación tras el tratamiento profundo.",
+      "question": "¿Cómo puedo favorecer mi recuperación?"
+    }
+  ]
+}

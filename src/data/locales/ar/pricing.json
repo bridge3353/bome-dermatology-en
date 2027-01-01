@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "يوليو 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "البوتوكس والفيلر",
+      "summary": "مُعدِّلات عصبية وفيلر حمض الهيالورونيك تُحقن بعد تقييم حضوري للعضلات ومحيط الوجه.",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox (كوري)، بوتوكس للوجه كاملاً",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox (كوري)، بوتوكس للوجه كاملاً",
+          "unit": "جلستان"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin (ألماني)، بوتوكس للوجه كاملاً",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin (ألماني)، بوتوكس للوجه كاملاً",
+          "unit": "جلستان"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "فيلر الشفاه (Belotero)",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "فيلر تجاعيد الرقبة (Belotero)",
+          "unit": "للخط الواحد"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "الشد بالليزر الفاخر",
+      "summary": "أنظمة شد وتماسك قائمة على الطاقة وضوء عريض النطاق وأنظمة عضلات الوجه، تُخطَّط وفق العمق التشريحي.",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "Ultherapy PRIME",
+          "unit": "100 نبضة"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "Ultherapy PRIME",
+          "unit": "600 نبضة"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "Ultherapy PRIME",
+          "unit": "1,000 نبضة"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "Ultherapy PRIME للعينين",
+          "unit": "200 نبضة"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "Thermage FLX",
+          "unit": "600 نبضة"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "Thermage FLX للعينين",
+          "unit": "450 نبضة"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "فلتران مخصصان"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 نبضة"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 نبضة"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "الجبهة والخدان (20 دقيقة)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "معزز البشرة",
+      "summary": "تركيبات حقن من الكولاجين ومتعدد النيوكليوتيدات وPDLLA وحمض الهيالورونيك لجودة الأدمة والخطوط الدقيقة.",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin",
+          "unit": "قارورة واحدة، بحاقن متعدد الإبر"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume",
+          "unit": "للمنطقة الواحدة"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "حقنة واحدة"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "حقنة الترطيب",
+          "unit": "جلسة واحدة"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "العلاجات المتخصصة",
+      "summary": "بروتوكولات تجديدية تُحضَّر في العيادة ومحاليل وريدية مخصصة من مضادات الأكسدة، يراجعها طبيب جلدية.",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "العلاج بالخلايا الجذعية",
+          "unit": "لفروة الرأس أو الوجه أو وريدياً"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "علاج وريدي مخصص بمضادات الأكسدة",
+          "unit": "تسريب واحد"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "العناية الطبية بالبشرة",
+      "summary": "موجات فوق صوتية للتعافي وموجات صوتية وعلاج بالأكسجين وتقشير كيميائي مضبوط وعناية موجهة لحب الشباب.",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "علاج الوجه بالأكسجين Astrodom",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "علاج Velvet",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "تقشير Obagi",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "pink-peel",
+          "name": "التقشير الوردي",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "تقشير اليقطين",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "black-peel",
+          "name": "التقشير الأسود",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "علاج حب الشباب",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "علاج التفتيح",
+          "unit": "جلسة واحدة"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "العلاج بالتبريد",
+          "unit": "جلسة واحدة"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "هل تشمل هذه الأسعار الدولية ضريبة القيمة المضافة الكورية 10%؟",
+      "answer": "نعم. كل مبلغ منشور في هذه القائمة مدرج بالوون الكوري (KRW) ويشمل بالفعل ضريبة القيمة المضافة 10%. ولا تُضاف عند الدفع أي رسوم مفاجئة منفصلة على البنود القياسية المدرجة."
+    },
+    {
+      "question": "هل سأحصل على عرض سعر مكتوب قبل بدء العلاج؟",
+      "answer": "نعم. بعد استشارتك الحضورية مع د. Hyun-jung Kwon أو د. Soo-yi Choi، تؤكد العيادة كتابةً الجهاز أو التركيبة الموصى بها، والوحدة أو عدد النبضات بدقة، والسعر الإجمالي بالوون الكوري KRW قبل أن تقرر المتابعة."
+    },
+    {
+      "question": "كيف يُحدَّد عدد النبضات في Ultherapy PRIME أو Thermage FLX؟",
+      "answer": "يعتمد عدد النبضات على مساحة الوجه وسماكة الأنسجة، وعلى ما إذا كانت الحواجب أو أسفل الوجه أو منطقة تحت الذقن أو الجفون مشمولة. يُدرج Ultherapy PRIME بعدد 100 و600 و1,000 نبضة (إضافة إلى 200 نبضة لمنطقة العين)، وThermage FLX بعدد 600 نبضة (إضافة إلى 450 نبضة لرأس العين). ولا يوصي طبيب الجلدية بعدد إلا بعد تقييم مباشر."
+    },
+    {
+      "question": "كيف يُسعَّر Laetigen Eye وما جرعته؟",
+      "answer": "سعر Laetigen Eye (أتيلوكولاجين من النوع الأول Dmed، حقنة 1.0 mL) هو KRW 250,000 لكل 1 cc، شاملاً ضريبة القيمة المضافة 10%، ضمن قائمة الأسعار الدولية. وتُؤكَّد ملاءمته لمنطقة تحت العين أو الخطوط الدقيقة بعد تقييم سماكة الجلد والقابلية للتورم والحقن السابقة."
+    },
+    {
+      "question": "ماذا لو لم يرد في الجدول علاج مثل ليزر CO2 أو EXION أو HydraFacial MD؟",
+      "answer": "الإجراءات التي تُسعَّر حسب عدد الآفات أو تسلسل الخطوات أو منطقة العلاج المخصصة، مثل إزالة الآفات بليزر CO2 وBTL EXION وCoolSoniq وElravie Re2O وRe2O Fine وHydraFacial MD، تُسعَّر فردياً بعد الفحص. راسل فريق الكونسيرج بالمنطقة التي تهمك للحصول على نطاق تقريبي."
+    },
+    {
+      "question": "ما العملة والمستندات المقدمة عند الدفع؟",
+      "answer": "تُسدَّد فواتير العيادة بالوون الكوري (KRW). وتُصدر عند مكتب الاستقبال إيصالات مفصلة تبين الإجراءات المنفذة وضريبة القيمة المضافة لسجلاتك الشخصية. تأكد من شروط مزود بطاقتك بشأن المعاملات الأجنبية قبل السفر."
+    }
+  ]
+}

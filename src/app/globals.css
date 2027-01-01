@@ -138,19 +138,24 @@
   /* data-ui tables are the one place subtle dividers are allowed. */
   [data-ui='spec-table'] th,
   [data-ui='spec-table'] td {
-    @apply py-4 pr-6 text-left align-top;
+    @apply py-4 align-top;
+    padding-inline-end: 1.5rem;
+    text-align: start;
     border-bottom: 1px solid rgba(27, 24, 22, 0.12);
   }
 
   [data-ui='hours-table'] th,
   [data-ui='hours-table'] td {
-    @apply py-3 pr-6 text-left align-top;
+    @apply py-3 align-top;
+    padding-inline-end: 1.5rem;
+    text-align: start;
     border-bottom: 1px solid rgba(27, 24, 22, 0.12);
   }
 
   .field-input {
     @apply block w-full rounded-[2px] bg-porcelain px-4 py-3 text-body text-ink placeholder:text-muted/70;
     border: 1px solid rgba(27, 24, 22, 0.16); /* taste-skill-ignore */
+    text-align: start;
     transition: border-color 0.2s ease;
   }
 
@@ -337,6 +342,111 @@
   .beam-in {
     animation: beamIn 420ms cubic-bezier(0.22, 1, 0.36, 1) both;
   }
+}
+
+/* Locale typography. Script faces come from getLocaleFontLinks() in src/i18n/fonts.ts.
+   The next/font stacks are captured on <html> and extended one level down, because a custom property
+   cannot reference itself on the same element. data-locale may sit on <html>, <body> or a wrapper. */
+:root {
+  --latin-serif: var(--font-serif);
+  --latin-sans: var(--font-sans);
+}
+
+[data-locale='ko'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif KR';
+  --stack-sans: var(--latin-sans), 'Noto Sans KR';
+}
+
+[data-locale='ja'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif JP';
+  --stack-sans: var(--latin-sans), 'Noto Sans JP';
+}
+
+[data-locale='zh-hans'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif SC';
+  --stack-sans: var(--latin-sans), 'Noto Sans SC';
+}
+
+[data-locale='zh-hant'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif TC';
+  --stack-sans: var(--latin-sans), 'Noto Sans TC';
+}
+
+[data-locale='th'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif Thai';
+  --stack-sans: var(--latin-sans), 'Noto Sans Thai';
+}
+
+/* Cormorant has its own Cyrillic. Plus Jakarta Sans only has the extended block (Mongolian Ө and Ү),
+   so Noto Sans leads the sans stack to keep every word in one face. */
+[data-locale='ru'],
+[data-locale='mn'] {
+  --stack-serif: var(--latin-serif), 'Noto Serif';
+  --stack-sans: 'Noto Sans', var(--latin-sans);
+}
+
+/* Public family names: the next/font stacks end in local Times and Arial, which would claim the Arabic. */
+[data-locale='ar'] {
+  --stack-serif: 'Cormorant Garamond', 'Amiri';
+  --stack-sans: 'Plus Jakarta Sans', 'Noto Sans Arabic';
+}
+
+html:is([data-locale='ko'], [data-locale='ja'], [data-locale='zh-hans'], [data-locale='zh-hant'], [data-locale='th'], [data-locale='ru'], [data-locale='mn'], [data-locale='ar']) body,
+:is([data-locale='ko'], [data-locale='ja'], [data-locale='zh-hans'], [data-locale='zh-hant'], [data-locale='th'], [data-locale='ru'], [data-locale='mn'], [data-locale='ar']):not(html) {
+  --font-serif: var(--stack-serif);
+  --font-sans: var(--stack-sans);
+  font-family: var(--font-sans), system-ui, sans-serif;
+  font-variant-numeric: lining-nums;
+}
+
+/* The display sizes are set for Latin: taller scripts need more leading and no negative tracking. */
+:is([data-locale='ko'], [data-locale='ja'], [data-locale='zh-hans'], [data-locale='zh-hant']) :is(h1, h2, h3, .font-serif) {
+  line-height: 1.22;
+  letter-spacing: -0.01em;
+}
+
+[data-locale='th'] :is(h1, h2, h3, .font-serif) {
+  line-height: 1.4;
+  letter-spacing: 0;
+}
+
+[data-locale='ar'] :is(h1, h2, h3, .font-serif) {
+  line-height: 1.4;
+}
+
+/* Tracking breaks the joins between Arabic letters. */
+[data-locale='ar'] * {
+  letter-spacing: 0 !important;
+}
+
+/* These scripts have no italic; a synthesised slant only distorts them. */
+:is([data-locale='ko'], [data-locale='ja'], [data-locale='zh-hans'], [data-locale='zh-hant'], [data-locale='th'], [data-locale='ar']) .italic {
+  font-style: normal;
+}
+
+[data-locale='ko'] {
+  word-break: keep-all;
+  overflow-wrap: break-word;
+}
+
+/* Right-to-left. Lists, <dl> and headings follow the inherited direction; only physical rules need help. */
+:is(html, body, [data-locale])[dir='rtl'] .text-left {
+  text-align: start;
+}
+
+/* Phone numbers, emails and drawn diagrams keep their left-to-right order. */
+:is(html, body, [data-locale])[dir='rtl'] a[href^='tel:'] {
+  direction: ltr;
+  unicode-bidi: isolate;
+}
+
+:is(html, body, [data-locale])[dir='rtl'] .field-input:is([type='tel'], [type='email'], [type='url']) {
+  direction: ltr;
+  text-align: right;
+}
+
+:is(html, body, [data-locale])[dir='rtl'] svg {
+  direction: ltr;
 }
 
 /* Lenis */

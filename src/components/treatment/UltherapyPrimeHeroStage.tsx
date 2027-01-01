@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useRef, useState } from 'react';
+import { useI18n } from '@/i18n/I18nProvider';
 import type { TreatmentDevice } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import DeepSeeViewport from './DeepSeeViewport';
@@ -47,6 +48,7 @@ function Dots({ color, size }: { color: string; size: number }) {
 
 /** Live hero stage: the real console photograph with a running demonstration on its touchscreen. */
 export default function UltherapyPrimeHeroStage({ device }: { device: TreatmentDevice }) {
+  const { ui } = useI18n();
   const boxRef = useRef<HTMLDivElement | null>(null);
   const [scale, setScale] = useState(0);
   const [step, setStep] = useState(0);
@@ -78,7 +80,7 @@ export default function UltherapyPrimeHeroStage({ device }: { device: TreatmentD
 
   return (
     <>
-      <div className="studio-stage p-[7%]">
+      <div className="studio-stage p-[7%]" dir="ltr">
         <div ref={boxRef} className="relative aspect-[3/4] w-full">
           <img
             src={withBasePath(device.image)}
@@ -177,13 +179,13 @@ export default function UltherapyPrimeHeroStage({ device }: { device: TreatmentD
         </div>
       </div>
       <figcaption className="mt-3 flex items-start justify-between gap-4 text-label text-muted">
-        <span>{device.shortTagline}. Screen sequence and values are illustrative.</span>
+        <span>{device.shortTagline}</span>
         <button
           type="button"
           onClick={() => setPaused((p) => !p)}
           className="link-quiet -mt-3 min-h-[2.75rem] shrink-0 text-label text-ink"
         >
-          {paused ? 'Live screen' : 'Pause screen'}
+          {paused ? ui.treatmentDetail.anatomy.playMotion : ui.treatmentDetail.anatomy.pauseMotion}
         </button>
       </figcaption>
     </>

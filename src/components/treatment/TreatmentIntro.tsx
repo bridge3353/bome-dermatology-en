@@ -1,6 +1,8 @@
 import Link from 'next/link';
+import { localizedPath, type LocaleCode } from '@/i18n/locales';
+import { formatTemplate } from '@/i18n/types';
+import { getClinicData, getUi } from '@/lib/i18nData';
 import type { TreatmentDevice } from '@/types/clinic';
-import { DOCTOR_PROFILES } from '@/data/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import BookButton from '@/components/BookButton';
 import MotionReveal from '@/components/MotionReveal';
@@ -8,33 +10,37 @@ import UltherapyPrimeHeroStage from './UltherapyPrimeHeroStage';
 import { formatReviewDate, toneClass, type Tone } from './tone';
 
 /** Stage: breadcrumb, name, editorial line and clinical facts left; the device on stone right. */
-export function TreatmentHero({ device }: { device: TreatmentDevice }) {
+export function TreatmentHero({ device, locale = 'en' }: { device: TreatmentDevice; locale?: LocaleCode }) {
+  const ui = getUi(locale);
+  const td = ui.treatmentDetail;
   const facts = [
-    { label: 'Session', value: device.sessionTime },
-    { label: 'Downtime', value: device.downtime },
-    { label: 'Comfort', value: device.anesthesia },
-    { label: 'Recommended cycle', value: device.recommendedCycle },
+    { label: td.session, value: device.sessionTime },
+    { label: td.downtime, value: device.downtime },
+    { label: td.comfort, value: device.anesthesia },
+    { label: td.recommendedCycle, value: device.recommendedCycle },
   ];
   const editorial = device.editorialHeadline?.trim();
   const lead = editorial || device.headlineSummary;
   const summary = editorial && editorial !== device.headlineSummary ? device.headlineSummary : null;
+  const catLabel = ui.categories[device.category];
+  const modLabel = device.modality ? ui.modalities[device.modality] : undefined;
 
   return (
     <section className="bg-bg pb-section pt-12 md:pt-20" aria-labelledby="treatment-title">
       <div className="page-grid items-start gap-y-12">
         <div className="col-span-4 md:col-span-12 lg:col-span-6 lg:pt-10">
-          <nav aria-label="Breadcrumb">
+          <nav aria-label={ui.journalPage.article.breadcrumbJournal}>
             <ol className="flex flex-wrap items-baseline gap-x-2 text-small text-muted">
               <li>
-                <Link href="/treatments/" className="link-quiet">
-                  Treatments
+                <Link href={localizedPath(locale, '/treatments/')} className="link-quiet">
+                  {td.breadcrumbRoot}
                 </Link>
               </li>
               <li aria-hidden>/</li>
               <li>
-                {device.category}
-                {device.modality && device.modality !== 'Medical Device' ? <span> · {device.modality}</span> : null}
-                {device.isNew ? <span className="font-serif italic text-ink"> · Newly introduced</span> : null}
+                {catLabel}
+                {device.modality && device.modality !== 'Medical Device' && modLabel ? <span> · {modLabel}</span> : null}
+                {device.isNew ? <span className="font-serif italic text-ink"> · {ui.nav.newlyIntroduced}</span> : null}
               </li>
             </ol>
           </nav>
@@ -57,7 +63,7 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
           </dl>
 
           <div className="mt-10 flex flex-wrap items-center gap-6">
-            <BookButton treatmentSlug={device.slug}>Ask about {device.name}</BookButton>
+            <BookButton treatmentSlug={device.slug}>{formatTemplate(td.askAbout, { name: device.name })}</BookButton>
             {device.badgeText ? <p className="text-small font-medium text-ink">{device.badgeText}</p> : null}
           </div>
         </div>
@@ -68,7 +74,7 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
           ) : (
             <>
               <div className="studio-stage">
-                <img src={withBasePath(device.image)} alt={`${device.name} by ${device.manufacturer}`} loading="eager" />
+                <img src={withBasePath(device.image)} alt={`${device.name} — ${device.manufacturer}`} loading="eager" />
               </div>
               <figcaption className="mt-3 text-label text-muted">{device.shortTagline}</figcaption>
             </>
@@ -80,15 +86,26 @@ export function TreatmentHero({ device }: { device: TreatmentDevice }) {
 }
 
 /** Who reviewed the page and when, shown wherever freshness matters. */
-export function ReviewLine({ device, className = '' }: { device: TreatmentDevice; className?: string }) {
-  const reviewers = device.clinicalEvidence?.reviewedBy ?? DOCTOR_PROFILES.map((d) => d.name).join(' & ');
+export function ReviewLine({
+  device,
+  locale = 'en',
+  className = '',
+}: {
+  device: TreatmentDevice;
+  locale?: LocaleCode;
+  className?: string;
+}) {
+  const { doctors } = getClinicData(locale);
+  const td = getUi(locale).treatmentDetail;
+  const reviewers = device.clinicalEvidence?.reviewedBy ?? doctors.map((d) => d.name).join(' & ');
   return (
     <p className={`text-small text-muted ${className}`}>
-      Medically reviewed by {reviewers}
+      {td.reviewedByPrefix} {reviewers}
       {device.lastReviewedAt ? (
         <>
           {' '}
-          · Last reviewed <time dateTime={device.lastReviewedAt}>{formatReviewDate(device.lastReviewedAt)}</time>
+          · {td.lastReviewedPrefix}{' '}
+          <time dateTime={device.lastReviewedAt}>{formatReviewDate(device.lastReviewedAt, locale)}</time>
         </>
       ) : null}
     </p>
@@ -96,7 +113,15 @@ export function ReviewLine({ device, className = '' }: { device: TreatmentDevice
 }
 
 /** The short, quotable answer first: question left, answer and quick facts right. */
-export function DirectAnswer({ device, tone }: { device: TreatmentDevice; tone: Tone }) {
+export function DirectAnswer({
+  device,
+  tone,
+  locale = 'en',
+}: {
+  device: TreatmentDevice;
+  tone: Tone;
+  locale?: LocaleCode;
+}) {
   const da = device.directAnswer;
   if (!da) return null;
   return (
@@ -106,7 +131,7 @@ export function DirectAnswer({ device, tone }: { device: TreatmentDevice; tone: 
           <h2 id="direct-answer-title" className="text-h3 md:text-h2">
             {da.question}
           </h2>
-          <ReviewLine device={device} className="mt-5" />
+          <ReviewLine device={device} locale={locale} className="mt-5" />
         </MotionReveal>
         <MotionReveal className="col-span-4 text-lead text-ink md:col-span-12 lg:col-span-6">
           <p>{da.answer}</p>

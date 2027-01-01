@@ -1,0 +1,1912 @@
+{
+  "treatments": [
+    {
+      "slug": "hilowave",
+      "name": "Hilowave",
+      "shortTagline": "Dual-Molecular HA for Soft Cheek Support",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon considers original Hilowave when a broad, shallow hollow interrupts the cheek contour and the skin also feels dry.",
+      "editorialHeadline": "Hilowave for Mid-Cheek Hollows and Hydration in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "How does original Hilowave differ from Hilowave ID?",
+        "answer": "Original Hilowave is a lightly cross-linked hyaluronic acid gel that Dr. Kwon places with a cannula for subtle support across a shallow mid-cheek hollow and for hydration. Hilowave ID uses smaller HA molecules in superficial intradermal deposits. BOMÉ considers ID when dryness is the main concern and cheek contour already looks balanced.",
+        "quickFacts": [
+          {
+            "label": "Formulation",
+            "value": "Dual-molecular hyaluronic acid (HA)"
+          },
+          {
+            "label": "HA content",
+            "value": "48 mg per 2 mL"
+          },
+          {
+            "label": "Cross-linking",
+            "value": "Approximately 0.7%"
+          },
+          {
+            "label": "Observed duration",
+            "value": "About 3–4 months in Dr. Kwon’s experience"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after mapping the cheek and adjacent hollows",
+      "downtime": "Temporary swelling, tenderness or bruising",
+      "anesthesia": "Local comfort plan after examination of the entry sites",
+      "recommendedCycle": "Review hydration and contour at about 3–4 months",
+      "overview": [
+        "A shallow dip at the front of the cheek often looks different under overhead light and in daylight. Comparing the contour at rest and while smiling helps establish whether soft support is likely to change the transition you notice.",
+        "Dr. Kwon favors a cannula to spread the gel through a selected soft-tissue plane. The aim is a gentle transition across a broad area. A narrow crease, pronounced loss of projection or a tendency to retain fluid may call for a different approach.",
+        "Hydration and shape can change at different rates. At follow-up, consider how the skin feels after washing as well as how the cheek looks in the same light. If only dryness remains, adding more gel to the hollow may be unnecessary."
+      ],
+      "targetIndications": [
+        {
+          "title": "Anterior cheek hollow",
+          "description": "Examine a shallow dip across the front of the cheek."
+        },
+        {
+          "title": "Uneven transitions",
+          "description": "Check where a change in contour catches the light."
+        },
+        {
+          "title": "Dryness with volume change",
+          "description": "Separate a hydration concern from a need for support."
+        },
+        {
+          "title": "Mild asymmetry",
+          "description": "Compare both cheeks at rest and during expression."
+        }
+      ],
+      "mechanismTitle": "Soft HA support in a hollow",
+      "mechanismSubtitle": "Water binding and distribution across a selected tissue plane",
+      "mechanismDescription": "Hyaluronic acid attracts water. Links between HA chains help form a gel. BOMÉ describes Hilowave as a blend of two molecular weights with about 0.7% cross-linking. The amount placed, its distribution and the tissue over it all influence the visible contour.",
+      "depthOrTipSpecs": [
+        {
+          "label": "HA blend",
+          "targetLayer": "Planned support area",
+          "spec": "48 mg of HA per 2 mL",
+          "purpose": "Describe the formulation independently of the amount you need."
+        },
+        {
+          "label": "Gel structure",
+          "targetLayer": "Cheek transition",
+          "spec": "About 0.7% cross-linking",
+          "purpose": "Provide soft support where a small contour change is appropriate."
+        },
+        {
+          "label": "Cannula placement",
+          "targetLayer": "Selected soft-tissue plane",
+          "spec": "Mapped to local anatomy",
+          "purpose": "Spread the gel across the hollow and its edges."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Subtle contour planning",
+          "description": "The treatment area can follow the edges of a broad depression."
+        },
+        {
+          "title": "A hydration component",
+          "description": "The water-binding gel may also suit dry-feeling skin in the same region."
+        },
+        {
+          "title": "A defined review point",
+          "description": "A later contour check helps avoid adding gel while swelling is present."
+        }
+      ],
+      "comparison": {
+        "title": "Hilowave, Hilowave ID or Emboless Rejuran?",
+        "subtitle": "Start with what you notice most when the skin is clean and the face is relaxed.",
+        "headers": [
+          "Feature",
+          "Hilowave",
+          "Hilowave ID",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Soft dual-molecular HA",
+            "Lower molecular weight HA",
+            "Polynucleotides"
+          ],
+          [
+            "Primary concern",
+            "Shallow hollow with dryness",
+            "Diffuse dehydration",
+            "Recurring dryness or sensitivity"
+          ],
+          [
+            "Delivery",
+            "Cannula across mapped tissue",
+            "Upper-dermal injector deposits",
+            "Negative-pressure micro-injector"
+          ],
+          [
+            "Visible recovery",
+            "Swelling or bruising",
+            "Small marks or redness",
+            "Puncture marks or bumps"
+          ]
+        ],
+        "bottomLine": "Choose the original formulation only if a small change in shape is welcome. Discuss ID for superficial hydration and Rejuran when recurring sensitivity prompts a barrier assessment."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Broad, shallow hollow",
+            "detail": "A gentle change at the front of the cheek would address your concern."
+          },
+          {
+            "title": "Preserved cheek shape",
+            "detail": "You want to soften an edge while retaining your existing proportions."
+          },
+          {
+            "title": "Two related concerns",
+            "detail": "The area that feels dry also lacks a little support."
+          },
+          {
+            "title": "Time for reassessment",
+            "detail": "You can wait for swelling to settle before judging symmetry."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Recurrent puffiness",
+            "detail": "Review morning swelling or fluid retention near the cheek before adding HA."
+          },
+          {
+            "title": "Uncertain filler history",
+            "detail": "Bring prior product names, dates and sites, especially if a lump remains."
+          },
+          {
+            "title": "Inflamed entry sites",
+            "detail": "Allow infection or an active rash to resolve before placement."
+          },
+          {
+            "title": "Marked volume loss",
+            "detail": "A soft gel may provide less projection than you expect."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Baseline",
+          "title": "Identify the hollow",
+          "description": "Compare resting and smiling views in consistent light."
+        },
+        {
+          "phase": "Treatment day",
+          "title": "Allow for early fullness",
+          "description": "Gel and local swelling both affect the immediate view."
+        },
+        {
+          "phase": "As swelling settles",
+          "title": "Recheck the transition",
+          "description": "Compare the treated edge with the surrounding cheek before considering more support."
+        },
+        {
+          "phase": "Around months 3–4",
+          "title": "Review persistence",
+          "description": "Discuss hydration and contour separately. Individual duration varies."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review past placement",
+          "description": "Check previous filler, swelling patterns and any adverse reactions."
+        },
+        {
+          "title": "Map the cheek",
+          "description": "Agree on which transitions to soften and where to preserve projection."
+        },
+        {
+          "title": "Plan cannula access",
+          "description": "Choose the plane and local comfort measures according to anatomy."
+        },
+        {
+          "title": "Check the skin and contour",
+          "description": "Assess color, discomfort and symmetry and explain urgent warning signs."
+        }
+      ],
+      "specialistNote": "Dr. Kwon reviews hydration and cheek contour around three to four months post-care.",
+      "postCare": [
+        {
+          "title": "Avoid pressure",
+          "guidance": "Leave the cheek undisturbed and avoid firm massage unless the treating clinician directs it."
+        },
+        {
+          "title": "Resume skincare gently",
+          "guidance": "Confirm when to restart exfoliation and use sun protection on healed skin."
+        },
+        {
+          "title": "Report new lumps",
+          "guidance": "Contact BOMÉ about lasting asymmetry, warmth, worsening swelling or a tender lump."
+        },
+        {
+          "title": "Recognize an emergency",
+          "guidance": "Seek emergency care immediately for unusual pain, pale or mottled skin, vision changes or sudden weakness."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "HA placement can cause swelling, tenderness, bruising, infection or nodules. A cannula cannot eliminate the risk of vascular blockage, which can injure skin or cause permanent vision loss.",
+        "limitationsNote": "The formulation details and duration reflect BOMÉ’s description and clinical experience. General HA research cannot establish an individual result or show that Hilowave lasts longer than ID.",
+        "sources": [
+          {
+            "label": "Hilowave, Hilowave ID and Rejuran Compared",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon’s choice of technique and observed duration."
+          },
+          {
+            "label": "Hyaluronic Acid Basics and Rheology, PMID 37169405",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "How HA binds water and how gel properties affect placement."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "General injection risks and emergency symptoms. This guidance does not establish product approval."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How much cheek volume can I expect from Hilowave?",
+          "answer": "The intended change is subtle. A shallow dip may look softer while the overall cheek shape stays familiar. The depth of the hollow and surrounding support matter more than the package volume."
+        },
+        {
+          "question": "Does 48 mg per 2 mL mean I need 2 mL on each side?",
+          "answer": "No. That figure describes the HA content of the gel. The clinician decides how much, if any, belongs on each side after examining asymmetry and prior treatment."
+        },
+        {
+          "question": "Can a cannula prevent bruising?",
+          "answer": "A cannula can reach a broad area from a limited number of entry sites. Small vessels can still be injured, and swelling or bruising may be visible in photographs."
+        },
+        {
+          "question": "Should I choose Hilowave ID if makeup catches on dry patches?",
+          "answer": "ID may suit superficial dehydration when the underlying contour is already satisfactory. Flaking with itch or burning calls for a skin examination before either injectable."
+        },
+        {
+          "question": "Should I repeat original Hilowave every three months?",
+          "answer": "A review at about three to four months is a chance to compare the cheek with baseline. If the transition still looks balanced, a repeat injection may add unwanted fullness."
+        }
+      ]
+    },
+    {
+      "slug": "hilowave-id",
+      "name": "Hilowave ID",
+      "shortTagline": "Intradermal HA for Surface Hydration",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon considers Hilowave ID for dry, finely creased skin when the cheeks already have enough projection and a short visible recovery is important.",
+      "editorialHeadline": "Hilowave ID Skin Booster for Dehydrated Skin in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "How does Hilowave ID differ from original Hilowave?",
+        "answer": "Hilowave ID is a low-molecular-weight hyaluronic acid (HA) skin booster placed in small deposits in the upper dermis for diffuse hydration. Dr. Kwon considers ID when dry texture and a quick return to routine are priorities. Original Hilowave can also provide subtle support across a shallow cheek hollow.",
+        "quickFacts": [
+          {
+            "label": "Placement",
+            "value": "Small intradermal deposits"
+          },
+          {
+            "label": "Clinical goal",
+            "value": "Hydration across a dry, rough surface"
+          },
+          {
+            "label": "Molecular weight",
+            "value": "About one-tenth that of original Hilowave, according to Dr. Kwon"
+          },
+          {
+            "label": "Delivery",
+            "value": "Calibrated injector with regional adjustments"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after assessment and treatment-area mapping",
+      "downtime": "Small marks, temporary redness or bruising may occur.",
+      "anesthesia": "Local comfort measures selected after assessment",
+      "recommendedCycle": "Review response and recovery before repeating",
+      "overview": [
+        "Foundation that catches on rough cheeks can draw attention to fine surface creases. At BOMÉ in Apgujeong, Seoul, the dermatologist asks whether the roughness changes with moisturizer, appears after exfoliation or comes with burning that could indicate dermatitis.",
+        "Dr. Kwon compares ID with two different products. She describes its HA molecular weight as about one-tenth that of original Hilowave. Compared with conventional hydration injections, she reports a higher HA concentration and more than double the HA content.",
+        "A hollow can look darker in overhead light even when the skin over it feels smooth. If the depression is the main concern, Dr. Kwon assesses cheek support separately and may discuss original Hilowave. Early fullness after ID injection can reflect temporary swelling."
+      ],
+      "targetIndications": [
+        {
+          "title": "Persistent dry texture",
+          "description": "Review ongoing roughness after a gentle moisturizing routine."
+        },
+        {
+          "title": "Dull cheeks",
+          "description": "Check whether surface texture or brown pigment changes how light reflects."
+        },
+        {
+          "title": "Uneven makeup application",
+          "description": "Locate areas where foundation collects on otherwise calm skin."
+        },
+        {
+          "title": "Fine dehydration lines",
+          "description": "Assess shallow creases at rest and with facial movement."
+        }
+      ],
+      "mechanismTitle": "Micro-dosed HA hydration",
+      "mechanismSubtitle": "Low-molecular-weight hyaluronic acid in the upper dermis",
+      "mechanismDescription": "Hyaluronic acid binds water. For Hilowave ID, a calibrated injector places small amounts across the upper dermis so the material can spread within the intended plane. The clinician adjusts placement by region to limit prominent deposits. Molecular weight describes the size of HA chains, while concentration describes how much HA a given volume contains.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Formulation",
+          "targetLayer": "Superficial dermis",
+          "spec": "Low-molecular-weight HA",
+          "purpose": "Support hydration across a field of dry skin."
+        },
+        {
+          "label": "Calibrated injector",
+          "targetLayer": "Upper dermis",
+          "spec": "Small metered deposits",
+          "purpose": "Distribute HA evenly and limit persistent visible bumps."
+        },
+        {
+          "label": "Regional mapping",
+          "targetLayer": "Areas of fine creasing",
+          "spec": "Site-specific placement",
+          "purpose": "Account for variations in thickness across the cheek."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "A hydration goal with stable contours",
+          "description": "Treatment can focus on texture when additional cheek projection is unwanted."
+        },
+        {
+          "title": "Distributed placement",
+          "description": "Small applications spread the planned amount across the affected region."
+        },
+        {
+          "title": "Recovery as a selection factor",
+          "description": "The clinician can weigh the likelihood of visible marks against an upcoming event."
+        }
+      ],
+      "comparison": {
+        "title": "Hilowave ID, original Hilowave and Emboless Rejuran",
+        "subtitle": "The choice depends on whether dryness, a hollow or skin reactivity matters most.",
+        "headers": [
+          "Feature",
+          "Hilowave ID",
+          "Hilowave",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Low-molecular-weight HA",
+            "Minimally cross-linked dual-molecular HA",
+            "Salmon-derived polynucleotide (PN)"
+          ],
+          [
+            "BOMÉ approach",
+            "Calibrated intradermal deposits",
+            "Cannula along selected transitions",
+            "Negative-pressure micro-injector"
+          ],
+          [
+            "Primary discussion",
+            "Diffuse superficial hydration",
+            "Soft support and hydration",
+            "Reactivity and barrier support"
+          ],
+          [
+            "What to reassess",
+            "Texture after marks settle",
+            "Projection across the hollow",
+            "Comfort and duration of bumps"
+          ]
+        ],
+        "bottomLine": "Choose the goal before choosing a formulation. A cheek hollow can remain visible even if the skin above it feels better hydrated."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Roughness despite moisturizer",
+            "detail": "The surface still feels dry after irritants have been addressed."
+          },
+          {
+            "title": "Stable cheek projection",
+            "detail": "You want to preserve your resting facial shape."
+          },
+          {
+            "title": "Diffuse fine texture",
+            "detail": "Several areas would benefit from a discussion about superficial placement."
+          },
+          {
+            "title": "A preference for short recovery",
+            "detail": "A quick return matters, with some flexibility for needle marks or bruising."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Stinging or scaling",
+            "detail": "Assess possible dermatitis before treating dryness with injections."
+          },
+          {
+            "title": "Open or infected sites",
+            "detail": "Allow wounds and active infections to heal before considering HA."
+          },
+          {
+            "title": "Previous reactions or lumps",
+            "detail": "Review prior HA products, delayed swelling and ingredient allergies."
+          },
+          {
+            "title": "A deep contour deficit",
+            "detail": "A structural assessment is warranted if a distinct hollow drives the concern."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before placement",
+          "title": "Distinguish texture from contour",
+          "description": "Examine the cheek in different lighting and review how it feels after cleansing."
+        },
+        {
+          "phase": "Treatment day",
+          "title": "Expect small entry marks",
+          "description": "Temporary bumps or redness can make the skin look uneven at first."
+        },
+        {
+          "phase": "As swelling settles",
+          "title": "Check comfort and color",
+          "description": "Bruises can outlast small surface marks. Report a worsening reaction promptly."
+        },
+        {
+          "phase": "Follow-up",
+          "title": "Review dryness in daily life",
+          "description": "Compare how moisturizer and makeup sit on the same areas before deciding on another visit."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Review the skin barrier",
+          "description": "Discuss cleansing, topical irritants and the pattern of dryness."
+        },
+        {
+          "title": "Confirm the HA choice",
+          "description": "Compare ID with original Hilowave and review injection risks and consent."
+        },
+        {
+          "title": "Plan superficial distribution",
+          "description": "Map suitable sites, prepare the skin and adjust the injector for small deposits."
+        },
+        {
+          "title": "Check the immediate response",
+          "description": "Examine the entry sites, skin color and discomfort before discharge."
+        }
+      ],
+      "specialistNote": "Dr. Kwon chooses ID for upper-dermal hydration when cheek contour needs no volume.",
+      "postCare": [
+        {
+          "title": "Leave deposits undisturbed",
+          "guidance": "Avoid pressing or massaging raised points unless the dermatologist advises it."
+        },
+        {
+          "title": "Use gentle products",
+          "guidance": "Follow the cleansing and sunscreen plan. Check when makeup and exfoliation can resume."
+        },
+        {
+          "title": "Monitor delayed reactions",
+          "guidance": "Contact BOMÉ for increasing redness, swelling, tenderness or persistent lumps."
+        },
+        {
+          "title": "Act on color or vision changes",
+          "guidance": "Seek emergency care for unusual pain, white or dusky patches, sudden visual symptoms or new weakness."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Transient redness, raised marks, swelling and bruising can follow HA injections. Infection and delayed inflammatory nodules are possible. Vascular compromise requires immediate assessment.",
+        "limitationsNote": "Dr. Kwon’s formulation comparisons do not predict a proportional improvement in hydration or a fixed recovery time. General HA studies cannot establish how long Hilowave ID lasts.",
+        "sources": [
+          {
+            "label": "Hilowave ID and Hilowave treatment information",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon’s molecular weight and HA content comparisons, placement and clinical selection."
+          },
+          {
+            "label": "Injectable hyaluronic acid and facial skin quality, PMID 37038447",
+            "publisher": "PubMed",
+            "context": "Systematic review of multiple HA formulations, with no product-specific estimate for ID."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "General vascular warning signs after facial filler injection. This reference does not establish approval of Hilowave ID."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Will Hilowave ID add volume to my cheeks?",
+          "answer": "The goal is diffuse intradermal hydration. Initial puffiness may temporarily change the outline of the cheek. If a hollow concerns you, ask whether original Hilowave or a separate contour assessment would be appropriate."
+        },
+        {
+          "question": "How can the HA molecules be smaller if the HA content is higher?",
+          "answer": "Chain size and the amount of HA in a syringe measure different things. Dr. Kwon compares molecular weight with original Hilowave and HA content with conventional hydration injections. Neither figure tells you how much water your skin will retain."
+        },
+        {
+          "question": "Can I book Hilowave ID the day before photographs?",
+          "answer": "Allow a margin for redness, small bumps and bruising. Even when the plan favors a short recovery, the clinician cannot guarantee clear skin the next morning. Share the date before deciding whether to proceed."
+        },
+        {
+          "question": "Should I have Hilowave ID if moisturizer stings?",
+          "answer": "Stinging with a familiar moisturizer can indicate an irritated barrier. Bring the products you use to the consultation. Treating a rash or adjusting exfoliation may resolve the dryness without an injection."
+        },
+        {
+          "question": "Does Hilowave ID follow the same schedule as original Hilowave?",
+          "answer": "BOMÉ reviews ID according to skin comfort, texture and recovery. The three-to-four-month interval Dr. Kwon discusses for original Hilowave reflects her experience with that formulation and cannot be transferred directly to ID."
+        }
+      ]
+    },
+    {
+      "slug": "re2o",
+      "name": "Elravie Re2O",
+      "shortTagline": "Donor-Derived Dermal Matrix for Skin Texture",
+      "headlineSummary": "BOMÉ Dermatologic Clinic assesses whether reduced dermal support contributes to visible pores or fine lines before discussing Re2O, a matrix prepared from donated human skin.",
+      "editorialHeadline": "Elravie Re2O for Thin Cheek Skin and Fine Creasing in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "What is Elravie Re2O, and does it add facial volume?",
+        "answer": "Elravie Re2O is a human acellular dermal matrix (hADM) prepared from donated skin. BOMÉ considers it for dermal quality and density when thin cheek skin, fine lines or enlarged pores are the main concern. Dr. Kwon often uses a cannula for broad coverage. Replacing lost cheek volume requires a separate assessment.",
+        "quickFacts": [
+          {
+            "label": "Origin",
+            "value": "Decellularized human donor dermis"
+          },
+          {
+            "label": "Processing",
+            "value": "AlloClean®"
+          },
+          {
+            "label": "Matrix",
+            "value": "Type I and III collagen, elastin, GAGs and proteoglycans"
+          },
+          {
+            "label": "Consent",
+            "value": "Discuss tissue origin and possible immune reactions"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after mapping diffuse and focal areas",
+      "downtime": "Bruising, swelling or raised deposits vary with placement",
+      "anesthesia": "Local comfort measures chosen for the delivery approach",
+      "recommendedCycle": "Review texture and recovery before further placement",
+      "overview": [
+        "A cheek can keep its overall shape while the surface develops fine folds and pores look more prominent. Dr. Kwon examines the skin in motion and at rest to see whether dermal thinness might contribute. Oiliness, active acne and deeper scars need their own assessment.",
+        "Re2O supplies material from the extracellular matrix, the network that surrounds cells in skin. Processing removes donor cells, leaving a tissue-derived preparation. Patients who prefer to avoid human donor material can discuss other approaches before planning an injection.",
+        "The shape of the treatment field influences the technique. A broad cheek area may suit cannula placement through fewer entry points. A small group of scars or enlarged pores may warrant focused hand injection, with a different pattern of visible marks afterward."
+      ],
+      "targetIndications": [
+        {
+          "title": "Thin midface skin",
+          "description": "Assess surface support separately from deeper cheek volume."
+        },
+        {
+          "title": "Fine cheek lines",
+          "description": "Compare creases during smiling and at rest."
+        },
+        {
+          "title": "Prominent pores",
+          "description": "Look for surrounding laxity, oiliness or inflammation."
+        },
+        {
+          "title": "Focal depressions",
+          "description": "Determine whether a scar needs a separate treatment plan."
+        }
+      ],
+      "mechanismTitle": "Decellularized dermal matrix",
+      "mechanismSubtitle": "Extracellular proteins and water-binding components",
+      "mechanismDescription": "AlloClean® processing removes cells from donor dermis. The resulting hADM contains Type I and III collagen, elastin, glycosaminoglycans (GAGs) and proteoglycans. These components contribute to the structure and water balance of skin. How a hydrated matrix affects visible texture after placement varies by site and patient.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Matrix preparation",
+          "targetLayer": "Planned dermal support plane",
+          "spec": "Hydrated hADM",
+          "purpose": "Prepare the matrix for the selected distribution."
+        },
+        {
+          "label": "Cannula",
+          "targetLayer": "Broad cheek region",
+          "spec": "Fewer entry points",
+          "purpose": "Distribute material while aiming to limit raised deposits and bruising."
+        },
+        {
+          "label": "Hand injection",
+          "targetLayer": "Selected focal sites",
+          "spec": "Individual placement",
+          "purpose": "Address an isolated scar or cluster of visible pores when suitable."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "A texture-specific goal",
+          "description": "Fine creasing can be assessed without setting a target for cheek projection."
+        },
+        {
+          "title": "Broad distribution",
+          "description": "A cannula can cover a wider cheek area from a small number of access sites."
+        },
+        {
+          "title": "Focal alternatives",
+          "description": "A separate local plan can spare unaffected skin around a small scar."
+        }
+      ],
+      "comparison": {
+        "title": "How does Re2O compare with Re2O Fine and Juvelook?",
+        "subtitle": "Material source and the thickness of the treatment area guide the discussion.",
+        "headers": [
+          "Feature",
+          "Re2O",
+          "Re2O Fine",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Human dermal matrix",
+            "Micronized human dermal matrix",
+            "Porous PDLLA in HA"
+          ],
+          [
+            "Typical focus",
+            "Diffuse cheek texture",
+            "Thin peri-orbital skin",
+            "Atrophic scars and texture"
+          ],
+          [
+            "Planning priority",
+            "Broad or focal placement",
+            "Eye anatomy and swelling",
+            "Scar type and remodeling time"
+          ],
+          [
+            "Specific concern",
+            "Donor tissue response",
+            "Donor response and visible edema",
+            "Delayed nodules"
+          ]
+        ],
+        "bottomLine": "Re2O and Fine share a donor origin. Juvelook offers a different material and a gradual collagen response for selected texture concerns."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Thin cheek skin",
+            "detail": "Fine creasing persists even when the cheek is relaxed."
+          },
+          {
+            "title": "Changes around pores",
+            "detail": "An examination suggests reduced support contributes to their appearance."
+          },
+          {
+            "title": "Broad texture change",
+            "detail": "You prefer fewer entry points where the anatomy permits."
+          },
+          {
+            "title": "Informed tissue choice",
+            "detail": "You understand the donor origin and accept the remaining uncertainty."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Prior tissue reaction",
+            "detail": "Discuss previous graft reactions, immune conditions and relevant medicines."
+          },
+          {
+            "title": "Active acne or infection",
+            "detail": "Treat inflamed areas before considering matrix placement."
+          },
+          {
+            "title": "Persistent lumps",
+            "detail": "Have palpable material from earlier injections assessed first."
+          },
+          {
+            "title": "Preference to avoid donor tissue",
+            "detail": "Ask about synthetic or device-based options for the same concern."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consultation",
+          "title": "Define a comparison area",
+          "description": "Choose a patch of fine lines or visible pores to follow in consistent light."
+        },
+        {
+          "phase": "Placement day",
+          "title": "Expect temporary fullness",
+          "description": "The hydrated material and swelling can change the surface immediately."
+        },
+        {
+          "phase": "Early recovery",
+          "title": "Check entry sites",
+          "description": "Bruising and raised areas vary with the route. Contact the clinic if they worsen."
+        },
+        {
+          "phase": "After settling",
+          "title": "Compare texture",
+          "description": "Review the same area once residual swelling no longer obscures fine details."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Assess dermal support",
+          "description": "Distinguish surface creases from loss of fat or a tethered scar."
+        },
+        {
+          "title": "Discuss donor tissue",
+          "description": "Review processing, screening, immune risks and alternatives before consent."
+        },
+        {
+          "title": "Choose a route by region",
+          "description": "Balance focal accuracy against the number of punctures and likely visible recovery."
+        },
+        {
+          "title": "Review the treated field",
+          "description": "Check skin color, entry sites and any raised deposits before discharge."
+        }
+      ],
+      "specialistNote": "Dr. Kwon favors cannula placement for broad dermal support and focal passes for scars.",
+      "postCare": [
+        {
+          "title": "Leave deposits alone",
+          "guidance": "Avoid squeezing or massaging a raised area without instructions."
+        },
+        {
+          "title": "Protect entry sites",
+          "guidance": "Cleanse gently, pause irritating products and follow advice on sunscreen as the skin heals."
+        },
+        {
+          "title": "Track delayed reactions",
+          "guidance": "Report persistent firmness, increasing redness, warmth, swelling or fever promptly."
+        },
+        {
+          "title": "Get urgent help",
+          "guidance": "Seek emergency care for severe pain, skin blanching, vision changes or difficulty breathing."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Bruising, swelling, raised deposits, infection and inflammatory or immune reactions are possible. Decellularization does not remove every risk associated with donor tissue. Ask about donor screening and residual transmission risk.",
+        "limitationsNote": "A small split-face study of particulate hADM examined cheek roughness. Its findings cannot predict individual results, establish lasting volume replacement or determine which delivery technique is preferable.",
+        "sources": [
+          {
+            "label": "How BOMÉ Chooses a Re2O Delivery Technique",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Cannula preference and reasons to consider focal hand injection."
+          },
+          {
+            "label": "Re2O and Gouri for Different Facial Needs",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dermal density, human tissue origin and immune considerations."
+          },
+          {
+            "label": "Particulated hADM split-face study, PMID 41828422",
+            "publisher": "PubMed",
+            "context": "Comparison with HA in 20 adults with cheek roughness."
+          },
+          {
+            "label": "Tissue and Tissue Product Questions and Answers",
+            "publisher": "U.S. FDA",
+            "context": "General principles of donor screening and infectious risk, independent of Korean product status."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does Re2O contain living donor cells?",
+          "answer": "Re2O uses processed acellular dermal matrix. The material comes from donated human tissue even after cells are removed. If tissue origin matters to your decision, discuss it before choosing a technique."
+        },
+        {
+          "question": "Will Re2O fill a sunken midface?",
+          "answer": "The primary goal is dermal quality. A hollow caused by deeper volume loss requires a contour assessment. Early swelling after Re2O can temporarily disguise a depression."
+        },
+        {
+          "question": "Why might Dr. Kwon choose hand injection over a cannula?",
+          "answer": "A small group of pores or a discrete scar may warrant individual placement. For broad cheek coverage, she generally favors a cannula to limit entry points, visible bumps and bruising."
+        },
+        {
+          "question": "Can Re2O close pores permanently?",
+          "answer": "Pores are normal skin openings. Their visibility varies with oil production, scarring, lighting and surrounding support. The practical goal is a possible change in appearance under comparable conditions."
+        },
+        {
+          "question": "Is a firm spot after Re2O an immune reaction?",
+          "answer": "A raised deposit, local swelling, infection and inflammation can feel similar. Contact the clinic for examination if a spot persists, enlarges or becomes tender. A photograph alone cannot establish the cause."
+        }
+      ]
+    },
+    {
+      "slug": "re2o-fine",
+      "name": "Elravie Re2O Fine",
+      "shortTagline": "Micronized Dermal Matrix for Thin Peri-Orbital Skin",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, the first step in an under-eye consultation is to identify how much of the darkness comes from contour, thin skin, pigment or visible vessels.",
+      "editorialHeadline": "Re2O Fine for Eye Lines and Under-Eye Shadows in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Can Elravie Re2O Fine treat every type of dark circle?",
+        "answer": "No. Re2O Fine is a micronized human acellular dermal matrix with particles around 50 μm. Dr. Kwon considers it for fine lines and thin peri-orbital skin that may contribute to a structural shadow. Brown pigmentation, visible vessels and deeper volume loss each require a separate assessment.",
+        "quickFacts": [
+          {
+            "label": "Material",
+            "value": "Donor-derived human acellular dermal matrix (hADM)"
+          },
+          {
+            "label": "Particle size",
+            "value": "Approximately 50 μm"
+          },
+          {
+            "label": "Area",
+            "value": "Selected thin skin around the eyes"
+          },
+          {
+            "label": "Evidence",
+            "value": "Early clinic observations for fine lines"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after mapping the peri-orbital area",
+      "downtime": "Temporary swelling or bruising may be visible around the eyes",
+      "anesthesia": "Local comfort measures selected after eye-area examination",
+      "recommendedCycle": "Reassess eye lines and swelling before considering another session",
+      "overview": [
+        "If an under-eye circle fades in front-facing light but returns under a ceiling light, a change in contour may be casting a shadow. The observation is a useful clue. Pigment and visible vessels can coexist with a hollow.",
+        "The dermatologist checks the lid-to-cheek transition, fine lines at rest and any change when you smile. Morning puffiness, previous filler and eyelid surgery can alter the appearance of this small area and influence the decision to defer.",
+        "Re2O Fine is the finer donor-matrix preparation in the Re2O family. Dr. Kwon has described encouraging early observations in thin peri-orbital skin. A change in skin texture may leave a deeper tear trough or a vascular blue hue visible."
+      ],
+      "targetIndications": [
+        {
+          "title": "Fine resting lines",
+          "description": "Distinguish delicate creasing from folds that appear only when smiling."
+        },
+        {
+          "title": "Thin lower-lid skin",
+          "description": "Examine translucency and the tissue beneath it."
+        },
+        {
+          "title": "Structural shadows",
+          "description": "Assess how the lid-to-cheek contour affects light and shade."
+        },
+        {
+          "title": "Mixed dark circles",
+          "description": "Estimate which features would remain after a texture change."
+        }
+      ],
+      "mechanismTitle": "What 50 μm particle size means",
+      "mechanismSubtitle": "Particle size and the anatomy of the lower eyelid",
+      "mechanismDescription": "Micronization breaks processed donor matrix into fine particles. Re2O Fine uses particles of approximately 50 micrometers for delicate tissue. The measurement describes the material. Placement depth depends on individual anatomy, and smaller particles alone cannot establish safety or predict a change in under-eye color.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Fine preparation",
+          "targetLayer": "Selected peri-orbital tissue",
+          "spec": "Approximately 50 μm hADM",
+          "purpose": "Consider finer material for thin skin."
+        },
+        {
+          "label": "Line assessment",
+          "targetLayer": "Lower-lid surface",
+          "spec": "Resting and smiling views",
+          "purpose": "Identify fine creases that remain at rest."
+        },
+        {
+          "label": "Contour assessment",
+          "targetLayer": "Lid-to-cheek junction",
+          "spec": "Frontal and angled light",
+          "purpose": "Distinguish cast shadows from persistent discoloration."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "A finer matrix option",
+          "description": "The clinician can assess the delicate eye area separately from thicker cheek skin."
+        },
+        {
+          "title": "Cause-specific planning",
+          "description": "A pigment or vascular concern can be directed to its own evaluation."
+        },
+        {
+          "title": "A limited treatment field",
+          "description": "A decision about one fine crease need not include the entire lower eyelid."
+        }
+      ],
+      "comparison": {
+        "title": "Re2O Fine, original Re2O or Hilowave?",
+        "subtitle": "The lower eyelid and the cheek beneath it can contribute differently to the same shadow.",
+        "headers": [
+          "Question",
+          "Re2O Fine",
+          "Re2O",
+          "Hilowave"
+        ],
+        "rows": [
+          [
+            "What is placed?",
+            "Micronized hADM",
+            "Hydrated hADM",
+            "Soft HA gel"
+          ],
+          [
+            "Where is it considered?",
+            "Thin peri-orbital skin",
+            "Broader cheek areas",
+            "Shallow mid-cheek hollows"
+          ],
+          [
+            "What is assessed?",
+            "Fine eye lines",
+            "Dermal quality and pores",
+            "Soft contour support"
+          ],
+          [
+            "What could limit use?",
+            "Eyelid swelling",
+            "Donor tissue concerns",
+            "Existing fullness or edema"
+          ]
+        ],
+        "bottomLine": "A hollow in the upper cheek and a fine eyelid crease may need different approaches. None of these materials directly targets pigment or visible vessels."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Delicate creasing",
+            "detail": "Fine lines remain visible when the eye muscles are relaxed."
+          },
+          {
+            "title": "Thin skin with shadowing",
+            "detail": "Examination suggests skin quality is one part of the concern."
+          },
+          {
+            "title": "Realistic color goals",
+            "detail": "You understand that some brown or blue discoloration may persist."
+          },
+          {
+            "title": "Room for visible recovery",
+            "detail": "Your schedule allows for eye-area swelling and a review visit."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Recurrent eyelid edema",
+            "detail": "Investigate fluctuating bags or prolonged swelling after earlier procedures."
+          },
+          {
+            "title": "Active eye or skin symptoms",
+            "detail": "New redness, pain, discharge or an eyelid rash needs assessment first."
+          },
+          {
+            "title": "Previous surgery or filler",
+            "detail": "Review altered anatomy, residual material and any past complications."
+          },
+          {
+            "title": "Donor material concerns",
+            "detail": "Discuss previous immune reactions or a preference to avoid human tissue."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before treatment",
+          "title": "Separate color from contour",
+          "description": "Compare both eyes in similar light and note baseline asymmetry."
+        },
+        {
+          "phase": "Same day",
+          "title": "Check vision and comfort",
+          "description": "Report any change in vision immediately, even if brief."
+        },
+        {
+          "phase": "Early recovery",
+          "title": "Allow for visible swelling",
+          "description": "Bruising and fluid can temporarily deepen the appearance of dark circles."
+        },
+        {
+          "phase": "Once settled",
+          "title": "Review lines and color separately",
+          "description": "Repeat the original views before drawing conclusions about remaining darkness."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Take an eye-area history",
+          "description": "Review puffiness, irritation, surgery and prior injections."
+        },
+        {
+          "title": "Examine the lower lid",
+          "description": "Assess resting lines, vessels, pigment and the depth of the trough."
+        },
+        {
+          "title": "Decide whether to proceed",
+          "description": "Explain donor origin, eye-area risks and the limits of early observations."
+        },
+        {
+          "title": "Confirm the safety plan",
+          "description": "If treated, check the area and explain where to seek emergency care."
+        }
+      ],
+      "specialistNote": "Dr. Kwon separates thin lower-lid creasing from brown pigment or deeper tear troughs.",
+      "postCare": [
+        {
+          "title": "Avoid rubbing the eyelids",
+          "guidance": "Handle the area gently and leave any palpable material for clinical review."
+        },
+        {
+          "title": "Check before using eye products",
+          "guidance": "Ask when makeup, active eye creams and sunscreen can safely resume."
+        },
+        {
+          "title": "Monitor swelling",
+          "guidance": "Contact the clinic promptly if swelling increases, becomes one-sided or feels hot and tender."
+        },
+        {
+          "title": "Treat visual symptoms as an emergency",
+          "guidance": "Seek emergency care immediately for any vision change, severe eye pain or pale, mottled skin."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Visible bruising, prolonged swelling, irregularities, infection and immune reactions to donor material are possible. Injections near the eye carry a rare risk of vascular injury and vision loss.",
+        "limitationsNote": "BOMÉ’s early experience with Re2O Fine cannot establish durable correction of dark circles. Research on cheek texture or on the causes of discoloration does not demonstrate efficacy around the eye.",
+        "sources": [
+          {
+            "label": "Why BOMÉ Introduced Re2O and Re2O Fine",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon’s early experience with thin peri-orbital skin and fine lines."
+          },
+          {
+            "label": "Periorbital discoloration review, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Pigmented, vascular, structural and mixed causes of under-eye darkness."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "General vascular warning signs after facial injections. No product-specific frequency is inferred."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How can I tell whether my dark circles are structural?",
+          "answer": "Structural shadows often shift with the direction of light. Pigmentation and visible vessels often remain apparent in more than one position. A dermatologist examines contour and color together because mixed causes are common."
+        },
+        {
+          "question": "Is Re2O Fine a tear trough filler?",
+          "answer": "BOMÉ considers Fine for delicate skin and fine lines. A pronounced groove may reflect deeper anatomy or cheek support. The consultation should establish whether a change in skin texture would address what you see."
+        },
+        {
+          "question": "Does a 50 μm particle mean the injection is 50 μm deep?",
+          "answer": "No. The figure refers to the approximate size of the matrix particles. It gives no placement depth and cannot establish whether the tissue under your eye is suitable."
+        },
+        {
+          "question": "Can I have Re2O Fine if I wake up with puffy eyes?",
+          "answer": "Bring photographs from the morning and later in the day. Fluctuating swelling can alter the apparent depth of the trough. Your dermatologist may recommend evaluating the swelling before any injection."
+        },
+        {
+          "question": "Will a 3D photograph identify the cause of my dark circles?",
+          "answer": "Vectra H2 can record the external contour for comparison. It cannot establish which pigment or vessels account for a color change. That distinction requires clinical examination."
+        }
+      ]
+    },
+    {
+      "slug": "laetigen-eye",
+      "name": "Laetigen Eye",
+      "shortTagline": "Type I Atelocollagen (1 cc) for Thin Peri-Orbital Skin",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, thin lower-lid creasing is assessed separately from pigment and deep tear troughs. Laetigen Eye delivers 1.0 mL of purified Type I atelocollagen directly into selected delicate skin.",
+      "editorialHeadline": "Laetigen Eye Collagen Booster for Fine Under-Eye Lines in Gangnam, Seoul",
+      "directAnswer": {
+        "question": "What is Laetigen Eye and how much does it cost?",
+        "answer": "Laetigen Eye (1.0 mL / 1 cc) is a Korean MFDS-cleared Class 4 injectable Type I atelocollagen skin booster made by Dmed for thin skin around the eyes. Unlike collagen biostimulators that rely solely on delayed neocollagenesis, it supplies purified triple-helix collagen directly to the dermis. At BOMÉ, the standard international fee is KRW 250,000 per 1 cc (10% VAT included).",
+        "quickFacts": [
+          {
+            "label": "Active material",
+            "value": "Purified Type I atelocollagen (porcine-derived)"
+          },
+          {
+            "label": "Volume",
+            "value": "1.0 mL (1 cc) eye-specific syringe"
+          },
+          {
+            "label": "Published fee",
+            "value": "KRW 250,000 per 1 cc (10% VAT incl.)"
+          },
+          {
+            "label": "Regulatory status",
+            "value": "Korean MFDS Class 4 medical device"
+          }
+        ]
+      },
+      "sessionTime": "15–30 min after regional assessment",
+      "downtime": "Temporary redness, fine needle marks or mild bruising may occur",
+      "anesthesia": "Topical numbing cream chosen for peri-orbital comfort",
+      "recommendedCycle": "Typically reviewed at 4-week intervals before repeating",
+      "overview": [
+        "Fine lines beneath the lower eyelid behave differently from cheek volume loss or brown pigmentation. Stretching the skin gently and comparing front-facing and angled lighting helps Dr. Kwon separate thin dermal creasing from tear-trough shadows or visible vessels.",
+        "Laetigen Eye contains purified porcine Type I atelocollagen with the immunogenic telopeptide regions removed during processing. It is packaged in a 1.0 mL syringe tailored to narrow, delicate regions such as the lower eyelid or fine perioral creases, distinct from the standard 2.0 mL Laetigen syringe.",
+        "Because collagen replenishment targets dermal quality rather than melanin or fat pads, it cannot remove pigmented dark circles or prominent herniated eye bags. An examination confirms whether dermal supplementation alone matches your goal."
+      ],
+      "targetIndications": [
+        {
+          "title": "Fine under-eye creases",
+          "description": "Check for shallow resting lines where makeup tends to gather."
+        },
+        {
+          "title": "Thin lower-lid dermis",
+          "description": "Assess skin translucency and texture separately from deep hollows."
+        },
+        {
+          "title": "Perioral fine lines",
+          "description": "Consider a small 1 cc volume where delicate skin shows early creasing."
+        },
+        {
+          "title": "Direct collagen option",
+          "description": "Compare immediate Type I collagen placement against delayed biostimulators."
+        }
+      ],
+      "mechanismTitle": "Direct Type I collagen",
+      "mechanismSubtitle": "Why direct collagen differs from particle-based stimulation",
+      "mechanismDescription": "Skin dermis is composed largely of Type I collagen arranged in a triple-helix network. Dmed purifies porcine collagen and removes terminal telopeptides to lower immunogenicity while maintaining the triple-helix structure near neutral pH (around 7.2). Placed in small upper-dermal aliquots, it supplements existing matrix directly instead of waiting months for a particle-induced inflammatory response.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Laetigen Eye syringe",
+          "targetLayer": "Superficial to mid-dermis",
+          "spec": "1.0 mL (1 cc) pre-filled",
+          "purpose": "Small-volume placement calibrated for thin eye-area skin."
+        },
+        {
+          "label": "Telopeptide removal",
+          "targetLayer": "Biomaterial purification",
+          "spec": "Atelocollagen (Type I)",
+          "purpose": "Lower immune reactivity relative to unprocessed native collagen."
+        },
+        {
+          "label": "Neutral pH design",
+          "targetLayer": "Injection interface",
+          "spec": "pH ~7.2 physiological buffer",
+          "purpose": "Support comfortable delivery in delicate peri-orbital tissue."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Eye-specific 1 cc volume",
+          "description": "Sized for narrow lower-lid and perioral zones without opening a larger full-face syringe."
+        },
+        {
+          "title": "Direct collagen supply",
+          "description": "Places purified Type I collagen directly rather than relying on delayed polymer breakdown."
+        },
+        {
+          "title": "Low-stiffness feel",
+          "description": "Formulated for thin tissue where heavier cross-linked fillers risk visible lumps or tinting."
+        }
+      ],
+      "comparison": {
+        "title": "Laetigen Eye, Re2O Fine or Juvelook?",
+        "subtitle": "Source material, mechanism and eye-area behavior differ across dermal boosters.",
+        "headers": [
+          "Question",
+          "Laetigen Eye",
+          "Elravie Re2O Fine",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Type I atelocollagen (porcine)",
+            "Micronized human ADM (~50 μm)",
+            "Porous PDLLA + HA carrier"
+          ],
+          [
+            "Mechanism",
+            "Direct collagen replenishment",
+            "Donor dermal matrix scaffold",
+            "Gradual collagen stimulation"
+          ],
+          [
+            "Typical volume",
+            "1.0 mL (1 cc) eye syringe",
+            "Fine peri-orbital aliquot",
+            "Mapped dermal texture field"
+          ],
+          [
+            "Key discussion point",
+            "Porcine origin and allergy check",
+            "Human donor origin preference",
+            "Risk of delayed nodules"
+          ]
+        ],
+        "bottomLine": "Patients prioritizing direct collagen without polymer particles often compare Laetigen Eye with donor-derived Re2O Fine. A pronounced tear trough or prominent eye bag may call for a different clinical plan."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Shallow lower-lid lines",
+            "detail": "Fine creasing persists even when the face is relaxed."
+          },
+          {
+            "title": "Thin, fragile skin",
+            "detail": "You prefer a soft dermal supplement rather than a volumizing filler."
+          },
+          {
+            "title": "Staged comfort preference",
+            "detail": "You want to assess response after a single 1 cc session before planning more."
+          },
+          {
+            "title": "Schedule buffer",
+            "detail": "You can allow a few days for subtle swelling or small needle marks to settle."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Porcine allergy or preference",
+            "detail": "Disclose known allergies to porcine-derived products or religious and personal objections before treatment."
+          },
+          {
+            "title": "Active eye or lid inflammation",
+            "detail": "Defer injections during conjunctivitis, styes, eczema flares or skin infection."
+          },
+          {
+            "title": "Persistent morning puffiness",
+            "detail": "Evaluate fluctuating eyelid edema or prominent orbital fat before adding product."
+          },
+          {
+            "title": "Prior complications or fillers",
+            "detail": "Review past tear-trough filler, surgery or persistent bumps during consultation."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consultation",
+          "title": "Map texture vs. contour",
+          "description": "Compare resting and smiling lower-lid views under consistent light."
+        },
+        {
+          "phase": "Treatment day",
+          "title": "Metered 1 cc placement",
+          "description": "Topical numbing precedes small superficial deposits in selected zones."
+        },
+        {
+          "phase": "First 2 to 5 days",
+          "title": "Allow marks to settle",
+          "description": "Mild redness, pinpoint swelling or small bruises can briefly accentuate under-eye folds."
+        },
+        {
+          "phase": "Around 4 weeks",
+          "title": "Review dermal density",
+          "description": "Evaluate resting lines and elasticity before deciding whether another session is useful."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Screen source and allergies",
+          "description": "Confirm comfort with porcine Type I collagen, prior reactions and eye history."
+        },
+        {
+          "title": "Separate cause of darkness",
+          "description": "Assess fine lines, pigmentation, visible vessels and lid-cheek contour."
+        },
+        {
+          "title": "Deliver 1 cc conservatively",
+          "description": "Distribute small volumes evenly while monitoring tissue response and symmetry."
+        },
+        {
+          "title": "Confirm aftercare and warning signs",
+          "description": "Review gentle cleansing instructions and emergency visual warning signs."
+        }
+      ],
+      "specialistNote": "Dr. Kwon checks skin thickness, edema and porcine allergy history before placing 1 cc.",
+      "postCare": [
+        {
+          "title": "Avoid pressing the eye area",
+          "guidance": "Do not rub, massage or apply firm pressure to the lower lids after treatment."
+        },
+        {
+          "title": "Keep skincare gentle",
+          "guidance": "Use mild cleansing and confirm when eye makeup, retinoids and sunscreen can resume."
+        },
+        {
+          "title": "Pause intense heat briefly",
+          "guidance": "Ask when saunas, heavy exercise and alcohol are safe to restart."
+        },
+        {
+          "title": "Report visual or spreading symptoms",
+          "guidance": "Seek immediate emergency care for vision changes, severe eye pain or pale, mottled skin."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Temporary redness, swelling, bruising, itching or small bumps may appear at injection sites. Allergic reactions to porcine collagen and infection are possible. Injections near the orbit carry a rare risk of vascular injury and vision loss.",
+        "limitationsNote": "Direct collagen supplements soften fine surface creasing gradually and vary with skin thickness and baseline aging. Laetigen Eye does not remove herniated eye bags, dark pigment or deep skeletal hollows.",
+        "sources": [
+          {
+            "label": "Laetigen (Type I atelocollagen) product information",
+            "publisher": "Dmed",
+            "context": "Composition, triple-helix purification and MFDS Class 4 medical device classification."
+          },
+          {
+            "label": "Periorbital discoloration review, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Pigmented, vascular, structural and mixed causes of under-eye shadows."
+          },
+          {
+            "label": "Dermal Fillers (Soft Tissue Fillers)",
+            "publisher": "U.S. FDA",
+            "context": "General vascular warning signs applicable to peri-orbital injections."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How much is Laetigen Eye at BOMÉ for international patients?",
+          "answer": "The published international fee for Laetigen Eye is KRW 250,000 per 1 cc (1.0 mL syringe), including 10% VAT. Final treatment plans and any combined sessions are confirmed in writing after examination."
+        },
+        {
+          "question": "How is Laetigen Eye different from regular Laetigen?",
+          "answer": "Standard Laetigen comes in a 2.0 mL syringe for broader facial areas. Laetigen Eye is formulated and packaged in a 1.0 mL (1 cc) syringe intended for thin, delicate zones such as the lower eyelid and fine perioral lines."
+        },
+        {
+          "question": "Is Laetigen Eye vegan or human-derived?",
+          "answer": "No. Laetigen Eye contains purified porcine-derived Type I atelocollagen with telopeptides removed to reduce immune reactions. Patients who wish to avoid animal-derived products should disclose this during consultation."
+        },
+        {
+          "question": "Will Laetigen Eye erase dark circles or under-eye bags?",
+          "answer": "No. It targets thin skin texture and fine creasing. Brown pigmentation, blue vascular hue and protruding orbital fat pads require separate evaluation and cannot be corrected by collagen alone."
+        },
+        {
+          "question": "How many sessions are usually discussed?",
+          "answer": "Clinicians commonly review the area about 4 weeks after the first 1 cc session. A series of three visits is sometimes discussed for persistent creasing, but repeating depends on visible response and comfort."
+        }
+      ]
+    },
+    {
+      "slug": "emboless-rejuran",
+      "name": "Emboless Rejuran",
+      "shortTagline": "Regional Micro-Injection of Rejuran Polynucleotides",
+      "headlineSummary": "Dr. Kwon developed BOMÉ’s Emboless Rejuran technique for patients who postponed repeat PN treatment because the injections hurt or raised marks remained visible.",
+      "editorialHeadline": "Emboless Rejuran and Visible Injection Bumps in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "How does Emboless Rejuran aim to reduce visible bumps?",
+        "answer": "Emboless Rejuran is Dr. Kwon’s technique for distributing about 2 mL of polynucleotide (PN) across the face in small upper-dermal deposits. The PN comes from salmon DNA. A negative-pressure micro-injector allows regional adjustments to depth, pressure and speed. The aim is less discomfort and shorter-lived embossing. Temporary bumps and redness can still occur.",
+        "quickFacts": [
+          {
+            "label": "Product",
+            "value": "Rejuran polynucleotide (PN)"
+          },
+          {
+            "label": "Clinic protocol",
+            "value": "Approximately 2 mL across the face"
+          },
+          {
+            "label": "Delivery",
+            "value": "Negative-pressure micro-injector"
+          },
+          {
+            "label": "Regions assessed",
+            "value": "Forehead, cheeks, chin and eye area"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after selecting facial regions for treatment",
+      "downtime": "Temporary redness, small bumps or puncture marks can remain",
+      "anesthesia": "Local comfort measures chosen after reviewing sensitivity",
+      "recommendedCycle": "Review response and whether a 1–2 month interval is appropriate",
+      "overview": [
+        "“Embossing” describes small raised marks where injectable material sits beneath the surface. Dr. Kwon heard from patients who postponed a return visit because those marks had lasted two or three days after earlier injections. Others found the injections difficult to tolerate.",
+        "The Emboless name describes how BOMÉ delivers Rejuran. The dermatologist divides the planned amount among many small sites and reviews settings as skin thickness changes. An area that is irritated or particularly sensitive can be left out.",
+        "Recurring dryness, stinging or redness may prompt a discussion about barrier support. These symptoms can also reflect dermatitis or an irritating skincare routine. A diagnosis and a simpler home regimen may take priority over an injectable."
+      ],
+      "targetIndications": [
+        {
+          "title": "Recurring dryness",
+          "description": "Review tightness after cleansing and response to moisturizer."
+        },
+        {
+          "title": "Reactive skin",
+          "description": "Identify triggers for stinging and redness before considering PN."
+        },
+        {
+          "title": "Prolonged visible marks",
+          "description": "Discuss where previous raised deposits were most noticeable."
+        },
+        {
+          "title": "Injection discomfort",
+          "description": "Plan for sensitive regions and pauses during delivery."
+        }
+      ],
+      "mechanismTitle": "Regional PN micro-dosing",
+      "mechanismSubtitle": "Small upper-dermal deposits across areas of different thickness",
+      "mechanismDescription": "The injector uses negative pressure to bring the skin into contact with the tip. The clinician adjusts depth, pressure and speed to distribute small amounts of PN. A smaller deposit at each point may make individual bumps less conspicuous. The injection pattern and the biological effects of PN are separate questions.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Forehead",
+          "targetLayer": "Upper dermis",
+          "spec": "Local depth check",
+          "purpose": "Account for thinner skin over underlying bone."
+        },
+        {
+          "label": "Cheeks",
+          "targetLayer": "Upper dermis",
+          "spec": "Coverage and spacing",
+          "purpose": "Spread small deposits across a broader surface."
+        },
+        {
+          "label": "Chin",
+          "targetLayer": "Selected chin skin",
+          "spec": "Pressure and speed review",
+          "purpose": "Adjust to contour and contact at the tip."
+        },
+        {
+          "label": "Eye area",
+          "targetLayer": "Suitable peri-orbital skin",
+          "spec": "Separate regional assessment",
+          "purpose": "Adjust for delicate skin or omit an unsuitable area."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Smaller individual deposits",
+          "description": "Dividing the total amount aims to limit the height of visible bumps."
+        },
+        {
+          "title": "Regional control",
+          "description": "The clinician can change settings when moving from cheek to forehead."
+        },
+        {
+          "title": "Attention to tolerance",
+          "description": "Previous pain and visible recovery help shape the next visit."
+        }
+      ],
+      "comparison": {
+        "title": "Emboless Rejuran, hand injection or Hilowave ID?",
+        "subtitle": "Changing the delivery technique and changing the injected material answer different questions.",
+        "headers": [
+          "Feature",
+          "Emboless Rejuran",
+          "Hand-injected Rejuran",
+          "Hilowave ID"
+        ],
+        "rows": [
+          [
+            "Material",
+            "PN",
+            "PN",
+            "HA"
+          ],
+          [
+            "Delivery",
+            "Negative-pressure micro-injector",
+            "Individual needle placement",
+            "Calibrated injector"
+          ],
+          [
+            "Distribution",
+            "Many small metered deposits",
+            "Amount and spacing vary by hand",
+            "Diffuse upper-dermal deposits"
+          ],
+          [
+            "Priority",
+            "Tolerance and visible recovery",
+            "Site-by-site control",
+            "Superficial hydration"
+          ]
+        ],
+        "bottomLine": "If you tolerated PN but disliked the bumps, discuss the delivery method. If dryness is your main concern, compare the reason for choosing PN with the hydration goal of Hilowave ID."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Previous PN experience",
+            "detail": "You recall a benefit but found recovery difficult to schedule."
+          },
+          {
+            "title": "Visible embossing",
+            "detail": "Larger individual deposits were conspicuous after prior visits."
+          },
+          {
+            "title": "Stable dry skin",
+            "detail": "Your dermatologist has assessed ongoing dryness and excluded an active flare."
+          },
+          {
+            "title": "Regional sensitivity",
+            "detail": "You can identify areas where discomfort previously limited treatment."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Fish or product allergy",
+            "detail": "Discuss reactions to salmon, previous injectables or anesthetics before exposure."
+          },
+          {
+            "title": "Active flare or infection",
+            "detail": "Postpone punctures through broken, inflamed or infected skin."
+          },
+          {
+            "title": "Unexplained persistent bumps",
+            "detail": "Arrange examination of old deposits before another injection."
+          },
+          {
+            "title": "No time for visible marks",
+            "detail": "Reschedule if even brief redness or a small bruise would disrupt an event."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Before injection",
+          "title": "Review the last session",
+          "description": "Describe pain by region and how long any marks remained visible."
+        },
+        {
+          "phase": "During delivery",
+          "title": "Check comfort between regions",
+          "description": "Tell the clinician if suction or punctures become difficult to tolerate."
+        },
+        {
+          "phase": "Early recovery",
+          "title": "Observe the puncture pattern",
+          "description": "Small raised spots and redness may be visible even with metered delivery."
+        },
+        {
+          "phase": "At 1–2 months",
+          "title": "Discuss whether to repeat",
+          "description": "Compare dryness, tolerance and recovery with your earlier experience."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirm the formulation",
+          "description": "Review salmon origin, allergies and the rationale for PN."
+        },
+        {
+          "title": "Map regional thickness",
+          "description": "Assess the forehead, cheeks, chin and eye area individually."
+        },
+        {
+          "title": "Distribute the planned amount",
+          "description": "Adjust pressure, depth and speed across the selected upper-dermal sites."
+        },
+        {
+          "title": "Inspect the response",
+          "description": "Check redness and raised marks and agree on follow-up if any persist."
+        }
+      ],
+      "specialistNote": "Dr. Kwon tunes regional depth and suction to ease pain and shorten visible bumps.",
+      "postCare": [
+        {
+          "title": "Leave bumps undisturbed",
+          "guidance": "Avoid pressing or scratching individual deposits."
+        },
+        {
+          "title": "Simplify skincare",
+          "guidance": "Use gentle cleansing as directed and check when to resume exfoliants, makeup and sunscreen."
+        },
+        {
+          "title": "Document persistent marks",
+          "guidance": "Note when and where bumps remain. Contact the clinic for worsening pain, redness, warmth or drainage."
+        },
+        {
+          "title": "Recognize an urgent reaction",
+          "guidance": "Seek emergency care for trouble breathing, throat swelling, sudden vision changes or severe unusual pain."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Suction and multiple punctures can leave temporary redness, bruising, swelling and tenderness. Infection or a reaction to the product is possible. Discuss prior allergies and any prolonged reaction.",
+        "limitationsNote": "PN studies vary in technique and quality. Evidence about PN generally cannot establish that this clinic protocol reduces pain or recovery time compared with hand injection for every patient.",
+        "sources": [
+          {
+            "label": "How BOMÉ Reduces Visible Bumps After Rejuran",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Dr. Kwon’s rationale, regional settings and approximate full-face amount."
+          },
+          {
+            "label": "REJURAN HB Plus launch announcement in Singapore",
+            "publisher": "PharmaResearch",
+            "context": "Identifies the PN in original Rejuran and explains the salmon DNA source. HB Plus is a different formulation."
+          },
+          {
+            "label": "Polynucleotides in aesthetic medicine, PMID 39645667",
+            "publisher": "PubMed",
+            "context": "Systematic review of nine studies of low to moderate quality."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Does Emboless mean I will have no bumps?",
+          "answer": "No. The name refers to reducing visible embossing. A small deposit may still be raised, and a puncture can leave a red mark or bruise. Allow recovery time before photographs."
+        },
+        {
+          "question": "Is this the same as hand-injected Rejuran?",
+          "answer": "The underlying PN can be the same. Here a micro-injector divides the amount across many evenly spaced points. Hand placement can concentrate larger amounts at fewer points, depending on the technique."
+        },
+        {
+          "question": "Is the micro-injector needle-free or painless?",
+          "answer": "It still uses needles. Negative pressure helps position the skin, and you may feel suction, stinging or repeated pinpricks. Tell the clinician which areas were painful during previous treatments."
+        },
+        {
+          "question": "Is 2 mL used in each facial region?",
+          "answer": "Approximately 2 mL describes the total across the face in Dr. Kwon’s protocol. The clinician plans the distribution after examining skin thickness and deciding which regions to include."
+        },
+        {
+          "question": "Do I need to return every month for barrier support?",
+          "answer": "A one- to two-month interval is a discussion point. Review whether dryness or discomfort actually changed and whether you recovered comfortably. Persistent burning or redness deserves reassessment before another session."
+        }
+      ]
+    },
+    {
+      "slug": "juvelook",
+      "name": "Juvelook",
+      "shortTagline": "PDLLA Collagen Stimulation for Uneven Skin Texture",
+      "headlineSummary": "At BOMÉ Dermatologic Clinic, Dr. Kwon examines the shape, depth and mobility of acne scars before discussing Juvelook, gradual collagen remodeling and the possibility of delayed nodules.",
+      "editorialHeadline": "Juvelook for Atrophic Acne Scars and Visible Pores in Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "How does Juvelook treat scars and pores?",
+        "answer": "Juvelook combines porous poly-D,L-lactic acid (PDLLA) microparticles with a non-crosslinked hyaluronic acid carrier. The particles stimulate gradual formation of your own collagen. BOMÉ considers Juvelook for selected atrophic acne scars, prominent pores and fine lines. Scar shape and tethering influence the response, and delayed nodules are a possible complication.",
+        "quickFacts": [
+          {
+            "label": "Biostimulator",
+            "value": "Porous PDLLA microparticles"
+          },
+          {
+            "label": "Carrier",
+            "value": "Non-crosslinked hyaluronic acid (HA)"
+          },
+          {
+            "label": "Treatment goal",
+            "value": "Gradual change in dermal texture"
+          },
+          {
+            "label": "Follow-up",
+            "value": "Report new lumps even after initial healing"
+          }
+        ]
+      },
+      "sessionTime": "Confirmed after scar and texture mapping",
+      "downtime": "Injection marks, swelling or bruising may be visible",
+      "anesthesia": "Local comfort measures selected for the mapped sites",
+      "recommendedCycle": "Review recovery and gradual texture change before repeating",
+      "overview": [
+        "Acne can leave a flat red mark, a shallow depression or a narrow pit. Juvelook is considered for selected depressions where remodeling of the dermis may help. A flat color change and a scar held down by a fibrous band call for different plans.",
+        "Dr. Kwon examines how the surface changes when the skin moves or is gently stretched. She also checks the thickness around a scar and whether active acne is still creating new lesions. Controlling inflammation can be the first priority.",
+        "The standard Juvelook formulation discussed here focuses on texture. Juvelook Volume is a separate formulation considered for contour and volume support. Confirm the product name and the intended change before consent, especially if you have had a previous biostimulator."
+      ],
+      "targetIndications": [
+        {
+          "title": "Atrophic acne scars",
+          "description": "Map depressed scars and check for tethering."
+        },
+        {
+          "title": "Enlarged pores",
+          "description": "Distinguish visible follicle openings from small acne pits."
+        },
+        {
+          "title": "Fine resting lines",
+          "description": "Assess local dermal thickness where fine creases persist."
+        },
+        {
+          "title": "Uneven cheek texture",
+          "description": "Identify areas of shallow irregularity in angled light."
+        }
+      ],
+      "mechanismTitle": "Why collagen remodeling takes time",
+      "mechanismSubtitle": "The HA carrier and the tissue response to porous PDLLA",
+      "mechanismDescription": "Non-crosslinked HA carries the porous PDLLA particles through the selected tissue. As the body responds to the biodegradable particles, fibroblasts can deposit new collagen around them. Early fullness reflects the injected preparation and local swelling. The later surface change depends on healing and the underlying scar architecture.",
+      "depthOrTipSpecs": [
+        {
+          "label": "PDLLA particles",
+          "targetLayer": "Selected dermal targets",
+          "spec": "Porous poly-D,L-lactic acid",
+          "purpose": "Stimulate gradual formation of the patient’s own collagen."
+        },
+        {
+          "label": "HA carrier",
+          "targetLayer": "Mapped treatment field",
+          "spec": "Non-crosslinked HA",
+          "purpose": "Distribute the particles within the preparation."
+        },
+        {
+          "label": "Scar assessment",
+          "targetLayer": "Scar base and adjacent dermis",
+          "spec": "Depth and mobility by site",
+          "purpose": "Identify tethering and areas that need another approach."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Scar-by-scar planning",
+          "description": "A shallow depression can be considered separately from a neighboring deep pit."
+        },
+        {
+          "title": "A texture goal",
+          "description": "The plan can focus on surface irregularity while preserving the overall cheek contour."
+        },
+        {
+          "title": "Staged assessment",
+          "description": "Later photographs allow time to judge response before adding another procedure."
+        }
+      ],
+      "comparison": {
+        "title": "Juvelook, EXION Fractional RF or Re2O for cheek texture?",
+        "subtitle": "Scar mobility, skin thickness and your preferences about implanted material guide the choice.",
+        "headers": [
+          "Feature",
+          "Juvelook",
+          "EXION Fractional RF",
+          "Elravie Re2O"
+        ],
+        "rows": [
+          [
+            "Approach",
+            "PDLLA in an HA carrier",
+            "RF energy through microneedles",
+            "Donor-derived dermal matrix"
+          ],
+          [
+            "Clinical focus",
+            "Selected atrophic scars and fine lines",
+            "Pores or scars with laxity",
+            "Thin skin and fine creasing"
+          ],
+          [
+            "Planning variable",
+            "Scar architecture",
+            "Needle depth and energy",
+            "Matrix distribution"
+          ],
+          [
+            "Recovery concern",
+            "Bruising and delayed lumps",
+            "Possible micro-crusting for 7–14 days",
+            "Swelling or raised deposits"
+          ]
+        ],
+        "bottomLine": "A tethered scar may require separate treatment of the fibrous attachment. Discuss what each option could change before combining procedures."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Stable depressed scars",
+            "detail": "Active breakouts are controlled and the remaining depressions can be mapped."
+          },
+          {
+            "title": "Pores with uneven texture",
+            "detail": "Examination suggests a dermal contribution to visible openings."
+          },
+          {
+            "title": "Fine static creases",
+            "detail": "You want a gradual surface change with little emphasis on projection."
+          },
+          {
+            "title": "Longer follow-up",
+            "detail": "You can return to assess remodeling and report a late lump."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Inflammatory acne or infection",
+            "detail": "Address active lesions before placing particles in the area."
+          },
+          {
+            "title": "Prior nodules or abnormal scars",
+            "detail": "Review delayed reactions, keloids and earlier biostimulator use."
+          },
+          {
+            "title": "Deep pits or tethered scars",
+            "detail": "An injection alone may leave the main cause of the depression unchanged."
+          },
+          {
+            "title": "Immediate contour correction",
+            "detail": "Clarify whether volume loss or surface texture is the primary concern."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Baseline",
+          "title": "Record the scar pattern",
+          "description": "Use angled light to document depressions separately from red or brown marks."
+        },
+        {
+          "phase": "First days",
+          "title": "Expect a changing surface",
+          "description": "Swelling can briefly make scars appear shallower. Puncture marks or bruises may show."
+        },
+        {
+          "phase": "Following weeks",
+          "title": "Allow for remodeling",
+          "description": "Look for gradual changes as the early fullness fades. A visible response is variable."
+        },
+        {
+          "phase": "Later review",
+          "title": "Examine texture and firmness",
+          "description": "Compare matched views and check for new lumps before deciding on another session."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Classify the scars",
+          "description": "Check shape, depth, tethering and active inflammation."
+        },
+        {
+          "title": "Verify the formulation",
+          "description": "Discuss standard Juvelook and Juvelook Volume in relation to the intended goal."
+        },
+        {
+          "title": "Plan local placement",
+          "description": "Select suitable dermal areas according to thickness and prior treatments."
+        },
+        {
+          "title": "Arrange follow-up",
+          "description": "Explain how to report a late nodule and when to compare photographs."
+        }
+      ],
+      "specialistNote": "Dr. Kwon separates scar texture from contour loss before choosing a PDLLA plan.",
+      "postCare": [
+        {
+          "title": "Protect puncture sites",
+          "guidance": "Cleanse gently and ask when active products and sunscreen can resume."
+        },
+        {
+          "title": "Follow product-specific advice",
+          "guidance": "Avoid firm massage, squeezing or home heat devices unless the clinician directs otherwise."
+        },
+        {
+          "title": "Report late lumps",
+          "guidance": "Contact BOMÉ for any persistent or new firm spot. Increasing pain, warmth, redness or drainage needs prompt assessment."
+        },
+        {
+          "title": "Act on vascular symptoms",
+          "guidance": "Seek emergency care immediately for unusual severe pain, whitening or mottling of skin, or any vision change."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Injection marks, bruising, swelling and tenderness can occur. Infection, vascular injury and delayed inflammatory nodules are possible. A new lump deserves examination even if the skin initially healed well.",
+        "limitationsNote": "Small studies combining Juvelook with scar release cannot isolate the effect of PDLLA. A case report of nodules after PDLLA injection cannot estimate the risk for a particular formulation or site. Complete scar removal is unlikely.",
+        "sources": [
+          {
+            "label": "JUVELOOK product brochure",
+            "publisher": "VAIM Global",
+            "context": "PDLLA particle structure, HA carrier and distinction between Juvelook and Juvelook Volume."
+          },
+          {
+            "label": "Gas subcision with PDLLA for atrophic scars, PMID 42389218",
+            "publisher": "PubMed",
+            "context": "Five-patient pilot series with short follow-up and a combined intervention."
+          },
+          {
+            "label": "Nodular reaction after PDLLA injection, PMC11743236",
+            "publisher": "PubMed Central",
+            "context": "A tear trough case report illustrating a possible complication at a different treatment site."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "How does Juvelook differ from Juvelook Volume?",
+          "answer": "Standard Juvelook is discussed here for dermal texture, fine lines and selected scars. Juvelook Volume is considered when contour support is the goal. Confirm the exact formulation, treatment area and expected change with your clinician."
+        },
+        {
+          "question": "Can Juvelook release a tethered acne scar?",
+          "answer": "Collagen stimulation does not mechanically divide the fibrous band holding a scar down. If tethering is prominent, the dermatologist may discuss a separate approach to the attachment before judging the remaining depression."
+        },
+        {
+          "question": "When can I assess a change in pore or scar appearance?",
+          "answer": "Wait until early swelling has resolved, then compare photographs over the following weeks and at the agreed review. Match the lighting, angle and expression. Repeat timing depends on the concern and response."
+        },
+        {
+          "question": "What should I do if a firm lump appears weeks later?",
+          "answer": "Contact the treating clinic even if the lump is painless. Provide the product name, date and location. Do not squeeze it or try to dissolve it at home. Pain, redness, drainage or fever warrants prompt medical review."
+        },
+        {
+          "question": "Can I combine Juvelook with EXION for acne scars?",
+          "answer": "The answer depends on which scars need treatment, how the skin heals and which EXION applicator is proposed. Fractional RF can leave temporary crusting. Review recovery and the purpose of each step before scheduling both."
+        }
+      ]
+    }
+  ]
+}

@@ -1,3 +1,6 @@
+'use client';
+
+import { useI18n } from '@/i18n/I18nProvider';
 import type { TreatmentDevice } from '@/types/clinic';
 import DeepSeeViewport from './DeepSeeViewport';
 import { SCAN_DEPTH_MM } from './echogram';
@@ -16,34 +19,38 @@ type Props = {
 
 /** Console readout under the cross-section: the same depth, seen the way DeepSEE shows it. */
 export default function DeepSeeConsole({ layers, active, color, running, status }: Props) {
+  const { ui } = useI18n();
+  const cUi = ui.treatmentDetail.anatomy.console;
   const layer = layers[active];
   const depthMm = layer.depthMm ?? 0;
   const scan = !layer.transducer.startsWith('DS ');
   const readouts = [
-    { label: scan ? 'Imaging range' : 'Frequency', value: layer.frequencyLabel ?? layer.depthLabel },
+    { label: scan ? cUi.imagingRange : cUi.frequency, value: layer.frequencyLabel ?? layer.depthLabel },
     {
-      label: scan ? 'Energy' : 'Sample energy',
-      value: scan ? 'Imaging only' : [layer.sampleEnergy, layer.lineLengthMm && `${layer.lineLengthMm} mm`].filter(Boolean).join(' · '),
+      label: scan ? cUi.energy : cUi.sampleEnergy,
+      value: scan
+        ? cUi.imagingOnly
+        : [layer.sampleEnergy, layer.lineLengthMm && `${layer.lineLengthMm} mm`].filter(Boolean).join(' · '),
     },
   ];
 
   return (
     <div data-ui="deepsee-console" className="bg-ink p-4 text-label text-field-ink sm:p-5">
       <div className="flex items-center justify-between gap-4">
-        <span className="rounded-[2px] bg-[#C99A3B] px-2.5 py-1 font-semibold text-[#14110F]">DeepSEE™ Live View</span>
+        <span className="rounded-[2px] bg-[#C99A3B] px-2.5 py-1 font-semibold text-[#14110F]">{cUi.badge}</span>
         <span className="tabular text-field-muted">{status}</span>
       </div>
 
       <dl className="mt-4 grid grid-cols-2 gap-x-5 gap-y-3 sm:grid-cols-3">
         <div className="col-span-2 sm:col-span-1">
-          <dt className="text-field-muted">Transducer</dt>
+          <dt className="text-field-muted">{cUi.transducer}</dt>
           <dd className="mt-0.5 flex items-center gap-2 font-medium">
             <span aria-hidden className="flex gap-1">
               {[0, 1, 2].map((i) => (
                 <span key={i} className="block h-2 w-2 rounded-full transition-colors duration-500" style={{ backgroundColor: color }} />
               ))}
             </span>
-            {scan ? 'Diagnostic scan' : layer.transducer}
+            {scan ? cUi.diagnosticScan : layer.transducer}
           </dd>
         </div>
         {readouts.map((r) => (
@@ -54,7 +61,7 @@ export default function DeepSeeConsole({ layers, active, color, running, status 
         ))}
       </dl>
 
-      <div className="mt-4 flex gap-3">
+      <div className="mt-4 flex gap-3" dir="ltr">
         <div aria-hidden className="tabular relative w-7 shrink-0 text-right text-field-muted">
           {SCALE_TICKS.map((mm) => (
             <span
@@ -73,7 +80,6 @@ export default function DeepSeeConsole({ layers, active, color, running, status 
         </div>
       </div>
 
-      {/* Every note shares one cell, so the console keeps its height as the depth changes. */}
       <div className="mt-4 grid">
         {layers.map((l, i) => (
           <p key={l.id} className={`max-w-prose text-field-muted [grid-area:1/1] ${i === active ? '' : 'invisible'}`}>

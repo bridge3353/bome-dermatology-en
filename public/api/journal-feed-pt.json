@@ -1,0 +1,552 @@
+{
+  "manifest": {
+    "lastSyncedAt": "2026-12-28",
+    "pipelineVersion": "1.1.0",
+    "sourcesConfigured": [
+      {
+        "id": "naver",
+        "name": "Naver Blog",
+        "type": "naver-blog",
+        "endpoint": "https://rss.blog.naver.com/bomeskin.xml",
+        "status": "daily"
+      },
+      {
+        "id": "wordpress",
+        "name": "BOMÉ WordPress",
+        "type": "wordpress",
+        "endpoint": "https://bomeskin.co.kr/wp-json/wp/v2/posts",
+        "status": "manual"
+      },
+      {
+        "id": "inbox",
+        "name": "Korean Editorial Inbox",
+        "type": "local-inbox",
+        "endpoint": "content/ko-inbox/",
+        "status": "available"
+      }
+    ],
+    "syncCommand": "python scripts/sync_journal.py --check --export-public"
+  },
+  "articles": [
+    {
+      "slug": "facial-laxity-assessment",
+      "title": "O que altera o contorno do terço inferior do rosto?",
+      "koreanTitle": "하안면 윤곽을 바꾸는 요인",
+      "category": "medical-column",
+      "categoryLabel": "Artigos médicos",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A mesma alteração de contorno pode refletir flacidez cutânea, distribuição de volume ou estrutura anatómica subjacente.",
+      "heroImage": "/images/journal/journal-lower-face.jpg",
+      "heroVideo": "/video/journal/journal-lower-face.mp4",
+      "keyTakeaways": [
+        "Uma linha mandibular menos definida pode traduzir perda de retração cutânea, alteração na distribuição da gordura superficial ou a própria forma óssea da mandíbula. Examinar o rosto em vários ângulos e em movimento ajuda a distinguir estes fatores.",
+        "Os ultrassons focalizados e a radiofrequência monopolar distribuem a energia de maneira diferente. A discussão terapêutica começa pelo tecido-alvo e pelo grau de alteração que o equipamento pode realisticamente abordar.",
+        "Traga as datas e as localizações de preenchimentos, fios, cirurgias e tratamentos energéticos anteriores. Partilhar reações prévias ajuda a dermatologista a planear tanto o procedimento como o seguimento."
+      ],
+      "sections": [
+        {
+          "heading": "O que o exame médico procura",
+          "paragraphs": [
+            "Uma linha mandibular menos definida pode traduzir perda de retração cutânea, alteração na distribuição da gordura superficial ou a própria forma óssea da mandíbula. Examinar o rosto em vários ângulos e em movimento ajuda a distinguir estes fatores.",
+            "Uma fotografia tirada de baixo pode fazer o tecido sob o queixo parecer mais volumoso. Fotografias padronizadas fornecem à médica uma referência consistente para comparar alterações."
+          ]
+        },
+        {
+          "heading": "Como os achados orientam o tratamento",
+          "paragraphs": [
+            "Os ultrassons focalizados e a radiofrequência monopolar distribuem a energia de maneira diferente. A discussão terapêutica começa pelo tecido-alvo e pelo grau de alteração que o equipamento pode realisticamente abordar.",
+            "A médica pode adiar um tratamento energético quando a perda de volume ou outro fator estrutural explica a queixa. Pergunte a que achado específico se destina o procedimento proposto."
+          ]
+        },
+        {
+          "heading": "O que registar antes de decidir",
+          "paragraphs": [
+            "Traga as datas e as localizações de preenchimentos, fios, cirurgias e tratamentos energéticos anteriores. Partilhar reações prévias ajuda a dermatologista a planear tanto o procedimento como o seguimento.",
+            "Defina um momento de reavaliação que permita ao edema inicial assentar e garanta um intervalo significativo para comparação."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ],
+      "tags": [
+        "Artigos médicos",
+        "vectra-h2",
+        "ultherapy-prime",
+        "thermage-flx"
+      ]
+    },
+    {
+      "slug": "focused-ultrasound-depth",
+      "title": "Como a ecografia em tempo real orienta os ultrassons focalizados",
+      "koreanTitle": "영상으로 확인하는 집속초음파 치료 깊이",
+      "category": "device-science",
+      "categoryLabel": "Ciência dos dispositivos",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A profundidade focal nominal de um transdutor é apenas um dos parâmetros de um plano guiado pela anatomia local.",
+      "heroImage": "/images/journal/journal-ultrasound.jpg",
+      "heroVideo": "/video/journal/journal-ultrasound.mp4",
+      "keyTakeaways": [
+        "A profundidade de um transdutor descreve a distância entre a interface da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
+        "Uma fotografia 3D regista os contornos visíveis. A ecografia em tempo real mostra as estruturas sob a pele num ponto específico.",
+        "Informe a médica sobre implantes e procedimentos anteriores na zona a tratar ou nas proximidades. Descreva qualquer alteração prévia da sensibilidade e as áreas mais prioritárias para si."
+      ],
+      "sections": [
+        {
+          "heading": "A profundidade focal em contexto",
+          "paragraphs": [
+            "A profundidade de um transdutor descreve a distância entre a interface da pele e o foco do feixe em condições definidas. A espessura dos tecidos varia consoante a região facial e entre pacientes.",
+            "A ecografia ao vivo permite à médica visualizar os planos anatómicos relevantes e verificar o acoplamento do gel antes de emitir cada linha de energia."
+          ]
+        },
+        {
+          "heading": "Dois tipos distintos de imagem",
+          "paragraphs": [
+            "Uma fotografia 3D regista os contornos visíveis. A ecografia em tempo real mostra as estruturas sob a pele num ponto específico.",
+            "Uma consulta pode utilizar a fotografia como referência inicial e a ecografia durante o procedimento para orientar a aplicação selecionada."
+          ]
+        },
+        {
+          "heading": "O que conversar antes do tratamento",
+          "paragraphs": [
+            "Informe a médica sobre implantes e procedimentos anteriores na zona a tratar ou nas proximidades. Descreva qualquer alteração prévia da sensibilidade e as áreas mais prioritárias para si.",
+            "Pergunte de que forma o plano tem em conta as zonas mais finas, como será gerido o desconforto e quando deverá contactar a clínica perante qualquer alteração dos sintomas."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ultherapy-prime",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Ciência dos dispositivos",
+        "ultherapy-prime",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "pigment-and-redness",
+      "title": "Porque é que manchas castanhas e vermelhidão exigem avaliações distintas",
+      "koreanTitle": "색소와 홍조를 구별하는 진료",
+      "category": "device-science",
+      "categoryLabel": "Ciência dos dispositivos",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A cor visível à superfície pode refletir processos biológicos distintos, cada um com considerações terapêuticas próprias.",
+      "heroImage": "/images/journal/journal-pigment.jpg",
+      "heroVideo": "/video/journal/journal-pigment.mp4",
+      "keyTakeaways": [
+        "A pigmentação e a vermelhidão vascular podem sobrepor-se na mesma área. Algumas manchas castanhas associam-se à exposição solar, enquanto outras surgem após acne, irritação ou uma perturbação pigmentar.",
+        "Os filtros de luz de banda larga determinam que comprimentos de onda atingem a pele. A médica pondera o alvo pretendido face ao tom de base e a qualquer bronzeado recente.",
+        "Uma irritação ou bronzeado recentes podem alterar o plano. Traga a lista dos seus produtos cosméticos e indique quando surgiu a alteração de cor."
+      ],
+      "sections": [
+        {
+          "heading": "Começar pelo diagnóstico",
+          "paragraphs": [
+            "A pigmentação e a vermelhidão vascular podem sobrepor-se na mesma área. Algumas manchas castanhas associam-se à exposição solar, enquanto outras surgem após acne, irritação ou uma perturbação pigmentar.",
+            "Uma lesão nova, em modificação ou atípica deve ser avaliada medicamente antes de considerar qualquer tratamento estético com luz."
+          ]
+        },
+        {
+          "heading": "A luz interage com o pigmento e com o sangue",
+          "paragraphs": [
+            "Os filtros de luz de banda larga determinam que comprimentos de onda atingem a pele. A médica pondera o alvo pretendido face ao tom de base e a qualquer bronzeado recente.",
+            "A pigmentação de fundo compete pela absorção luminosa, pelo que a escolha do filtro por si só não determina se o procedimento é adequado."
+          ]
+        },
+        {
+          "heading": "Calendário e acompanhamento",
+          "paragraphs": [
+            "Uma irritação ou bronzeado recentes podem alterar o plano. Traga a lista dos seus produtos cosméticos e indique quando surgiu a alteração de cor.",
+            "Vigie qualquer novo escurecimento ou formação de bolhas e siga as instruções da clínica para comunicar alterações após a sessão."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "bbl-hero",
+        "vectra-h2"
+      ],
+      "tags": [
+        "Ciência dos dispositivos",
+        "bbl-hero",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "barrier-first-recovery",
+      "title": "Preparar a pele reativa antes de um procedimento",
+      "koreanTitle": "민감한 피부의 시술 전 장벽 관리",
+      "category": "barrier-recovery",
+      "categoryLabel": "Barreira cutânea e recuperação",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "Um historial de ardor, descamação ou vermelhidão ajuda a definir o momento mais seguro para realizar um procedimento.",
+      "heroImage": "/images/journal/journal-barrier.jpg",
+      "heroVideo": "/video/journal/journal-barrier.mp4",
+      "keyTakeaways": [
+        "Informe a médica sobre quando começaram os sintomas e se surgem após determinado produto, barbear, exposição solar ou um tratamento anterior.",
+        "Traga os nomes dos retinoides, ácidos esfoliantes e medicamentos prescritos que utiliza. O intervalo certo para suspender ou retomar depende tanto do produto como do procedimento.",
+        "Uma vermelhidão ligeira e transitória pode ser esperada após alguns cuidados. Dor crescente, vermelhidão em expansão, bolhas ou exsudado justificam contacto imediato com a clínica."
+      ],
+      "sections": [
+        {
+          "heading": "Descrever o padrão clínico",
+          "paragraphs": [
+            "Informe a médica sobre quando começaram os sintomas e se surgem após determinado produto, barbear, exposição solar ou um tratamento anterior.",
+            "Pele reativa é uma descrição com várias causas possíveis. Uma dermatologista pode avaliar a presença de dermatite, rosácea ou compromisso da barreira cutânea antes de definir o plano."
+          ]
+        },
+        {
+          "heading": "Rever a rotina de cuidados",
+          "paragraphs": [
+            "Traga os nomes dos retinoides, ácidos esfoliantes e medicamentos prescritos que utiliza. O intervalo certo para suspender ou retomar depende tanto do produto como do procedimento.",
+            "Uma rotina de recuperação simples ajuda a identificar qual o produto ou passo que provoca novo ardor. Confirme junto da clínica que produtos aplicar e quando."
+          ]
+        },
+        {
+          "heading": "Reconhecer alterações na recuperação",
+          "paragraphs": [
+            "Uma vermelhidão ligeira e transitória pode ser esperada após alguns cuidados. Dor crescente, vermelhidão em expansão, bolhas ou exsudado justificam contacto imediato com a clínica.",
+            "Um tratamento calmante complementar é uma decisão independente, tomada apenas após avaliação da pele e dos sintomas."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "ldm-med",
+        "astrodom-oxygen"
+      ],
+      "tags": [
+        "Barreira cutânea e recuperação",
+        "ldm-med",
+        "astrodom-oxygen"
+      ]
+    },
+    {
+      "slug": "prp-preparation",
+      "title": "O que contém um concentrado plaquetário",
+      "koreanTitle": "자가혈 혈소판 농축액의 구성",
+      "category": "medical-column",
+      "categoryLabel": "Artigos médicos",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/facility/",
+      "excerpt": "A preparação, a utilização proposta e a evidência clínica são componentes distintos numa consulta de PRP.",
+      "heroImage": "/images/journal/journal-prp.jpg",
+      "heroVideo": "/video/journal/journal-prp.mp4",
+      "keyTakeaways": [
+        "A centrifugação separa os componentes do sangue por densidade. A fração obtida contém plasma e plaquetas, e a sua composição depende do sistema de colheita e preparação.",
+        "Pergunte de que forma o concentrado será aplicado e que evidência científica sustenta essa utilização. Os resultados obtidos num tecido, sistema de preparação ou protocolo de injeção não se transferem automaticamente para outro.",
+        "Informe sobre medicação habitual, antecedentes hemorrágicos e reações prévias a colheitas de sangue ou injeções. Qualquer decisão sobre medicamentos prescritos compete ao médico assistente."
+      ],
+      "sections": [
+        {
+          "heading": "Do sangue total ao concentrado",
+          "paragraphs": [
+            "A centrifugação separa os componentes do sangue por densidade. A fração obtida contém plasma e plaquetas, e a sua composição depende do sistema de colheita e preparação.",
+            "As plaquetas transportam moléculas sinalizadoras. A simples presença dessas moléculas não garante um resultado clínico numa aplicação específica."
+          ]
+        },
+        {
+          "heading": "A evidência depende da aplicação",
+          "paragraphs": [
+            "Pergunte de que forma o concentrado será aplicado e que evidência científica sustenta essa utilização. Os resultados obtidos num tecido, sistema de preparação ou protocolo de injeção não se transferem automaticamente para outro.",
+            "O PRP utiliza uma fração do sangue do próprio paciente. As preparações com células estaminais têm uma composição diferente e exigem evidência e enquadramento regulamentar próprios."
+          ]
+        },
+        {
+          "heading": "Triagem clínica e recuperação",
+          "paragraphs": [
+            "Informe sobre medicação habitual, antecedentes hemorrágicos e reações prévias a colheitas de sangue ou injeções. Qualquer decisão sobre medicamentos prescritos compete ao médico assistente.",
+            "Pergunte que grau de edema ou equimose pode esperar, que sintomas exigem contacto e como será agendado o acompanhamento."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "zimmer-gps3",
+        "dermashine-pro"
+      ],
+      "tags": [
+        "Artigos médicos",
+        "zimmer-gps3",
+        "dermashine-pro"
+      ]
+    },
+    {
+      "slug": "first-visit-apgujeong",
+      "title": "Planear a sua primeira visita em Apgujeong",
+      "koreanTitle": "압구정 보메피부과 첫 방문 안내",
+      "category": "clinic-updates",
+      "categoryLabel": "Atualidades da clínica",
+      "publishedAt": "2026-12-14",
+      "syncedAt": "2026-12-14",
+      "readTime": "Leitura de 2 min",
+      "author": "Redação Clínica BOMÉ",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "clinical-desk",
+      "sourceLabel": "Redação Clínica BOMÉ · Artigo médico",
+      "sourceUrl": "https://bomeskin.co.kr/map/",
+      "excerpt": "Traga o seu historial de cosméticos e tratamentos e confirme o horário da receção antes de sair.",
+      "heroImage": "/images/clinic/entrance-signage.png",
+      "heroVideo": "/video/bome-hero.mp4",
+      "keyTakeaways": [
+        "A BOMÉ situa-se no quinto andar da A857 Tower, em 857 Nonhyeon-ro. A saída 4 da estação de Apgujeong dá acesso direto à clínica.",
+        "Enumere as preocupações que pretende abordar por ordem de prioridade. Traga os nomes dos medicamentos atuais, produtos de cuidados da pele e eventuais procedimentos estéticos anteriores.",
+        "A clínica encerra às 19:00 à segunda, quinta e sexta-feira, às 20:00 à terça-feira e às 15:00 ao sábado. A receção fecha 30 minutos antes do encerramento."
+      ],
+      "sections": [
+        {
+          "heading": "Como chegar à clínica",
+          "paragraphs": [
+            "A BOMÉ situa-se no quinto andar da A857 Tower, em 857 Nonhyeon-ro. A saída 4 da estação de Apgujeong dá acesso direto à clínica.",
+            "O serviço de estacionamento custa KRW 4,000 e é gratuito para pacientes que realizem um procedimento."
+          ]
+        },
+        {
+          "heading": "Preparação para a consulta",
+          "paragraphs": [
+            "Enumere as preocupações que pretende abordar por ordem de prioridade. Traga os nomes dos medicamentos atuais, produtos de cuidados da pele e eventuais procedimentos estéticos anteriores.",
+            "Indique as datas da sua viagem, compromissos sociais ou fotográficos e quanto tempo de recuperação pode disponibilizar."
+          ]
+        },
+        {
+          "heading": "Confirmar os horários da receção",
+          "paragraphs": [
+            "A clínica encerra às 19:00 à segunda, quinta e sexta-feira, às 20:00 à terça-feira e às 15:00 ao sábado. A receção fecha 30 minutos antes do encerramento.",
+            "A pausa para almoço nos dias úteis decorre das 13:00 às 14:00. A clínica está encerrada à quarta-feira, ao domingo e nos feriados."
+          ]
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "vectra-h2"
+      ],
+      "tags": [
+        "Atualidades da clínica",
+        "vectra-h2"
+      ]
+    },
+    {
+      "slug": "hydrafacial-md-vs-aqua-peel",
+      "title": "HydraFacial MD vs. Aqua Peel",
+      "koreanTitle": "피부과전문의가 푹 빠진 하이드라페이셜, 아쿠아필과 차이점은?",
+      "category": "doctor-column",
+      "categoryLabel": "Artigo da médica",
+      "publishedAt": "2026-12-24",
+      "syncedAt": "2026-12-28",
+      "readTime": "Leitura de 2 min",
+      "author": "Dra. Hyun-jung Kwon, M.D.",
+      "reviewedBy": "Dra. Hyun-jung Kwon, M.D.",
+      "sourceType": "naver-blog",
+      "sourceLabel": "Naver Blog · Edição Clínica em Português",
+      "sourceUrl": "https://blog.naver.com/PostView.naver?blogId=bomeskin&logNo=224529176335",
+      "naverLogNo": "224529176335",
+      "excerpt": "A Dra. Kwon apresenta o HydraFacial MD na BOMÉ e explica como as suas etapas personalizáveis se comparam ao Aqua Peel convencional.",
+      "heroImage": "/images/journal/hydra/hydra-cover-en.jpg",
+      "summaryHighlights": [
+        {
+          "label": "Conclusão principal",
+          "text": "O HydraFacial MD permite à clínica adaptar a limpeza, a esfoliação e os cuidados tópicos à sensibilidade cutânea."
+        },
+        {
+          "label": "Aqua Peel vs. HydraFacial",
+          "text": "Ambos limpam com soluções líquidas. A Dra. Kwon observou maior irritação com o Aqua Peel convencional em peles reativas."
+        },
+        {
+          "label": "Protocolo clínico",
+          "text": "Utilização de três etapas em conjunto com um procedimento compatível ou cinco etapas como cuidado autónomo."
+        }
+      ],
+      "keyTakeaways": [
+        "Desenvolvido nos Estados Unidos e reconhecido como precursor do Aqua Peel, o HydraFacial MD proporciona hidratação em vórtice e limpeza suave dos poros.",
+        "A Dra. Kwon introduziu o HydraFacial MD na BOMÉ para pacientes com pele reativa ou barreira sensibilizada que ainda assim necessitam de limpeza suave dos poros e luminosidade.",
+        "As sessões seguem uma sequência modular de três ou cinco etapas que inclui hidratação superficial, desobstrução dos poros, peeling opcional, proteção antioxidante e boosters personalizados.",
+        "Quando associado a outro procedimento, as etapas 1 e 2 preparam a pele antes do tratamento e a etapa 4 ajuda a acalmar a vermelhidão após a sessão.",
+        "As sessões autónomas de cinco etapas não exigem tempo de recuperação programado, recomendando a Dra. Kwon cinco a seis visitas acompanhando o ciclo de renovação cutânea."
+      ],
+      "sections": [
+        {
+          "heading": "O que é o HydraFacial MD e em que se distingue do Aqua Peel?",
+          "paragraphs": [
+            "O HydraFacial foi desenvolvido nos Estados Unidos há mais de 30 anos e é amplamente considerado o precursor do Aqua Peel convencional na Coreia. Embora ambos utilizem soluções para amolecer o sebo e os resíduos à superfície, o Aqua Peel convencional pode deixar a pele sensível ou com a barreira comprometida mais ruborizada ou com sensação de ardor, o que levou a Dra. Kwon a comparar em pormenor o fluxo de fluidos e a estrutura do protocolo."
+          ],
+          "comparisonTable": {
+            "caption": "HydraFacial MD vs. Aqua Peel convencional",
+            "headers": [
+              "Aspeto clínico",
+              "HydraFacial MD",
+              "Aqua Peel convencional"
+            ],
+            "rows": [
+              [
+                "Foco do cuidado",
+                "Limpeza associada a hidratação, antioxidantes e boosters personalizados",
+                "Centrado sobretudo na remoção de sebo e impurezas superficiais"
+              ],
+              [
+                "Método de aplicação",
+                "Limpeza em espiral Vortex-Fusion patenteada e infusão tópica",
+                "Esfoliação assistida por solução e sucção dos poros"
+              ],
+              [
+                "Pele sensível",
+                "Calibração passo a passo dos boosters conforme o estado da barreira",
+                "A Dra. Kwon observou rubor e irritação em algumas peles reativas"
+              ]
+            ]
+          },
+          "image": {
+            "alt": "Comparação em grande plano entre uma ponteira convencional de Aqua Peel e uma ponteira azul de HydraFacial MD com tabela comparativa.",
+            "caption": "Comparação de ponteira e método de aplicação entre Aqua Peel e HydraFacial MD."
+          }
+        },
+        {
+          "heading": "Porque introduziu a BOMÉ o HydraFacial MD?",
+          "paragraphs": [
+            "Cada vez mais pacientes apresentam pele que ruboriza com facilidade e procuram cuidados com mínima ou nenhuma recuperação. Apesar de acompanhar esta plataforma há anos, o custo elevado do equipamento, dos boosters e das ponteiras descartáveis — aliado ao trabalho manual minucioso exigido — manteve a Dra. Kwon prudente até testar alternativas locais e confirmar uma clara diferença na suavidade e no acabamento."
+          ],
+          "image": {
+            "alt": "Torre HydraFacial MD exposta sobre um plinto de pedra calcária na BOMÉ.",
+            "caption": "O sistema HydraFacial MD introduzido na BOMÉ Apgujeong."
+          }
+        },
+        {
+          "heading": "Como se estruturam as sessões personalizáveis de três e cinco etapas?",
+          "paragraphs": [
+            "A sessão ajusta-se entre três e cinco etapas consoante o estado da pele. A etapa 1 hidrata a superfície para uma preparação suave; a etapa 2 limpa o sebo dos poros e alisa a textura; a etapa opcional 3 aplica um peeling delicado para soltar células mortas; a etapa 4 infunde solução antioxidante para apoiar a recuperação; e a etapa opcional 5 conclui com boosters específicos para luminosidade, firmeza, viço ou hidratação."
+          ],
+          "image": {
+            "alt": "Cinco ponteiras Vortex HydraFacial acima de um diagrama das etapas 1 a 5 com indicação opcional nas etapas 3 e 5.",
+            "caption": "Cinco ponteiras Vortex e o fluxo de tratamento personalizável das etapas 1 a 5."
+          }
+        },
+        {
+          "heading": "Resposta observada no tom e na textura da pele após cuidados autónomos",
+          "paragraphs": [
+            "Nos protocolos completos de cinco etapas, a desobstrução superficial aliada à saturação da camada córnea com humectantes e antioxidantes favorece uma superfície mais calma, uniforme e luminosa nas bochechas e no terço médio do rosto."
+          ],
+          "images": [
+            {
+              "alt": "Antes e depois em grande plano da região malar e pálpebra inferior após cuidado HydraFacial.",
+              "caption": "Referência de textura malar e periocular (caso clínico do fabricante HydraFacial)."
+            },
+            {
+              "alt": "Vista facial completa antes e depois evidenciando maior clareza e suavidade da tez após cuidado HydraFacial.",
+              "caption": "Referência de hidratação e luminosidade facial global (caso clínico do fabricante HydraFacial)."
+            }
+          ]
+        },
+        {
+          "heading": "Como se combina a sequência de três etapas com outros procedimentos?",
+          "paragraphs": [
+            "Ao associar o HydraFacial MD a dispositivos de energia ou injetáveis, a BOMÉ divide o protocolo em fases pré e pós-procedimento: as etapas 1 e 2 limpam os poros e preparam a superfície antes do tratamento principal, enquanto a etapa 4 se segue ao procedimento para acalmar a vermelhidão e fornecer antioxidantes, omitindo a esfoliação."
+          ],
+          "comparisonTable": {
+            "caption": "Associação pré/pós em 3 etapas vs. Recuperação completa autónoma em 5 etapas",
+            "headers": [
+              "Fase",
+              "Associação pré/pós em 3 etapas",
+              "Cuidado autónomo em 5 etapas"
+            ],
+            "rows": [
+              [
+                "Início",
+                "Hidratação e extração suave antes de um procedimento compatível",
+                "Hidratação e extração suave"
+              ],
+              [
+                "Esfoliação",
+                "Omitida",
+                "Peeling sensível, quando indicado"
+              ],
+              [
+                "Finalização",
+                "Solução antioxidante após o procedimento, quando indicado",
+                "Solução antioxidante e booster individualizado"
+              ]
+            ]
+          },
+          "images": [
+            {
+              "alt": "Vista lateral do nariz antes e depois mostrando redução da descamação superficial e poros mais limpos.",
+              "caption": "Referência de limpeza da asa nasal (caso clínico do fabricante HydraFacial)."
+            },
+            {
+              "alt": "Fotografias macro emparelhadas da ponta nasal e dos poros malares antes e depois do cuidado HydraFacial.",
+              "caption": "Referência de comedões e congestão dos poros (caso clínico do fabricante HydraFacial)."
+            }
+          ]
+        },
+        {
+          "heading": "Quando escolher o cuidado de cinco etapas e qual a periodicidade",
+          "paragraphs": [
+            "Se não pode dispor de qualquer tempo de recuperação ou não vai associar outro equipamento, o protocolo completo de cinco etapas proporciona textura mais lisa, maior luminosidade e uma aplicação de maquilhagem visivelmente mais uniforme de imediato. Repetir as sessões cinco a seis vezes ao longo do ciclo natural de renovação cutânea ajuda a reforçar a barreira da pele para um viço natural sustentado."
+          ],
+          "image": {
+            "alt": "Retrato ilustrativo de uma barreira cutânea mais saudável e cuidados de luminosidade natural.",
+            "caption": "Manutenção da luminosidade natural através de intervalos que respeitam a barreira cutânea."
+          }
+        }
+      ],
+      "faqs": [
+        {
+          "question": "A pele sensível pode ser avaliada para HydraFacial?",
+          "answer": "Sim. A dermatologista avalia a irritação ativa e decide se deve ajustar, omitir ou adiar a esfoliação."
+        },
+        {
+          "question": "Quais são as três etapas?",
+          "answer": "Hidratação superficial, limpeza suave dos poros e aplicação de antioxidantes."
+        },
+        {
+          "question": "O que acrescenta uma sessão autónoma?",
+          "answer": "Um peeling para pele sensível e um booster tópico individualizado."
+        },
+        {
+          "question": "Terei de tirar dias de descanso?",
+          "answer": "O cuidado autónomo geralmente não implica tempo de recuperação programado. Pode ocorrer vermelhidão ou sensibilidade passageira, e qualquer procedimento associado terá a sua própria recuperação."
+        }
+      ],
+      "relatedTreatmentSlugs": [
+        "hydrafacial",
+        "bbl-hero",
+        "ldm-med"
+      ],
+      "tags": [
+        "Artigo da médica",
+        "hydrafacial"
+      ]
+    }
+  ]
+}

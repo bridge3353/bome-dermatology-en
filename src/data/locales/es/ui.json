@@ -1,0 +1,669 @@
+{
+  "brand": {
+    "name": "Clínica Dermatológica BOMÉ",
+    "shortName": "Clínica de la Piel BOMÉ",
+    "homeAria": "Clínica Dermatológica BOMÉ, inicio",
+    "badgeAlt": "Sello oficial de acreditación de especialista en dermatología",
+    "badgeTitle": "피부과 전문의 · Especialista certificado en dermatología",
+    "badgeAria": "Acreditación de especialista en dermatología de la Asociación de Dermatólogos de Corea"
+  },
+  "metadata": {
+    "defaultTitle": "Clínica Dermatológica BOMÉ | Dermatología especializada en Apgujeong, Gangnam, Seúl",
+    "titleTemplate": "%s | Clínica Dermatológica BOMÉ, Seúl",
+    "defaultDescription": "Clínica Dermatológica BOMÉ en Apgujeong, Gangnam, Seúl, dirigida por dos dermatólogas certificadas, la Dra. Hyun-jung Kwon y la Dra. Soo-yi Choi. Diagnóstico previo al lifting, la mejora de la calidad cutánea y los cuidados regenerativos con {count} sistemas médicos y bioestimuladores cutáneos.",
+    "aboutTitle": "La clínica y el método B.O.M.E",
+    "aboutDescription": "Clínica Dermatológica BOMÉ en Apgujeong, Gangnam, Seúl. El diagnóstico guía nuestra práctica, basada en el equilibrio, la optimización, la atención y la elegancia.",
+    "dermatologistTitle": "Dermatólogo certificado en Corea | 11 años de formación y verificación",
+    "dermatologistDescription": "Conozca la formación de un dermatólogo certificado en Corea (피부과전문의), que incluye 11 años de estudios de medicina, internado y residencia, las diferencias con un médico general y cómo verificar la acreditación oficial de la AKD.",
+    "specialistTitle": "Nuestras dermatólogas, la Dra. Hyun-jung Kwon y la Dra. Soo-yi Choi",
+    "specialistDescription": "Dos dermatólogas certificadas, la Dra. Hyun-jung Kwon y la Dra. Soo-yi Choi, miembros de sociedades coreanas de dermatología y láser, dirigen la Clínica Dermatológica BOMÉ en Apgujeong, Seúl.",
+    "treatmentsTitle": "Tratamientos, dispositivos médicos y bioestimuladores cutáneos",
+    "treatmentsDescription": "La Clínica Dermatológica BOMÉ de Seúl dispone de {count} sistemas médicos y bioestimuladores cutáneos para lifting y contorno, calidad y tono de la piel, regeneración, diagnóstico y recuperación. Una de nuestras dos dermatólogas certificadas ajusta cada tratamiento.",
+    "pricingTitle": "Tarifas internacionales en KRW con IVA del 10% incluido",
+    "pricingDescription": "Tarifas internacionales de la Clínica Dermatológica BOMÉ en Gangnam, Seúl. Consulte {count} precios en KRW con IVA del 10% incluido para Ultherapy PRIME, Thermage FLX, BBL HERO, EMFACE, Laetigen Eye, Rejuran, Juvelook, bótox, rellenos y cuidados dermatológicos.",
+    "journalTitle": "Revista de dermatología desde Seúl",
+    "journalDescription": "Artículos médicos, tecnología, cuidados de la barrera cutánea y novedades de la Clínica Dermatológica BOMÉ, traducidos del coreano y revisados por nuestras dermatólogas certificadas.",
+    "visitTitle": "Visita, horarios, acceso desde la salida 4 de Apgujeong y citas",
+    "visitDescription": "Horarios, acceso desde la salida 4 de la estación de Apgujeong, aparcamiento y citas en la Clínica Dermatológica BOMÉ de Seúl por KakaoTalk, Naver, teléfono o consulta en línea."
+  },
+  "nav": {
+    "skipToContent": "Ir al contenido",
+    "primaryAria": "Principal",
+    "mobileAria": "Móvil",
+    "home": "Inicio",
+    "about": "Clínica",
+    "dermatologist": "Certificación",
+    "specialist": "Dermatólogas",
+    "treatments": "Tratamientos",
+    "pricing": "Tarifas",
+    "journal": "Revista",
+    "visit": "Visita",
+    "bookCta": "Pedir cita",
+    "menuOpen": "Menú",
+    "menuClose": "Cerrar",
+    "showAllTreatments": "Mostrar todos los tratamientos",
+    "hideTreatments": "Ocultar la lista de tratamientos",
+    "signatureProtocols": "Protocolos exclusivos de BOMÉ",
+    "medicalCare": "Dermatología médica y cuidados cutáneos",
+    "viewAllTreatments": "Ver los {count} tratamientos",
+    "viewFees": "Consultar tarifas internacionales",
+    "signatureAnchorLabel": "Protocolos exclusivos",
+    "internationalFeesShort": "Tarifas internacionales",
+    "languageLabel": "Idioma",
+    "switchLanguageAria": "Cambiar el idioma del sitio",
+    "newNote": "Nuevo",
+    "newlyIntroduced": "Recién incorporado",
+    "careLabels": {
+      "co2-laser": "Láser de CO2",
+      "botox": "Bótox",
+      "inflammation-care": "Tratamiento localizado del acné y la inflamación",
+      "hydrafacial": "HydraFacial MD",
+      "medical-skincare": "Cuidado médico de la barrera cutánea"
+    }
+  },
+  "categories": {
+    "all": "Todos",
+    "Lifting & Contour": "Lifting y contorno",
+    "Skin Quality & Tone": "Calidad y tono de la piel",
+    "Regenerative & Stem Cell": "Regeneración y células madre",
+    "Diagnostics & Recovery": "Diagnóstico y recuperación"
+  },
+  "modalities": {
+    "Medical Device": "Dispositivo médico",
+    "Skin Booster": "Bioestimulador cutáneo",
+    "Medical Skincare": "Cuidados dermatológicos"
+  },
+  "footer": {
+    "ariaLabel": "Pie de página",
+    "links": {
+      "about": "La clínica",
+      "dermatologist": "Importancia de la certificación",
+      "specialist": "Nuestras dermatólogas",
+      "treatments": "Tratamientos y dispositivos",
+      "pricing": "Tarifas internacionales",
+      "journal": "Revista",
+      "visit": "Visita y horarios"
+    },
+    "kakaoConcierge": "Atención por KakaoTalk",
+    "naverReservation": "Reservas en Naver",
+    "koreanWebsite": "Sitio en coreano",
+    "copyrightNotice": "Registro mercantil {businessNumber}. La indicación, los resultados y la recuperación varían según el paciente y se valoran tras el diagnóstico presencial."
+  },
+  "home": {
+    "hero": {
+      "posterAlt": "Recepción de BOMÉ en Apgujeong con mostrador curvo de porcelana bajo el relieve de yeso con alas y el emblema BO/ME",
+      "placeLabel": "Apgujeong, salida 4 · Seúl",
+      "specialistPrefix": "Dos dermatólogas certificadas",
+      "specialistFallback": "Dermatólogos certificados",
+      "topPrefix": "Volver arriba",
+      "chaptersAria": "Secciones de inicio",
+      "chapters": {
+        "philosophy": "Filosofía",
+        "optics": "Óptica",
+        "devices": "Dispositivos",
+        "journal": "Revista"
+      },
+      "headline": "Dermatología de precisión para preservar la salud natural de la piel con los años",
+      "lead": "Cada plan comienza con el diagnóstico de una de nuestras dos dermatólogas certificadas, la Dra. Hyun-jung Kwon o la Dra. Soo-yi Choi. Después se elige el tratamiento según la profundidad a la que debe actuar.",
+      "exploreTreatments": "Explorar {count} tratamientos",
+      "receptionCaption": "Recepción de BOMÉ Apgujeong",
+      "playFilm": "Reproducir vídeo",
+      "pauseFilm": "Pausar vídeo"
+    },
+    "philosophy": {
+      "title": "Cuatro palabras que orientan cada plan",
+      "reliefAlt": "Alas esculpidas en yeso que enmarcan el emblema de BOMÉ",
+      "reliefCaption": "Relieve de yeso en la pared de recepción"
+    },
+    "optics": {
+      "title": "Cuatro profundidades, un diagnóstico",
+      "intro": "Desde el mapa 3D de la superficie hasta el músculo subyacente, cada sistema trabaja a la profundidad para la que se diseñó. Seleccione una profundidad o siga desplazándose.",
+      "targetDepthPrefix": "Profundidad objetivo:",
+      "withPrefix": "con",
+      "mobileSwitchAria": "Seleccionar la profundidad de la vista óptica",
+      "beats": [
+        {
+          "id": "mapping",
+          "title": "Mapeo diagnóstico 3D",
+          "depth": "0.05 mm",
+          "layer": "Geometría superficial, melanina y mapa vascular",
+          "body": "Antes de elegir una fuente de energía, la fotografía 3D estandarizada registra el contorno, la pigmentación y el enrojecimiento para comparar todas las sesiones con la misma referencia.",
+          "imageAlt": "Ilustración anatómica en relieve del contorno facial 3D y las líneas del mapa topográfico"
+        },
+        {
+          "id": "lift",
+          "title": "Lifting estructural a distintas profundidades",
+          "depth": "1.5–4.5 mm",
+          "layer": "Desde la dermis hasta el SMAS",
+          "body": "La ecografía en tiempo real guía la aplicación de puntos focales a 1.5, 3.0 y 4.5 mm, mientras la radiofrecuencia monopolar calienta la dermis de manera uniforme en todo el rostro.",
+          "imageAlt": "Corte transversal de la piel con epidermis, red de colágeno dérmico y fascia del SMAS"
+        },
+        {
+          "id": "muscle",
+          "title": "Estructura muscular y ondas acústicas",
+          "depth": "Músculo y fascia",
+          "layer": "Musculatura facial y tejido conjuntivo",
+          "body": "Estimulación muscular sin agujas sincronizada con radiofrecuencia y combinada con ondas de choque acústicas para trabajar el contorno más allá de la superficie.",
+          "imageAlt": "Ilustración anatómica de la mejilla y la mandíbula con músculos faciales subyacentes y vectores de elevación"
+        },
+        {
+          "id": "revival",
+          "title": "Restauración de la barrera y recuperación celular",
+          "depth": "Recuperación celular",
+          "layer": "Barrera, tono y regeneración",
+          "body": "Luz de banda ancha para el tono, concentrado autólogo preparado con el sistema GPS III y ultrasonidos calmantes tras los tratamientos profundos.",
+          "imageAlt": "Detalle de células intactas de la barrera cutánea sobre suaves ondas de ultrasonido"
+        }
+      ]
+    },
+    "depthExplorer": {
+      "title": "Descubra a qué profundidad actúa cada dispositivo",
+      "intro": "Elija una capa del rostro para consultar el fundamento clínico y los dispositivos de BOMÉ ajustados a esa profundidad.",
+      "tablistAria": "Profundidad de los tejidos faciales",
+      "bands": {
+        "epidermis": "Epidermis",
+        "dermis": "Dermis",
+        "smas": "Grasa y SMAS",
+        "muscle": "Músculo"
+      },
+      "scaleCaption": "Profundidades faciales habituales. La escala varía según el rostro.",
+      "targetDepthPrefix": "Profundidad objetivo:",
+      "countLabel": "{count} tratamientos planificados para esta profundidad",
+      "mappingFacts": [
+        {
+          "label": "Geometría de la superficie",
+          "value": "Registra la proyección de las mejillas, la inclinación mandibular y la asimetría entre ambos lados."
+        },
+        {
+          "label": "Vista pigmentaria y vascular",
+          "value": "Distingue la profundidad de la melanina del enrojecimiento difuso antes de elegir los filtros de luz."
+        },
+        {
+          "label": "Seguimiento en serie",
+          "value": "El registro estandarizado de la postura permite comparar la recuperación entre visitas."
+        }
+      ]
+    },
+    "specialist": {
+      "twoDoctors": "Dos",
+      "headlineSuffix": "especialistas, un mismo criterio",
+      "portraitAlt": "Retrato de {name}, {credentials}",
+      "signatureAlt": "Firma de {name}",
+      "societyCountLine": "Miembro de {count} sociedades dermatológicas coreanas",
+      "meetLink": "Conozca a ambas dermatólogas, sus trayectorias, sociedades y criterios de consulta",
+      "boardLink": "Por qué importan los 11 años de formación para obtener la certificación"
+    },
+    "devices": {
+      "title": "{count} sistemas y bioestimuladores cutáneos, un diagnóstico",
+      "intro": "Dispositivos médicos, bioestimuladores inyectables y cuidados dermatológicos elegidos según la profundidad de acción. Seleccione un tratamiento para ver sus parámetros, protocolo y cuidados posteriores.",
+      "directoryLink": "Directorio completo de tratamientos",
+      "filterAria": "Filtrar tratamientos por categoría",
+      "showingCount": "Se muestran {count} tratamientos",
+      "showingSingular": "Se muestra 1 tratamiento",
+      "viewProtocol": "Ver protocolo"
+    },
+    "protocols": {
+      "title": "Protocolos exclusivos combinados por profundidad",
+      "intro": "Rara vez basta un solo dispositivo. En cada protocolo, una dermatóloga certificada organiza en una misma visita la secuencia de tratamientos en capas complementarias.",
+      "focusLabel": "Objetivo",
+      "visitLabel": "Visita",
+      "downtimeLabel": "Tiempo de recuperación",
+      "consideredForPrefix": "Se valora para "
+    },
+    "gallery": {
+      "homeTitle": "Apgujeong entre yeso y luz",
+      "homeIntro": "Tonos de piedra caliza, rótulos de bronce y un relieve alado con el emblema BO/ME. Las salas invitan a disfrutar de una visita sin prisas.",
+      "aboutTitle": "Espacios para una visita sin prisas"
+    },
+    "journalPreview": {
+      "title": "Desde la consulta en Corea",
+      "introBefore": "Artículos de nuestras dermatólogas, publicados originalmente en coreano para los pacientes en el ",
+      "naverBlogLabel": "blog de Naver de la clínica",
+      "introAfter": ", adaptados después al idioma {language} y revisados por especialistas antes de su publicación aquí.",
+      "allLink": "Todos los artículos",
+      "featuredColumnBadge": "Columna médica destacada · Sincronizada con el blog de Naver · "
+    },
+    "visitFaq": {
+      "title": "Antes de su visita",
+      "suiteAlt": "Sala de tratamiento de BOMÉ con yeso y porcelana en tonos cálidos",
+      "plaqueAlt": "Placa de bronce en la entrada de la clínica",
+      "addressLabel": "Dirección",
+      "gettingHereLabel": "Cómo llegar",
+      "hoursLabel": "Horario",
+      "directionsLink": "Acceso y aparcamiento"
+    },
+    "concierge": {
+      "ariaLabel": "Contactar con atención al paciente",
+      "title": "¿Viaja pronto a Seúl?",
+      "lead": "Escríbanos antes de su vuelo y coordinaremos su consulta diagnóstica según las fechas del viaje.",
+      "emblemAlt": "Emblema de BOMÉ integrado en el suelo de terrazo",
+      "prompt": "¿Cómo prefiere contactar con nosotros?",
+      "kakao": "Atención por KakaoTalk",
+      "naver": "Reservas en Naver",
+      "inquiry": "Enviar una consulta aquí",
+      "locationPrefix": "Apgujeong, Seúl."
+    }
+  },
+  "booking": {
+    "title": "Solicitar una consulta",
+    "closeAria": "Cerrar la solicitud de consulta",
+    "closeIconAria": "Cerrar",
+    "readyNotice": "Su mensaje está listo. Todavía no se ha enviado. Elija cómo contactar con nuestro equipo y pegue el mensaje si el canal lo requiere. Solo la clínica puede confirmar las citas.",
+    "copyButton": "Copiar mensaje",
+    "copiedButton": "Copiado al portapapeles",
+    "kakaoCta": "Abrir el canal de KakaoTalk",
+    "naverCta": "Reservar en Naver",
+    "callPrefix": "O llame al",
+    "editNote": "Editar mensaje",
+    "formIntro": "Cada plan comienza con un diagnóstico presencial por un dermatólogo certificado en Seúl, Gangnam. Cuéntenos su caso para preparar su visita.",
+    "nameLabel": "Nombre",
+    "channelLegend": "Canal de respuesta preferido",
+    "channels": {
+      "KakaoTalk": "KakaoTalk",
+      "WhatsApp": "WhatsApp",
+      "Email": "Correo electrónico",
+      "Phone": "Teléfono"
+    },
+    "contactLabel": "Contacto de {channel}",
+    "treatmentLabel": "Tratamiento de interés",
+    "treatmentPlaceholder": "Aún no lo sé, prefiero recibir orientación tras el diagnóstico",
+    "datesLabel": "Fechas de estancia en Seúl (opcional)",
+    "datesPlaceholder": "P. ej., del 12 al 18 de marzo",
+    "noteLabel": "Información adicional (opcional)",
+    "submitButton": "Preparar mi consulta",
+    "privacyNote": "Sus datos permanecen en este navegador hasta que elija un canal.",
+    "errors": {
+      "name": "Indique cómo debemos dirigirnos a usted.",
+      "contactMissing": "Indique su ID de KakaoTalk, número de WhatsApp, correo electrónico o teléfono.",
+      "contactEmail": "La dirección de correo electrónico parece incompleta."
+    },
+    "noteTemplate": {
+      "header": "Solicitud de consulta para {brand}",
+      "name": "Nombre: {value}",
+      "replyVia": "Respuesta por {channel}: {contact}",
+      "interest": "Interés: {value}",
+      "interestFallback": "Aún no lo sé, agradecería orientación tras el diagnóstico",
+      "dates": "Fechas preferidas: {value}",
+      "note": "Nota: {value}"
+    }
+  },
+  "aboutPage": {
+    "heroTitle": "Una clínica dedicada al diagnóstico individual",
+    "heroAlt": "Emblema BO/ME iluminado en la pared curva de la entrada con el relieve de recepción al fondo",
+    "methodTitle": "El método B.O.M.E",
+    "principlesTitle": "Cómo se desarrolla la consulta",
+    "meetDoctorsLink": "Conozca a nuestras dermatólogas",
+    "placeTitle": "Junto a la estación de Apgujeong",
+    "loungeAlt": "Sala de espera de BOMÉ con acabados de yeso, roble y travertino",
+    "visitLink": "Horarios, acceso y aparcamiento"
+  },
+  "specialistPage": {
+    "badgeLabel": "Dos dermatólogas certificadas",
+    "title": "Nuestras dermatólogas",
+    "boardGuideLink": "Conozca las diferencias entre dermatólogos certificados y médicos generales en Corea",
+    "careerHeading": "Trayectoria",
+    "societiesHeading": "Sociedades científicas",
+    "bookWithDoctor": "Pedir cita con {name}",
+    "guaranteeTitle": "Cada plan lo define una dermatóloga certificada",
+    "treatmentsLink": "Ver los tratamientos que ajustan nuestras dermatólogas"
+  },
+  "dermatologistPage": {
+    "breadcrumbHome": "Inicio",
+    "breadcrumbCurrent": "Especialista certificado en dermatología",
+    "title": "Especialista certificado en dermatología",
+    "koreanSub": "11 años de formación · Aproximadamente el 2% de los médicos de Corea son dermatólogos certificados",
+    "heroLead": "En Corea del Sur, alrededor del 2% de los médicos habilitados posee la certificación nacional en dermatología. Para obtenerla se requieren seis años de medicina, un año de internado, cuatro años de residencia hospitalaria en dermatología y aprobar el examen nacional de especialidad.",
+    "bookCta": "Consultar a una especialista de BOMÉ",
+    "meetDoctorsLink": "Conozca a la Dra. Kwon y a la Dra. Choi",
+    "sealCaption": "Sello oficial de especialista de la AKD",
+    "referencePrefix": "Referencia:",
+    "referenceLinkText": "Asociación de Dermatólogos de Corea (akd.or.kr)",
+    "compareTitle": "Dermatólogo y médico general",
+    "compareLead": "En Corea, cualquier médico general puede abrir una clínica estética. La certificación de especialista acredita formación integral en diagnóstico de enfermedades y ajuste de dispositivos estéticos.",
+    "colCriterion": "Criterio clínico",
+    "colGeneral": "Médico general sin especialidad",
+    "colSpecialist": "Dermatólogo certificado de BOMÉ",
+    "comparisonRows": [
+      {
+        "criterion": "Licencia médica",
+        "koreanLabel": "의사 면허",
+        "general": "Licencia médica (MD)",
+        "specialist": "Licencia médica y certificación nacional de especialista en dermatología"
+      },
+      {
+        "criterion": "Formación de posgrado",
+        "koreanLabel": "수련 과정",
+        "general": "6 años de medicina y 1 año de internado",
+        "specialist": "6 años de medicina, 1 año de internado y 4 años de residencia en dermatología (11 años en total)"
+      },
+      {
+        "criterion": "Certificación de especialista",
+        "koreanLabel": "전문의 자격",
+        "general": "Ninguna (medicina general)",
+        "specialist": "Licencia de especialista en dermatología del Ministerio de Salud y Bienestar"
+      },
+      {
+        "criterion": "Ámbito de práctica",
+        "koreanLabel": "진료 가능 범위",
+        "general": "Procedimientos estéticos limitados",
+        "specialist": "Atención integral de enfermedades dermatológicas y procedimientos con dispositivos de energía e inyectables"
+      },
+      {
+        "criterion": "Diagnóstico de enfermedades cutáneas",
+        "koreanLabel": "피부 질환 진단",
+        "general": "Diagnóstico diferencial limitado",
+        "specialist": "Diagnóstico médico diferencial y tratamiento de enfermedades basado en la evidencia"
+      },
+      {
+        "criterion": "Planificación del tratamiento",
+        "koreanLabel": "치료 계획 수립",
+        "general": "Abordaje general de los síntomas",
+        "specialist": "Planes orientados a la causa y adaptados a la anatomía que priorizan la recuperación de la barrera cutánea"
+      }
+    ],
+    "pathwayTitle": "Once años de formación al servicio de la piel",
+    "pathwayLead": "Según el programa oficial de la Asociación de Dermatólogos de Corea, la formación especializada abarca medicina, cirugía, patología y supervisión clínica continuada.",
+    "pathwaySteps": [
+      {
+        "step": "01 · 6 años",
+        "sub": "의과대학 6년",
+        "title": "Facultad de Medicina",
+        "detail": "Tras superar las pruebas nacionales de acceso, se cursan dos años de ciencias preclínicas (anatomía, fisiología y bioquímica) y cuatro de rotaciones clínicas hospitalarias."
+      },
+      {
+        "step": "02 · KMLE",
+        "sub": "의사 국가시험",
+        "title": "Examen de habilitación",
+        "detail": "Aprobar el examen coreano de habilitación médica (KMLE) permite ejercer legalmente la medicina general."
+      },
+      {
+        "step": "03 · 1 año",
+        "sub": "인턴 1년",
+        "title": "Internado hospitalario",
+        "detail": "Un año de rotaciones por medicina interna, cirugía, pediatría, urgencias y dermatología en un hospital docente acreditado."
+      },
+      {
+        "step": "04 · 4 años",
+        "sub": "피부과 전공의 4년",
+        "title": "Residencia en dermatología",
+        "detail": "Residencia de acceso competitivo de cuatro años dedicada exclusivamente a biología cutánea, dermatopatología, enfermedades inflamatorias, oncología quirúrgica y física del láser."
+      },
+      {
+        "step": "05 · Aproximadamente el 2%",
+        "sub": "피부과 전문의 시험",
+        "title": "Certificación de especialista",
+        "detail": "Al aprobar el examen nacional se obtiene la acreditación oficial de especialista en dermatología (피부과전문의), que posee alrededor del 2% de los médicos de Corea."
+      }
+    ],
+    "verifyTitle": "Cómo comprobar la acreditación de un especialista",
+    "verifyLead": "Nueve de cada diez pacientes buscan un especialista en dermatología, pero muchos rótulos de Seúl se parecen. Antes de un tratamiento láser o inyectable, realice estas tres comprobaciones visuales y legales.",
+    "verifyGuideLink": "Leer la guía oficial de verificación de la AKD en coreano",
+    "verificationSteps": [
+      {
+        "title": "Compruebe la denominación legal de la clínica",
+        "detail": "Según la legislación médica coreana, las clínicas abiertas por dermatólogos certificados incluyen «피부과» (dermatología) directamente en el nombre, como 보메피부과의원 (Clínica Dermatológica BOMÉ). Las clínicas estéticas de médicos generales deben indicar «진료과목: 피부과» (área de atención: dermatología) o utilizar nombres genéricos de clínica o centro estético."
+      },
+      {
+        "title": "Busque el sello rojo de la AKD",
+        "detail": "Los miembros registrados de la Asociación de Dermatólogos de Corea (대한피부과의사회) exhiben el emblema cuadrado rojo oficial «피부과 전문의» que aparece junto al logotipo de BOMÉ en la cabecera."
+      },
+      {
+        "title": "Verifique las credenciales de especialista",
+        "detail": "Puede consultar el certificado nacional de especialista en la clínica y verificar la inscripción del médico en el portal de la Asociación de Dermatólogos de Corea (akd.or.kr)."
+      }
+    ],
+    "pillarsTitle": "Tres compromisos clínicos",
+    "pillarsLead": "Las dos dermatólogas de la Clínica Dermatológica BOMÉ aplican su formación especializada en cada valoración en Apgujeong.",
+    "threePillars": [
+      {
+        "title": "Diagnóstico especializado",
+        "korean": "피부과전문의의 정확한 진단",
+        "detail": "Una de las dos dermatólogas certificadas de BOMÉ evalúa primero cada motivo de consulta, desde la identificación de manchas hasta la inflamación por acné o la flacidez facial profunda."
+      },
+      {
+        "title": "Planes personalizados",
+        "korean": "개인별 맞춤 치료 설계",
+        "detail": "Los planos tisulares, el grosor dérmico y el estado de la barrera determinan los parámetros de energía, la elección del bioestimulador y los intervalos de recuperación, sin paquetes fijos."
+      },
+      {
+        "title": "Resultados documentados",
+        "korean": "과정으로 증명되는 결과",
+        "detail": "La evolución se documenta objetivamente mediante vistas 3D estandarizadas de VECTRA e hitos clínicos definidos que permiten valorar los cambios más allá del aspecto superficial inmediato."
+      }
+    ],
+    "viewProfileLink": "Ver perfil y sociedades científicas",
+    "faqTitle": "Preguntas",
+    "faqLead": "Preguntas habituales de pacientes internacionales que buscan dermatólogo en Gangnam y Apgujeong.",
+    "faqs": [
+      {
+        "question": "¿Qué significa la marca roja «피부과 전문의» junto al logotipo de BOMÉ?",
+        "answer": "La Asociación de Dermatólogos de Corea (대한피부과의사회, AKD) concede este emblema cuadrado rojo para identificar las clínicas dirigidas por dermatólogos con certificación nacional que han completado los 11 años de medicina, internado y residencia en dermatología."
+      },
+      {
+        "question": "¿Puede una clínica sin dermatólogos ofrecer legalmente láser e inyectables en Corea?",
+        "answer": "Sí. Cualquier médico general habilitado en Corea puede realizar procedimientos estéticos sin cursar los cuatro años de residencia en dermatología. Compruebe si el nombre registrado incluye directamente «피부과» y si la clínica exhibe la acreditación oficial de especialista de la AKD para identificar los centros especializados."
+      },
+      {
+        "question": "¿Por qué importa la certificación al utilizar dispositivos estéticos como Ultherapy PRIME o BBL HERO?",
+        "answer": "Un diagnóstico previo preciso ayuda a evitar complicaciones como agravar el melasma con calor lumínico inadecuado, provocar una pérdida irregular de volumen al tratar en exceso planos grasos finos o pasar por alto una erupción subyacente antes del láser."
+      },
+      {
+        "question": "¿Las dermatólogas certificadas supervisan todas las consultas y procedimientos de BOMÉ?",
+        "answer": "Sí. La Dra. Hyun-jung Kwon y la Dra. Soo-yi Choi poseen la certificación nacional de especialistas en dermatología, son miembros de pleno derecho de la Asociación Coreana de Dermatología y la Asociación de Dermatólogos de Corea y supervisan el diagnóstico y la calibración de la energía."
+      }
+    ]
+  },
+  "treatmentsPage": {
+    "title": "Tratamientos elegidos por su profundidad de acción",
+    "lead": "Disponemos de {count} sistemas médicos y bioestimuladores cutáneos, cada uno adaptado a la capa facial en la que actúa. La Dra. Hyun-jung Kwon o la Dra. Soo-yi Choi, ambas dermatólogas certificadas, establecerá su plan tras examinar su piel en persona.",
+    "feesLink": "Ver tarifas internacionales (KRW, IVA incluido)",
+    "directoryAria": "Directorio de tratamientos",
+    "depthTitle": "Empezar por la capa de tejido",
+    "medicalCareTitle": "Dermatología médica más allá de los dispositivos",
+    "medicalCareLead": "Una dermatóloga certificada evalúa y trata las lesiones, el acné inflamatorio y la piel en recuperación, y valora y administra los inyectables.",
+    "viewProtocolCta": "Ver el protocolo de {name}"
+  },
+  "treatmentDetail": {
+    "breadcrumbRoot": "Tratamientos",
+    "allDevicesLabel": "Los {count} tratamientos",
+    "session": "Sesión",
+    "downtime": "Tiempo de recuperación",
+    "comfort": "Confort",
+    "recommendedCycle": "Frecuencia recomendada",
+    "askAbout": "Consultar sobre {name}",
+    "reviewedByPrefix": "Revisión médica a cargo de",
+    "lastReviewedPrefix": "Última revisión",
+    "overviewTitle": "Función clínica e indicaciones",
+    "timelineTitle": "Evolución prevista",
+    "specTitle": "Especificaciones de profundidad y cabezal",
+    "specHeaders": {
+      "tip": "Cabezal o modo",
+      "layer": "Capa objetivo",
+      "spec": "Especificación",
+      "purpose": "Finalidad"
+    },
+    "feesTitle": "Tarifas internacionales publicadas",
+    "feesLead": "Todas las tarifas se indican en wones surcoreanos (KRW) e incluyen el IVA del 10%. Tras la exploración se confirman por escrito el número exacto de disparos, las dosis y los planes combinados.",
+    "feeHeaders": {
+      "option": "Opción",
+      "unit": "Unidad / Cobertura",
+      "fee": "Tarifa (KRW, IVA incluido)"
+    },
+    "viewFullFeesLink": "Ver todas las tarifas internacionales",
+    "candidacyTitle": "Para quién está indicado y cuándo conviene esperar",
+    "idealForTitle": "Quién puede beneficiarse más",
+    "deferTitle": "Cuándo modifica o aplaza BOMÉ el tratamiento",
+    "protocolTitle": "La visita paso a paso",
+    "noteTitle": "Una nota de nuestras {two}dermatólogas certificadas",
+    "twoWord": "dos ",
+    "evidenceTitle": "Evidencia clínica y seguridad",
+    "sourcesTitle": "Fuentes consultadas",
+    "aftercareTitle": "Cuidados posteriores",
+    "faqTitle": "Preguntas",
+    "pairedTitle": "Técnicas complementarias",
+    "pairedLead": "Cuando se indica un abordaje por capas junto con {name}, las técnicas complementarias actúan a otras profundidades, mejoran la calidad de la piel o permiten un seguimiento 3D estandarizado.",
+    "exploreAllLink": "Explorar todos los tratamientos",
+    "anatomy": {
+      "title": "Correspondencia entre las profundidades del ultrasonido y las capas faciales",
+      "lead": "Elija una profundidad para situar el plano focal en el corte transversal. La dermatóloga confirma la profundidad real con imágenes en directo antes de cada pasada.",
+      "tablistAria": "Profundidades focales",
+      "caption": "Corte transversal y ecografía ilustrativos. El grosor del tejido, la energía y el número de líneas varían según la persona y la zona facial.",
+      "resumeTour": "Reanudar recorrido automático",
+      "playMotion": "Reproducir animación",
+      "pauseMotion": "Pausar animación",
+      "statusPaused": "En pausa",
+      "statusAutoTour": "Recorrido automático",
+      "statusSelected": "Profundidad seleccionada",
+      "statusOf": "de",
+      "rows": {
+        "transducer": "Transductor",
+        "target": "Objetivo",
+        "rationale": "Importancia de la profundidad",
+        "typicalZone": "Zona habitual",
+        "sensation": "Qué puede sentir"
+      },
+      "console": {
+        "badge": "Vista en directo DeepSEE™",
+        "transducer": "Transductor",
+        "diagnosticScan": "Exploración diagnóstica",
+        "imagingRange": "Rango de imagen",
+        "frequency": "Frecuencia",
+        "energy": "Energía",
+        "sampleEnergy": "Ejemplo de energía",
+        "imagingOnly": "Solo imagen"
+      }
+    }
+  },
+  "pricingPage": {
+    "heroTitle": "Tarifas internacionales",
+    "heroLead": "Tarifas estándar en wones surcoreanos (KRW), con IVA del 10% incluido, para pacientes internacionales en la Clínica Dermatológica BOMÉ de Gangnam, Seúl. El plan definitivo y el número de disparos se confirman por escrito tras la exploración presencial.",
+    "heroAlt": "Recepción de la Clínica Dermatológica BOMÉ en Apgujeong, Gangnam, Seúl",
+    "requestEstimateCta": "Solicitar un presupuesto por escrito",
+    "markdownTableLink": "Tabla de tarifas en texto plano (.md)",
+    "summaryTitle": "¿Cuánto cuestan los tratamientos de BOMÉ para pacientes internacionales?",
+    "reviewedByPrefix": "Revisión médica a cargo de",
+    "effectivePrefix": "Vigente desde",
+    "lastUpdatedPrefix": "Última actualización",
+    "summaryAnswer": "BOMÉ publica {count} tarifas internacionales estándar en wones surcoreanos (KRW) con IVA del 10% incluido. Ultherapy PRIME parte de KRW 400,000 (100 disparos) y KRW 2,000,000 (600 disparos). Thermage FLX cuesta KRW 2,500,000 (600 disparos) y Laetigen Eye, KRW 250,000 (1 cc).",
+    "facts": [
+      {
+        "label": "Moneda e impuestos",
+        "value": "Wones surcoreanos (KRW), IVA del 10% incluido"
+      },
+      {
+        "label": "Tarifas vigentes desde",
+        "value": "{effective} (actualización del {updated})"
+      },
+      {
+        "label": "Servicios incluidos",
+        "value": "{count} procedimientos estándar en {categories} categorías"
+      },
+      {
+        "label": "Confirmación",
+        "value": "Presupuesto por escrito en KRW tras el diagnóstico presencial"
+      }
+    ],
+    "directoryAria": "Tarifas internacionales publicadas",
+    "filterAria": "Filtrar tarifas por categoría",
+    "allCategories": "Todos",
+    "searchLabel": "Buscar tratamientos",
+    "searchPlaceholder": "P. ej., Ultherapy, Rejuran, Laetigen",
+    "showingLine": "Se muestran {visible} de {total} tarifas internacionales publicadas (KRW, IVA del 10% incluido).",
+    "emptyTitle": "No se encontraron tratamientos para «{query}».",
+    "emptyHint": "Pruebe con una palabra más corta o borre la búsqueda para ver las {total} tarifas internacionales estándar.",
+    "resetFilter": "Restablecer filtro",
+    "tableHeaders": {
+      "procedure": "Procedimiento",
+      "unit": "Unidad / Cobertura",
+      "fee": "Tarifa (KRW, IVA del 10% incluido)",
+      "inquiry": "Consulta"
+    },
+    "inquireAction": "Consultar",
+    "policyTitle": "Primero el diagnóstico, después el presupuesto por escrito antes del tratamiento",
+    "policyLead": "La misma cantidad no se adapta a todos los rostros. Una dermatóloga certificada determina el número de disparos, el volumen de relleno y la distribución de los bioestimuladores tras valorar el grosor de la piel, el movimiento facial y los antecedentes médicos.",
+    "policyBody": "Los procedimientos cuyo precio depende del número de lesiones o del protocolo personalizado, como la eliminación con láser de CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine e HydraFacial MD, se presupuestan individualmente en consulta.",
+    "askQuoteCta": "Solicitar un presupuesto",
+    "browseTreatmentsLink": "Ver todos los tratamientos",
+    "suiteAlt": "Sala privada de consulta y tratamiento en la Clínica Dermatológica BOMÉ de Seúl",
+    "suiteCaption": "Salas privadas en la 5.ª planta de la torre A857, salida 4 de la estación de Apgujeong.",
+    "faqTitle": "Preguntas sobre tarifas y facturación",
+    "faqLead": "Respuestas habituales para pacientes internacionales que planean visitar Apgujeong, Gangnam-gu."
+  },
+  "journalPage": {
+    "introTitle": "Revista desde la consulta",
+    "introLead": "Artículos escritos por las dermatólogas certificadas de BOMÉ para pacientes coreanos, traducidos al español y acompañados de su título original.",
+    "entriesAria": "Artículos de la revista",
+    "filterAria": "Filtrar artículos por categoría",
+    "filters": {
+      "all": "Todos",
+      "doctor-column": "Columna médica",
+      "medical-column": "Artículos médicos",
+      "device-science": "Tecnología médica",
+      "barrier-recovery": "Barrera y recuperación",
+      "clinic-updates": "Novedades de la clínica"
+    },
+    "showingPlural": "Se muestran {count} artículos",
+    "showingSingular": "Se muestra 1 artículo",
+    "emptyNotice": "Aún no hay artículos en esta categoría. Aparecerán tras la próxima sincronización.",
+    "doctorColumnTag": "Columna médica · ",
+    "syncPanel": {
+      "title": "Cómo llegan a esta página los artículos en coreano",
+      "intro": "Nuestras dermatólogas escriben primero en coreano para sus pacientes. Un proceso de sincronización recoge los artículos nuevos. Se preparan las traducciones y cada versión se publica tras su revisión médica.",
+      "dailyLabel": "Columna médica diaria",
+      "dailyTextBefore": "Un proceso automático diario lee ",
+      "dailyTextAfter": " y añade a la cola {cadence} una columna médica seleccionada.",
+      "lastSynced": "Última sincronización",
+      "pipeline": "Proceso",
+      "sourcesCaption": "Fuentes configuradas para la revista",
+      "sourceCol": "Fuente",
+      "typeCol": "Tipo",
+      "statusCol": "Estado",
+      "runLocally": "Ejecutar localmente con"
+    },
+    "article": {
+      "breadcrumbJournal": "Revista",
+      "reviewedBy": "Revisión de",
+      "writtenBy": "Autoría de",
+      "published": "Publicación",
+      "readingTime": "Tiempo de lectura",
+      "inShort": "En resumen",
+      "originalColumn": "Artículo original:",
+      "syncedPrefix": "Sincronizado",
+      "summaryTitle": "Resumen clínico en 30 segundos",
+      "questionsCovered": "Preguntas abordadas",
+      "faqTitle": "Preguntas frecuentes",
+      "disclaimer": "Revisión médica de {name}, {credentials}. Este artículo ofrece información general y no sustituye el diagnóstico presencial.",
+      "topicsPrefix": "Temas:",
+      "relatedTitle": "Tratamientos mencionados",
+      "keepReadingTitle": "Seguir leyendo"
+    }
+  },
+  "visitPage": {
+    "introTitle": "Cómo encontrar BOMÉ en Apgujeong",
+    "introAlt": "Pasillo abovedado de yeso en la Clínica Dermatológica BOMÉ",
+    "feesLink": "Tarifas internacionales (KRW, IVA incluido)",
+    "whereTitle": "Dirección y acceso",
+    "bySubway": "En metro",
+    "byCar": "En coche",
+    "phone": "Teléfono",
+    "naverMap": "Abrir en Naver Map",
+    "kakaoMap": "Abrir en Kakao Map",
+    "signageAlt": "Emblema iluminado de BO/ME en la entrada de la clínica",
+    "signageCaption": "Busque el emblema iluminado en la pared curva.",
+    "hoursTitle": "Horario",
+    "timezone": "Hora estándar de Corea (UTC+9)",
+    "hoursCaption": "Horario de la clínica",
+    "bookTitle": "Tres formas de pedir cita",
+    "bookLead": "Elija el canal que prefiera. Los planes de tratamiento se confirman tras el diagnóstico presencial de nuestras dermatólogas certificadas en la clínica.",
+    "kakaoTitle": "KakaoTalk",
+    "kakaoBody": "Escriba al canal de la clínica e indique las fechas y el motivo de consulta.",
+    "kakaoCta": "Abrir el canal de KakaoTalk",
+    "naverTitle": "Reservas en Naver",
+    "naverBody": "Elija una hora disponible directamente en el calendario de reservas de Naver.",
+    "naverCta": "Reservar en Naver",
+    "onlineTitle": "Consulta en línea",
+    "onlineBody": "Prepare aquí un mensaje breve y envíelo por el canal que prefiera.",
+    "onlineCta": "Escribir una consulta",
+    "faqTitle": "Antes de su primera visita"
+  }
+}

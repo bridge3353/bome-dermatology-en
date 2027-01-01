@@ -1,0 +1,2290 @@
+{
+  "treatments": [
+    {
+      "slug": "ultherapy-prime",
+      "name": "Ultherapy PRIME",
+      "shortTagline": "Lifting Ultrasound dengan Panduan Pencitraan",
+      "headlineSummary": "Kenali Ultherapy PRIME di BOMÉ Dermatologic Clinic, Apgujeong, Seoul, untuk lifting nonbedah yang bertahap ketika kekenduran ringan hingga sedang mengubah kontur alis atau leher.",
+      "editorialHeadline": "Lifting Ultrasound Mikrofokus dengan Visualisasi Real-Time di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa itu Ultherapy PRIME dan bagaimana cara kerjanya mengangkat kulit?",
+        "answer": "Ultherapy PRIME menggunakan ultrasound mikrofokus dengan visualisasi (MFU-V) untuk mengangkat jaringan yang kendur secara bertahap. Pencitraan langsung DeepSEE menampilkan jaringan hingga 8 mm di bawah permukaan kulit. Perangkat ini membentuk titik-titik koagulasi termal pada kedalaman fokus terpilih, yaitu 1.5 mm, 3.0 mm, atau 4.5 mm, dengan epidermis tetap utuh. Pembentukan kolagen baru (neokolagenesis) mendukung pengencangan secara bertahap.",
+        "quickFacts": [
+          {
+            "label": "Izin edar",
+            "value": "Memperoleh clearance U.S. FDA untuk lifting alis, area bawah dagu, dan leher, serta untuk garis dan kerutan dekolete"
+          },
+          {
+            "label": "Kedalaman fokus",
+            "value": "1.5 mm · 3.0 mm · 4.5 mm"
+          },
+          {
+            "label": "Pencitraan",
+            "value": "Visualisasi ultrasound langsung DeepSEE"
+          },
+          {
+            "label": "Downtime",
+            "value": "Downtime sosial minimal"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "anatomyAlt": "Potongan melintang wajah yang memperlihatkan epidermis, dermis papiler dan retikuler, lobulus lemak yang dipisahkan septum fibrosa, serta lapisan fibromuskular SMAS yang lebih dalam.",
+        "mechanismAlt": "Handpiece Ultherapy PRIME pada epidermis utuh, dengan sektor pencitraan DeepSEE berbentuk kipas dan titik-titik koagulasi termal yang terang pada fasia SMAS.",
+        "mechanismCaption": "DeepSEE menampilkan bidang jaringan. Ultrasound terfokus menghantarkan energi pada titik-titik terpisah. Angka pada konsol hanya bersifat ilustratif. Energi dan jumlah garis berbeda sesuai pasien dan rencana terapi."
+      },
+      "interactiveLayers": [
+        {
+          "id": "depth-15",
+          "depthLabel": "1.5 mm",
+          "frequencyLabel": "10 MHz",
+          "sampleEnergy": "0.18 J",
+          "deepSeeNote": "Gema masuk epidermis yang terang di atas pita tipis dermis bagian atas; menjaga energi fokus jauh dari lemak wajah yang lebih dalam.",
+          "layerName": "Dermis Papiler & Dangkal",
+          "transducer": "DS 10-1.5",
+          "targetSummary": "Fokus pada dermis dangkal.",
+          "clinicalRationale": "Pada kulit dahi yang tipis, pencitraan membantu membedakan dermis dangkal dari lemak di sekitarnya.",
+          "sensationNote": "Rasa tertusuk halus atau hangat sesaat.",
+          "typicalZone": "Area dahi atau dekolete terpilih, di luar tepi orbita."
+        },
+        {
+          "id": "depth-30",
+          "depthLabel": "3.0 mm",
+          "frequencyLabel": "7 MHz",
+          "sampleEnergy": "0.30 J",
+          "deepSeeNote": "Dermis retikuler berwarna abu-abu sedang di atas lobulus lemak subkutan yang lebih gelap; memastikan kedalaman tetap berada di dalam septum fibrosa.",
+          "layerName": "Dermis Retikuler Dalam & Septum",
+          "transducer": "DS 7-3.0",
+          "targetSummary": "Target menengah yang kaya kolagen.",
+          "clinicalRationale": "Ketebalan pipi cukup bervariasi sehingga titik fokus dapat bergeser dari septum fibrosa ke lemak.",
+          "sensationNote": "Denyut singkat yang terasa lebih dalam.",
+          "typicalZone": "Zona pipi atau garis rahang terpilih."
+        },
+        {
+          "id": "depth-deepsee",
+          "depthLabel": "Hingga 8.0 mm",
+          "frequencyLabel": "Hingga 8 mm",
+          "sampleEnergy": "Diagnostik",
+          "deepSeeNote": "Ekogram skala abu-abu berkesinambungan dari permukaan kulit hingga fasia dalam dan gema tulang periosteal, untuk memeriksa kontak gel sebelum penembakan.",
+          "layerName": "Jendela Akustik Langsung DeepSEE",
+          "transducer": "Pemindaian Diagnostik Real-Time",
+          "targetSummary": "Pencitraan untuk memeriksa jaringan dan kontak.",
+          "clinicalRationale": "Pemindaian pada kontur melengkung memperlihatkan kedekatan dengan tulang dan celah pada kontak probe.",
+          "sensationNote": "Tekanan ringan dari probe selama pemindaian.",
+          "typicalZone": "Setiap area terapi yang direncanakan."
+        },
+        {
+          "id": "depth-45",
+          "depthLabel": "4.5 mm",
+          "frequencyLabel": "4 MHz",
+          "sampleEnergy": "0.90 J",
+          "deepSeeNote": "Gema linier terang fibromuskular SMAS di bawah lemak subkutan, dengan batas aman real-time di atas pantulan tulang yang lebih dalam.",
+          "layerName": "Lapisan Fibromuskular SMAS",
+          "transducer": "DS 4-4.5",
+          "targetSummary": "Fokus struktural dalam.",
+          "clinicalRationale": "Jaringan yang lebih tebal di bawah dagu dapat memungkinkan terapi lebih dalam. Kontur yang tipis dan bertulang mungkin perlu dilewati.",
+          "sensationNote": "Dapat terasa nyeri tumpul dalam sesaat.",
+          "typicalZone": "Titik submental atau wajah bawah terpilih."
+        }
+      ],
+      "sessionTime": "Bervariasi sesuai area terapi",
+      "downtime": "Umumnya dapat kembali beraktivitas pada hari yang sama",
+      "anesthesia": "Rencana kenyamanan individual",
+      "recommendedCycle": "Evaluasi sebelum terapi ulang",
+      "overview": [
+        "Ultherapy PRIME paling relevan ketika kekenduran ringan hingga sedang melunakkan kontur wajah sementara kulit masih memiliki daya lenting. Saat konsultasi, BOMÉ menilai apakah perubahan tersebut disebabkan oleh kulit berlebih, kehilangan volume, atau anatomi dasar. Pigmentasi, pori-pori, dan bekas jerawat memerlukan pembahasan terapi yang berbeda.",
+        "BOMÉ merencanakan jumlah garis Ultherapy PRIME dan proporsi pada setiap kedalaman berdasarkan zona. Dokter spesialis kulit membandingkan ketebalan jaringan dan kekenduran pada kedua sisi wajah, lalu menyesuaikan cakupan seiring perubahan anatomi dari pelipis ke pipi hingga area bawah dagu.",
+        "Ultherapy PRIME menggunakan layar yang lebih besar dan penyegaran gambar yang lebih cepat sehingga tampilan jaringan secara langsung lebih mudah dibaca selama tindakan. Ringkasan clearance FDA melaporkan energi sinyal ultrasound dan pedoman terapi yang sama dengan sistem Ulthera sebelumnya. Pembaruan konsol ini menyederhanakan pemindaian dan dokumentasi terapi."
+      ],
+      "targetIndications": [
+        {
+          "title": "Penurunan alis",
+          "description": "Menilai posisi alis dalam keadaan rileks."
+        },
+        {
+          "title": "Kekenduran bawah dagu",
+          "description": "Memeriksa pengaruh jaringan kendur terhadap profil samping."
+        },
+        {
+          "title": "Kekenduran leher",
+          "description": "Menilai mobilitas kulit dan pita platisma."
+        },
+        {
+          "title": "Garis dekolete",
+          "description": "Memastikan apakah lipatan pada dada cocok diterapi dengan ultrasound terfokus."
+        }
+      ],
+      "mechanismTitle": "Bagaimana ultrasound terfokus meremodeling jaringan",
+      "mechanismSubtitle": "Pemanasan terlokalisasi dan respons perbaikan kolagen",
+      "mechanismDescription": "Ultherapy PRIME memusatkan energi akustik pada zona jaringan berukuran sangat kecil yang sesaat mencapai sekitar 60–70 °C. Panas tersebut mendenaturasi kolagen yang ada pada setiap titik fokus dan memicu respons perbaikan lokal. Selama penyembuhan, fibroblas membentuk kolagen dan elastin baru, proses yang disebut neokolagenesis dan elastogenesis, seiring jaringan yang diterapi mengalami remodeling dari waktu ke waktu.",
+      "depthOrTipSpecs": [
+        {
+          "label": "DS 10-1.5",
+          "targetLayer": "Dermis dangkal",
+          "spec": "1.5 mm",
+          "purpose": "Pilihan fokus dangkal"
+        },
+        {
+          "label": "DS 7-3.0",
+          "targetLayer": "Dermis dalam dan septum fibrosa",
+          "spec": "3.0 mm",
+          "purpose": "Pilihan fokus menengah"
+        },
+        {
+          "label": "DS 4-4.5",
+          "targetLayer": "Jaringan fibromuskular yang lebih dalam",
+          "spec": "4.5 mm",
+          "purpose": "Pilihan fokus dalam"
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Verifikasi Kedalaman Sebelum Setiap Lintasan",
+          "description": "Target dikonfirmasi ulang setiap kali posisi handpiece berubah."
+        },
+        {
+          "title": "Strategi Mempertahankan Kompartemen Lemak",
+          "description": "Cakupan dibatasi pada area tempat lemak menopang proyeksi pipi."
+        },
+        {
+          "title": "Pemanasan Selektif yang Melindungi Permukaan",
+          "description": "Titik-titik termal yang berjarak menyisakan jaringan di antaranya."
+        }
+      ],
+      "comparison": {
+        "title": "Perbandingan Ultherapy PRIME dengan Modalitas Lifting Lain",
+        "subtitle": "Bandingkan tujuan terapi dan target jaringan pada tiga modalitas.",
+        "caption": "Indikasi HIFU berbeda menurut model perangkat dan pelabelan setempat.",
+        "headers": [
+          "Dimensi Klinis",
+          "Ultherapy PRIME (MFU-V)",
+          "Thermage FLX (RF Monopolar)",
+          "HIFU Generik Tanpa Visualisasi"
+        ],
+        "rows": [
+          [
+            "Jenis Energi",
+            "Pulsa ultrasound mikrofokus",
+            "Pemanasan volumetrik RF monopolar",
+            "Pulsa ultrasound terfokus berintensitas tinggi"
+          ],
+          [
+            "Pencitraan Kedalaman Real-Time",
+            "DeepSEE terintegrasi",
+            "Tanpa pencitraan jaringan",
+            "Tanpa pencitraan bidang terapi terintegrasi"
+          ],
+          [
+            "Lapisan Target Utama",
+            "Bidang dermal atau fibromuskular terpilih",
+            "Kolagen dermal di seluruh lapang terapi",
+            "Bidang fokus bergantung pada kartrid"
+          ],
+          [
+            "Indikasi Anatomis Terbaik",
+            "Kekenduran alis, bawah dagu, dan leher terpilih",
+            "Kulit keriput halus menyeluruh dan hilangnya kekencangan",
+            "Zona sesuai label perangkat dengan ketebalan jaringan memadai"
+          ],
+          [
+            "Kalibrasi Jaringan / Batas Keamanan",
+            "Pemeriksaan visual jaringan dan kontak",
+            "Umpan balik impedansi dan pendinginan permukaan",
+            "Penanda anatomis dan kedalaman nominal"
+          ]
+        ],
+        "bottomLine": "Pertimbangkan Ultherapy PRIME untuk kekenduran terlokalisasi dan Thermage FLX untuk hilangnya kekencangan yang menyeluruh. Rencana bertahap dapat menangani target yang berbeda."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Kekenduran wajah bawah dan garis rahang",
+            "detail": "Jowl awal dengan volume pipi yang memadai."
+          },
+          {
+            "title": "Rasa berat di bawah dagu dan leher atas",
+            "detail": "Kulit kendur yang menambah kesan penuh di bawah rahang."
+          },
+          {
+            "title": "Alis yang mulai turun menutupi kelopak",
+            "detail": "Penurunan alis ringan dengan sedikit kulit kelopak berlebih."
+          },
+          {
+            "title": "Pengencangan nonbedah",
+            "detail": "Menginginkan perbaikan bertahap tanpa pengelupasan permukaan kulit."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Bantalan lemak tipis atau pelipis cekung",
+            "detail": "Lintasan 4.5 mm dilewati atau zona tersebut tidak diterapi bila pencitraan tidak menunjukkan target yang sesuai."
+          },
+          {
+            "title": "Peradangan, infeksi, atau luka terbuka",
+            "detail": "Tunda hingga kulit yang terkena sembuh."
+          },
+          {
+            "title": "Kulit berlebih yang nyata",
+            "detail": "Konsultasi bedah mungkin lebih tepat untuk lipatan yang menonjol."
+          },
+          {
+            "title": "Memerlukan hasil lifting segera",
+            "detail": "Berikan waktu 8–12 minggu untuk remodeling awal."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Langkah 1",
+          "title": "Pemetaan & Data Dasar VECTRA 3D",
+          "description": "Mendokumentasikan kontur saat rileks dan asimetri dengan fotografi VECTRA H2."
+        },
+        {
+          "phase": "Langkah 2",
+          "title": "Perencanaan Kenyamanan & Penghantaran Terarah",
+          "description": "Sepakati isyarat jeda sebelum pulsa pertama."
+        },
+        {
+          "phase": "Hari 1–14",
+          "title": "Nyeri Tekan Dalam Ringan & Pengencangan Awal",
+          "description": "Nyeri tekan dapat menetap setelah bengkak yang terlihat mereda. Kekencangan awal bisa berfluktuasi."
+        },
+        {
+          "phase": "Minggu 4–12",
+          "title": "Remodeling Kolagen Progresif & Evaluasi 3D",
+          "description": "Ulangi foto terstandar menjelang minggu ke-12 untuk menilai perubahan dari data dasar."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Skrining kondisi eksklusi",
+          "description": "Sampaikan riwayat implan, filler, tanam benang, operasi sebelumnya, dan perubahan sensasi."
+        },
+        {
+          "title": "Menandai batas area",
+          "description": "Mengecualikan area mata dan struktur leher yang rentan."
+        },
+        {
+          "title": "Menghantarkan dan mencatat garis",
+          "description": "Mencatat jumlah garis yang diberikan menurut zona dan kedalaman."
+        },
+        {
+          "title": "Memeriksa kenyamanan sebelum pulang",
+          "description": "Kulit dan sensasi diperiksa sebelum Anda meninggalkan klinik."
+        }
+      ],
+      "specialistNote": "Menjaga proporsi wajah dapat lebih diutamakan daripada memperluas cakupan terapi.",
+      "postCare": [
+        {
+          "title": "Bersihkan dengan lembut",
+          "guidance": "Cuci wajah dengan pembersih ringan dan air suam-suam kuku."
+        },
+        {
+          "title": "Pantau nyeri dan bengkak",
+          "guidance": "Nyeri dapat berlangsung lebih lama daripada bengkak. Hubungi BOMÉ bila nyeri atau bengkak memburuk atau muncul kelemahan otot baru."
+        },
+        {
+          "title": "Lanjutkan perawatan kulit rutin",
+          "guidance": "Pelembap, tabir surya, dan riasan dapat digunakan kembali pada hari yang sama pada kulit yang utuh."
+        },
+        {
+          "title": "Tunda perawatan wajah intensif",
+          "guidance": "Hindari pijat wajah yang kuat dan alat pemanas rumahan selama 1–2 minggu kecuali sudah diizinkan dokter."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Ultherapy PRIME dapat menimbulkan kemerahan sesaat, bengkak ringan, serta nyeri tekan atau kesemutan di dekat tulang. Efek yang lebih jarang meliputi mati rasa sementara. Luka bakar, jaringan parut, dan gejala saraf yang menetap pernah dilaporkan.",
+        "limitationsNote": "Kedalaman SMAS dan respons kolagen berbeda-beda. Satu sesi tidak dapat menggantikan ritidektomi (operasi tarik wajah) untuk kekenduran lanjut.",
+        "sources": [
+          {
+            "label": "Ulthera System PRIME, 510(k) K233996",
+            "publisher": "U.S. FDA",
+            "context": "Indikasi Merz dan kesetaraan konsol."
+          },
+          {
+            "label": "Bagaimana pencitraan memandu ultrasound terfokus",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Penargetan DeepSEE dan pemeriksaan kontak."
+          },
+          {
+            "label": "Profil dokter spesialis kulit BOMÉ",
+            "publisher": "BOMÉ Dermatologic Clinic",
+            "context": "Sertifikasi spesialis Dr. Kwon dan Dr. Choi serta perawatan yang dipimpin langsung oleh dokter."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah kedalaman 4.5 mm selalu mencapai SMAS?",
+          "answer": "Tidak. Kartrid 4.5 mm Ultherapy PRIME berfokus pada jarak nominal di bawah permukaan kulit. Kedalaman sistem muskuloaponeurotik superfisial (SMAS) berbeda di berbagai bagian wajah dan antarpasien. Dokter spesialis kulit memeriksa apakah titik fokus sejajar dengan lapisan penopang yang dituju, lalu mengubah kedalaman atau melewati lokasi tersebut bila perlu."
+        },
+        {
+          "question": "Dapatkah Ultherapy PRIME menyebabkan pipi cekung atau hilangnya lemak wajah yang tidak diinginkan?",
+          "answer": "Kehilangan lemak atau volume pernah dilaporkan setelah Ultherapy, meskipun laporan tersebut tidak dapat menunjukkan seberapa sering hal itu terjadi. Beri tahu dokter spesialis kulit bila Anda sudah memiliki area cekung atau baru mengalami kehilangan volume. Pemeriksaan membantu memutuskan apakah suatu zona pipi sebaiknya tidak diterapi sama sekali, terutama bila penipisan sudah memengaruhi kontur."
+        },
+        {
+          "question": "Seberapa nyeri Ultherapy PRIME, dan apa saja pilihan untuk kenyamanan?",
+          "answer": "Ultherapy PRIME dapat terasa seperti panas atau kesemutan sesaat. Tanyakan mengenai jeda selama tindakan atau obat pereda nyeri oral yang sesuai. Laporkan nyeri tajam atau tidak terduga saat energi dihantarkan."
+        },
+        {
+          "question": "Apa perbedaan Ultherapy PRIME dengan Ultherapy sebelumnya atau HIFU generik?",
+          "answer": "Kedua generasi Ultherapy menyediakan pencitraan langsung. PRIME menyegarkan gambar lebih cepat. HIFU tanpa visualisasi menghantarkan energi terfokus tanpa menampilkan bidang jaringan."
+        },
+        {
+          "question": "Kapan hasilnya mencapai puncak, dan berapa lama pengencangan dapat bertahan?",
+          "answer": "Hasil Ultherapy PRIME umumnya dinilai sekitar bulan ketiga dan dapat terus berkembang hingga bulan keenam. Pengencangan dapat bertahan sekitar satu tahun, dengan variasi antarindividu."
+        },
+        {
+          "question": "Sebaiknya saya memilih Ultherapy PRIME, Thermage FLX, atau keduanya?",
+          "answer": "Ultherapy PRIME menargetkan jaringan penopang yang kendur. Thermage FLX dapat menangani hilangnya kekencangan kulit yang lebih luas. Bila keduanya sesuai, waktu pelaksanaan bergantung pada anatomi, prosedur sebelumnya, dan pemulihan."
+        },
+        {
+          "question": "Bolehkah saya naik pesawat atau menghadiri acara segera setelah Ultherapy PRIME?",
+          "answer": "Sebagian besar pasien dapat terbang pada hari yang sama setelah Ultherapy PRIME tanpa tindakan lain. Berikan jeda beberapa hari sebelum sesi foto atau acara bila kemerahan, bengkak, atau memar akan mengganggu."
+        }
+      ]
+    },
+    {
+      "slug": "thermage-flx",
+      "name": "Thermage FLX",
+      "shortTagline": "RF Monopolar untuk Kekencangan Kulit",
+      "headlineSummary": "Di BOMÉ Dermatologic Clinic, pipi yang mudah berkerut dan pipi yang cekung memerlukan rencana yang berbeda. Thermage FLX dapat membantu bila berkurangnya kekencangan kulit menjadi penyebab lipatan halus.",
+      "editorialHeadline": "Thermage FLX untuk Kerutan Halus dan Kekenduran Kulit di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa manfaat Thermage FLX untuk kulit kendur?",
+        "answer": "Thermage FLX menggunakan radiofrekuensi (RF) monopolar untuk memanaskan volume jaringan kaya kolagen di bawah tip kontak yang didinginkan. Seiring kolagen mengalami remodeling selama beberapa bulan berikutnya, kerutan halus dapat melunak dan kulit dapat terasa lebih kencang. Tip mata khusus dan tindakan pelindung diperlukan untuk kerutan tertentu di sekitar mata.",
+        "quickFacts": [
+          {
+            "label": "Energi",
+            "value": "Radiofrekuensi monopolar"
+          },
+          {
+            "label": "Cakupan wajah",
+            "value": "Total Tip 4.0 untuk area luas"
+          },
+          {
+            "label": "Umpan balik",
+            "value": "Sensor impedansi AccuREP"
+          },
+          {
+            "label": "Area mata",
+            "value": "Penilaian terpisah dan tip khusus"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Handpiece Thermage FLX dengan Total Tip 4.0 menghantarkan panas RF monopolar volumetrik yang merata ke lapisan dermis sementara pendinginan kriogen melindungi epidermis.",
+        "mechanismCaption": "AccuREP mengalibrasi setiap pulsa, sementara pendinginan permukaan dengan kriogen melindungi epidermis selama pemanasan RF dermal volumetrik."
+      },
+      "sessionTime": "15–45 menit (tergantung area)",
+      "downtime": "Dapat timbul kemerahan, bengkak, atau nyeri tekan sementara.",
+      "anesthesia": "Upaya kenyamanan disesuaikan dengan area aplikasi",
+      "recommendedCycle": "Evaluasi respons sebelum mengulang",
+      "overview": [
+        "Garis halus dapat muncul hanya saat tersenyum atau tetap terlihat ketika wajah rileks. Membandingkan kedua ekspresi tersebut membantu dokter spesialis kulit memperkirakan seberapa besar kerutan berasal dari gerakan berulang dan seberapa besar yang menetap pada kulit itu sendiri.",
+        "Pada leher, jaringan halus berupa lipatan dangkal memerlukan pemeriksaan yang berbeda dari pita vertikal yang menonjol saat leher menegang. Pita otot dan lipatan besar kulit berlebih dapat tetap ada meskipun tekstur permukaan membaik.",
+        "Di sekitar mata, pertanyaan pertama adalah dari mana lipatan itu bermula. Alis yang rendah, kulit berlebih pada kelopak atas, dan garis halus di sudut luar mata dapat tampak serupa dalam foto. Setiap temuan mengubah hasil yang secara wajar dapat dicapai oleh terapi area mata."
+      ],
+      "targetIndications": [
+        {
+          "title": "Garis halus saat rileks",
+          "description": "Memeriksa apakah berkurangnya kekencangan berperan pada kerutan yang menetap."
+        },
+        {
+          "title": "Kekenduran pipi",
+          "description": "Menilai daya lenting kulit pada pipi yang volumenya relatif stabil."
+        },
+        {
+          "title": "Kerutan periorbital",
+          "description": "Menentukan kelayakan penggunaan tip mata khusus dan pelindung yang sesuai."
+        },
+        {
+          "title": "Tekstur leher keriput halus",
+          "description": "Membedakan lipatan dangkal dari perubahan struktur leher yang lebih dalam."
+        }
+      ],
+      "mechanismTitle": "Bagaimana RF monopolar memanaskan suatu lapang jaringan",
+      "mechanismSubtitle": "Resistansi listrik, kalibrasi pulsa, dan pendinginan permukaan",
+      "mechanismDescription": "Arus mengalir dari tip terapi melalui jaringan menuju bantalan balik. Resistansi listrik menghasilkan panas di bawah tip. AccuREP mengukur impedansi untuk menyesuaikan penghantaran energi pada setiap pulsa, sementara kriogen mendinginkan permukaan kontak. Pembacaan impedansi memberikan umpan balik listrik. Pembacaan tersebut tidak dapat menunjukkan ketebalan bantalan lemak maupun posisi saraf.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Total Tip 4.0",
+          "targetLayer": "Kulit wajah",
+          "spec": "Bidang kontak luas",
+          "purpose": "Mencakup area yang lebih luas tempat tip dapat menempel rata."
+        },
+        {
+          "label": "Tip mata",
+          "targetLayer": "Kulit periorbital",
+          "spec": "Tip khusus untuk area kecil",
+          "purpose": "Menerapi kontur mata yang memenuhi syarat dengan pelindung yang sesuai."
+        },
+        {
+          "label": "AccuREP",
+          "targetLayer": "Antarmuka kulit–tip",
+          "spec": "Umpan balik impedansi",
+          "purpose": "Menyesuaikan setiap pulsa dengan kondisi listrik setempat."
+        },
+        {
+          "label": "Pendinginan kriogen",
+          "targetLayer": "Epidermis",
+          "spec": "Pendinginan melalui tip",
+          "purpose": "Membatasi pemanasan permukaan selama penghantaran energi."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Cakupan pipi yang luas",
+          "description": "Satu bidang garis halus dapat dinilai dan diterapi sekaligus."
+        },
+        {
+          "title": "Perencanaan area mata terpisah",
+          "description": "Dokter spesialis kulit dapat melewati kelopak mata saat menerapi area wajah lain."
+        },
+        {
+          "title": "Permukaan kulit tetap utuh",
+          "description": "Energi melewati kulit tanpa pola tusukan jarum."
+        }
+      ],
+      "comparison": {
+        "title": "Thermage FLX, Ultherapy PRIME, atau RF fraksional?",
+        "subtitle": "Pola kerutan dan kedalaman kekenduran menentukan pilihan.",
+        "headers": [
+          "Pertanyaan klinis",
+          "Thermage FLX",
+          "Ultherapy PRIME",
+          "EXION Fractional RF"
+        ],
+        "rows": [
+          [
+            "Di mana panas dihantarkan?",
+            "Di seluruh jaringan di bawah tip",
+            "Pada titik-titik fokus ultrasound terpisah",
+            "Di sekitar jarum mikro yang ditusukkan"
+          ],
+          [
+            "Apa yang memandu penghantaran?",
+            "Impedansi dan kontak kulit",
+            "Pencitraan langsung DeepSEE",
+            "Kedalaman jarum dan pengaturan RF"
+          ],
+          [
+            "Keluhan apa yang dapat menjadi bahan diskusi?",
+            "Kerutan halus yang menyebar",
+            "Kekenduran alis atau bawah dagu",
+            "Bekas luka bertekstur disertai kekenduran ringan"
+          ],
+          [
+            "Apa yang mungkin terlihat sesudahnya?",
+            "Kemerahan atau bengkak",
+            "Bengkak atau memar",
+            "Krusta titik-titik selama sekitar 7–14 hari"
+          ]
+        ],
+        "bottomLine": "Kerutan halus pada area pipi yang luas mengarah pada pembahasan terapi RF. Penurunan jaringan terlokalisasi atau bekas luka cekung mungkin memerlukan target jaringan yang berbeda."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Proyeksi pipi yang stabil",
+            "detail": "Perubahan daya lenting secara bertahap membuat lipatan halus lebih kentara."
+          },
+          {
+            "title": "Kerutan leher dangkal",
+            "detail": "Tekstur kulit menjadi keluhan utama saat leher rileks."
+          },
+          {
+            "title": "Garis area mata tertentu",
+            "detail": "Pemeriksaan memastikan pelindung mata yang sesuai dapat digunakan."
+          },
+          {
+            "title": "Perubahan bertahap",
+            "detail": "Peningkatan kekencangan yang moderat sudah memenuhi tujuan pasien."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Perangkat elektrik implan",
+            "detail": "Alat pacu jantung, defibrilator implan, atau perangkat elektrik implan lainnya merupakan kontraindikasi Thermage."
+          },
+          {
+            "title": "Penyakit kulit aktif",
+            "detail": "Tunggu hingga infeksi, luka terbuka, atau kekambuhan peradangan teratasi."
+          },
+          {
+            "title": "Filler atau pemanasan sebelumnya",
+            "detail": "Tinjau produk, lokasi, tanggal tindakan, dan gejala sisa sebelum pemetaan."
+          },
+          {
+            "title": "Cekungan nyata atau kulit berlebih",
+            "detail": "Menilai apakah lipatan disebabkan oleh kehilangan volume atau jaringan berlebih."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi",
+          "title": "Mendokumentasikan garis saat rileks",
+          "description": "Bandingkan kerutan pipi dan leher dalam pencahayaan yang konsisten."
+        },
+        {
+          "phase": "Hari tindakan",
+          "title": "Memeriksa setiap area",
+          "description": "Intensitas panas dapat berubah ketika tip mendekati tulang."
+        },
+        {
+          "phase": "Pemulihan awal",
+          "title": "Menunggu bengkak mereda",
+          "description": "Rasa penuh sementara dapat menyamarkan pola kerutan semula."
+        },
+        {
+          "phase": "Bulan-bulan berikutnya",
+          "title": "Mengevaluasi kekencangan",
+          "description": "Bandingkan daya lenting kulit dan garis saat rileks sebelum mempertimbangkan RF tambahan."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Meninjau riwayat medis",
+          "description": "Skrining implan, perubahan sensasi, dan prosedur sebelumnya pada area yang direncanakan."
+        },
+        {
+          "title": "Memilih tip dan pelindung",
+          "description": "Memetakan area terapi dan menyiapkan pelindung mata plastik untuk terapi di dalam tepi orbita."
+        },
+        {
+          "title": "Memastikan kontak",
+          "description": "Memasang bantalan balik dan memeriksa bahwa tip terapi menempel rata pada kulit."
+        },
+        {
+          "title": "Memantau setiap lintasan",
+          "description": "Menggunakan umpan balik pasien bersama pembacaan perangkat, serta memeriksa titik panas yang menetap sebelum melanjutkan."
+        }
+      ],
+      "specialistNote": "Dr. Kwon meninjau implan, ketebalan kulit, dan riwayat paparan panas sebelum menyusun rencana.",
+      "postCare": [
+        {
+          "title": "Periksa kulit yang diterapi",
+          "guidance": "Ikuti petunjuk kunjungan untuk setiap area, terutama bila kelopak mata turut diterapi."
+        },
+        {
+          "title": "Batasi iritasi",
+          "guidance": "Gunakan pembersih yang lembut dan tanyakan kapan boleh kembali memakai produk asam atau eksfolian."
+        },
+        {
+          "title": "Lindungi leher dan wajah",
+          "guidance": "Gunakan perlindungan matahari yang dianjurkan pada area terapi yang terpapar."
+        },
+        {
+          "title": "Laporkan titik panas",
+          "guidance": "Segera hubungi klinik bila nyeri, kemerahan, atau bengkak bertambah, atau timbul lepuh. Cari pertolongan darurat bila terjadi nyeri mata atau perubahan penglihatan."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kemerahan, nyeri tekan, dan bengkak sementara dapat terjadi. Luka bakar, lepuh, perubahan sensasi, dan ketidakteraturan kontur pernah dilaporkan. Terapi pada kelopak mata memerlukan pelindung mata plastik dan kewaspadaan khusus.",
+        "limitationsNote": "Tingkat pengencangan kulit berbeda sesuai anatomi dan penyembuhan. Thermage tidak dapat mengembalikan volume pipi yang hilang atau menghilangkan kulit kelopak yang sangat berlebih.",
+        "sources": [
+          {
+            "label": "Thermage FLX System, 510(k) K170758",
+            "publisher": "U.S. FDA",
+            "context": "Penghantaran RF, penyetelan impedansi, pemantauan kontak, dan pendinginan epidermis."
+          },
+          {
+            "label": "Informasi keamanan penting Thermage CPT/FLX",
+            "publisher": "Solta Medical",
+            "context": "Kontraindikasi implan, perlindungan mata, dan efek samping."
+          },
+          {
+            "label": "Apa yang mengubah bentuk wajah bagian bawah?",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Membedakan daya lenting yang menurun dari perubahan volume wajah."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Seberapa nyeri satu pulsa Thermage FLX?",
+          "answer": "Satu pulsa dapat terasa panas sesaat, diikuti sensasi dingin. Beri tahu dokter spesialis kulit bila panas menumpuk di satu titik atau menetap di antara pulsa. Posisi tip dan kondisi kulit harus diperiksa sebelum area tersebut diterapi kembali."
+        },
+        {
+          "question": "Bolehkah saya menjalani Thermage di sekitar mata dalam satu sesi wajah?",
+          "answer": "Terapi area mata memerlukan penilaian terpisah. Beri tahu BOMÉ bila Anda memiliki penyakit mata atau pernah menjalani operasi mata. Terapi pada kelopak atau di dalam tepi orbita memerlukan tip khusus dan pelindung mata plastik. Lintasan wajah standar tidak mencakup lokasi tersebut."
+        },
+        {
+          "question": "Apakah Thermage cocok bila saya memiliki filler di pipi?",
+          "answer": "Solta belum meneliti terapi di atas filler. Bawalah informasi nama produk, tanggal penyuntikan, dan lokasinya. Dokter spesialis kulit dapat memutuskan untuk tidak menerapi area tersebut atau menunda sesi."
+        },
+        {
+          "question": "Apa perbedaan Thermage FLX dengan ultrasound terfokus?",
+          "answer": "Thermage memanaskan suatu volume jaringan di bawah tip. Ultherapy PRIME memusatkan ultrasound di sekitar titik fokus terpilih dan menampilkan bidang jaringan pada layar. Karena itu, area garis halus yang luas dan alis yang turun dapat menghasilkan rekomendasi yang berbeda."
+        },
+        {
+          "question": "Kapan saya dapat menilai perubahan pada kulit saya?",
+          "answer": "Tunggu hingga kemerahan dan sembap mereda. Perubahan bertahap dapat berkembang selama beberapa bulan. Gunakan foto dengan pencahayaan dan ekspresi wajah yang sama untuk memutuskan apakah terapi tambahan masuk akal."
+        },
+        {
+          "question": "Bagaimana sebaiknya saya mengatur waktu Thermage dengan penerbangan dari Seoul?",
+          "answer": "Sediakan waktu untuk pemeriksaan kulit sebelum keberangkatan, terutama setelah terapi area mata. Diskusikan prosedur lain dalam perjalanan yang sama dan berikan jeda sebelum sesi foto resmi bila bengkak masih ada."
+        }
+      ]
+    },
+    {
+      "slug": "bbl-hero",
+      "name": "BBL HERO",
+      "shortTagline": "Cahaya Terfilter untuk Flek Matahari dan Kemerahan",
+      "headlineSummary": "Di BOMÉ Dermatologic Clinic, keputusan pertama adalah apakah bercak cokelat atau pembuluh darah merah tersebut cocok untuk terapi cahaya. Diagnosis menentukan pemilihan filter dan area yang tidak diterapi.",
+      "editorialHeadline": "BBL HERO untuk Flek Matahari dan Kemerahan Wajah di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa yang diterapi BBL HERO, dan bagaimana cara kerjanya?",
+        "answer": "BBL HERO menghantarkan pulsa cahaya broadband yang terfilter ke flek matahari jinak terpilih dan pembuluh darah yang terlihat. Melanin pada pigmen dan hemoglobin dalam darah menyerap cahaya dan mengubahnya menjadi panas. Di BOMÉ, Dr. Kwon memeriksa adanya melasma, penggelapan kulit akibat matahari yang baru terjadi, dan riwayat hiperpigmentasi pascainflamasi sebelum memilih filter.",
+        "quickFacts": [
+          {
+            "label": "Teknologi",
+            "value": "Sciton BroadBand Light, salah satu bentuk intense pulsed light (IPL)"
+          },
+          {
+            "label": "Target",
+            "value": "Melanin dan hemoglobin"
+          },
+          {
+            "label": "Spot penuh",
+            "value": "15 × 45 mm, tersedia adaptor yang lebih kecil"
+          },
+          {
+            "label": "Pendinginan",
+            "value": "Jendela kontak safir"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Handpiece BBL HERO dengan pendinginan kontak safir yang meluncur di atas kulit, sementara filter spektral pigmen 515–560 nm dan vaskular 590+ nm menargetkan kromofor yang berbeda.",
+        "mechanismCaption": "Smart Filter yang dapat diganti memisahkan panjang gelombang pigmen dan vaskular di bawah pendinginan kontak safir yang berkelanjutan."
+      },
+      "sessionTime": "15–45 menit (tergantung area)",
+      "downtime": "Dapat timbul kemerahan sementara dan penggelapan pada bercak yang diterapi.",
+      "anesthesia": "Upaya kenyamanan disesuaikan dengan area aplikasi",
+      "recommendedCycle": "Evaluasi respons sebelum mengulang",
+      "overview": [
+        "Dua bercak cokelat pada pipi yang sama dapat memerlukan perawatan berbeda. Lentigo solaris yang berbatas tegas dapat menjadi kandidat terapi cahaya. Bercak lebih luas yang menggelap setiap musim panas mungkin merupakan melasma, yang dapat kambuh akibat panas atau peradangan.",
+        "Untuk kemerahan, pemeriksaan membedakan pembuluh darah halus yang terlihat dari flushing yang hilang timbul. Riwayat rasa terbakar, jerawat, atau sensitivitas dapat menggeser prioritas pertama ke penanganan rosacea atau dermatitis.",
+        "Kulit yang baru menggelap akibat matahari mengubah seberapa banyak cahaya yang diserap kulit di sekitarnya. Di BOMÉ, Apgujeong, Seoul, dokter spesialis kulit mempertimbangkan warna kulit dasar, paparan UV terkini, dan pola penyembuhan peradangan sebelumnya sebelum memutuskan untuk melanjutkan."
+      ],
+      "targetIndications": [
+        {
+          "title": "Flek matahari",
+          "description": "Memastikan bercak cokelat fokal bersifat jinak sebelum mempertimbangkan pulsa."
+        },
+        {
+          "title": "Kemerahan wajah menyeluruh",
+          "description": "Mengidentifikasi kemerahan yang menetap dan menanyakan pemicu rosacea."
+        },
+        {
+          "title": "Pembuluh darah yang terlihat",
+          "description": "Menilai ukuran, sebaran, dan kedekatan pembuluh dengan area sensitif."
+        },
+        {
+          "title": "Kerusakan akibat sinar campuran",
+          "description": "Memetakan area cokelat dan merah secara terpisah pada kulit yang terpapar matahari."
+        }
+      ],
+      "mechanismTitle": "Cahaya terfilter untuk pigmen dan pembuluh darah",
+      "mechanismSubtitle": "Batas spektrum, durasi pulsa, dan pendinginan permukaan",
+      "mechanismDescription": "Setiap Smart Filter memblokir sebagian spektrum cahaya. Nilai batas seperti 515, 560, atau 590 nm menandai tepi bawah suatu rentang panjang gelombang. Melanin dan hemoglobin sama-sama dapat menyerap cahaya dalam rentang tersebut. Durasi pulsa dan energi memengaruhi pemanasan pada target dan kulit di sekitarnya. Jendela safir yang didinginkan membantu membatasi panas permukaan.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Smart Filters",
+          "targetLayer": "Lesi berpigmen dan vaskular",
+          "spec": "Batas spektrum yang dapat diganti",
+          "purpose": "Memilih rentang panjang gelombang sesuai keluhan yang terdiagnosis."
+        },
+        {
+          "label": "Spot penuh",
+          "targetLayer": "Bidang kulit luas",
+          "spec": "15 × 45 mm",
+          "purpose": "Mencakup area yang sesuai dengan kontak merata."
+        },
+        {
+          "label": "Adaptor Finesse",
+          "targetLayer": "Target terlokalisasi",
+          "spec": "Bidang kontak diperkecil",
+          "purpose": "Membatasi paparan di sekitar lesi yang lebih kecil."
+        },
+        {
+          "label": "Jendela safir",
+          "targetLayer": "Antarmuka epidermis",
+          "spec": "Pendinginan kontak",
+          "purpose": "Mengendalikan pemanasan permukaan selama penghantaran energi."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Rencana terpisah untuk area merah dan cokelat",
+          "description": "Dokter dapat menilai setiap komponen warna secara tersendiri."
+        },
+        {
+          "title": "Cakupan yang dapat disesuaikan",
+          "description": "Adaptor yang lebih kecil memungkinkan dokter bekerja di sekitar bercak yang memerlukan evaluasi lebih lanjut."
+        },
+        {
+          "title": "Pendinginan kontak pada setiap lintasan",
+          "description": "Pendinginan membantu mengendalikan sensasi panas sesaat ketika cahaya mencapai target."
+        }
+      ],
+      "comparison": {
+        "title": "BBL HERO, HydraFacial MD, atau LDM MED?",
+        "subtitle": "Bercak yang lebih gelap, permukaan yang kasar, dan pipi yang memerah masing-masing dapat mengubah tampilan kulit di bawah sinar matahari.",
+        "headers": [
+          "Pertanyaan klinis",
+          "BBL HERO",
+          "HydraFacial MD",
+          "LDM MED"
+        ],
+        "rows": [
+          [
+            "Apa keluhannya?",
+            "Pigmen jinak atau pembuluh superfisial",
+            "Penumpukan di permukaan dan sumbatan pori",
+            "Reaktivitas pada kulit utuh"
+          ],
+          [
+            "Apa yang mencapai kulit?",
+            "Pulsa cahaya terfilter",
+            "Cairan, isapan, dan larutan topikal",
+            "Ultrasound kontak melalui gel"
+          ],
+          [
+            "Apa yang perlu diperiksa?",
+            "Diagnosis, penggelapan kulit, dan riwayat pigmentasi",
+            "Toleransi terhadap peeling dan prosedur terkini",
+            "Penyebab kemerahan dan kondisi skin barrier"
+          ],
+          [
+            "Apa yang mungkin terlihat sesudahnya?",
+            "Bercak lebih gelap atau kemerahan",
+            "Kemerahan sesaat",
+            "Perubahan terkait kondisi yang mendasari"
+          ]
+        ],
+        "bottomLine": "Bercak cokelat yang menetap perlu didiagnosis terlebih dahulu. Pembersihan permukaan dapat mengubah tekstur, sedangkan kemerahan reaktif mungkin memerlukan terapi medis sebelum sesi perangkat apa pun."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Lentigo solaris yang terkonfirmasi",
+            "detail": "Flek matahari berbatas jelas menonjol di antara kulit sekitar yang stabil."
+          },
+          {
+            "title": "Pembuluh kecil yang menetap",
+            "detail": "Pembuluh halus di wajah tetap terlihat di antara episode flushing."
+          },
+          {
+            "title": "Kerusakan matahari campuran",
+            "detail": "Dokter dapat membedakan bercak yang bisa diterapi dari area yang harus dihindari."
+          },
+          {
+            "title": "Memiliki waktu untuk perlindungan matahari",
+            "detail": "Rencana kegiatan luar ruang memungkinkan perlindungan UV yang konsisten selama pemulihan."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Lesi yang berubah",
+            "detail": "Pertumbuhan baru, perdarahan, atau warna yang tidak rata memerlukan pemeriksaan sebelum perawatan estetika."
+          },
+          {
+            "title": "Baru terpapar matahari atau terbakar matahari",
+            "detail": "Tunggu hingga kulit tenang dan kembali ke kondisi dasar sebelum dinilai ulang."
+          },
+          {
+            "title": "Melasma atau riwayat perubahan pigmen",
+            "detail": "Peradangan dapat memperdalam pigmentasi, terutama setelah hiperpigmentasi pascainflamasi (PIH) sebelumnya."
+          },
+          {
+            "title": "Sensitivitas terhadap cahaya",
+            "detail": "Tinjau obat-obatan, gangguan fotosensitivitas, dan ruam aktif sebelum paparan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum tindakan",
+          "title": "Mengidentifikasi target",
+          "description": "Tinjau setiap bercak dan catat area kemerahan yang menetap saat istirahat."
+        },
+        {
+          "phase": "Selama kunjungan",
+          "title": "Memeriksa respons kulit",
+          "description": "Setiap pulsa dapat disertai rasa hangat sesaat atau sensasi seperti jentikan."
+        },
+        {
+          "phase": "Beberapa hari pertama",
+          "title": "Memberi waktu bagi bintik yang menggelap",
+          "description": "Pigmen yang diterapi dapat tampak lebih menonjol ketika kemerahan di sekitarnya mereda."
+        },
+        {
+          "phase": "Setelah sembuh",
+          "title": "Membandingkan setiap warna secara terpisah",
+          "description": "Tinjau sisa pigmen dan pembuluh dalam pencahayaan serupa sebelum merencanakan sesi berikutnya."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Meninjau riwayat pigmentasi",
+          "description": "Diskusikan penggelapan kulit akibat matahari, melasma, PIH sebelumnya, dan obat yang sedang digunakan."
+        },
+        {
+          "title": "Menandai area eksklusi",
+          "description": "Membiarkan lesi yang meragukan tidak diterapi dan memasang pelindung mata yang sesuai."
+        },
+        {
+          "title": "Memilih filter dan bidang kontak",
+          "description": "Menyesuaikan pengaturan pulsa dan adaptor dengan target serta warna kulit."
+        },
+        {
+          "title": "Memeriksa area yang diterapi",
+          "description": "Memeriksa panas atau bengkak berlebih dan menjelaskan penggelapan bercak yang diharapkan."
+        }
+      ],
+      "specialistNote": "Dr. Kwon menunda BBL HERO bila paparan matahari terkini, melasma, atau riwayat PIH meningkatkan risiko akibat panas.",
+      "postCare": [
+        {
+          "title": "Lindungi area yang diterapi",
+          "guidance": "Manfaatkan tempat teduh, topi, dan tabir surya spektrum luas sesuai arahan klinik."
+        },
+        {
+          "title": "Biarkan bintik gelap terlepas sendiri",
+          "guidance": "Cuci wajah dengan lembut dan hindari mencongkel, menggosok, atau memakai sikat pembersih."
+        },
+        {
+          "title": "Cek tanggal boleh mulai kembali",
+          "guidance": "Tanyakan kapan boleh melanjutkan produk asam dan retinoid, terutama setelah kunjungan kombinasi."
+        },
+        {
+          "title": "Laporkan panas atau nyeri berlebih",
+          "guidance": "Segera hubungi BOMÉ bila timbul lepuh, nyeri atau kemerahan memburuk, atau bengkak bertambah."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kemerahan, bengkak sementara, dan penggelapan pada bercak tertentu dapat terjadi. Luka bakar, lepuh, serta bercak terang atau gelap yang menetap mungkin terjadi. Perlindungan mata mutlak diperlukan.",
+        "limitationsNote": "Filter yang digambarkan hanyalah contoh. Rentang absorpsinya saling tumpang tindih, dan filter saja tidak dapat memprediksi keamanan maupun hasil pembersihan lesi. Pigmentasi dapat kambuh akibat paparan matahari.",
+        "sources": [
+          {
+            "label": "Brosur produk BBL Family, 2600-029-03 Rev K",
+            "publisher": "Sciton",
+            "context": "Batas filter HERO, dimensi spot, adaptor, dan pendinginan."
+          },
+          {
+            "label": "Terapi intense pulsed light",
+            "publisher": "DermNet",
+            "context": "Absorpsi cahaya, seleksi pasien, dan reaksi yang tidak diinginkan."
+          },
+          {
+            "label": "Melasma",
+            "publisher": "DermNet",
+            "context": "Kekambuhan dan komplikasi pigmentasi setelah terapi berbasis cahaya."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah setiap bercak cokelat dapat diterapi dengan BBL HERO?",
+          "answer": "Tidak. Bercak yang berubah bentuk, membesar, atau berdarah memerlukan diagnosis sebelum terpapar cahaya. Dokter spesialis kulit dapat menyarankan pemeriksaan lebih lanjut atau biopsi dan mengecualikan area tersebut dari rencana terapi."
+        },
+        {
+          "question": "Apakah BBL HERO termasuk laser?",
+          "answer": "BBL HERO adalah sistem IPL. Alat ini mengirimkan rentang panjang gelombang terfilter pada setiap pulsa. Laser umumnya memancarkan rentang yang jauh lebih sempit. Keduanya dapat memanaskan jaringan, sehingga pilihannya bergantung pada hasil pemeriksaan."
+        },
+        {
+          "question": "Bisakah saya menjalani BBL bila memiliki melasma atau kulit yang lebih gelap?",
+          "answer": "Dokter spesialis kulit mempertimbangkan warna kulit alami, tingkat penggelapan saat ini, dan riwayat bekas gelap setelah iritasi. Melasma dapat memburuk setelah paparan panas. Rencana pengendalian pigmen dan perlindungan matahari mungkin lebih aman daripada sesi terapi cahaya."
+        },
+        {
+          "question": "Mengapa flek saya menjadi lebih gelap setelah terapi?",
+          "answer": "Bercak tertentu dapat menggelap sementara sebelum lapisan permukaannya mengelupas. Biarkan bintik tersebut. Lepuh yang nyeri atau bercak gelap yang meluas perlu segera diperiksa, meskipun bercak lain tampak sesuai harapan."
+        },
+        {
+          "question": "Apakah menerapi pembuluh darah yang terlihat akan menghentikan flushing?",
+          "answer": "Berkurangnya pembuluh darah yang terlihat mungkin tidak mengubah episode flushing. Catat apakah olahraga, panas, atau produk perawatan kulit memicu episode tersebut. Riwayat itu membantu dokter spesialis kulit memutuskan apakah Anda juga memerlukan terapi untuk rosacea."
+        }
+      ]
+    },
+    {
+      "slug": "alltite",
+      "name": "Alltite",
+      "shortTagline": "Pemanasan Dielektrik Kontak",
+      "headlineSummary": "BOMÉ Dermatologic Clinic mempertimbangkan Alltite bagi pasien yang menginginkan pendekatan tanpa jarum untuk kerutan halus dan wajah bawah yang mulai melunak. Pemeriksaan mencakup daya lenting kulit, kesehatan skin barrier, dan toleransi terhadap panas.",
+      "editorialHeadline": "Alltite untuk Kekencangan Pipi dan Wajah Bawah di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa itu Alltite dan seberapa dalam jangkauannya?",
+        "answer": "BOMÉ menjelaskan Alltite sebagai aplikator kontak yang menggunakan energi elektromagnetik untuk pemanasan dielektrik. Panas menyebar melalui suatu lapang jaringan di bawah handpiece, sehingga satu angka kedalaman tetap tidak dapat menggambarkan setiap aplikasi. Saat konsultasi, dokter spesialis kulit memeriksa konfigurasi perangkat, pelabelan setempat, dan toleransi jaringan pada area yang direncanakan.",
+        "quickFacts": [
+          {
+            "label": "Kontak",
+            "value": "Handpiece dielektrik eksternal"
+          },
+          {
+            "label": "Cakupan",
+            "value": "Bergantung pada bidang kontak aplikator"
+          },
+          {
+            "label": "Penilaian",
+            "value": "Daya lenting pipi dan volume di bawahnya"
+          },
+          {
+            "label": "Respons awal",
+            "value": "Dapat timbul rasa hangat atau kemerahan"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit (tergantung area)",
+      "downtime": "Dapat timbul rasa hangat atau kemerahan sementara.",
+      "anesthesia": "Upaya kenyamanan disesuaikan dengan area aplikasi",
+      "recommendedCycle": "Evaluasi respons sebelum mengulang",
+      "overview": [
+        "Seorang pasien mungkin pertama kali menyadari lipatan lunak di sepanjang rahang setelah berat badan turun. Dokter spesialis kulit juga memeriksa pipi di atasnya. Berkurangnya topangan di bagian wajah yang lebih tinggi dapat mengubah garis di bawahnya, meskipun kulit masih mudah melenting kembali.",
+        "Kerutan halus dapat makin terlihat saat kulit sedang sangat kering. Rasa perih pada pelembap yang biasa dipakai, peeling yang baru dilakukan, atau kemerahan yang menetap mungkin memerlukan periode perawatan skin barrier sebelum keluhan awal dinilai ulang.",
+        "Area yang ingin diterapi pasien bisa jadi lebih kecil daripada permukaan handpiece. Di tepi rahang, dokter spesialis kulit memeriksa seberapa banyak kulit yang akan tersentuh kepala alat dan apakah jaringan di sebelahnya termasuk dalam bidang terapi yang direncanakan."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kekenduran pipi",
+          "description": "Membandingkan daya lenting pada bagian pipi yang penuh dan yang lebih datar."
+        },
+        {
+          "title": "Wajah bawah yang melunak",
+          "description": "Mengidentifikasi kontribusi kulit yang mudah bergerak terhadap garis rahang yang melunak."
+        },
+        {
+          "title": "Kerutan halus",
+          "description": "Memeriksa iritasi skin barrier sebelum mempertimbangkan panas."
+        },
+        {
+          "title": "Perawatan tanpa jarum",
+          "description": "Mendiskusikan apakah aplikasi permukaan sesuai dengan perubahan yang diinginkan."
+        }
+      ],
+      "mechanismTitle": "Bagaimana kepala kontak mendistribusikan panas",
+      "mechanismSubtitle": "Pemanasan dielektrik pada seluruh bidang kontak aplikator",
+      "mechanismDescription": "Medan elektromagnetik bolak-balik menggerakkan partikel bermuatan dan mengubah orientasi molekul polar dalam jaringan. Sebagian energi tersebut berubah menjadi panas. Desain handpiece dan jaringan di bawahnya memengaruhi sebaran kehangatan. Sensasi di permukaan saja tidak dapat mengukur suhu di kedalaman.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Kepala kontak",
+          "targetLayer": "Antarmuka kulit",
+          "spec": "Handpiece dielektrik",
+          "purpose": "Menyalurkan energi elektromagnetik melalui kulit utuh."
+        },
+        {
+          "label": "Medan termal",
+          "targetLayer": "Jaringan di bawahnya",
+          "spec": "Pemanasan terdistribusi",
+          "purpose": "Memaparkan suatu wilayah jaringan pada panas."
+        },
+        {
+          "label": "Bidang kontak",
+          "targetLayer": "Area wajah terpilih",
+          "spec": "Cakupan bergantung aplikator",
+          "purpose": "Menentukan batas setiap zona yang direncanakan."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Akses dari permukaan",
+          "description": "Kepala kontak tidak meninggalkan titik tusukan jarum yang perlu dirawat."
+        },
+        {
+          "title": "Pemilihan per area",
+          "description": "Pipi dapat dipertimbangkan terpisah dari tepi rahang yang lebih sensitif."
+        },
+        {
+          "title": "Umpan balik kenyamanan",
+          "description": "Perubahan rasa hangat dapat menjadi tanda untuk jeda guna memeriksa kontak dan respons kulit."
+        }
+      ],
+      "comparison": {
+        "title": "Apa perbedaan Alltite dan Thermage FLX?",
+        "subtitle": "Keduanya menggunakan pemanasan kontak. Aplikator dan kontrol penghantarannya berbeda.",
+        "headers": [
+          "Faktor perencanaan",
+          "Alltite",
+          "Thermage FLX"
+        ],
+        "rows": [
+          [
+            "Penghantaran energi",
+            "Pemanasan dielektrik",
+            "Arus RF monopolar"
+          ],
+          [
+            "Permukaan kontak",
+            "Kepala dielektrik terkonfigurasi",
+            "Tip terapi sekali pakai yang dipilih"
+          ],
+          [
+            "Informasi perencanaan",
+            "Pelabelan setempat dan spesifikasi handpiece",
+            "Pemilihan tip dan umpan balik impedansi AccuREP"
+          ],
+          [
+            "Pertanyaan area mata",
+            "Verifikasi lokasi yang diizinkan untuk kepala yang terpasang",
+            "Tip mata khusus dan tindakan pelindung"
+          ]
+        ],
+        "bottomLine": "Tanyakan kepala mana yang dapat mencakup area yang direncanakan dengan aman. Kedalaman terapi, pengaturan, dan hasil yang diharapkan tidak dapat dipindahkan begitu saja antarsistem."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Kekenduran pipi ringan",
+            "detail": "Daya lenting sudah berubah sementara volume di bawahnya masih memadai."
+          },
+          {
+            "title": "Lipatan halus yang menetap",
+            "detail": "Garis dangkal tetap ada setelah kekeringan mereda."
+          },
+          {
+            "title": "Persepsi panas yang baik",
+            "detail": "Pasien dapat mengenali dan segera melaporkan titik panas."
+          },
+          {
+            "title": "Area kontak yang sesuai",
+            "detail": "Zona yang dituju memungkinkan kontak merata sesuai pelabelan setempat."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Rasa perih atau pengelupasan",
+            "detail": "Tunggu hingga skin barrier pulih dari iritasi atau peeling."
+          },
+          {
+            "title": "Sensasi berkurang",
+            "detail": "Kulit yang mati rasa dapat menyulitkan pengenalan panas berlebih."
+          },
+          {
+            "title": "Perangkat keras implan",
+            "detail": "Identifikasi perangkat elektronik dan implan logam serta tinjau pembatasan yang berlaku."
+          },
+          {
+            "title": "Konfigurasi belum pasti",
+            "detail": "Tunda bila jenis kepala, lokasi yang diizinkan, atau kewaspadaan pengoperasian tidak dapat dipastikan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Sebelum membuat janji",
+          "title": "Mengumpulkan tanggal tindakan",
+          "description": "Sertakan RF, ultrasound, dan resurfacing sebelumnya pada area yang sama."
+        },
+        {
+          "phase": "Saat konsultasi",
+          "title": "Memeriksa ulang garis halus",
+          "description": "Periksa kulit tanpa riasan dan identifikasi bercak yang sensitif."
+        },
+        {
+          "phase": "Setelah pemanasan kontak",
+          "title": "Memantau panas yang menetap",
+          "description": "Perhatikan apakah rasa hangat memudar secara merata pada kedua pipi."
+        },
+        {
+          "phase": "Kontrol lanjutan",
+          "title": "Membandingkan lipatan semula",
+          "description": "Nilai ulang garis rahang saat rileks setelah kemerahan sementara hilang."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Menentukan tujuan yang terlihat",
+          "description": "Pilih kerutan atau kontur yang dapat dibandingkan saat evaluasi."
+        },
+        {
+          "title": "Memeriksa perangkat dan pelabelan",
+          "description": "Pastikan handpiece yang tersedia sesuai untuk aplikasi yang direncanakan."
+        },
+        {
+          "title": "Menguji kesesuaian",
+          "description": "Periksa kontak di sepanjang lengkung pipi dan tandai area yang dikecualikan."
+        },
+        {
+          "title": "Memantau kehangatan",
+          "description": "Berhenti sejenak bila panas terkonsentrasi dan periksa kulit sebelum pasien pulang."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memeriksa pelabelan setempat dan riwayat paparan energi sebelum merekomendasikan rencana.",
+      "postCare": [
+        {
+          "title": "Tinjau perawatan kombinasi",
+          "guidance": "Ikuti kewaspadaan untuk setiap prosedur tambahan yang dilakukan pada kunjungan tersebut."
+        },
+        {
+          "title": "Hindari iritasi lebih lanjut",
+          "guidance": "Tanyakan sebelum kembali melakukan eksfoliasi, memakai retinoid, atau menggunakan alat pemanas rumahan."
+        },
+        {
+          "title": "Lindungi area terpapar",
+          "guidance": "Ikuti rencana perlindungan matahari dari klinik untuk pipi dan rahang."
+        },
+        {
+          "title": "Periksa kemerahan yang tidak merata",
+          "guidance": "Segera hubungi BOMÉ bila rasa terbakar menetap, timbul lepuh, atau kemerahan, bengkak, atau nyeri bertambah."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Rasa hangat dan kemerahan sesaat dapat timbul setelah aplikasi. Pemanasan berlebih dapat mencederai kulit. Tinjau sensasi, implan, dan reaksi terhadap panas sebelumnya sebelum melanjutkan.",
+        "limitationsNote": "Deskripsi perangkat saja tidak dapat menetapkan kedalaman lifting, durasi manfaat, atau keunggulan dibandingkan RF monopolar. Pastikan perangkat yang tersedia dan pelabelan setempat saat konsultasi.",
+        "sources": [
+          {
+            "label": "Ikhtisar teknologi Alltite DLTD",
+            "publisher": "Innoxus",
+            "context": "Deskripsi produsen mengenai pemanasan dielektrik dan desain aplikator."
+          },
+          {
+            "label": "Mempersiapkan kulit reaktif sebelum prosedur",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Toleransi kulit dan alasan menunda prosedur."
+          },
+          {
+            "label": "Apa yang mengubah bentuk wajah bagian bawah?",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Bagaimana topangan pipi dapat memengaruhi garis rahang."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah ada satu kedalaman terapi Alltite yang tetap?",
+          "answer": "Tidak ada satu angka kedalaman yang menggambarkan medan termalnya. Mintalah dokter spesialis kulit menunjukkan kepala kontak yang tersedia pada kunjungan Anda dan menjelaskan apa yang didukung spesifikasinya untuk pipi atau garis rahang Anda."
+        },
+        {
+          "question": "Seberapa hangat seharusnya Alltite terasa?",
+          "answer": "Anda mungkin merasakan hangat di bawah aplikator. Rasa perih tajam atau area kecil yang makin lama makin panas merupakan alasan untuk segera berhenti. Panas yang lebih kuat bukan petunjuk yang andal untuk manfaat."
+        },
+        {
+          "question": "Bisakah saya menjalani Alltite bila pipi saya mudah memerah?",
+          "answer": "Jelaskan pemicunya dan berapa lama kemerahan berlangsung. Rasa terbakar yang menetap, ruam, atau sensitivitas terhadap perawatan kulit biasa memerlukan penilaian sebelum menambahkan panas. Dokter spesialis kulit mungkin menangani penyebab flushing terlebih dahulu."
+        },
+        {
+          "question": "Mana yang lebih cocok untuk perubahan pada senyum saya, Alltite atau EMFACE?",
+          "answer": "Alltite memanaskan jaringan melalui kontak. EMFACE juga merangsang otot wajah tertentu. Perubahan yang hanya muncul saat bergerak memerlukan pemeriksaan fungsi wajah sebelum salah satu pilihan dipertimbangkan."
+        },
+        {
+          "question": "Berapa lama setelah terapi panas lain saya bisa menjadwalkan Alltite?",
+          "answer": "Waktunya bergantung pada perangkat sebelumnya, area, dan pemulihan. Bawalah catatan tindakan bila ada. Nyeri tekan yang menetap atau perubahan sensasi dapat menjadi alasan menunggu lebih lama, meskipun permukaan kulit tampak normal."
+        },
+        {
+          "question": "Bisakah saya merencanakan Alltite selama kunjungan singkat di Seoul?",
+          "answer": "Sisihkan waktu untuk penilaian sebelum memastikan tindakan. Beri tahu BOMÉ tanggal keberangkatan Anda agar dokter spesialis kulit dapat membahas pemeriksaan kulit dan cara mengatur penanganan bila kemerahan memburuk setelah perjalanan."
+        }
+      ]
+    },
+    {
+      "slug": "emface",
+      "name": "EMFACE",
+      "shortTagline": "RF Tersinkronisasi dan Stimulasi Otot Wajah",
+      "headlineSummary": "BOMÉ Dermatologic Clinic mengevaluasi alis dan pipi saat rileks maupun bergerak sebelum mempertimbangkan EMFACE. Cara kedua sisi bergerak dapat sama pentingnya dengan posisi yang terlihat dalam satu foto.",
+      "editorialHeadline": "EMFACE untuk Penilaian Alis dan Wajah Tengah di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Bagaimana EMFACE bekerja pada kulit dan otot wajah?",
+        "answer": "EMFACE memadukan pemanasan radiofrekuensi (RF) tersinkronisasi dengan high-intensity facial electromagnetic stimulation (HIFES). Bantalan pada dahi dan pipi menghangatkan dermis serta menghasilkan kontraksi berirama pada otot elevator wajah terpilih. Dokter spesialis kulit memeriksa simetri wajah, kekencangan kulit, dan riwayat implan sebelum memutuskan apakah aplikator ini sesuai untuk pasien.",
+        "quickFacts": [
+          {
+            "label": "Kulit",
+            "value": "Pemanasan RF tersinkronisasi"
+          },
+          {
+            "label": "Otot",
+            "value": "Kontraksi HIFES"
+          },
+          {
+            "label": "Aplikasi",
+            "value": "Bantalan dahi dan pipi"
+          },
+          {
+            "label": "Sensasi",
+            "value": "Hangat dan tarikan berirama"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Aplikator EMFACE pada dahi dan tulang pipi yang memadukan pemanasan RF dermal tersinkronisasi dengan rekrutmen HIFES pada otot elevator wajah ke arah atas.",
+        "mechanismCaption": "Bantalan dahi dan pipi memadukan pemanasan dermal RF tersinkronisasi dengan kontraksi HIFES pada otot elevator wajah terpilih."
+      },
+      "sessionTime": "15–45 menit (tergantung area)",
+      "downtime": "Dapat timbul rasa hangat atau kelelahan otot sementara.",
+      "anesthesia": "Upaya kenyamanan disesuaikan dengan area aplikasi",
+      "recommendedCycle": "Evaluasi respons sebelum mengulang",
+      "overview": [
+        "Sebagian orang terbiasa mengangkat alis agar kelopak mata atas tidak menutupi pandangan. Dokter spesialis kulit meminta mereka merilekskan dahi sebelum menilai tinggi alis. Kulit kelopak berlebih atau kelopak yang turun mungkin memerlukan evaluasi tersendiri.",
+        "Senyuman menggerakkan pipi ke depan dan ke atas. Membandingkan senyum lembut dengan profil rileks membantu membedakan perubahan rekrutmen otot dari hilangnya proyeksi yang tetap terlihat pada kedua tampilan.",
+        "Penyuntikan yang baru dilakukan dapat mengubah hasil pemeriksaan. Bawalah informasi tanggal dan lokasi penyuntikan botulinum toxin atau filler, terutama bila salah satu alis kini bergerak berbeda atau pipi tampak tidak sama dalam foto."
+      ],
+      "targetIndications": [
+        {
+          "title": "Posisi alis",
+          "description": "Membandingkan tinggi saat rileks dengan gerakan saat alis diangkat perlahan."
+        },
+        {
+          "title": "Kontur wajah tengah",
+          "description": "Meninjau proyeksi pipi dan rekrutmen otot saat tersenyum."
+        },
+        {
+          "title": "Kekenduran kulit",
+          "description": "Memeriksa kekencangan pada lokasi bantalan yang direncanakan."
+        },
+        {
+          "title": "Preferensi tanpa jarum",
+          "description": "Mempertimbangkan apakah stimulasi permukaan dapat diterima dan sesuai."
+        }
+      ],
+      "mechanismTitle": "Mengapa pipi bergerak di bawah bantalan",
+      "mechanismSubtitle": "Dua sinyal tersinkronisasi dengan target jaringan berbeda",
+      "mechanismDescription": "RF menghasilkan panas saat arus melewati jaringan. HIFES berulang kali mengaktifkan otot terpilih, termasuk otot frontalis di dahi dan otot yang menarik pipi ke atas. Kontraksi berlangsung bergantian dengan relaksasi. Gerakan yang terlihat selama pulsa menunjukkan rekrutmen pada saat itu dan tidak dapat memprediksi perubahan menetap pada kontur saat rileks.",
+      "depthOrTipSpecs": [
+        {
+          "label": "RF",
+          "targetLayer": "Dermis",
+          "spec": "Radiofrekuensi tersinkronisasi",
+          "purpose": "Memberikan pemanasan terkontrol di bawah bantalan."
+        },
+        {
+          "label": "HIFES",
+          "targetLayer": "Otot wajah",
+          "spec": "Stimulasi elektromagnetik",
+          "purpose": "Memicu kontraksi dalam lapang terpilih."
+        },
+        {
+          "label": "Bantalan dahi",
+          "targetLayer": "Dahi",
+          "spec": "Aplikator permukaan regional",
+          "purpose": "Menyelaraskan stimulasi dengan area elevator alis."
+        },
+        {
+          "label": "Bantalan pipi",
+          "targetLayer": "Area malar",
+          "spec": "Aplikator permukaan berpasangan",
+          "purpose": "Menempatkan setiap bantalan sesuai anatomi pipi."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Dua target jaringan",
+          "description": "Kekencangan kulit dan aktivitas otot dapat ditangani dalam satu aplikasi."
+        },
+        {
+          "title": "Respons otot yang terlihat",
+          "description": "Dokter dapat mengamati arah gerakan selama stimulasi."
+        },
+        {
+          "title": "Penempatan tanpa jarum",
+          "description": "Bantalan permukaan menghantarkan kedua sinyal tanpa menembus kulit."
+        }
+      ],
+      "comparison": {
+        "title": "EMFACE dibandingkan dengan Thermage FLX dan Ultherapy PRIME",
+        "subtitle": "Rekrutmen otot membedakan EMFACE dari dua pendekatan pemanasan jaringan.",
+        "headers": [
+          "Fitur",
+          "EMFACE",
+          "Thermage FLX",
+          "Ultherapy PRIME"
+        ],
+        "rows": [
+          [
+            "Aplikasi",
+            "Bantalan regional",
+            "Tip RF kontak",
+            "Transduser ultrasound berpencitraan"
+          ],
+          [
+            "Respons yang dituju",
+            "Kontraksi otot dan kehangatan dermal",
+            "Pemanasan volumetrik",
+            "Titik termal terpisah"
+          ],
+          [
+            "Prioritas pemeriksaan",
+            "Gerakan dan simetri",
+            "Garis halus dan daya lenting",
+            "Kekenduran dan kedalaman jaringan"
+          ],
+          [
+            "Selama tindakan",
+            "Tarikan berirama",
+            "Panas dan pendinginan",
+            "Pulsa terfokus singkat"
+          ]
+        ],
+        "bottomLine": "Bila gerakan membentuk keluhan, periksa rekrutmen otot terlebih dahulu. Lipatan yang menetap saat rileks mungkin memerlukan penilaian kulit atau topangan yang lebih dalam."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Keluhan gerakan alis",
+            "detail": "Pola alis yang stabil dapat dinilai dengan dahi rileks maupun aktif."
+          },
+          {
+            "title": "Definisi pipi yang berubah",
+            "detail": "Kontur wajah tengah bervariasi mengikuti ekspresi."
+          },
+          {
+            "title": "Hilangnya kekencangan ringan",
+            "detail": "Kekenduran kulit disertai pertanyaan mengenai tonus otot."
+          },
+          {
+            "title": "Nyaman dengan stimulasi",
+            "detail": "Kontraksi tak disadari dapat diterima selama sesi tanpa jarum."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Implan elektronik atau logam",
+            "detail": "Sampaikan semua implan. Pembatasan dari produsen dapat menjadikan terapi tidak dapat dilakukan."
+          },
+          {
+            "title": "Kelemahan wajah yang baru",
+            "detail": "Wajah yang mendadak turun sebelah memerlukan penilaian medis darurat."
+          },
+          {
+            "title": "Lokasi bantalan tidak sesuai",
+            "detail": "Hindari aplikasi di atas jaringan parut, rambut, atau kulit yang meradang."
+          },
+          {
+            "title": "Perubahan gerakan yang baru terjadi",
+            "detail": "Tinjau riwayat penyuntikan dan operasi wajah sebelum menafsirkan asimetri."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Data dasar",
+          "title": "Mendokumentasikan ekspresi",
+          "description": "Bandingkan wajah rileks, alis terangkat, dan senyum lembut."
+        },
+        {
+          "phase": "Selama stimulasi",
+          "title": "Mengamati rekrutmen",
+          "description": "Dahi dan pipi bergerak dalam siklus berulang."
+        },
+        {
+          "phase": "Setelah bantalan dilepas",
+          "title": "Memeriksa iritasi",
+          "description": "Kelelahan otot sementara dapat menyertai sisa rasa hangat."
+        },
+        {
+          "phase": "Kunjungan evaluasi",
+          "title": "Mengulang ekspresi yang sama",
+          "description": "Nilai kontur saat rileks secara terpisah dari perubahan yang hanya terlihat saat bergerak."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Skrining kondisi eksklusi",
+          "description": "Tinjau riwayat implan, prosedur sebelumnya, dan setiap perubahan fungsi wajah."
+        },
+        {
+          "title": "Menyiapkan lokasi bantalan",
+          "description": "Periksa kulit yang bersih dan pilih posisi yang memungkinkan kontak permukaan penuh."
+        },
+        {
+          "title": "Memeriksa kedua sisi",
+          "description": "Amati gerakan pipi dan alis serta tanyakan mengenai panas, tarikan, dan rasa tidak nyaman."
+        },
+        {
+          "title": "Memeriksa area kontak",
+          "description": "Lepaskan bantalan, periksa kulit, dan catat respons pada tiap sisi."
+        }
+      ],
+      "specialistNote": "Dr. Kwon menilai simetri dan melakukan skrining implan sebelum pemasangan bantalan.",
+      "postCare": [
+        {
+          "title": "Periksa bekas tepi bantalan",
+          "guidance": "Ikuti petunjuk untuk lokasi yang diterapi dan perawatan tambahan lain pada hari itu."
+        },
+        {
+          "title": "Hindari gesekan",
+          "guidance": "Bersihkan dengan lembut dan tanyakan kapan produk eksfoliasi boleh digunakan kembali."
+        },
+        {
+          "title": "Lindungi kulit terpapar",
+          "guidance": "Gunakan perlindungan matahari yang disarankan pada dahi dan pipi."
+        },
+        {
+          "title": "Bedakan lelah dari lemah",
+          "guidance": "Hubungi klinik bila panas, kemerahan, bengkak, atau nyeri memburuk. Cari pertolongan darurat bila terjadi kelemahan wajah mendadak."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Rasa hangat dan kelelahan otot dapat bersifat sementara. Lepuh, krusta, dan luka bakar mungkin terjadi. Pembatasan terkait implan elektronik dan logam memerlukan skrining sebelum pemasangan bantalan.",
+        "limitationsNote": "Studi pendahuluan mengenai perubahan otot tidak dapat memprediksi besarnya atau lamanya lifting yang terlihat pada seseorang. EMFACE tidak dapat menggantikan volume wajah yang hilang.",
+        "sources": [
+          {
+            "label": "Aplikator EMFACE dan informasi keamanan",
+            "publisher": "BTL Aesthetics",
+            "context": "Terapi tersinkronisasi, pembatasan implan, dan reaksi kulit."
+          },
+          {
+            "label": "Studi pendahuluan RF dan HIFES tersinkronisasi, PMID 40503101",
+            "publisher": "PubMed",
+            "context": "Penilaian ultrasound pada otot wajah setelah stimulasi kombinasi."
+          },
+          {
+            "label": "Apa yang mengubah bentuk wajah bagian bawah?",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Pemeriksaan klinis saat rileks dan bergerak."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah EMFACE terasa sakit saat otot berkontraksi?",
+          "answer": "Anda mungkin merasakan tarikan berirama, hangat, dan senyum tak disadari sesaat. Segera laporkan kontraksi yang nyeri, rasa perih, atau bantalan yang panas agar dokter dapat berhenti sejenak dan memeriksa penempatannya."
+        },
+        {
+          "question": "Bisakah saya menjalani EMFACE bila memiliki perawatan gigi atau perangkat implan?",
+          "answer": "Beri tahu klinik secara rinci apa yang terpasang dan di mana lokasinya. Bawalah catatan implan bila ada. BTL mencantumkan pembatasan untuk implan elektronik dan logam. Kelayakan harus dipastikan sebelum stimulasi dimulai."
+        },
+        {
+          "question": "Apakah EMFACE akan membuat kedua alis saya sama rata sempurna?",
+          "answer": "Perbedaan tinggi alis dapat mencerminkan bentuk tulang, posisi kelopak, atau kebiasaan berekspresi. Respons pada tiap sisi bisa berbeda. Simetri sempurna bukan tujuan terapi yang realistis."
+        },
+        {
+          "question": "Apa perbedaan EMFACE dengan botulinum toxin?",
+          "answer": "EMFACE merangsang kontraksi selama tindakan. Botulinum toxin untuk sementara mengurangi aktivitas otot yang disuntik. Beri tahu dokter spesialis kulit area mana yang disuntik dan kapan agar kedua tujuan dapat dipertimbangkan bersama."
+        },
+        {
+          "question": "Kapan saya perlu memutuskan untuk membuat janji EMFACE lagi?",
+          "answer": "Sepakati waktu evaluasi setelah penilaian pertama. Setelah kelelahan otot hilang, bandingkan ekspresi yang sama dan periksa iritasi kulit. Respons dan tujuan terapi menjadi panduan penjadwalan berikutnya."
+        },
+        {
+          "question": "Bisakah EMFACE masuk dalam perjalanan singkat saya ke Seoul?",
+          "answer": "Sampaikan jadwal perjalanan dan riwayat implan Anda sebelum kunjungan. Tanyakan bagaimana kontrol lanjutan dilakukan setelah Anda pulang. Satu kali kunjungan mungkin memberikan waktu yang terlalu singkat untuk menilai perubahan kontur saat rileks."
+        }
+      ]
+    },
+    {
+      "slug": "ole-wave",
+      "name": "Ole Wave",
+      "shortTagline": "Gelombang Kejut Akustik Eksternal",
+      "headlineSummary": "Di BOMÉ Dermatologic Clinic, pasien yang mengkhawatirkan paparan panas dapat mendiskusikan Ole Wave untuk kontur wajah bawah tertentu. Nyeri tekan lokal dan penyebab perubahan bentuk garis rahang menjadi panduan diskusi tersebut.",
+      "editorialHeadline": "Ole Wave dan Perawatan Wajah Bawah Nontermal di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apa itu Ole Wave, dan apakah termasuk HIFU?",
+        "answer": "BOMÉ menjelaskan Ole Wave sebagai sistem gelombang kejut akustik eksternal. Kepala kontak menghantarkan gelombang tekanan mekanis ke jaringan lunak. High-intensity focused ultrasound (HIFU) menciptakan efek termal terlokalisasi untuk lifting. Sebelum merekomendasikan Ole Wave, dokter spesialis kulit meninjau anatomi regional, aplikator yang terpasang, pelabelan setempat, dan bukti untuk penggunaan yang direncanakan.",
+        "quickFacts": [
+          {
+            "label": "Energi",
+            "value": "Gelombang tekanan mekanis"
+          },
+          {
+            "label": "Antarmuka",
+            "value": "Kepala akustik eksternal"
+          },
+          {
+            "label": "Cakupan",
+            "value": "Bergantung pada anatomi dan aplikator"
+          },
+          {
+            "label": "Sebelum tindakan",
+            "value": "Tinjau sensitivitas dan pemulihan"
+          }
+        ]
+      },
+      "sessionTime": "15–45 menit (tergantung area)",
+      "downtime": "Diskusikan sensitivitas lokal dan perkiraan pemulihan sebelum melanjutkan.",
+      "anesthesia": "Upaya kenyamanan disesuaikan dengan area aplikasi",
+      "recommendedCycle": "Evaluasi respons sebelum mengulang",
+      "overview": [
+        "Menundukkan kepala dapat membuat lipatan di bawah sudut mulut tampak lebih dalam. Profil netral dan tampak depan membantu menunjukkan apakah lipatan tersebut disebabkan oleh kulit kendur, kepenuhan jaringan di bawahnya, atau bentuk rahang.",
+        "Reaksi terhadap panas sebelumnya patut dicermati lebih dekat. Kemerahan singkat setelah sesi RF dan nyeri menetap setelah suatu prosedur memiliki implikasi yang berbeda. Gejala yang masih berlangsung perlu dinilai, bahkan ketika terapi berikutnya yang direncanakan tidak menggunakan pemanasan yang disengaja.",
+        "Bagi yang mempertimbangkan beberapa prosedur di Seoul, pertanyaan praktisnya adalah keluhan mana yang masih tersisa setelah terapi pertama mereda. Evaluasi terpisah dapat menghindarkan area yang nyeri dari kontak tambahan dan memudahkan penafsiran bila ada gejala baru."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kontur wajah bawah",
+          "description": "Memeriksa kontribusi kulit dan jaringan lunak yang lebih dalam."
+        },
+        {
+          "title": "Kekenduran garis rahang",
+          "description": "Menilai tingkat keparahan dan apakah pendekatan permukaan masuk akal."
+        },
+        {
+          "title": "Sensitivitas terhadap panas",
+          "description": "Mendiskusikan pilihan nontermal dan alasan panas menjadi perhatian."
+        },
+        {
+          "title": "Perawatan kombinasi",
+          "description": "Memeriksa pengaturan waktu terapi akustik terhadap prosedur lain."
+        }
+      ],
+      "mechanismTitle": "Bagaimana pulsa akustik masuk ke jaringan lunak",
+      "mechanismSubtitle": "Tekanan mekanis pada permukaan kontak",
+      "mechanismDescription": "Kepala akustik menyalurkan gangguan tekanan singkat ke jaringan melalui kulit. Bentuk aplikator dan kontaknya dengan kontur wajah memengaruhi arah rambatan tekanan tersebut. Penjelasan mengenai rambatan gelombang saja tidak dapat menetapkan kedalaman kerja tertentu maupun besarnya lifting yang terlihat.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Kepala akustik",
+          "targetLayer": "Antarmuka kulit",
+          "spec": "Penghantaran kontak eksternal",
+          "purpose": "Memindahkan energi mekanis melalui bidang kontak."
+        },
+        {
+          "label": "Medan akustik",
+          "targetLayer": "Jaringan lunak wajah",
+          "spec": "Gelombang tekanan mekanis",
+          "purpose": "Mendistribusikan pulsa sesuai desain aplikator."
+        },
+        {
+          "label": "Peta regional",
+          "targetLayer": "Wajah bawah",
+          "spec": "Cakupan bergantung anatomi",
+          "purpose": "Mengecualikan area yang tidak sesuai berdasarkan pemeriksaan."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Pendekatan nontermal",
+          "description": "Efek yang dituju memanfaatkan energi mekanis tanpa pemanasan jaringan yang disengaja."
+        },
+        {
+          "title": "Aplikasi eksternal",
+          "description": "Handpiece menghantarkan tekanan tanpa menusuk kulit."
+        },
+        {
+          "title": "Perencanaan terlokalisasi",
+          "description": "Pemeriksaan dapat mempersempit bidang terapi pada area yang toleran terhadap kontak."
+        }
+      ],
+      "comparison": {
+        "title": "Ole Wave, ultrasound terfokus, dan pemanasan kontak",
+        "subtitle": "Istilah akustik mencakup lebih dari satu cara menghantarkan energi.",
+        "headers": [
+          "Fitur klinis",
+          "Ole Wave",
+          "Ultherapy PRIME",
+          "Alltite"
+        ],
+        "rows": [
+          [
+            "Sumber energi",
+            "Gelombang kejut akustik",
+            "Ultrasound mikrofokus",
+            "Medan elektromagnetik"
+          ],
+          [
+            "Efek jaringan yang dituju",
+            "Tekanan mekanis",
+            "Titik termal terlokalisasi",
+            "Pemanasan dielektrik terdistribusi"
+          ],
+          [
+            "Panduan cakupan",
+            "Spesifikasi kepala akustik",
+            "Pencitraan jaringan DeepSEE",
+            "Bidang kontak kepala dielektrik"
+          ],
+          [
+            "Pertanyaan sebelum terapi",
+            "Apakah area tersebut toleran terhadap tekanan?",
+            "Apakah ada bidang fokus yang sesuai?",
+            "Apakah kulit toleran terhadap panas?"
+          ]
+        ],
+        "bottomLine": "Keinginan menghindari panas dapat menjadi pertimbangan dalam memilih. Hal itu tidak berarti gelombang kejut akan memberikan hasil setara dengan lifting ultrasound."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Keluhan garis rahang yang jelas",
+            "detail": "Perubahan kecil pada kontur dapat dinilai dalam tampilan terstandar."
+          },
+          {
+            "title": "Nyaman dengan kontak kulit",
+            "detail": "Pemeriksaan ringan pada area terpilih tidak menimbulkan nyeri tekan yang tidak jelas penyebabnya."
+          },
+          {
+            "title": "Memilih menghindari panas",
+            "detail": "Pasien memahami keterbatasan bukti gelombang kejut pada wajah."
+          },
+          {
+            "title": "Jadwal yang fleksibel",
+            "detail": "Prosedur lain dapat menunggu hingga sensitivitas lokal dinilai kembali."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Bengkak atau nyeri tanpa sebab jelas",
+            "detail": "Selidiki benjolan baru, nyeri rahang, atau bengkak asimetris sebelum terapi akustik."
+          },
+          {
+            "title": "Kecenderungan perdarahan",
+            "detail": "Tinjau gangguan perdarahan dan obat pengencer darah bersama dokter."
+          },
+          {
+            "title": "Jaringan yang baru diterapi",
+            "detail": "Tunggu hingga memar, luka, dan nyeri tekan akibat perawatan sebelumnya hilang."
+          },
+          {
+            "title": "Aplikasi belum terkonfirmasi",
+            "detail": "Tunda bila pelabelan setempat atau spesifikasi perangkat yang terdokumentasi tidak mendukung rencana."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Konsultasi",
+          "title": "Menentukan lokasi keluhan",
+          "description": "Identifikasi kontur dalam posisi netral dan tinjau foto sebelumnya."
+        },
+        {
+          "phase": "Sebelum aplikasi",
+          "title": "Mendiskusikan sensitivitas",
+          "description": "Sepakati respons lokal yang diperkirakan dan isyarat untuk berhenti sejenak."
+        },
+        {
+          "phase": "Setelah kunjungan",
+          "title": "Memantau bidang kontak",
+          "description": "Periksa nyeri tekan, kemerahan, atau memar pada tempat kepala alat menempel."
+        },
+        {
+          "phase": "Setelah pemulihan",
+          "title": "Meninjau kembali tujuan",
+          "description": "Bandingkan profil yang sama sebelum memutuskan apakah kunjungan berikutnya bermanfaat."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Memverifikasi konfigurasi",
+          "description": "Tinjau kepala akustik yang terpasang, pelabelan setempat, dan penggunaan terdokumentasi saat konsultasi."
+        },
+        {
+          "title": "Memeriksa jaringan lunak",
+          "description": "Petakan lokasi sensitif dan tandai area yang dikecualikan dari kontak."
+        },
+        {
+          "title": "Memeriksa toleransi tekanan",
+          "description": "Tanyakan rasa tidak nyaman selama penghantaran dan hentikan bila timbul nyeri tajam atau menjalar."
+        },
+        {
+          "title": "Mendokumentasikan bidang terapi",
+          "description": "Catat lokasi yang diterapi dan jelaskan kapan perlu evaluasi sebelum prosedur selanjutnya."
+        }
+      ],
+      "specialistNote": "Dr. Kwon memeriksa nyeri tekan, prosedur sebelumnya, dan anatomi rahang sebelum perawatan akustik.",
+      "postCare": [
+        {
+          "title": "Hindari tekanan tambahan",
+          "guidance": "Jangan memijat kuat area yang nyeri dan ikuti petunjuk prosedur kombinasi bila ada."
+        },
+        {
+          "title": "Jaga perawatan kulit tetap lembut",
+          "guidance": "Pastikan kapan scrub atau produk perawatan aktif boleh digunakan kembali pada bidang kontak."
+        },
+        {
+          "title": "Rencanakan perlindungan di luar ruangan",
+          "guidance": "Gunakan perlindungan matahari yang direkomendasikan klinik pada kulit wajah bawah yang terpapar."
+        },
+        {
+          "title": "Pantau memar",
+          "guidance": "Segera periksakan diri bila memar meluas, atau nyeri, kemerahan, atau bengkak bertambah."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Sensitivitas lokal, kemerahan, atau memar dapat terjadi pada terapi gelombang kejut. Diskusikan risiko perdarahan, prosedur terkini, dan perkiraan pemulihan sebelum melanjutkan. Kewaspadaan bergantung pada aplikator yang terpasang.",
+        "limitationsNote": "Panduan umum gelombang kejut tidak membuktikan efektivitas lifting wajah. Pastikan konfigurasi perangkat, pelabelan setempat, dan bukti untuk aplikasi spesifik pada wajah bawah saat konsultasi.",
+        "sources": [
+          {
+            "label": "Deskripsi produk Ole-Wave",
+            "publisher": "Curemec",
+            "context": "Teknologi gelombang kejut eksternal dan deskripsi handpiece."
+          },
+          {
+            "label": "Pedoman extracorporeal shock wave therapy",
+            "publisher": "International Society for Medical Shockwave Treatment",
+            "context": "Kewaspadaan umum dan efek samping pada berbagai aplikasi."
+          },
+          {
+            "label": "Apa yang mengubah bentuk wajah bagian bawah?",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Anatomi rahang, mobilitas kulit, dan riwayat terapi sebelumnya."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apa perbedaan Ole Wave dengan lifting ultrasound terfokus?",
+          "answer": "Keduanya menggunakan energi akustik. Ole Wave menghantarkan kejut mekanis melalui kepala eksternal. Ultherapy PRIME memusatkan ultrasound untuk menghasilkan zona panas berukuran sangat kecil pada kedalaman terpilih. Efek jaringan yang diharapkan dan bukti pendukungnya berbeda."
+        },
+        {
+          "question": "Apakah terapi nontermal tetap terasa sakit?",
+          "answer": "Pulsa tekanan dapat terasa seperti ketukan berulang. Jaringan yang nyeri tekan bisa terasa tidak nyaman meskipun tanpa panas. Beri tahu dokter bila rasa tidak nyaman meningkat, menjalar keluar area kontak, atau berlanjut setelah jeda."
+        },
+        {
+          "question": "Bisakah saya menjalani Ole Wave bila mudah memar?",
+          "answer": "Diskusikan memar tanpa sebab jelas, kondisi perdarahan, dan obat-obatan sebelum membuat jadwal. Dokter spesialis kulit dapat menunda terapi. Tetap konsumsi obat resep kecuali dokter yang meresepkan menyarankan perubahan."
+        },
+        {
+          "question": "Apakah gelombang kejut akan menghilangkan jowl yang berat?",
+          "answer": "Jowl yang berat dapat mencerminkan jaringan lunak yang bergeser atau kulit berlebih yang cukup banyak. Bukti untuk aplikasi akustik tidak dapat mendukung janji penghilangan jaringan atau perubahan tertentu pada bentuk garis rahang."
+        },
+        {
+          "question": "Bisakah Ole Wave dikombinasikan dengan prosedur wajah lain pada hari yang sama?",
+          "answer": "Sampaikan area dan urutan yang direncanakan secara rinci. Bila prosedur pertama menyisakan nyeri tekan atau bengkak, toleransi terhadap tekanan mungkin sulit dinilai. Kunjungan terpisah bisa lebih tepat."
+        },
+        {
+          "question": "Apa yang perlu saya rencanakan sebelum meninggalkan Seoul?",
+          "answer": "Diskusikan sensitivitas lokal dan kemungkinan memar sebelum memesan perjalanan atau sesi foto. Atur cara menghubungi klinik setelah berangkat dan periksakan diri ke dokter setempat bila nyeri atau bengkak bertambah."
+        }
+      ]
+    },
+    {
+      "slug": "coolsoniq",
+      "name": "CoolSoniq",
+      "shortTagline": "HIFU Pena Berpendingin untuk Kontur Sempit",
+      "headlineSummary": "Di BOMÉ Dermatologic Clinic, kantung kecil kekenduran pada pipi bawah mungkin memerlukan peta terapi yang lebih terbatas. CoolSoniq menawarkan tip kontak bulat untuk area melengkung tempat handpiece yang lebih besar sulit menempel.",
+      "editorialHeadline": "HIFU Pena CoolSoniq untuk Kontur Pipi Tertentu di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Kapan BOMÉ memilih pena CoolSoniq?",
+        "answer": "CoolSoniq menghantarkan high-intensity focused ultrasound (HIFU) melalui tip pena bulat kecil dengan Active Contact Cooling (ACC). BOMÉ mempertimbangkannya untuk kontur pipi sempit tertentu, termasuk jaringan di atas lipatan nasolabial. Dokter spesialis kulit memeriksa ketebalan jaringan dan kontak sebelum tindakan. Pendinginan dapat meningkatkan kenyamanan, meskipun pulsa yang lebih dalam mungkin tetap terasa.",
+        "quickFacts": [
+          {
+            "label": "Aplikator",
+            "value": "Tip HIFU bulat tipe pena"
+          },
+          {
+            "label": "Pendinginan",
+            "value": "ACC pada permukaan kontak kulit"
+          },
+          {
+            "label": "Area penilaian",
+            "value": "Kantung terisolasi di pipi bawah"
+          },
+          {
+            "label": "Pemetaan lebih luas",
+            "value": "Ultherapy PRIME dengan pencitraan langsung"
+          }
+        ]
+      },
+      "sessionTime": "Ditetapkan setelah penilaian dan pemetaan area terapi",
+      "downtime": "Dapat timbul kemerahan, nyeri tekan, atau bengkak sementara.",
+      "anesthesia": "Diskusikan upaya kenyamanan sebelum tindakan",
+      "recommendedCycle": "Evaluasi respons dan pemulihan sebelum mengulang",
+      "overview": [
+        "Lipatan nasolabial membentang dari sisi hidung ke arah mulut. Tonjolan di atasnya dapat membuat kerutan tampak lebih dalam dalam pencahayaan samping. Dokter spesialis kulit memeriksa jaringan yang membentuk tonjolan tersebut selain garisnya sendiri.",
+        "Kepenuhan pipi membantu menopang wajah tengah. Ketika suatu lipatan menjadi menonjol setelah berat badan turun, terapi tambahan pada pipi yang tipis mungkin tidak diinginkan. Dokter spesialis kulit memeriksa proyeksi dari sudut serong sebelum memutuskan apakah suatu area sebaiknya dibiarkan.",
+        "Pada lengkungan yang curam, salah satu tepi handpiece yang lebar dapat terangkat dari kulit. Bidang kontak yang lebih kecil dapat membantu kontak. Pertanyaan terpisahnya adalah apakah jaringan di bawah titik tersebut dapat menampung fokus pada kedalaman yang direncanakan dengan aman."
+      ],
+      "targetIndications": [
+        {
+          "title": "Kantung terisolasi di pipi bawah",
+          "description": "Menemukan area kecil jaringan kendur pada kontur yang selebihnya stabil."
+        },
+        {
+          "title": "Jaringan di atas garis senyum",
+          "description": "Memeriksa tonjolan di atas lipatan nasolabial untuk mencari target yang sesuai."
+        },
+        {
+          "title": "Lengkungan pipi sempit",
+          "description": "Memeriksa bagian tempat permukaan kontak yang lebih lebar tidak lagi menempel pas."
+        },
+        {
+          "title": "Kontur pipi tidak rata",
+          "description": "Memetakan tiap sisi secara terpisah bila posisi kantungnya berbeda."
+        }
+      ],
+      "mechanismTitle": "Apa yang dikendalikan tip pena berpendingin",
+      "mechanismSubtitle": "Kontak kulit di permukaan dan konsentrasi ultrasound di bawahnya",
+      "mechanismDescription": "Pena menghantarkan ultrasound melalui permukaan kontak yang terkopling. Energi akustik berkumpul pada bidang fokus terpilih, tempat absorpsi menghasilkan pemanasan terlokalisasi. ACC menarik panas dari kulit yang bersentuhan dengan tip. Permukaan yang didinginkan dan fokus yang lebih dalam dapat terasa berbeda, sehingga sensasi dingin tidak dapat memastikan penempatan yang aman.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Tip pena ACC",
+          "targetLayer": "Bidang fokus terpilih",
+          "spec": "Tip HIFU bulat kecil",
+          "purpose": "Menempatkan ultrasound terfokus dalam kantung yang telah dipetakan."
+        },
+        {
+          "label": "Pendinginan kontak",
+          "targetLayer": "Permukaan kulit",
+          "spec": "Pendinginan aktif pada antarmuka",
+          "purpose": "Membatasi kehangatan di tempat pena menyentuh kulit."
+        },
+        {
+          "label": "Pemilihan fokus",
+          "targetLayer": "Jaringan pipi yang sesuai",
+          "spec": "Kedalaman bergantung konfigurasi",
+          "purpose": "Menyesuaikan fokus yang direncanakan dengan ketebalan jaringan yang ada."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Kontak pada lengkungan",
+          "description": "Tip bulat dapat menempel pada perubahan kontur pipi yang sempit."
+        },
+        {
+          "title": "Cakupan terbatas",
+          "description": "Peta terapi dapat membiarkan area volume penopang pipi di sekitarnya tidak tersentuh."
+        },
+        {
+          "title": "Kenyamanan permukaan",
+          "description": "Pendinginan kontak dapat mengurangi rasa hangat selama penghantaran ultrasound."
+        }
+      ],
+      "comparison": {
+        "title": "CoolSoniq atau Ultherapy PRIME untuk pipi?",
+        "subtitle": "Kesesuaian handpiece dan visualisasi jaringan secara langsung menjawab pertanyaan klinis yang berbeda.",
+        "headers": [
+          "Pertanyaan perencanaan",
+          "CoolSoniq",
+          "Ultherapy PRIME"
+        ],
+        "rows": [
+          [
+            "Apa yang memandu penempatan?",
+            "Kesesuaian tip bulat dan peta terlokalisasi",
+            "Tampilan jaringan langsung DeepSEE"
+          ],
+          [
+            "Kapan BOMÉ mempertimbangkannya?",
+            "Kontur sempit tertentu",
+            "Lintasan luas berpanduan pencitraan"
+          ],
+          [
+            "Apa yang menentukan kedalaman?",
+            "Konfigurasi pena yang tersedia dan anatomi",
+            "Jaringan yang tercitra dan transduser 1.5, 3.0, atau 4.5 mm"
+          ],
+          [
+            "Apa yang mungkin dirasakan?",
+            "Kontak dingin dengan pulsa yang lebih dalam",
+            "Panas sesaat, kesemutan, atau nyeri tumpul dalam"
+          ]
+        ],
+        "bottomLine": "Tip kecil dapat mengatasi masalah kontak. Bila pertanyaan pentingnya adalah di mana letak suatu bidang jaringan, pencitraan ultrasound langsung mungkin lebih berguna."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Kantung pipi yang berbatas jelas",
+            "detail": "Keluhan berada pada area kecil yang mudah diidentifikasi."
+          },
+          {
+            "title": "Ketebalan jaringan memadai",
+            "detail": "Bidang fokus yang direncanakan sesuai dengan anatomi area tersebut."
+          },
+          {
+            "title": "Lengkungan permukaan yang kompleks",
+            "detail": "Pena bulat menempel konsisten di sepanjang jalur yang direncanakan."
+          },
+          {
+            "title": "Tujuan yang terbatas",
+            "detail": "Pasien menginginkan perubahan kontur yang halus sambil mempertahankan lipatan senyum alami."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Pipi tipis atau cekung",
+            "detail": "Pertimbangkan membiarkan jaringan tidak diterapi bila volume yang tersisa menopang proyeksi."
+          },
+          {
+            "title": "Bidang fokus tidak pasti",
+            "detail": "Nilai ulang dengan pencitraan atau lewati area tersebut bila target yang aman tidak jelas."
+          },
+          {
+            "title": "Perubahan sensasi",
+            "detail": "Tinjau mati rasa, gejala saraf sebelumnya, dan operasi wajah yang baru dilakukan."
+          },
+          {
+            "title": "Area kontak teriritasi",
+            "detail": "Tunda bila terdapat infeksi, luka terbuka, atau nyeri tekan dari prosedur lain yang belum hilang."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Penilaian",
+          "title": "Menemukan tonjolan pipi",
+          "description": "Bandingkan tampilan rileks dan tersenyum dari sudut yang sama."
+        },
+        {
+          "phase": "Hari tindakan",
+          "title": "Memeriksa kontak pena",
+          "description": "Perkirakan sensasi dingin di permukaan dengan kemungkinan rasa tidak nyaman singkat di bagian dalam."
+        },
+        {
+          "phase": "Pemulihan awal",
+          "title": "Menunggu sembap mereda",
+          "description": "Perubahan kecil pada bengkak dapat untuk sementara mengubah garis senyum."
+        },
+        {
+          "phase": "Evaluasi berikutnya",
+          "title": "Membandingkan proyeksi pipi",
+          "description": "Tinjau kantung yang dipetakan dan volume di sekitarnya sebelum mempertimbangkan sesi lain."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Meninjau tindakan sebelumnya",
+          "description": "Identifikasi filler, tanam benang, dan terapi ultrasound sebelumnya di sepanjang lipatan."
+        },
+        {
+          "title": "Menandai tiap kantung",
+          "description": "Periksa anatomi, lokasi terapi yang diizinkan, dan pengaturan fokus yang tersedia."
+        },
+        {
+          "title": "Memastikan kopling dan pendinginan",
+          "description": "Periksa ulang kesesuaian pena seiring lengkungan berubah dan berhenti bila timbul nyeri tak terduga."
+        },
+        {
+          "title": "Mencatat lokasi yang diterapi",
+          "description": "Dokumentasikan cakupan pada tiap sisi dan periksa sensasi sebelum pasien pulang."
+        }
+      ],
+      "specialistNote": "Dr. Kwon mengkhususkan CoolSoniq untuk lengkungan pipi sempit tempat probe yang lebih besar tidak menempel.",
+      "postCare": [
+        {
+          "title": "Biarkan area yang nyeri",
+          "guidance": "Hindari menekan berulang atau memijat kuat selama pipi masih nyeri."
+        },
+        {
+          "title": "Mulai perawatan kulit secara bertahap",
+          "guidance": "Tanyakan kapan boleh kembali melakukan eksfoliasi, terutama setelah prosedur kombinasi."
+        },
+        {
+          "title": "Lindungi area melengkung",
+          "guidance": "Aplikasikan perlindungan matahari yang dianjurkan pada seluruh pipi dan samping hidung."
+        },
+        {
+          "title": "Laporkan perubahan sensasi",
+          "guidance": "Segera periksakan diri bila muncul mati rasa baru, kelemahan, lepuh, atau kemerahan, bengkak, atau nyeri yang memburuk."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "Kemerahan, nyeri tekan, dan bengkak dapat terjadi setelah CoolSoniq. Luka bakar dan perubahan sensorik pernah dilaporkan pada ultrasound terfokus. Pendinginan permukaan tidak dapat menghilangkan risiko pada jaringan yang lebih dalam.",
+        "limitationsNote": "Contoh pada pipi menggambarkan pendekatan penilaian BOMÉ. Pastikan konfigurasi perangkat dan indikasi setempat saat konsultasi. Bukti dari sistem ultrasound lain tidak dapat menetapkan hasil CoolSoniq.",
+        "sources": [
+          {
+            "label": "Aplikator pena CoolSoniq dan teknologi ACC",
+            "publisher": "ASTERASYS",
+            "context": "Pendinginan kontak dan desain handpiece untuk permukaan melengkung."
+          },
+          {
+            "label": "Bagaimana pencitraan memandu ultrasound terfokus",
+            "publisher": "BOMÉ Clinical Desk",
+            "context": "Anatomi dan kedalaman fokus dalam perencanaan ultrasound berpanduan pencitraan."
+          },
+          {
+            "label": "Tinjauan sistematis ultrasound mikrofokus untuk pengencangan wajah, PMID 36674277",
+            "publisher": "PubMed",
+            "context": "Efek samping ultrasound secara umum pada studi perangkat lain."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Apakah pendinginan CoolSoniq menghilangkan rasa tidak nyaman?",
+          "answer": "Pendinginan kontak dapat membuat kulit terasa lebih nyaman. Pulsa yang lebih dalam masih bisa terasa perih atau pegal, tergantung lokasi dan pengaturan. Segera laporkan nyeri yang tajam atau menetap."
+        },
+        {
+          "question": "Apakah terapi di atas lipatan nasolabial akan menghapus garis senyum saya?",
+          "answer": "Senyum alami membentuk lipatan bahkan pada kulit yang kencang. Dokter spesialis kulit mengevaluasi kantung kecil di atas kerutan dan dapat menyarankan untuk membiarkannya bila garis tersebut disebabkan oleh topangan pipi atau gerakan wajah."
+        },
+        {
+          "question": "Apakah tip HIFU kecil tetap dapat memengaruhi pipi yang tipis?",
+          "answer": "Ya. Lebar tip menggambarkan area kontak. Fokus ultrasound tetap dapat mencapai jaringan yang berperan pada volume pipi. Beri tahu dokter spesialis kulit mengenai penurunan berat badan atau pipi yang mencekung baru-baru ini sebelum memutuskan terapi."
+        },
+        {
+          "question": "Dapatkah CoolSoniq menggantikan satu sesi lengkap Ultherapy PRIME?",
+          "answer": "Di BOMÉ, kedua rencana tersebut menjawab kebutuhan yang berbeda. CoolSoniq dapat sesuai untuk lengkungan yang terisolasi. Ultherapy PRIME menyediakan pencitraan jaringan langsung untuk lintasan yang lebih luas. Sebagian pasien mungkin tidak memiliki target yang sesuai untuk kedua perangkat."
+        },
+        {
+          "question": "Kapan saya dapat membandingkan kedua pipi setelah terapi?",
+          "answer": "Tunggu hingga nyeri tekan dan bengkak hilang sebelum membandingkan kedua sisi. Ulangi foto dengan ekspresi yang sama pada evaluasi yang disepakati. Jangan menjadwalkan lintasan tambahan hanya karena salah satu sisi tampak lebih penuh pada hari pertama."
+        },
+        {
+          "question": "Berapa banyak waktu yang perlu saya sisihkan sebelum perjalanan atau sesi foto?",
+          "answer": "Area yang diterapi mungkin kecil, tetapi bengkak di dekat garis senyum bisa terlihat. Diskusikan tanggal keberangkatan dan acara sebelum pemetaan. Sediakan waktu untuk evaluasi di klinik bila nyeri atau perubahan sensasi menetap."
+        }
+      ]
+    },
+    {
+      "slug": "exion",
+      "name": "BTL EXION",
+      "shortTagline": "RF Fraksional atau RF dan Ultrasound Noninvasif",
+      "headlineSummary": "Di BOMÉ Dermatologic Clinic, konsultasi EXION diawali dengan tekstur pipi. Pori-pori membesar disertai kekenduran ringan, pori-pori berminyak, dan bekas jerawat cekung masing-masing dapat mengarah pada rencana terapi yang berbeda.",
+      "editorialHeadline": "BTL EXION untuk Pori-Pori Membesar, Bekas Jerawat, dan Kekenduran Ringan di Apgujeong, Seoul",
+      "directAnswer": {
+        "question": "Apakah setiap terapi BTL EXION menggunakan microneedling?",
+        "answer": "BTL EXION menawarkan dua pendekatan berbeda di BOMÉ. RF fraksional menggunakan jarum mikro berlapis emas untuk menghantarkan radiofrekuensi monopolar ke dalam jaringan. Aplikator noninvasif terpisah memadukan RF dan ultrasound terarah melalui kulit utuh. Dokter spesialis kulit mempertimbangkan tampilan pori, bekas jerawat, ketebalan kulit, dan kekenduran wajah bawah saat memutuskan pendekatan mana yang mungkin sesuai.",
+        "quickFacts": [
+          {
+            "label": "Opsi fraksional",
+            "value": "Microneedling RF monopolar terkendali AI"
+          },
+          {
+            "label": "Extended mode",
+            "value": "Perluasan efek termal opsional"
+          },
+          {
+            "label": "Opsi permukaan",
+            "value": "RF dengan ultrasound terarah"
+          },
+          {
+            "label": "Pemulihan fraksional",
+            "value": "Dapat timbul krusta mikro selama kira-kira 7–14 hari"
+          }
+        ]
+      },
+      "sessionTime": "Ditetapkan setelah penilaian dan pemetaan area terapi",
+      "downtime": "RF fraksional dapat menimbulkan krusta mikro selama kira-kira 7–14 hari. Pemulihan berbeda menurut pengaturan dan area.",
+      "anesthesia": "Upaya kenyamanan lokal dipilih setelah penilaian",
+      "recommendedCycle": "Evaluasi respons dan pemulihan sebelum mengulang",
+      "overview": [
+        "Pori-pori dapat tampak menonjol ketika minyak terkumpul di muaranya atau ketika kulit di sekitar muara kehilangan topangan. Dokter spesialis kulit menanyakan bagaimana tampilannya berubah sepanjang hari serta memeriksa adanya lipatan halus dan berkurangnya daya lenting pada pipi di sekitarnya.",
+        "Pencahayaan samping dapat memperlihatkan cekungan dangkal bekas jerawat. Lubang sempit, lekukan yang lebih lebar, dan bekas luka yang tertarik ke jaringan dalam dapat berada berdampingan. Rencana untuk tekstur menyeluruh mungkin hampir tidak mengubah satu bekas luka yang dalam.",
+        "Ketebalan pipi di dekat hidung dapat berbeda dari jaringan di atas tulang pipi. Sebelum memilih handpiece, dokter spesialis kulit mempertimbangkan di mana lemak wajah menopang proyeksi dan seberapa banyak masa pemulihan yang terlihat dapat diterima pasien."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pori-pori membesar dengan kekenduran",
+          "description": "Memeriksa apakah berkurangnya topangan kulit menyertai muara pori yang menonjol."
+        },
+        {
+          "title": "Bekas jerawat cekung",
+          "description": "Memeriksa bentuk, kedalaman, dan tarikan bekas luka setelah peradangan aktif mereda."
+        },
+        {
+          "title": "Kekenduran wajah bawah ringan",
+          "description": "Memetakan area dengan daya lenting berkurang terhadap ketebalan kulit dan sebaran lemak."
+        },
+        {
+          "title": "Preferensi tanpa jarum",
+          "description": "Menilai apakah RF permukaan dan ultrasound terarah sesuai dengan tujuan klinis."
+        }
+      ],
+      "mechanismTitle": "Kedalaman jarum vs. jangkauan termal",
+      "mechanismSubtitle": "RF monopolar fraksional, extended mode opsional, dan aplikator permukaan terpisah",
+      "mechanismDescription": "EXION Fractional RF menggunakan penghantaran energi terkendali AI melalui susunan jarum berlapis emas. Resistansi jaringan menghasilkan zona panas kecil di sekitar jarum. Extended mode dapat membawa efek termal melampaui kedalaman penusukan untuk target pengencangan tertentu. Dengan handpiece noninvasif, RF dan ultrasound terarah menghantarkan energi melalui permukaan tanpa membentuk saluran jarum.",
+      "depthOrTipSpecs": [
+        {
+          "label": "EXION Fractional RF",
+          "targetLayer": "Dermis",
+          "spec": "Jarum mikro berlapis emas",
+          "purpose": "Menyesuaikan kedalaman jarum dan energi RF monopolar menurut area."
+        },
+        {
+          "label": "Extended mode",
+          "targetLayer": "Target termal dalam terpilih",
+          "spec": "Perluasan termal opsional",
+          "purpose": "Memperluas pemanasan melampaui kedalaman jarum bila anatomi memungkinkan."
+        },
+        {
+          "label": "Handpiece noninvasif",
+          "targetLayer": "Target kutan dan subkutan",
+          "spec": "RF dan ultrasound terarah",
+          "purpose": "Memberikan opsi permukaan bila microneedling tidak sesuai."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Penyesuaian per area",
+          "description": "Dokter dapat memvariasikan kedalaman dan energi antara pipi berbekas luka dan kulit lebih tipis di sebelahnya."
+        },
+        {
+          "title": "Perluasan termal selektif",
+          "description": "Extended mode dapat dihilangkan pada area tempat pemanasan lebih dalam tidak diinginkan."
+        },
+        {
+          "title": "Opsi permukaan terpisah",
+          "description": "Pasien yang ingin menghindari tusukan jarum dapat mendiskusikan pendekatan berbeda pada platform yang sama."
+        }
+      ],
+      "comparison": {
+        "title": "Handpiece EXION yang mana, dan kapan mempertimbangkan Thermage FLX?",
+        "subtitle": "Pastikan handpiece-nya sebelum membandingkan pemulihan atau menetapkan tanggal perjalanan.",
+        "headers": [
+          "Fitur klinis",
+          "EXION Fractional RF",
+          "EXION noninvasif",
+          "Thermage FLX"
+        ],
+        "rows": [
+          [
+            "Kontak kulit",
+            "Jarum berlapis emas",
+            "Handpiece permukaan",
+            "Tip kontak berpendingin"
+          ],
+          [
+            "Penghantaran energi",
+            "RF monopolar fraksional",
+            "RF dan ultrasound terarah",
+            "RF monopolar volumetrik"
+          ],
+          [
+            "Alasan mempertimbangkan",
+            "Bekas luka atau pori tertentu dengan kekenduran ringan",
+            "Target yang sesuai bila jarum tidak tepat digunakan",
+            "Kerutan menyeluruh dan kekencangan berkurang"
+          ],
+          [
+            "Pertimbangan pemulihan",
+            "Dapat timbul krusta mikro selama 7–14 hari",
+            "Respons kulit terhadap pemanasan permukaan",
+            "Kemerahan, bengkak, atau nyeri tekan sementara"
+          ]
+        ],
+        "bottomLine": "Terapi fraksional membentuk saluran jarum dan memerlukan rencana penyembuhan. Opsi permukaan memiliki efek jaringan berbeda dan tidak dapat menjanjikan perubahan yang sama pada tekstur bekas luka."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Pembesaran pori dengan kekenduran ringan",
+            "detail": "Pori yang terlihat terjadi bersamaan dengan perubahan kekencangan pipi bawah."
+          },
+          {
+            "title": "Bekas jerawat yang stabil",
+            "detail": "Pola bekas luka dan kulit sekitarnya dapat dinilai tanpa kekambuhan aktif."
+          },
+          {
+            "title": "Ketebalan jaringan yang sesuai",
+            "detail": "Anatomi area memungkinkan rencana kedalaman dan energi yang konservatif."
+          },
+          {
+            "title": "Ada waktu untuk penyembuhan",
+            "detail": "Pasien dapat menjalankan perawatan luka dan hadir untuk evaluasi bila RF fraksional dipilih."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Kulit tipis atau sedikit lemak di bawahnya",
+            "detail": "Hindari pemanasan dalam yang tidak perlu dan nilai ulang apakah terapi fraksional sesuai."
+          },
+          {
+            "title": "Pori yang terutama berminyak",
+            "detail": "Nilai produksi sebum dan jerawat aktif sebelum memilih prosedur pengencangan."
+          },
+          {
+            "title": "Infeksi atau gangguan penyembuhan",
+            "detail": "Tinjau lesi terbuka, herpes labialis, riwayat jaringan parut, dan kondisi yang memperlambat perbaikan."
+          },
+          {
+            "title": "Implan atau risiko perdarahan",
+            "detail": "Periksa pembatasan RF, perangkat implan, dan obat yang relevan dengan tindakan berjarum."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Data dasar",
+          "title": "Memotret tekstur",
+          "description": "Gunakan pencahayaan konsisten untuk membedakan muara pori dari bekas luka cekung."
+        },
+        {
+          "phase": "Hari tindakan",
+          "title": "Menentukan handpiece",
+          "description": "Pastikan respons kulit yang diperkirakan dan perawatan pascatindakan untuk aplikasi terpilih."
+        },
+        {
+          "phase": "Hari 1–14",
+          "title": "Memantau penyembuhan fraksional",
+          "description": "Krusta kecil dapat bertahan kira-kira 7–14 hari. Perjalanannya berbeda menurut area dan pengaturan."
+        },
+        {
+          "phase": "Setelah sembuh",
+          "title": "Mengevaluasi tekstur dan kekencangan secara terpisah",
+          "description": "Bandingkan kontur bekas luka, visibilitas pori, dan daya lenting wajah bawah sebelum mengulang terapi."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Mengkarakterisasi keluhan",
+          "description": "Tinjau tingkat minyak, jerawat aktif, prosedur bekas luka sebelumnya, dan perubahan pigmen setelah cedera."
+        },
+        {
+          "title": "Memetakan ketebalan jaringan",
+          "description": "Identifikasi kulit tipis dan area tempat lemak di bawahnya turut membentuk wajah."
+        },
+        {
+          "title": "Memilih metode penghantaran",
+          "description": "Sepakati upaya kenyamanan. Untuk terapi fraksional, pastikan kartrid jarum steril baru dan pengaturan per area."
+        },
+        {
+          "title": "Mendokumentasikan aplikasi",
+          "description": "Catat handpiece, area terapi, dan penggunaan extended mode, lalu tinjau rencana penyembuhan."
+        }
+      ],
+      "specialistNote": "Dr. Kwon mencocokkan handpiece EXION dengan kekenduran pori, kedalaman bekas luka, dan ketebalan kulit.",
+      "postCare": [
+        {
+          "title": "Lindungi permukaan yang sedang sembuh",
+          "guidance": "Ikuti petunjuk pembersihan khusus untuk handpiece yang digunakan. Biarkan krusta titik-titik terlepas sendiri."
+        },
+        {
+          "title": "Cek waktu penggunaan produk",
+          "guidance": "Tanyakan kapan riasan, retinoid, produk asam, dan bahan aktif lain boleh digunakan kembali setelah tindakan berjarum."
+        },
+        {
+          "title": "Batasi paparan matahari",
+          "guidance": "Manfaatkan tempat teduh dan ikuti arahan klinik mengenai kapan mengaplikasikan tabir surya pada kulit yang sedang sembuh."
+        },
+        {
+          "title": "Kenali komplikasi",
+          "guidance": "Segera cari evaluasi medis bila kemerahan, bengkak, atau nyeri bertambah, keluar cairan, timbul lepuh, mati rasa, atau cekungan baru."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dr. Hyun-jung Kwon, M.D. & Dr. Soo-yi Choi, M.D.",
+        "safetySummary": "RF fraksional dapat menyebabkan kemerahan, bengkak, krusta titik-titik, infeksi, atau perubahan pigmen. FDA telah menerima laporan luka bakar, jaringan parut, kehilangan lemak, perubahan bentuk (disfigurement), dan kerusakan saraf pada penggunaan tertentu RF microneedling. Terapi permukaan juga memerlukan kewaspadaan termal.",
+        "limitationsNote": "Seri kasus kecil Dr. Kwon menggambarkan kepuasan pasien di BOMÉ. Data tersebut tidak dapat memprediksi hasil individual atau menetapkan efektivitas komparatif. Komunikasi keamanan FDA menyangkut satu kelas perangkat dan tidak memberikan angka risiko khusus EXION.",
+        "sources": [
+          {
+            "label": "Informasi platform dan aplikator EXION",
+            "publisher": "BTL Aesthetics",
+            "context": "RF fraksional dan opsi terapi permukaan terpisah."
+          },
+          {
+            "label": "Potential Risks with Certain Uses of Radiofrequency (RF) Microneedling",
+            "publisher": "U.S. FDA",
+            "context": "Komunikasi keamanan mengenai laporan komplikasi serius RF microneedling."
+          },
+          {
+            "label": "Microneedling Devices",
+            "publisher": "U.S. FDA",
+            "context": "Seleksi pasien, kartrid jarum sekali pakai, dan perawatan kulit pascaprosedur."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "Seberapa tidak nyaman EXION Fractional RF dibandingkan dengan handpiece permukaan?",
+          "answer": "RF fraksional dapat terasa seperti tusukan jarum berulang disertai panas. Upaya kenyamanan lokal bergantung pada area dan pemeriksaan. Aplikator permukaan dapat terasa hangat tanpa tusukan jarum. Laporkan panas yang kuat atau menetap pada kedua metode."
+        },
+        {
+          "question": "Apakah extended mode berarti jarum masuk lebih dalam ke kulit saya?",
+          "answer": "Kedalaman penusukan jarum dan jangkauan termal adalah dua hal berbeda. Extended mode dapat memperluas pemanasan melampaui ujung jarum. Tanyakan mengapa pemanasan lebih dalam akan bermanfaat pada area yang direncanakan, terutama bila pipi Anda tipis."
+        },
+        {
+          "question": "Apakah EXION sesuai bila pori-pori saya tampak lebih besar di siang hari?",
+          "answer": "Perubahan yang mengikuti produksi minyak memerlukan penilaian sebum dan jerawat. Berdasarkan pengalaman Dr. Kwon, pori yang terutama terkait minyak memerlukan pembahasan berbeda dari pori membesar yang disertai kekenduran."
+        },
+        {
+          "question": "Dapatkah handpiece EXION tanpa jarum menerapi bekas luka yang sama?",
+          "answer": "Handpiece permukaan memadukan RF dan ultrasound terarah. Distribusi energinya berbeda dari tindakan fraksional berjarum. Kedalaman bekas luka dan perlekatannya pada jaringan di bawah memengaruhi apakah salah satu opsi mungkin dapat mengatasi suatu cekungan."
+        },
+        {
+          "question": "Berapa lama krusta kecil bertahan, dan kapan saya bisa mengulang EXION?",
+          "answer": "Setelah RF fraksional, krusta mikro dapat bertahan kira-kira 7–14 hari, tergantung pengaturan dan lokasi. Biarkan kulit sembuh dan tinjau kemerahan atau perubahan pigmen yang menetap sebelum menjadwalkan prosedur berikutnya."
+        },
+        {
+          "question": "Bolehkah saya menjadwalkan EXION fraksional tepat sebelum pulang dari Seoul?",
+          "answer": "Rencanakan akses kontrol lanjutan selama masa penyembuhan, terutama bila jadwal Anda mencakup aktivitas luar ruangan atau acara. Bila Anda akan segera pulang, diskusikan penundaan terapi fraksional dan cara mendapatkan evaluasi medis di negara asal."
+        }
+      ]
+    }
+  ]
+}

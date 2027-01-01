@@ -1,6 +1,7 @@
 'use client';
 
 import type { ReactNode } from 'react';
+import { useI18n } from '@/i18n/I18nProvider';
 import { useBooking } from './BookingProvider';
 
 type Props = {
@@ -11,13 +12,14 @@ type Props = {
 };
 
 /** Opens the consultation inquiry drawer. Keeps the page's one decisive action consistent. */
-export default function BookButton({ children = 'Book consultation', treatmentSlug, variant = 'ink', className = '' }: Props) {
+export default function BookButton({ children, treatmentSlug, variant = 'ink', className = '' }: Props) {
   const { open } = useBooking();
+  const { ui } = useI18n();
   const base =
-    variant === 'ink' ? 'btn-ink' : variant === 'paper' ? 'btn-paper' : 'link-quiet text-left font-medium';
+    variant === 'ink' ? 'btn-ink' : variant === 'paper' ? 'btn-paper' : 'link-quiet text-start font-medium';
   return (
     <button type="button" onClick={() => open(treatmentSlug)} className={`${base} ${className}`} aria-haspopup="dialog">
-      {children}
+      {children ?? ui.nav.bookCta}
     </button>
   );
 }

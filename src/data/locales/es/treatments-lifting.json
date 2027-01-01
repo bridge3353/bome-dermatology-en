@@ -1,0 +1,2290 @@
+{
+  "treatments": [
+    {
+      "slug": "ultherapy-prime",
+      "name": "Ultherapy PRIME",
+      "shortTagline": "Lifting con ultrasonido guiado por imagen",
+      "headlineSummary": "Conozca Ultherapy PRIME en la Clínica Dermatológica BOMÉ de Apgujeong, Seúl. Una opción de lifting gradual sin cirugía cuando la flacidez leve o moderada altera el contorno de las cejas o el cuello.",
+      "editorialHeadline": "Lifting con ultrasonido microfocalizado y visualización en tiempo real en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Qué es Ultherapy PRIME y cómo eleva la piel?",
+        "answer": "Ultherapy PRIME utiliza ultrasonido microfocalizado con visualización (MFU-V) para elevar gradualmente los tejidos flácidos. DeepSEE permite observar en directo hasta 8 mm bajo la piel. A través de la epidermis intacta, el dispositivo crea puntos de coagulación térmica a profundidades focales seleccionadas de 1.5 mm, 3.0 mm o 4.5 mm. La formación de colágeno nuevo (neocolagénesis) favorece la reafirmación progresiva.",
+        "quickFacts": [
+          {
+            "label": "Autorización",
+            "value": "Autorizado por la FDA estadounidense para elevar cejas, zona submentoniana y cuello y tratar líneas y arrugas del escote"
+          },
+          {
+            "label": "Profundidades focales",
+            "value": "1.5 mm · 3.0 mm · 4.5 mm"
+          },
+          {
+            "label": "Imagen",
+            "value": "Visualización ecográfica DeepSEE en directo"
+          },
+          {
+            "label": "Recuperación",
+            "value": "Interrupción mínima de la actividad social"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "anatomyAlt": "Corte facial con epidermis, dermis papilar y reticular, lobulillos grasos separados por tabiques fibrosos y capa fibromuscular profunda del SMAS.",
+        "mechanismAlt": "Aplicador Ultherapy PRIME sobre la epidermis intacta, con sector de imagen DeepSEE en abanico y puntos brillantes de coagulación térmica en la fascia del SMAS.",
+        "mechanismCaption": "DeepSEE muestra los planos tisulares. El ultrasonido focalizado deposita energía en puntos independientes. Las lecturas de consola son ilustrativas. La energía y el número de líneas varían según el paciente y el plan."
+      },
+      "interactiveLayers": [
+        {
+          "id": "depth-15",
+          "depthLabel": "1.5 mm",
+          "frequencyLabel": "10 MHz",
+          "sampleEnergy": "0.18 J",
+          "deepSeeNote": "Eco de entrada epidérmico brillante sobre una fina banda dérmica superior. Permite mantener la energía focal alejada de la grasa facial profunda.",
+          "layerName": "Dermis papilar y superficial",
+          "transducer": "DS 10-1.5",
+          "targetSummary": "Foco dérmico superficial.",
+          "clinicalRationale": "En la piel fina de la frente, la imagen ayuda a distinguir la dermis superficial de la grasa adyacente.",
+          "sensationNote": "Breve hormigueo o calor.",
+          "typicalZone": "Zonas seleccionadas de la frente o el escote, fuera del reborde orbitario."
+        },
+        {
+          "id": "depth-30",
+          "depthLabel": "3.0 mm",
+          "frequencyLabel": "7 MHz",
+          "sampleEnergy": "0.30 J",
+          "deepSeeNote": "Dermis reticular gris medio sobre lobulillos de grasa subcutánea más oscuros. Confirma que el foco permanece en los tabiques fibrosos.",
+          "layerName": "Dermis reticular profunda y tabiques",
+          "transducer": "DS 7-3.0",
+          "targetSummary": "Objetivo intermedio rico en colágeno.",
+          "clinicalRationale": "El grosor de la mejilla varía lo suficiente para que el foco pueda pasar de los tabiques fibrosos a la grasa.",
+          "sensationNote": "Pulso breve y más profundo.",
+          "typicalZone": "Zonas seleccionadas de las mejillas o del contorno mandibular."
+        },
+        {
+          "id": "depth-deepsee",
+          "depthLabel": "Hasta 8.0 mm",
+          "frequencyLabel": "Hasta 8 mm",
+          "sampleEnergy": "Diagnóstico",
+          "deepSeeNote": "Ecograma continuo en escala de grises desde la superficie hasta la fascia profunda y el eco óseo perióstico para comprobar el acoplamiento con gel antes del disparo.",
+          "layerName": "Ventana acústica DeepSEE en directo",
+          "transducer": "Exploración diagnóstica en tiempo real",
+          "targetSummary": "Imagen para comprobar tejidos y contacto.",
+          "clinicalRationale": "La exploración de contornos curvos muestra la proximidad del hueso y los puntos donde la sonda pierde contacto.",
+          "sensationNote": "Presión ligera de la sonda durante la exploración.",
+          "typicalZone": "Cada región que se prevé tratar."
+        },
+        {
+          "id": "depth-45",
+          "depthLabel": "4.5 mm",
+          "frequencyLabel": "4 MHz",
+          "sampleEnergy": "0.90 J",
+          "deepSeeNote": "Eco lineal brillante del SMAS fibromuscular bajo la grasa subcutánea. Se observa en directo el margen sobre los reflejos óseos profundos.",
+          "layerName": "Capa fibromuscular del SMAS",
+          "transducer": "DS 4-4.5",
+          "targetSummary": "Foco estructural profundo.",
+          "clinicalRationale": "El mayor grosor bajo el mentón puede permitir un tratamiento más profundo. Puede ser necesario excluir contornos finos y óseos.",
+          "sensationNote": "Puede aparecer un dolor profundo breve.",
+          "typicalZone": "Puntos seleccionados bajo el mentón o en el tercio inferior facial."
+        }
+      ],
+      "sessionTime": "Varía según la zona",
+      "downtime": "Por lo general se retoma la rutina el mismo día",
+      "anesthesia": "Plan individual de control de molestias",
+      "recommendedCycle": "Revisión antes de repetir",
+      "overview": [
+        "Ultherapy PRIME se valora especialmente cuando la flacidez leve o moderada desdibuja los contornos y la piel conserva cierta elasticidad. En consulta, BOMÉ analiza si el cambio se debe a exceso de piel, pérdida de volumen o anatomía subyacente. La pigmentación, los poros y las cicatrices de acné requieren otro enfoque.",
+        "BOMÉ planifica por zonas el número de líneas de Ultherapy PRIME y la proporción aplicada a cada profundidad. La dermatóloga compara grosor y flacidez a ambos lados de la cara y ajusta la cobertura a las diferencias anatómicas entre sien, mejilla y región submentoniana.",
+        "La pantalla más grande y la actualización más rápida de Ultherapy PRIME facilitan la lectura de las imágenes en directo. El resumen de autorización de la FDA indica que la energía de la señal ultrasónica y las pautas de tratamiento coinciden con las del sistema Ulthera anterior. La consola renovada agiliza la exploración y el registro del procedimiento."
+      ],
+      "targetIndications": [
+        {
+          "title": "Descenso de las cejas",
+          "description": "Valorar la posición de las cejas en reposo."
+        },
+        {
+          "title": "Flacidez submentoniana",
+          "description": "Examinar cómo afecta al perfil la laxitud de los tejidos."
+        },
+        {
+          "title": "Flacidez cervical",
+          "description": "Evaluar la movilidad cutánea y las bandas del platisma."
+        },
+        {
+          "title": "Líneas del escote",
+          "description": "Valorar si los pliegues del pecho son aptos para ultrasonido focalizado."
+        }
+      ],
+      "mechanismTitle": "Cómo remodela el tejido el ultrasonido focalizado",
+      "mechanismSubtitle": "Calor localizado y respuesta reparadora del colágeno",
+      "mechanismDescription": "Ultherapy PRIME concentra energía acústica en diminutas zonas que alcanzan brevemente unos 60–70 °C. El calor desnaturaliza el colágeno de cada foco e inicia la reparación local. Durante la cicatrización, los fibroblastos depositan colágeno y elastina nuevos mediante neocolagénesis y elastogénesis, mientras el tejido se remodela progresivamente.",
+      "depthOrTipSpecs": [
+        {
+          "label": "DS 10-1.5",
+          "targetLayer": "Dermis superficial",
+          "spec": "1.5 mm",
+          "purpose": "Opción focal superficial"
+        },
+        {
+          "label": "DS 7-3.0",
+          "targetLayer": "Dermis profunda y tabiques fibrosos",
+          "spec": "3.0 mm",
+          "purpose": "Opción focal intermedia"
+        },
+        {
+          "label": "DS 4-4.5",
+          "targetLayer": "Tejido fibromuscular profundo",
+          "spec": "4.5 mm",
+          "purpose": "Opción focal profunda"
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Verificación de la profundidad antes de cada pasada",
+          "description": "Confirmar el objetivo al cambiar la posición del aplicador."
+        },
+        {
+          "title": "Estrategia de conservación de los compartimentos grasos",
+          "description": "Limitar la cobertura donde la grasa sostiene la proyección de la mejilla."
+        },
+        {
+          "title": "Calentamiento selectivo que preserva la superficie",
+          "description": "Los puntos térmicos espaciados preservan el tejido intermedio."
+        }
+      ],
+      "comparison": {
+        "title": "Comparación de Ultherapy PRIME con otras técnicas de lifting",
+        "subtitle": "Compare objetivos terapéuticos y tejidos tratados con tres técnicas.",
+        "caption": "Las indicaciones del HIFU varían según el modelo y la autorización local.",
+        "headers": [
+          "Aspecto clínico",
+          "Ultherapy PRIME (MFU-V)",
+          "Thermage FLX (radiofrecuencia monopolar)",
+          "HIFU genérico sin visualización"
+        ],
+        "rows": [
+          [
+            "Tipo de energía",
+            "Pulsos de ultrasonido microfocalizado",
+            "Calentamiento volumétrico por radiofrecuencia monopolar",
+            "Pulsos de ultrasonido focalizado de alta intensidad"
+          ],
+          [
+            "Imagen de profundidad en tiempo real",
+            "DeepSEE integrado",
+            "Sin imagen tisular",
+            "Sin imagen integrada del plano tratado"
+          ],
+          [
+            "Capa objetivo principal",
+            "Planos dérmicos o fibromusculares seleccionados",
+            "Colágeno dérmico de todo el campo tratado",
+            "Plano focal según el cartucho"
+          ],
+          [
+            "Indicación anatómica preferente",
+            "Casos seleccionados de flacidez en cejas, región submentoniana y cuello",
+            "Aspecto apergaminado difuso y pérdida de firmeza",
+            "Zonas autorizadas para el dispositivo con grosor adecuado"
+          ],
+          [
+            "Calibración tisular y margen de seguridad",
+            "Control visual del tejido y el contacto",
+            "Control de impedancia y enfriamiento superficial",
+            "Referencias anatómicas y profundidad nominal"
+          ]
+        ],
+        "bottomLine": "Puede valorarse Ultherapy PRIME para la flacidez localizada y Thermage FLX para la pérdida difusa de firmeza. Un plan escalonado permite abordar objetivos distintos."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Flacidez del tercio inferior facial y la mandíbula",
+            "detail": "Descenso incipiente de las mejillas con volumen suficiente."
+          },
+          {
+            "title": "Pesadez bajo el mentón y en la parte alta del cuello",
+            "detail": "Piel laxa que aumenta el volumen aparente bajo la mandíbula."
+          },
+          {
+            "title": "Descenso inicial de la ceja sobre el párpado",
+            "detail": "Descenso leve de la ceja con poco exceso de piel palpebral."
+          },
+          {
+            "title": "Reafirmación sin cirugía",
+            "detail": "Preferencia por una mejoría gradual sin descamación superficial."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Compartimentos grasos delgados o sienes hundidas",
+            "detail": "Omitir la pasada de 4.5 mm o excluir la zona si la imagen no muestra un objetivo adecuado."
+          },
+          {
+            "title": "Inflamación, infección o heridas abiertas",
+            "detail": "Aplazar hasta que sane la piel afectada."
+          },
+          {
+            "title": "Exceso marcado de piel",
+            "detail": "Una consulta quirúrgica puede ser más adecuada para pliegues pronunciados."
+          },
+          {
+            "title": "Necesidad de elevación inmediata",
+            "detail": "Prever 8–12 semanas para la remodelación inicial."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Paso 1",
+          "title": "Mapeo y referencia inicial VECTRA 3D",
+          "description": "Registrar contornos en reposo y asimetrías con fotografías VECTRA H2."
+        },
+        {
+          "phase": "Paso 2",
+          "title": "Control de molestias y aplicación dirigida",
+          "description": "Acordar una señal de pausa antes del primer pulso."
+        },
+        {
+          "phase": "Días 1–14",
+          "title": "Sensibilidad profunda leve y reafirmación inicial",
+          "description": "La sensibilidad puede persistir tras remitir la hinchazón visible. La firmeza inicial puede fluctuar."
+        },
+        {
+          "phase": "Semanas 4–12",
+          "title": "Remodelación progresiva del colágeno y revisión 3D",
+          "description": "Repetir las vistas estandarizadas hacia la semana 12 para comparar con el estado inicial."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Descartar contraindicaciones",
+          "description": "Informe de implantes, rellenos, hilos, cirugías y alteraciones de la sensibilidad."
+        },
+        {
+          "title": "Delimitar las zonas",
+          "description": "Excluir el contorno ocular y las estructuras vulnerables del cuello."
+        },
+        {
+          "title": "Aplicar y documentar las líneas",
+          "description": "Registrar las líneas por zona y profundidad."
+        },
+        {
+          "title": "Comprobar el bienestar antes del alta",
+          "description": "Examinar la piel y la sensibilidad antes de salir."
+        }
+      ],
+      "specialistNote": "Conservar las proporciones faciales puede tener prioridad sobre ampliar la cobertura.",
+      "postCare": [
+        {
+          "title": "Limpieza suave",
+          "guidance": "Lávese con un limpiador suave y agua tibia."
+        },
+        {
+          "title": "Vigile el dolor y la hinchazón",
+          "guidance": "El dolor puede durar más que la hinchazón. Llame a BOMÉ si aumenta el dolor o la hinchazón o aparece debilidad."
+        },
+        {
+          "title": "Retome su rutina cutánea",
+          "guidance": "Puede volver a usar hidratante, protector solar y maquillaje el mismo día sobre piel intacta."
+        },
+        {
+          "title": "Suspenda los tratamientos faciales intensos",
+          "guidance": "Evite los masajes fuertes y los dispositivos domésticos de calor durante 1–2 semanas, salvo autorización médica."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Ultherapy PRIME puede provocar enrojecimiento breve, hinchazón leve y sensibilidad u hormigueo cerca del hueso. Con menor frecuencia aparece entumecimiento temporal. Se han descrito quemaduras, cicatrices y síntomas nerviosos persistentes.",
+        "limitationsNote": "La profundidad del SMAS y la respuesta del colágeno varían. En la flacidez avanzada, una sesión no sustituye a la ritidectomía.",
+        "sources": [
+          {
+            "label": "Ulthera System PRIME, 510(k) K233996",
+            "publisher": "FDA de EE. UU.",
+            "context": "Indicaciones de Merz y equivalencia de las consolas."
+          },
+          {
+            "label": "Cómo guían las imágenes el ultrasonido focalizado",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Localización del objetivo y comprobación del contacto con DeepSEE."
+          },
+          {
+            "label": "Perfiles de las dermatólogas de BOMÉ",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Certificación de las doctoras Kwon y Choi y atención dirigida por especialistas."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Se alcanza siempre el SMAS a 4.5 mm?",
+          "answer": "No. El cartucho de 4.5 mm de Ultherapy PRIME enfoca a una distancia nominal bajo la piel. La profundidad del sistema musculoaponeurótico superficial (SMAS) varía según la zona facial y el paciente. La dermatóloga comprueba la alineación del foco con la capa de sostén prevista y cambia la profundidad o evita ese punto si es necesario."
+        },
+        {
+          "question": "¿Puede Ultherapy PRIME hundir las mejillas o causar pérdida de grasa facial?",
+          "answer": "Se han comunicado pérdidas de grasa o volumen tras Ultherapy, aunque estos informes no permiten determinar su frecuencia. Informe a la dermatóloga de hundimientos existentes o pérdidas recientes de volumen. La exploración ayuda a decidir si conviene excluir por completo alguna zona de la mejilla, sobre todo cuando el adelgazamiento ya afecta al contorno."
+        },
+        {
+          "question": "¿Cuánto duele Ultherapy PRIME y cómo pueden aliviarse las molestias?",
+          "answer": "Ultherapy PRIME puede producir calor u hormigueo breves. Consulte la posibilidad de hacer pausas o tomar un analgésico oral adecuado. Avise si siente dolor agudo o inesperado durante la aplicación."
+        },
+        {
+          "question": "¿En qué se diferencia Ultherapy PRIME del Ultherapy anterior o del HIFU genérico?",
+          "answer": "Ambas generaciones de Ultherapy ofrecen imagen en directo. PRIME la actualiza más rápido. El HIFU sin visualización aplica energía focalizada sin mostrar el plano tisular."
+        },
+        {
+          "question": "¿Cuándo se aprecia el efecto máximo y cuánto puede durar la reafirmación?",
+          "answer": "Los resultados de Ultherapy PRIME suelen evaluarse al tercer mes y pueden evolucionar hasta el sexto. La reafirmación puede durar alrededor de un año, según la persona."
+        },
+        {
+          "question": "¿Me conviene Ultherapy PRIME, Thermage FLX o ambos?",
+          "answer": "Ultherapy PRIME actúa sobre la laxitud del tejido de sostén. Thermage FLX puede abordar una pérdida más extensa de firmeza cutánea. Si ambos son adecuados, el calendario depende de la anatomía, los procedimientos previos y la recuperación."
+        },
+        {
+          "question": "¿Puedo volar o asistir a un evento justo después de Ultherapy PRIME?",
+          "answer": "Tras Ultherapy PRIME como único tratamiento, la mayoría de los pacientes puede volar el mismo día. Reserve varios días antes de fotos o eventos si le preocupa el enrojecimiento, la hinchazón o los hematomas."
+        }
+      ]
+    },
+    {
+      "slug": "thermage-flx",
+      "name": "Thermage FLX",
+      "shortTagline": "Radiofrecuencia monopolar para la firmeza cutánea",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, una mejilla que se pliega fácilmente y una mejilla hundida requieren planes distintos. Thermage FLX puede ayudar cuando la pérdida de firmeza cutánea explica los pliegues finos.",
+      "editorialHeadline": "Thermage FLX para arrugas finas y flacidez cutánea en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Cómo actúa Thermage FLX sobre la piel flácida?",
+        "answer": "Thermage FLX utiliza radiofrecuencia (RF) monopolar para calentar un volumen de tejido rico en colágeno bajo un cabezal de contacto refrigerado. Al remodelarse el colágeno durante los meses siguientes, las arrugas finas pueden atenuarse y la piel adquirir firmeza. Determinadas arrugas perioculares requieren un cabezal ocular específico y medidas de protección.",
+        "quickFacts": [
+          {
+            "label": "Energía",
+            "value": "Radiofrecuencia monopolar"
+          },
+          {
+            "label": "Cobertura facial",
+            "value": "Total Tip 4.0 para zonas amplias"
+          },
+          {
+            "label": "Control",
+            "value": "Medición de impedancia AccuREP"
+          },
+          {
+            "label": "Contorno ocular",
+            "value": "Valoración independiente y cabezal específico"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Aplicador Thermage FLX con Total Tip 4.0 que calienta uniformemente el volumen dérmico mediante RF monopolar mientras el enfriamiento criogénico protege la epidermis.",
+        "mechanismCaption": "AccuREP calibra cada pulso y la refrigeración criogénica superficial protege la epidermis durante el calentamiento volumétrico dérmico por RF."
+      },
+      "sessionTime": "15–45 min según la región",
+      "downtime": "Puede aparecer enrojecimiento, hinchazón o sensibilidad temporal.",
+      "anesthesia": "Las medidas de confort dependen de la aplicación",
+      "recommendedCycle": "Valorar la respuesta antes de repetir",
+      "overview": [
+        "Las líneas finas pueden aparecer solo al sonreír o seguir visibles al relajar el rostro. Comparar ambas expresiones permite estimar qué parte de la arruga se debe al movimiento repetido y qué parte persiste en la propia piel.",
+        "En el cuello, una red de pliegues finos superficiales requiere una exploración distinta de una banda vertical que destaca al tensarlo. Las bandas musculares y los pliegues grandes de piel sobrante pueden persistir aunque mejore la textura superficial.",
+        "Alrededor de los ojos, primero se identifica dónde empieza el pliegue. Una ceja baja, el exceso de piel del párpado superior y las líneas finas del ángulo externo pueden parecerse en una foto. Cada hallazgo modifica las expectativas razonables del tratamiento ocular."
+      ],
+      "targetIndications": [
+        {
+          "title": "Líneas finas en reposo",
+          "description": "Comprobar si la pérdida de firmeza contribuye a los pliegues persistentes."
+        },
+        {
+          "title": "Flacidez de las mejillas",
+          "description": "Evaluar la elasticidad de la piel cuando el volumen de las mejillas se mantiene relativamente estable."
+        },
+        {
+          "title": "Arrugas perioculares",
+          "description": "Determinar si es posible utilizar el cabezal ocular específico con la protección adecuada."
+        },
+        {
+          "title": "Piel apergaminada del cuello",
+          "description": "Distinguir los pliegues superficiales de los cambios estructurales profundos del cuello."
+        }
+      ],
+      "mechanismTitle": "Cómo calienta la RF monopolar una región de tejido",
+      "mechanismSubtitle": "Resistencia eléctrica, calibración de pulsos y enfriamiento superficial",
+      "mechanismDescription": "La corriente circula desde el cabezal por el tejido hasta una placa de retorno. La resistencia eléctrica genera calor bajo el cabezal. AccuREP mide la impedancia para ajustar la energía de cada pulso mientras el criógeno enfría la superficie de contacto. La impedancia aporta información eléctrica, pero no muestra el grosor de un compartimento graso ni la posición de un nervio.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Total Tip 4.0",
+          "targetLayer": "Piel facial",
+          "spec": "Superficie de contacto amplia",
+          "purpose": "Cubrir áreas extensas donde el cabezal se apoye por completo."
+        },
+        {
+          "label": "Cabezal ocular",
+          "targetLayer": "Piel periocular",
+          "spec": "Cabezal específico para áreas pequeñas",
+          "purpose": "Tratar contornos oculares aptos con protección adecuada."
+        },
+        {
+          "label": "AccuREP",
+          "targetLayer": "Interfaz entre piel y cabezal",
+          "spec": "Control de impedancia",
+          "purpose": "Adaptar cada pulso a las condiciones eléctricas locales."
+        },
+        {
+          "label": "Refrigeración criogénica",
+          "targetLayer": "Epidermis",
+          "spec": "Enfriamiento a través del cabezal",
+          "purpose": "Limitar el calentamiento superficial durante la aplicación."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Cobertura amplia de las mejillas",
+          "description": "Se puede evaluar y tratar conjuntamente una zona de líneas finas."
+        },
+        {
+          "title": "Planificación ocular independiente",
+          "description": "La dermatóloga puede excluir los párpados mientras trata otras zonas faciales."
+        },
+        {
+          "title": "Superficie cutánea intacta",
+          "description": "La energía atraviesa la piel sin dejar un patrón de punciones."
+        }
+      ],
+      "comparison": {
+        "title": "¿Thermage FLX, Ultherapy PRIME o RF fraccionada?",
+        "subtitle": "El patrón de los pliegues y la profundidad de la flacidez orientan la elección.",
+        "headers": [
+          "Pregunta clínica",
+          "Thermage FLX",
+          "Ultherapy PRIME",
+          "RF fraccionada EXION"
+        ],
+        "rows": [
+          [
+            "¿Dónde se aplica el calor?",
+            "En todo el tejido bajo el cabezal",
+            "En focos ultrasónicos independientes",
+            "Alrededor de las microagujas insertadas"
+          ],
+          [
+            "¿Qué guía la aplicación?",
+            "Impedancia y contacto cutáneo",
+            "Imagen DeepSEE en directo",
+            "Profundidad de las agujas y parámetros de RF"
+          ],
+          [
+            "¿Qué podría motivar la consulta?",
+            "Arrugas finas difusas",
+            "Flacidez de las cejas o bajo el mentón",
+            "Cicatrices con irregularidades de textura y flacidez leve"
+          ],
+          [
+            "¿Qué puede verse después?",
+            "Enrojecimiento o hinchazón",
+            "Hinchazón o hematomas",
+            "Costras puntiformes durante unos 7–14 días"
+          ]
+        ],
+        "bottomLine": "Los pliegues finos en una zona amplia de la mejilla invitan a valorar la RF. El descenso localizado o las cicatrices deprimidas pueden requerir actuar en otro tejido."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Proyección estable de la mejilla",
+            "detail": "La pérdida gradual de elasticidad ha acentuado los pliegues finos."
+          },
+          {
+            "title": "Arrugas superficiales del cuello",
+            "detail": "La textura cutánea es la preocupación principal con el cuello relajado."
+          },
+          {
+            "title": "Líneas perioculares seleccionadas",
+            "detail": "La exploración confirma que es posible proteger adecuadamente los ojos."
+          },
+          {
+            "title": "Cambio gradual",
+            "detail": "Una mejoría discreta de la firmeza cumpliría el objetivo del paciente."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Dispositivos eléctricos implantados",
+            "detail": "Un marcapasos, desfibrilador implantado u otro dispositivo eléctrico implantado contraindica Thermage."
+          },
+          {
+            "title": "Enfermedad cutánea activa",
+            "detail": "Esperar a que se resuelvan la infección, las heridas abiertas o el brote inflamatorio."
+          },
+          {
+            "title": "Rellenos o tratamientos térmicos previos",
+            "detail": "Revisar producto, ubicación, fechas y síntomas residuales antes del mapeo."
+          },
+          {
+            "title": "Hundimiento marcado o exceso de piel",
+            "detail": "Valorar si la pérdida de volumen o el exceso de tejido explica el pliegue."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consulta",
+          "title": "Registrar las líneas en reposo",
+          "description": "Comparar los pliegues de mejillas y cuello con iluminación uniforme."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Comprobar cada región",
+          "description": "La intensidad del calor puede cambiar al acercar el cabezal al hueso."
+        },
+        {
+          "phase": "Recuperación inicial",
+          "title": "Esperar a que remita la hinchazón",
+          "description": "El aumento temporal de volumen puede ocultar el patrón original de arrugas."
+        },
+        {
+          "phase": "Meses siguientes",
+          "title": "Revisar la firmeza",
+          "description": "Comparar elasticidad y líneas en reposo antes de valorar más RF."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar los antecedentes médicos",
+          "description": "Comprobar implantes, alteraciones sensitivas y procedimientos previos en la zona propuesta."
+        },
+        {
+          "title": "Elegir el cabezal y la protección",
+          "description": "Delimitar la zona y preparar protectores oculares de plástico para tratar dentro del reborde orbitario."
+        },
+        {
+          "title": "Establecer contacto",
+          "description": "Colocar la placa de retorno y comprobar el contacto uniforme del cabezal con la piel."
+        },
+        {
+          "title": "Supervisar cada pasada",
+          "description": "Combinar las sensaciones del paciente con las lecturas del dispositivo y examinar cualquier punto de calor persistente antes de continuar."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon revisa los implantes, el grosor de la piel y la exposición previa al calor antes de planificar.",
+      "postCare": [
+        {
+          "title": "Revise la piel tratada",
+          "guidance": "Siga las indicaciones recibidas para cada zona, especialmente si se trataron los párpados."
+        },
+        {
+          "title": "Limite la irritación",
+          "guidance": "Utilice un limpiador suave y pregunte cuándo retomar los ácidos o exfoliantes."
+        },
+        {
+          "title": "Proteja el cuello y el rostro",
+          "guidance": "Aplique la protección solar recomendada en las zonas tratadas expuestas."
+        },
+        {
+          "title": "Comunique los puntos de calor",
+          "guidance": "Llame cuanto antes si aumentan el dolor, el enrojecimiento o la hinchazón o aparecen ampollas. Acuda a urgencias ante dolor ocular o cambios en la visión."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Puede haber enrojecimiento, sensibilidad e hinchazón temporales. Se han descrito quemaduras, ampollas, alteraciones sensitivas e irregularidades del contorno. Tratar los párpados requiere protectores oculares de plástico y precauciones específicas.",
+        "limitationsNote": "La reafirmación varía según la anatomía y la cicatrización. Thermage no recupera el volumen perdido de las mejillas ni elimina un exceso importante de piel palpebral.",
+        "sources": [
+          {
+            "label": "Sistema Thermage FLX, 510(k) K170758",
+            "publisher": "FDA de EE. UU.",
+            "context": "Aplicación de RF, ajuste de impedancia, control del contacto y refrigeración epidérmica."
+          },
+          {
+            "label": "Información importante de seguridad de Thermage CPT/FLX",
+            "publisher": "Solta Medical",
+            "context": "Contraindicaciones por implantes, protección ocular y efectos adversos."
+          },
+          {
+            "label": "¿Qué modifica la forma del tercio inferior del rostro?",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Distinción entre pérdida de elasticidad y cambios de volumen facial."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto duele un pulso de Thermage FLX?",
+          "answer": "Puede notar calor breve seguido de frío. Avise a la dermatóloga si se acumula calor en un punto o persiste entre pulsos. Antes de volver a tratarlo hay que revisar la posición del cabezal y la piel."
+        },
+        {
+          "question": "¿Puedo recibir Thermage alrededor de los ojos durante una sesión facial?",
+          "answer": "El tratamiento ocular requiere una valoración aparte. Informe a BOMÉ de enfermedades o cirugías oculares previas. Para tratar los párpados o el interior del reborde orbitario se necesitan un cabezal específico y protectores oculares de plástico. La pasada facial estándar excluye esas zonas."
+        },
+        {
+          "question": "¿Es adecuado Thermage si tengo relleno en las mejillas?",
+          "answer": "Solta no ha estudiado la aplicación sobre rellenos. Traiga el nombre del producto, la fecha y la zona de inyección. La dermatóloga puede excluir la zona o aplazar la sesión."
+        },
+        {
+          "question": "¿En qué se diferencia Thermage FLX del ultrasonido focalizado?",
+          "answer": "Thermage calienta un volumen de tejido bajo el cabezal. Ultherapy PRIME concentra ultrasonido cerca de focos seleccionados y muestra los planos tisulares en pantalla. Por eso, una zona amplia de líneas finas y una ceja caída pueden recibir recomendaciones distintas."
+        },
+        {
+          "question": "¿Cuándo puedo valorar el cambio en mi piel?",
+          "answer": "Espere a que remitan el enrojecimiento y la hinchazón. Los cambios pueden desarrollarse gradualmente durante varios meses. Compare fotos con idéntica iluminación y expresión facial para decidir si conviene otro tratamiento."
+        },
+        {
+          "question": "¿Cómo programar Thermage antes de un vuelo desde Seúl?",
+          "answer": "Reserve tiempo para una revisión cutánea antes de partir, especialmente tras tratar el contorno ocular. Comente otros procedimientos previstos durante el viaje y deje margen antes de fotografías formales por si persiste la hinchazón."
+        }
+      ]
+    },
+    {
+      "slug": "bbl-hero",
+      "name": "BBL HERO",
+      "shortTagline": "Luz filtrada para manchas solares y enrojecimiento",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ primero se determina si una mancha marrón o un vaso rojizo puede tratarse con luz. El diagnóstico orienta la selección del filtro y las zonas que se deben excluir.",
+      "editorialHeadline": "BBL HERO para manchas solares y enrojecimiento facial en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Qué trata BBL HERO y cómo funciona?",
+        "answer": "BBL HERO aplica pulsos filtrados de luz de banda ancha sobre determinadas manchas solares benignas y vasos visibles. La melanina del pigmento y la hemoglobina de la sangre absorben la luz y la transforman en calor. En BOMÉ, la Dra. Kwon comprueba si hay melasma, bronceado reciente o antecedentes de hiperpigmentación posinflamatoria antes de elegir el filtro.",
+        "quickFacts": [
+          {
+            "label": "Tecnología",
+            "value": "BroadBand Light de Sciton, una modalidad de luz pulsada intensa (IPL)"
+          },
+          {
+            "label": "Objetivos",
+            "value": "Melanina y hemoglobina"
+          },
+          {
+            "label": "Área completa del pulso",
+            "value": "15 × 45 mm con adaptadores más pequeños disponibles"
+          },
+          {
+            "label": "Refrigeración",
+            "value": "Ventana de contacto de zafiro"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Aplicador BBL HERO con enfriamiento por contacto de zafiro que se desliza sobre la piel mientras los filtros pigmentarios de 515–560 nm y vasculares de 590+ nm actúan sobre cromóforos distintos.",
+        "mechanismCaption": "Los Smart Filters intercambiables separan las longitudes de onda para pigmento y vasos con enfriamiento continuo por contacto de zafiro."
+      },
+      "sessionTime": "15–45 min según la región",
+      "downtime": "Puede haber enrojecimiento y oscurecimiento temporal de las manchas tratadas.",
+      "anesthesia": "Las medidas de confort dependen de la aplicación",
+      "recommendedCycle": "Valorar la respuesta antes de repetir",
+      "overview": [
+        "Dos manchas marrones en una mejilla pueden requerir cuidados distintos. Un lentigo solar bien delimitado puede tratarse con luz. Una mancha más extensa que se oscurece cada verano podría ser melasma, susceptible de empeorar con el calor o la inflamación.",
+        "Ante el enrojecimiento, la exploración distingue los vasos finos visibles del rubor intermitente. Si hay antecedentes de ardor, brotes o sensibilidad, puede ser prioritario tratar la rosácea o la dermatitis.",
+        "El bronceado reciente modifica la absorción de luz de la piel circundante. En BOMÉ Apgujeong, Seúl, la dermatóloga considera el tono basal, la exposición reciente a radiación UV y la evolución de inflamaciones previas antes de decidir."
+      ],
+      "targetIndications": [
+        {
+          "title": "Manchas solares",
+          "description": "Confirmar la benignidad de una mancha marrón localizada antes de considerar un pulso."
+        },
+        {
+          "title": "Enrojecimiento facial difuso",
+          "description": "Identificar el enrojecimiento persistente y preguntar por desencadenantes de rosácea."
+        },
+        {
+          "title": "Vasos visibles",
+          "description": "Valorar el tamaño y distribución de los vasos y su proximidad a áreas sensibles."
+        },
+        {
+          "title": "Fotodaño mixto",
+          "description": "Delimitar por separado las zonas marrones y rojas en la piel expuesta al sol."
+        }
+      ],
+      "mechanismTitle": "Luz filtrada para pigmento y vasos",
+      "mechanismSubtitle": "Umbrales espectrales, duración del pulso y enfriamiento superficial",
+      "mechanismDescription": "Cada Smart Filter bloquea parte del espectro luminoso. Un umbral de 515, 560 o 590 nm señala el límite inferior de un intervalo de longitudes de onda. Tanto la melanina como la hemoglobina pueden absorber luz en ese intervalo. La duración y energía del pulso influyen en el calentamiento del objetivo y la piel próxima. La ventana de zafiro refrigerada ayuda a limitar el calor superficial.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Smart Filters",
+          "targetLayer": "Lesiones pigmentadas y vasculares",
+          "spec": "Filtros intercambiables con distintos umbrales espectrales",
+          "purpose": "Seleccionar un intervalo de longitudes de onda según el diagnóstico."
+        },
+        {
+          "label": "Área completa del pulso",
+          "targetLayer": "Áreas cutáneas extensas",
+          "spec": "15 × 45 mm",
+          "purpose": "Cubrir las zonas adecuadas con contacto uniforme."
+        },
+        {
+          "label": "Adaptadores Finesse",
+          "targetLayer": "Objetivos localizados",
+          "spec": "Área de contacto reducida",
+          "purpose": "Limitar la exposición en torno a estructuras pequeñas."
+        },
+        {
+          "label": "Ventana de zafiro",
+          "targetLayer": "Interfaz epidérmica",
+          "spec": "Refrigeración por contacto",
+          "purpose": "Controlar el calor superficial durante la aplicación."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Planes distintos para zonas rojas y marrones",
+          "description": "La especialista puede valorar cada componente de color por separado."
+        },
+        {
+          "title": "Cobertura ajustable",
+          "description": "Los adaptadores pequeños permiten trabajar alrededor de una mancha que requiere más estudio."
+        },
+        {
+          "title": "Enfriamiento por contacto en cada pasada",
+          "description": "El enfriamiento ayuda a controlar la breve sensación de calor al llegar la luz al objetivo."
+        }
+      ],
+      "comparison": {
+        "title": "¿BBL HERO, HydraFacial MD o LDM MED?",
+        "subtitle": "Una mancha oscura, una superficie áspera o una mejilla enrojecida pueden cambiar el aspecto de la piel a la luz del día.",
+        "headers": [
+          "Pregunta clínica",
+          "BBL HERO",
+          "HydraFacial MD",
+          "LDM MED"
+        ],
+        "rows": [
+          [
+            "¿Qué le preocupa?",
+            "Pigmentación benigna o vasos superficiales",
+            "Acumulación superficial y poros obstruidos",
+            "Reactividad en piel intacta"
+          ],
+          [
+            "¿Qué llega a la piel?",
+            "Pulsos de luz filtrada",
+            "Líquido, succión y soluciones tópicas",
+            "Ultrasonido de contacto mediante gel"
+          ],
+          [
+            "¿Qué se debe comprobar?",
+            "Diagnóstico, bronceado y antecedentes pigmentarios",
+            "Tolerancia a la exfoliación y procedimientos recientes",
+            "Causa del enrojecimiento y estado de la barrera"
+          ],
+          [
+            "¿Qué podría observarse después?",
+            "Manchas más oscuras o enrojecimiento",
+            "Rubor breve",
+            "Cambios relacionados con la afección subyacente"
+          ]
+        ],
+        "bottomLine": "Una mancha marrón persistente requiere primero un diagnóstico. La limpieza superficial puede modificar la textura, mientras que el enrojecimiento reactivo puede requerir tratamiento médico antes de utilizar dispositivos."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Lentigos solares confirmados",
+            "detail": "Manchas solares bien definidas que destacan sobre piel circundante estable."
+          },
+          {
+            "title": "Pequeños vasos persistentes",
+            "detail": "Vasos faciales finos visibles entre episodios de rubor."
+          },
+          {
+            "title": "Daño solar mixto",
+            "detail": "La especialista puede distinguir las manchas tratables de las zonas que deben evitarse."
+          },
+          {
+            "title": "Periodo para protegerse del sol",
+            "detail": "Las actividades al aire libre permiten una protección UV fiable durante la recuperación."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Lesión cambiante",
+            "detail": "El crecimiento reciente, el sangrado o la coloración irregular requieren exploración antes del tratamiento estético."
+          },
+          {
+            "title": "Bronceado reciente o quemadura solar",
+            "detail": "Espere a que la piel se calme y recupere su estado basal antes de otra valoración."
+          },
+          {
+            "title": "Melasma o cambios pigmentarios previos",
+            "detail": "La inflamación puede intensificar la pigmentación, especialmente con antecedentes de hiperpigmentación posinflamatoria (HPI)."
+          },
+          {
+            "title": "Fotosensibilidad",
+            "detail": "Revisar medicamentos, trastornos fotosensibles y erupciones activas antes de la exposición."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes del tratamiento",
+          "title": "Identificar el objetivo",
+          "description": "Revisar cada mancha y registrar dónde persiste el enrojecimiento en reposo."
+        },
+        {
+          "phase": "Durante la visita",
+          "title": "Comprobar la respuesta cutánea",
+          "description": "Cada pulso puede producir calor breve o una sensación de latigazo."
+        },
+        {
+          "phase": "Primeros días",
+          "title": "Prever pequeñas manchas más oscuras",
+          "description": "El pigmento tratado puede destacar más al remitir el enrojecimiento circundante."
+        },
+        {
+          "phase": "Tras la cicatrización",
+          "title": "Comparar cada color por separado",
+          "description": "Revisar el pigmento y los vasos residuales con iluminación similar antes de planificar otra sesión."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar los antecedentes pigmentarios",
+          "description": "Comentar el bronceado, el melasma, la HPI previa y los medicamentos actuales."
+        },
+        {
+          "title": "Marcar las exclusiones",
+          "description": "Evitar las lesiones de diagnóstico incierto y colocar protección ocular adecuada."
+        },
+        {
+          "title": "Elegir el filtro y el área de contacto",
+          "description": "Ajustar los parámetros del pulso y el adaptador al objetivo y al tono cutáneo."
+        },
+        {
+          "title": "Examinar la zona tratada",
+          "description": "Comprobar si hay calor excesivo o hinchazón y explicar el oscurecimiento previsto de las manchas."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon aplaza BBL HERO si el bronceado reciente, el melasma o la HPI previa aumentan el riesgo térmico.",
+      "postCare": [
+        {
+          "title": "Proteja las zonas tratadas",
+          "guidance": "Busque sombra y utilice sombrero y protector solar de amplio espectro según las instrucciones de la clínica."
+        },
+        {
+          "title": "Deje que las motas oscuras se desprendan solas",
+          "guidance": "Lave suavemente sin arrancar, frotar ni usar cepillos de limpieza."
+        },
+        {
+          "title": "Confirme cuándo retomar los productos",
+          "guidance": "Pregunte cuándo reanudar los ácidos y retinoides, sobre todo tras una sesión combinada."
+        },
+        {
+          "title": "Comunique el exceso de calor o dolor",
+          "guidance": "Contacte pronto con BOMÉ si aparecen ampollas o aumentan el dolor, el enrojecimiento o la hinchazón."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Puede haber enrojecimiento, hinchazón temporal y oscurecimiento de algunas manchas. Son posibles las quemaduras, ampollas y manchas claras u oscuras persistentes. La protección ocular es imprescindible.",
+        "limitationsNote": "Los filtros ilustrados son ejemplos. Sus intervalos de absorción se solapan y el filtro por sí solo no predice la seguridad ni la eliminación del pigmento. La pigmentación puede reaparecer con la exposición solar.",
+        "sources": [
+          {
+            "label": "Folleto de la familia BBL, 2600-029-03 Rev K",
+            "publisher": "Sciton",
+            "context": "Umbrales de filtros HERO, dimensiones del pulso, adaptadores y refrigeración."
+          },
+          {
+            "label": "Terapia con luz pulsada intensa",
+            "publisher": "DermNet",
+            "context": "Absorción de luz, selección de pacientes y reacciones adversas."
+          },
+          {
+            "label": "Melasma",
+            "publisher": "DermNet",
+            "context": "Recidivas y complicaciones pigmentarias tras tratamientos con luz."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Puede tratarse cualquier mancha marrón con BBL HERO?",
+          "answer": "No. Una mancha que cambia de forma, crece o sangra requiere diagnóstico antes de exponerla a la luz. La dermatóloga puede recomendar un examen más detallado o una biopsia y excluir esa zona del plan."
+        },
+        {
+          "question": "¿BBL HERO es un láser?",
+          "answer": "BBL HERO es un sistema IPL. Cada pulso emite un intervalo filtrado de longitudes de onda. Un láser suele emitir un intervalo mucho más estrecho. Ambos pueden calentar el tejido, por lo que la exploración orienta la elección."
+        },
+        {
+          "question": "¿Puedo recibir BBL si tengo melasma o piel oscura?",
+          "answer": "La dermatóloga considera el tono natural, el bronceado actual y los antecedentes de manchas tras irritaciones. El calor puede agravar el melasma. Puede ser más seguro seguir un plan de control pigmentario y fotoprotección que recibir luz."
+        },
+        {
+          "question": "¿Por qué se oscurecen mis manchas solares después del tratamiento?",
+          "answer": "Algunas manchas se oscurecen temporalmente antes de que se desprenda la superficie. No las manipule. Una ampolla dolorosa o una mancha oscura que se extiende requiere revisión inmediata aunque las demás evolucionen según lo previsto."
+        },
+        {
+          "question": "¿Tratar los vasos visibles evitará el rubor?",
+          "answer": "Aunque disminuyan los vasos visibles, pueden persistir los episodios de rubor. Observe si los desencadenan el ejercicio, el calor o los productos cutáneos. Esta información ayuda a decidir si también necesita tratamiento para la rosácea."
+        }
+      ]
+    },
+    {
+      "slug": "alltite",
+      "name": "Alltite",
+      "shortTagline": "Calentamiento dieléctrico por contacto",
+      "headlineSummary": "La Clínica Dermatológica BOMÉ valora Alltite para quienes prefieren tratar sin agujas los pliegues finos y la pérdida de definición del tercio inferior facial. Se examinan la elasticidad cutánea, la barrera y la tolerancia al calor.",
+      "editorialHeadline": "Alltite para la firmeza de las mejillas y el tercio inferior facial en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Qué es Alltite y a qué profundidad actúa?",
+        "answer": "BOMÉ describe Alltite como un aplicador de contacto que utiliza energía electromagnética para generar calor dieléctrico. El calor se distribuye en una región de tejido bajo el aplicador, sin una profundidad fija para todos los usos. En consulta se comprueban la configuración del equipo, las indicaciones autorizadas localmente y la tolerancia del tejido de la zona propuesta.",
+        "quickFacts": [
+          {
+            "label": "Contacto",
+            "value": "Aplicador dieléctrico externo"
+          },
+          {
+            "label": "Cobertura",
+            "value": "Depende de la superficie del aplicador"
+          },
+          {
+            "label": "Valoración",
+            "value": "Elasticidad de la mejilla y volumen subyacente"
+          },
+          {
+            "label": "Respuesta inicial",
+            "value": "Posible calor o enrojecimiento"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min según la región",
+      "downtime": "Puede aparecer calor o enrojecimiento transitorio.",
+      "anesthesia": "Las medidas de confort dependen de la aplicación",
+      "recommendedCycle": "Valorar la respuesta antes de repetir",
+      "overview": [
+        "Tras perder peso puede aparecer un pliegue blando en la mandíbula. La dermatóloga también examina la mejilla superior. La pérdida de sostén en zonas más altas puede cambiar el contorno inferior aunque la piel aún recupere su forma con facilidad.",
+        "La sequedad puede acentuar los pliegues finos. Si la hidratante habitual escuece, ha habido descamación reciente o persiste el enrojecimiento, puede convenir cuidar primero la barrera y volver a evaluar el problema inicial.",
+        "La zona solicitada puede ser menor que el aplicador. En el borde mandibular, la dermatóloga comprueba cuánta piel tocaría el cabezal y si procede incluir el tejido adyacente."
+      ],
+      "targetIndications": [
+        {
+          "title": "Flacidez de las mejillas",
+          "description": "Comparar la elasticidad de las zonas más prominentes y más planas de la mejilla."
+        },
+        {
+          "title": "Pérdida de definición del tercio inferior facial",
+          "description": "Determinar cuánto contribuye la movilidad cutánea a desdibujar la mandíbula."
+        },
+        {
+          "title": "Pliegues finos",
+          "description": "Descartar irritación de la barrera antes de aplicar calor."
+        },
+        {
+          "title": "Cuidados sin agujas",
+          "description": "Valorar si una aplicación superficial se ajusta al cambio deseado."
+        }
+      ],
+      "mechanismTitle": "Cómo distribuye el calor un cabezal de contacto",
+      "mechanismSubtitle": "Calentamiento dieléctrico en la superficie del aplicador",
+      "mechanismDescription": "Un campo electromagnético alterno mueve las partículas cargadas y modifica la orientación de las moléculas polares del tejido. Parte de esa energía se transforma en calor. El diseño del aplicador y el tejido subyacente influyen en la distribución térmica. La sensación superficial por sí sola no mide la temperatura profunda.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Cabezal de contacto",
+          "targetLayer": "Interfaz cutánea",
+          "spec": "Aplicador dieléctrico",
+          "purpose": "Transmitir energía electromagnética a través de la piel intacta."
+        },
+        {
+          "label": "Campo térmico",
+          "targetLayer": "Tejido subyacente",
+          "spec": "Calentamiento distribuido",
+          "purpose": "Exponer una región de tejido al calor."
+        },
+        {
+          "label": "Superficie de aplicación",
+          "targetLayer": "Regiones faciales seleccionadas",
+          "spec": "Cobertura según el aplicador",
+          "purpose": "Delimitar cada zona prevista."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Acceso superficial",
+          "description": "El cabezal de contacto no deja puntos de punción que requieran cuidados."
+        },
+        {
+          "title": "Selección regional",
+          "description": "La mejilla puede valorarse por separado del borde mandibular más sensible."
+        },
+        {
+          "title": "Comunicación de molestias",
+          "description": "Los cambios de calor pueden motivar una pausa para revisar el contacto y la respuesta cutánea."
+        }
+      ],
+      "comparison": {
+        "title": "¿En qué se diferencian Alltite y Thermage FLX?",
+        "subtitle": "Ambos calientan por contacto. Difieren los aplicadores y los controles de administración.",
+        "headers": [
+          "Factor de planificación",
+          "Alltite",
+          "Thermage FLX"
+        ],
+        "rows": [
+          [
+            "Aplicación de energía",
+            "Calentamiento dieléctrico",
+            "Corriente de RF monopolar"
+          ],
+          [
+            "Superficie de contacto",
+            "Cabezal dieléctrico configurado",
+            "Cabezal desechable seleccionado"
+          ],
+          [
+            "Información para planificar",
+            "Indicaciones locales y especificaciones del aplicador",
+            "Selección del cabezal y control de impedancia AccuREP"
+          ],
+          [
+            "Consultas sobre el contorno ocular",
+            "Verificar las zonas permitidas para el cabezal instalado",
+            "Cabezal ocular específico y medidas de protección"
+          ]
+        ],
+        "bottomLine": "Pregunte qué cabezal puede cubrir la zona con seguridad. La profundidad, los ajustes y los resultados previstos no son extrapolables entre sistemas."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Flacidez leve de las mejillas",
+            "detail": "La elasticidad ha cambiado, pero se conserva suficiente volumen subyacente."
+          },
+          {
+            "title": "Pliegues finos persistentes",
+            "detail": "Las líneas superficiales persisten tras mejorar la sequedad."
+          },
+          {
+            "title": "Percepción adecuada del calor",
+            "detail": "El paciente puede detectar y comunicar enseguida un punto de calor excesivo."
+          },
+          {
+            "title": "Zona de contacto adecuada",
+            "detail": "La zona permite un contacto uniforme conforme a las indicaciones locales."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Escozor o descamación",
+            "detail": "Esperar a que la barrera se recupere de la irritación o la exfoliación."
+          },
+          {
+            "title": "Sensibilidad reducida",
+            "detail": "El entumecimiento puede dificultar la detección del calor excesivo."
+          },
+          {
+            "title": "Material implantado",
+            "detail": "Identificar dispositivos electrónicos e implantes metálicos y revisar las restricciones aplicables."
+          },
+          {
+            "title": "Configuración incierta",
+            "detail": "Aplazar si no se pueden confirmar el cabezal, la zona permitida o las precauciones de uso."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes de reservar",
+          "title": "Recopilar las fechas de tratamiento",
+          "description": "Incluir RF, ultrasonidos y renovación cutánea previos en la misma zona."
+        },
+        {
+          "phase": "En consulta",
+          "title": "Revisar las líneas finas",
+          "description": "Examinar la piel sin maquillaje e identificar áreas sensibles."
+        },
+        {
+          "phase": "Tras el calentamiento por contacto",
+          "title": "Vigilar el calor persistente",
+          "description": "Observar si el calor disminuye por igual en ambas mejillas."
+        },
+        {
+          "phase": "Seguimiento",
+          "title": "Comparar el pliegue inicial",
+          "description": "Reevaluar la mandíbula relajada una vez resuelto el enrojecimiento temporal."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Definir un objetivo visible",
+          "description": "Seleccionar un pliegue o contorno que pueda compararse en la revisión."
+        },
+        {
+          "title": "Comprobar el equipo y sus indicaciones",
+          "description": "Confirmar que el aplicador disponible sea adecuado para el uso previsto."
+        },
+        {
+          "title": "Comprobar el ajuste",
+          "description": "Verificar el contacto sobre la curva de la mejilla y marcar las zonas excluidas."
+        },
+        {
+          "title": "Vigilar el calor",
+          "description": "Pausar si se concentra el calor e inspeccionar la piel antes del alta."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon revisa las indicaciones locales y la exposición previa a energía antes de recomendar un plan.",
+      "postCare": [
+        {
+          "title": "Revise los cuidados combinados",
+          "guidance": "Siga las precauciones de cada procedimiento adicional realizado durante la visita."
+        },
+        {
+          "title": "Evite nuevas irritaciones",
+          "guidance": "Consulte antes de retomar la exfoliación, los retinoides o los dispositivos térmicos domésticos."
+        },
+        {
+          "title": "Cubra las zonas expuestas",
+          "guidance": "Siga el plan de fotoprotección de la clínica para mejillas y mandíbula."
+        },
+        {
+          "title": "Vigile el enrojecimiento desigual",
+          "guidance": "Contacte cuanto antes con BOMÉ ante ardor persistente, ampollas o aumento del enrojecimiento, la hinchazón o el dolor."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Puede haber calor y enrojecimiento breves tras la aplicación. El exceso de calor puede lesionar la piel. Revise la sensibilidad, los implantes y las reacciones previas al calor antes de proceder.",
+        "limitationsNote": "La descripción del dispositivo por sí sola no establece la profundidad del lifting, la duración del beneficio ni la superioridad sobre la RF monopolar. Confirme en consulta el equipo instalado y las indicaciones locales.",
+        "sources": [
+          {
+            "label": "Descripción de la tecnología DLTD de Alltite",
+            "publisher": "Innoxus",
+            "context": "Descripción del fabricante sobre calentamiento dieléctrico y diseño del aplicador."
+          },
+          {
+            "label": "Cómo preparar la piel reactiva para un procedimiento",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Tolerancia cutánea y motivos para aplazar un procedimiento."
+          },
+          {
+            "label": "¿Qué modifica la forma del tercio inferior del rostro?",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Cómo influye el sostén de la mejilla en el contorno mandibular."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Tiene Alltite una profundidad fija de tratamiento?",
+          "answer": "Una sola profundidad no describe el campo térmico. Pida a la dermatóloga que identifique el cabezal disponible y explique qué permiten sus especificaciones en la mejilla o la mandíbula."
+        },
+        {
+          "question": "¿Cuánto calor debería sentir con Alltite?",
+          "answer": "Puede notar calor bajo el aplicador. Un escozor agudo o un punto que se calienta progresivamente exige una pausa inmediata. Sentir más calor no indica de forma fiable un beneficio mayor."
+        },
+        {
+          "question": "¿Puedo recibir Alltite si se me enrojecen fácilmente las mejillas?",
+          "answer": "Describa los desencadenantes y la duración del enrojecimiento. El ardor persistente, las erupciones o la sensibilidad a los productos habituales requieren valoración antes de aplicar calor. La dermatóloga puede tratar primero la causa del rubor."
+        },
+        {
+          "question": "¿Me conviene más Alltite o EMFACE si ha cambiado mi sonrisa?",
+          "answer": "Alltite calienta los tejidos por contacto. EMFACE también estimula determinados músculos faciales. Si el cambio solo aparece en movimiento, conviene examinar primero la función facial antes de valorar ambas opciones."
+        },
+        {
+          "question": "¿Cuánto debo esperar para programar Alltite tras otro tratamiento térmico?",
+          "answer": "Depende del dispositivo anterior, la zona y la recuperación. Traiga el registro del tratamiento si lo tiene. La sensibilidad persistente o alterada puede justificar una espera mayor aunque la superficie parezca normal."
+        },
+        {
+          "question": "¿Puedo programar Alltite durante una estancia breve en Seúl?",
+          "answer": "Reserve tiempo para una valoración antes de decidir. Informe a BOMÉ de su fecha de partida para acordar una revisión cutánea y cómo obtener atención si aumenta el enrojecimiento tras viajar."
+        }
+      ]
+    },
+    {
+      "slug": "emface",
+      "name": "EMFACE",
+      "shortTagline": "RF sincronizada y estimulación muscular facial",
+      "headlineSummary": "La Clínica Dermatológica BOMÉ evalúa cejas y mejillas en reposo y movimiento antes de considerar EMFACE. El movimiento de ambos lados puede ser tan importante como la posición en una fotografía.",
+      "editorialHeadline": "EMFACE y valoración de cejas y tercio medio facial en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Cómo actúa EMFACE sobre la piel y los músculos faciales?",
+        "answer": "EMFACE combina calentamiento por radiofrecuencia (RF) sincronizada con estimulación electromagnética facial de alta intensidad (HIFES). Los parches de frente y mejillas calientan la dermis y provocan contracciones rítmicas de determinados músculos elevadores. La dermatóloga revisa la simetría facial, la firmeza cutánea y los antecedentes de implantes para decidir si los aplicadores son adecuados.",
+        "quickFacts": [
+          {
+            "label": "Piel",
+            "value": "Calentamiento por RF sincronizada"
+          },
+          {
+            "label": "Músculos",
+            "value": "Contracciones por HIFES"
+          },
+          {
+            "label": "Aplicación",
+            "value": "Parches en frente y mejillas"
+          },
+          {
+            "label": "Sensación",
+            "value": "Calor y tracción rítmica"
+          }
+        ]
+      },
+      "clinicalIllustrations": {
+        "mechanismAlt": "Aplicadores EMFACE frontales y malares que combinan calentamiento dérmico por RF sincronizada con activación ascendente de los músculos elevadores faciales mediante HIFES.",
+        "mechanismCaption": "Los parches de la frente y las mejillas combinan calor dérmico por RF sincronizada y contracción por HIFES de determinados elevadores faciales."
+      },
+      "sessionTime": "15–45 min según la región",
+      "downtime": "Puede haber calor o fatiga muscular transitorios.",
+      "anesthesia": "Las medidas de confort dependen de la aplicación",
+      "recommendedCycle": "Valorar la respuesta antes de repetir",
+      "overview": [
+        "Algunas personas elevan habitualmente las cejas para despejar los párpados superiores. La dermatóloga les pide que relajen la frente antes de valorar la altura de las cejas. El exceso de piel palpebral o la caída del párpado pueden requerir otra evaluación.",
+        "La sonrisa desplaza la mejilla hacia delante y arriba. Comparar una sonrisa suave con el perfil relajado ayuda a distinguir cambios de activación muscular de una pérdida de proyección visible en ambas posiciones.",
+        "Las inyecciones recientes pueden modificar la exploración. Indique cuándo y dónde recibió toxina botulínica o rellenos, especialmente si una ceja se mueve de forma distinta o las mejillas parecen desiguales en fotos."
+      ],
+      "targetIndications": [
+        {
+          "title": "Posición de las cejas",
+          "description": "Comparar la altura en reposo y el movimiento al elevar suavemente las cejas."
+        },
+        {
+          "title": "Contorno del tercio medio facial",
+          "description": "Revisar la proyección de las mejillas y la activación muscular al sonreír."
+        },
+        {
+          "title": "Flacidez cutánea",
+          "description": "Examinar la firmeza en los puntos previstos para los parches."
+        },
+        {
+          "title": "Preferencia por técnicas sin agujas",
+          "description": "Valorar si la estimulación superficial resulta aceptable y adecuada."
+        }
+      ],
+      "mechanismTitle": "Por qué se mueve la mejilla bajo el parche",
+      "mechanismSubtitle": "Dos señales sincronizadas para tejidos distintos",
+      "mechanismDescription": "La RF genera calor al pasar la corriente por el tejido. HIFES activa repetidamente músculos seleccionados, como el frontal y los que elevan la mejilla. Las contracciones alternan con periodos de relajación. El movimiento visible durante el pulso muestra la activación en ese momento y no predice un cambio duradero del contorno en reposo.",
+      "depthOrTipSpecs": [
+        {
+          "label": "RF",
+          "targetLayer": "Dermis",
+          "spec": "Radiofrecuencia sincronizada",
+          "purpose": "Aplicar calor controlado bajo el parche."
+        },
+        {
+          "label": "HIFES",
+          "targetLayer": "Músculos faciales",
+          "spec": "Estimulación electromagnética",
+          "purpose": "Provocar contracciones en el campo seleccionado."
+        },
+        {
+          "label": "Parche frontal",
+          "targetLayer": "Frente",
+          "spec": "Aplicador superficial regional",
+          "purpose": "Alinear la estimulación con la región elevadora de las cejas."
+        },
+        {
+          "label": "Parches de las mejillas",
+          "targetLayer": "Regiones malares",
+          "spec": "Dos aplicadores superficiales",
+          "purpose": "Colocar cada parche según la anatomía de la mejilla."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Dos tejidos objetivo",
+          "description": "La misma aplicación puede abordar la firmeza cutánea y la actividad muscular."
+        },
+        {
+          "title": "Respuesta muscular visible",
+          "description": "La especialista puede observar la dirección del movimiento durante la estimulación."
+        },
+        {
+          "title": "Colocación sin agujas",
+          "description": "Los parches superficiales transmiten ambas señales sin perforar la piel."
+        }
+      ],
+      "comparison": {
+        "title": "Comparación de EMFACE con Thermage FLX y Ultherapy PRIME",
+        "subtitle": "La activación muscular distingue a EMFACE de dos técnicas de calentamiento tisular.",
+        "headers": [
+          "Característica",
+          "EMFACE",
+          "Thermage FLX",
+          "Ultherapy PRIME"
+        ],
+        "rows": [
+          [
+            "Aplicación",
+            "Parches regionales",
+            "Cabezal de RF por contacto",
+            "Transductor de ultrasonido con imagen"
+          ],
+          [
+            "Respuesta buscada",
+            "Contracciones musculares y calor dérmico",
+            "Calentamiento volumétrico",
+            "Puntos térmicos separados"
+          ],
+          [
+            "Prioridad en la exploración",
+            "Movimiento y simetría",
+            "Líneas finas y elasticidad",
+            "Flacidez y profundidad tisular"
+          ],
+          [
+            "Durante el tratamiento",
+            "Tracción rítmica",
+            "Calor y frío",
+            "Pulsos focalizados breves"
+          ]
+        ],
+        "bottomLine": "Si el problema depende del movimiento, primero se evalúa la activación muscular. Un pliegue persistente en reposo puede requerir estudiar la piel o el sostén profundo."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Inquietudes sobre el movimiento de las cejas",
+            "detail": "Un patrón estable permite comparar las cejas con la frente relajada y activa."
+          },
+          {
+            "title": "Cambios en la definición de las mejillas",
+            "detail": "El contorno del tercio medio varía con la expresión."
+          },
+          {
+            "title": "Pérdida leve de firmeza",
+            "detail": "La flacidez cutánea acompaña a dudas sobre el tono muscular."
+          },
+          {
+            "title": "Tolerancia a la estimulación",
+            "detail": "Se aceptan contracciones involuntarias durante una sesión sin agujas."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Implantes electrónicos o metálicos",
+            "detail": "Declare todos los implantes. Las restricciones del fabricante pueden impedir el tratamiento."
+          },
+          {
+            "title": "Debilidad facial reciente",
+            "detail": "La caída facial repentina requiere evaluación médica de urgencia."
+          },
+          {
+            "title": "Zonas inadecuadas para los parches",
+            "detail": "Evitar la aplicación sobre cicatrices, pelo o piel inflamada."
+          },
+          {
+            "title": "Cambios recientes de movimiento",
+            "detail": "Revisar inyecciones y cirugía facial antes de interpretar la asimetría."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Referencia inicial",
+          "title": "Registrar expresiones",
+          "description": "Comparar rostro relajado, elevación de cejas y sonrisa suave."
+        },
+        {
+          "phase": "Durante la estimulación",
+          "title": "Observar la activación",
+          "description": "La frente y las mejillas se mueven en ciclos repetidos."
+        },
+        {
+          "phase": "Al retirar los parches",
+          "title": "Comprobar si hay irritación",
+          "description": "El calor residual puede acompañarse de fatiga muscular temporal."
+        },
+        {
+          "phase": "Visita de revisión",
+          "title": "Repetir las mismas expresiones",
+          "description": "Valorar el contorno en reposo por separado de los cambios visibles solo en movimiento."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Descartar contraindicaciones",
+          "description": "Revisar implantes, procedimientos previos y cambios de la función facial."
+        },
+        {
+          "title": "Preparar las zonas de aplicación",
+          "description": "Examinar la piel limpia y elegir posiciones que permitan contacto completo."
+        },
+        {
+          "title": "Comprobar ambos lados",
+          "description": "Observar el movimiento de mejillas y cejas y preguntar por calor, tracción y molestias."
+        },
+        {
+          "title": "Inspeccionar las zonas de contacto",
+          "description": "Retirar los parches, examinar la piel y registrar la respuesta de cada lado."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon evalúa la simetría y comprueba si hay implantes antes de colocar los parches.",
+      "postCare": [
+        {
+          "title": "Revise el contorno de los parches",
+          "guidance": "Siga las indicaciones para las zonas tratadas y los cuidados adicionales de ese día."
+        },
+        {
+          "title": "Evite la fricción",
+          "guidance": "Limpie suavemente y pregunte cuándo retomar los exfoliantes."
+        },
+        {
+          "title": "Proteja la piel expuesta",
+          "guidance": "Use la fotoprotección indicada en frente y mejillas."
+        },
+        {
+          "title": "Distinga la fatiga de la debilidad",
+          "guidance": "Llame si aumentan el calor, el enrojecimiento, la hinchazón o el dolor. Acuda a urgencias ante debilidad facial repentina."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "El calor y la fatiga muscular pueden ser transitorios. Pueden aparecer ampollas, costras y quemaduras. Antes de colocar los parches deben comprobarse las restricciones por implantes electrónicos y metálicos.",
+        "limitationsNote": "Los estudios piloto de cambios musculares no predicen la magnitud ni duración de la elevación visible en cada persona. EMFACE no repone el volumen facial perdido.",
+        "sources": [
+          {
+            "label": "Aplicadores EMFACE e información de seguridad",
+            "publisher": "BTL Aesthetics",
+            "context": "Tratamiento sincronizado, restricciones por implantes y reacciones cutáneas."
+          },
+          {
+            "label": "Estudio piloto de RF sincronizada e HIFES, PMID 40503101",
+            "publisher": "PubMed",
+            "context": "Evaluación ecográfica de los músculos faciales tras estimulación combinada."
+          },
+          {
+            "label": "¿Qué modifica la forma del tercio inferior del rostro?",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Exploración clínica en reposo y movimiento."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Duelen las contracciones musculares de EMFACE?",
+          "answer": "Puede notar tracción rítmica, calor y una breve sonrisa involuntaria. Avise de inmediato si las contracciones duelen, siente escozor o se calienta un parche para que la especialista pueda detenerse y revisar su posición."
+        },
+        {
+          "question": "¿Puedo recibir EMFACE con tratamientos dentales o un dispositivo implantado?",
+          "answer": "Indique a la clínica exactamente qué lleva implantado y dónde. Traiga la documentación si dispone de ella. BTL establece restricciones para implantes electrónicos y metálicos. Hay que confirmar la idoneidad antes de estimular."
+        },
+        {
+          "question": "¿EMFACE igualará por completo mis cejas?",
+          "answer": "La diferencia de altura puede deberse a la forma ósea, la posición palpebral o la expresión habitual. La respuesta puede variar entre lados. La simetría perfecta es un objetivo poco realista."
+        },
+        {
+          "question": "¿En qué se diferencia EMFACE de la toxina botulínica?",
+          "answer": "EMFACE estimula contracciones durante el tratamiento. La toxina botulínica reduce temporalmente la actividad de los músculos inyectados. Indique a la dermatóloga qué zonas se inyectaron y cuándo para valorar ambos objetivos en conjunto."
+        },
+        {
+          "question": "¿Cuándo decidir si reservo otra sesión de EMFACE?",
+          "answer": "Acuerde una revisión tras la primera valoración. Cuando desaparezca la fatiga, compare las mismas expresiones y compruebe si hay irritación. La respuesta y el objetivo orientan la programación posterior."
+        },
+        {
+          "question": "¿Puedo incluir EMFACE en un viaje breve a Seúl?",
+          "answer": "Comparta su itinerario y antecedentes de implantes antes de la visita. Pregunte cómo será el seguimiento tras su partida. Una sola cita puede ser insuficiente para valorar cambios del contorno en reposo."
+        }
+      ]
+    },
+    {
+      "slug": "ole-wave",
+      "name": "Ole Wave",
+      "shortTagline": "Ondas de choque acústicas externas",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, quienes desean evitar el calor pueden consultar sobre Ole Wave para determinados contornos del tercio inferior facial. La sensibilidad local y la causa del cambio mandibular orientan la consulta.",
+      "editorialHeadline": "Ole Wave y cuidados no térmicos del tercio inferior facial en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Qué es Ole Wave? ¿Es una modalidad de HIFU?",
+        "answer": "BOMÉ describe Ole Wave como un sistema externo de ondas de choque acústicas. Un cabezal de contacto transmite ondas de presión mecánica al tejido blando. El ultrasonido focalizado de alta intensidad (HIFU) genera efectos térmicos localizados para el lifting. Antes de recomendar Ole Wave, la dermatóloga revisa la anatomía regional, el aplicador instalado, las indicaciones locales y la evidencia del uso propuesto.",
+        "quickFacts": [
+          {
+            "label": "Energía",
+            "value": "Ondas de presión mecánica"
+          },
+          {
+            "label": "Interfaz",
+            "value": "Cabezal acústico externo"
+          },
+          {
+            "label": "Cobertura",
+            "value": "Según la anatomía y el aplicador"
+          },
+          {
+            "label": "Antes del tratamiento",
+            "value": "Revisar sensibilidad y recuperación"
+          }
+        ]
+      },
+      "sessionTime": "15–45 min según la región",
+      "downtime": "Comente la sensibilidad local y la recuperación prevista antes de proceder.",
+      "anesthesia": "Las medidas de confort dependen de la aplicación",
+      "recommendedCycle": "Valorar la respuesta antes de repetir",
+      "overview": [
+        "Inclinar la cabeza hacia abajo puede acentuar el pliegue bajo la comisura labial. El perfil neutro y la vista frontal ayudan a determinar si se debe a piel laxa, volumen subyacente o forma mandibular.",
+        "Una reacción previa al calor merece atención. Un rubor breve tras RF y un dolor persistente tras un procedimiento tienen implicaciones distintas. Los síntomas continuos requieren valoración incluso si el siguiente tratamiento no busca generar calor.",
+        "Si considera varios procedimientos en Seúl, conviene determinar qué problema persiste tras recuperarse del primero. Una revisión aparte puede evitar más contacto en una zona sensible y facilitar la interpretación de síntomas nuevos."
+      ],
+      "targetIndications": [
+        {
+          "title": "Contorno del tercio inferior facial",
+          "description": "Examinar la contribución de la piel y los tejidos blandos profundos."
+        },
+        {
+          "title": "Flacidez mandibular",
+          "description": "Valorar la gravedad y la idoneidad de un abordaje superficial."
+        },
+        {
+          "title": "Sensibilidad al calor",
+          "description": "Comentar una opción no térmica y por qué preocupa el calor."
+        },
+        {
+          "title": "Cuidados combinados",
+          "description": "Revisar cuándo aplicar las ondas acústicas en relación con otros procedimientos."
+        }
+      ],
+      "mechanismTitle": "Cómo penetra un pulso acústico en los tejidos blandos",
+      "mechanismSubtitle": "Presión mecánica en la superficie de contacto",
+      "mechanismDescription": "El cabezal acústico transmite al tejido una breve variación de presión a través de la piel. La forma del aplicador y su contacto con el contorno facial influyen en la trayectoria de la presión. La propagación de la onda por sí sola no determina la profundidad de acción ni el grado de elevación visible.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Cabezal acústico",
+          "targetLayer": "Interfaz cutánea",
+          "spec": "Aplicación externa por contacto",
+          "purpose": "Transferir energía mecánica por el área de contacto."
+        },
+        {
+          "label": "Campo acústico",
+          "targetLayer": "Tejido blando facial",
+          "spec": "Ondas de presión mecánica",
+          "purpose": "Distribuir pulsos según el diseño del aplicador."
+        },
+        {
+          "label": "Mapa regional",
+          "targetLayer": "Tercio inferior facial",
+          "spec": "Cobertura según la anatomía",
+          "purpose": "Excluir las zonas inadecuadas identificadas en la exploración."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Abordaje no térmico",
+          "description": "El efecto buscado utiliza energía mecánica sin calentar deliberadamente el tejido."
+        },
+        {
+          "title": "Aplicación externa",
+          "description": "El aplicador transmite presión sin perforar la piel."
+        },
+        {
+          "title": "Planificación localizada",
+          "description": "La exploración permite limitar el campo a las zonas que toleran el contacto."
+        }
+      ],
+      "comparison": {
+        "title": "Ole Wave, ultrasonido focalizado y calentamiento por contacto",
+        "subtitle": "El término acústico abarca varias formas de transmitir energía.",
+        "headers": [
+          "Característica clínica",
+          "Ole Wave",
+          "Ultherapy PRIME",
+          "Alltite"
+        ],
+        "rows": [
+          [
+            "Fuente de energía",
+            "Ondas de choque acústicas",
+            "Ultrasonido microfocalizado",
+            "Campo electromagnético"
+          ],
+          [
+            "Efecto tisular buscado",
+            "Presión mecánica",
+            "Puntos térmicos localizados",
+            "Calentamiento dieléctrico distribuido"
+          ],
+          [
+            "Guía de cobertura",
+            "Especificaciones del cabezal acústico",
+            "Imagen tisular DeepSEE",
+            "Superficie del cabezal dieléctrico"
+          ],
+          [
+            "Pregunta previa al tratamiento",
+            "¿Tolera la zona la presión?",
+            "¿Hay un plano focal adecuado?",
+            "¿Tolera la piel el calor?"
+          ]
+        ],
+        "bottomLine": "La preferencia por evitar calor puede orientar la elección. No implica que las ondas de choque produzcan resultados comparables al lifting por ultrasonido."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Problema mandibular definido",
+            "detail": "Un cambio pequeño de contorno puede evaluarse en vistas estandarizadas."
+          },
+          {
+            "title": "Buena tolerancia al contacto",
+            "detail": "La exploración suave de la zona no causa sensibilidad inexplicada."
+          },
+          {
+            "title": "Preferencia por evitar el calor",
+            "detail": "El paciente comprende los límites de la evidencia sobre ondas de choque faciales."
+          },
+          {
+            "title": "Flexibilidad de fechas",
+            "detail": "Otros procedimientos pueden esperar hasta reevaluar la sensibilidad local."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Hinchazón o dolor sin explicación",
+            "detail": "Investigar cualquier bulto nuevo, dolor mandibular o hinchazón asimétrica antes del tratamiento acústico."
+          },
+          {
+            "title": "Tendencia al sangrado",
+            "detail": "Revisar con el médico trastornos hemorrágicos y medicamentos anticoagulantes."
+          },
+          {
+            "title": "Tejido tratado recientemente",
+            "detail": "Esperar a que remitan hematomas, heridas y sensibilidad de tratamientos previos."
+          },
+          {
+            "title": "Aplicación sin confirmar",
+            "detail": "Aplazar si las indicaciones locales o las especificaciones documentadas del equipo no respaldan el plan."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consulta",
+          "title": "Localizar el problema",
+          "description": "Identificar el contorno en posición neutra y revisar fotografías previas."
+        },
+        {
+          "phase": "Antes de la aplicación",
+          "title": "Comentar la sensibilidad",
+          "description": "Aclarar la respuesta local prevista y acordar una señal de pausa."
+        },
+        {
+          "phase": "Tras la visita",
+          "title": "Vigilar la zona de contacto",
+          "description": "Comprobar si hay sensibilidad, enrojecimiento o hematomas donde se apoyó el cabezal."
+        },
+        {
+          "phase": "Tras la recuperación",
+          "title": "Revisar el objetivo",
+          "description": "Comparar el mismo perfil antes de decidir si conviene otra visita."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Verificar la configuración",
+          "description": "Revisar en consulta el cabezal acústico instalado, las indicaciones locales y el uso documentado."
+        },
+        {
+          "title": "Explorar los tejidos blandos",
+          "description": "Localizar puntos sensibles y marcar zonas que deben evitarse."
+        },
+        {
+          "title": "Comprobar la tolerancia a la presión",
+          "description": "Preguntar por molestias durante la aplicación y detenerse ante dolor agudo o irradiado."
+        },
+        {
+          "title": "Documentar la zona",
+          "description": "Registrar los puntos tratados y explicar cuándo solicitar revisión antes de otro procedimiento."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon revisa la sensibilidad, los procedimientos previos y la anatomía mandibular antes del tratamiento acústico.",
+      "postCare": [
+        {
+          "title": "Evite presiones adicionales",
+          "guidance": "No masajee con fuerza las zonas sensibles y siga las instrucciones de los procedimientos combinados."
+        },
+        {
+          "title": "Cuide la piel con suavidad",
+          "guidance": "Consulte cuándo retomar exfoliantes o productos con activos en la zona de contacto."
+        },
+        {
+          "title": "Planifique los cuidados al aire libre",
+          "guidance": "Use la fotoprotección recomendada por la clínica en la piel expuesta del tercio inferior facial."
+        },
+        {
+          "title": "Vigile los hematomas",
+          "guidance": "Solicite revisión inmediata si se extienden los hematomas o aumentan el dolor, el enrojecimiento o la hinchazón."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Las ondas de choque pueden causar sensibilidad local, enrojecimiento o hematomas. Comente el riesgo de sangrado, los procedimientos recientes y la recuperación prevista antes de proceder. Las precauciones dependen del aplicador instalado.",
+        "limitationsNote": "Las pautas generales de ondas de choque no demuestran eficacia para el lifting facial. Confirme en consulta la configuración, las indicaciones locales y la evidencia específica para el tercio inferior facial.",
+        "sources": [
+          {
+            "label": "Descripción del producto Ole-Wave",
+            "publisher": "Curemec",
+            "context": "Tecnología de ondas de choque externas y descripción del aplicador."
+          },
+          {
+            "label": "Directrices de terapia con ondas de choque extracorpóreas",
+            "publisher": "Sociedad Internacional de Tratamiento Médico con Ondas de Choque",
+            "context": "Precauciones generales y efectos adversos de las distintas aplicaciones."
+          },
+          {
+            "label": "¿Qué modifica la forma del tercio inferior del rostro?",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Anatomía mandibular, movilidad cutánea y tratamientos previos."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿En qué se diferencia Ole Wave del lifting por ultrasonido focalizado?",
+          "answer": "Ambos usan energía acústica. Ole Wave transmite impulsos mecánicos mediante un cabezal externo. Ultherapy PRIME concentra ultrasonido para generar pequeñas zonas calientes a profundidades seleccionadas. Los efectos tisulares previstos y la evidencia son distintos."
+        },
+        {
+          "question": "¿Puede doler un tratamiento no térmico?",
+          "answer": "Los pulsos de presión pueden sentirse como golpecitos repetidos. El tejido sensible puede molestar incluso sin calor. Avise si la molestia aumenta, se extiende fuera de la zona de contacto o persiste tras una pausa."
+        },
+        {
+          "question": "¿Puedo recibir Ole Wave si me salen hematomas fácilmente?",
+          "answer": "Antes de reservar, comente los hematomas inexplicables, trastornos hemorrágicos y medicamentos. La dermatóloga puede aplazar el tratamiento. Mantenga la medicación recetada salvo indicación de quien la prescribió."
+        },
+        {
+          "question": "¿Eliminarán las ondas de choque la caída marcada de la mejilla?",
+          "answer": "El descolgamiento puede deberse a desplazamiento de tejidos blandos o exceso considerable de piel. La evidencia sobre esta aplicación acústica no permite prometer la eliminación de tejido ni un cambio mandibular concreto."
+        },
+        {
+          "question": "¿Puedo combinar Ole Wave con otro procedimiento facial el mismo día?",
+          "answer": "Indique las zonas y la secuencia exactas. Si el primer procedimiento deja sensibilidad o hinchazón, puede resultar difícil valorar la tolerancia a la presión. Podría convenir otra visita."
+        },
+        {
+          "question": "¿Qué debo prever antes de salir de Seúl?",
+          "answer": "Comente la sensibilidad local y los posibles hematomas antes de reservar viajes o sesiones fotográficas. Acuerde cómo contactar con la clínica tras partir y solicite una exploración local si aumentan el dolor o la hinchazón."
+        }
+      ]
+    },
+    {
+      "slug": "coolsoniq",
+      "name": "CoolSoniq",
+      "shortTagline": "HIFU con aplicador tipo lápiz refrigerado para contornos estrechos",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, una pequeña zona flácida en la parte baja de la mejilla puede justificar un mapa más limitado. CoolSoniq ofrece una punta redonda para curvas donde cuesta apoyar un aplicador grande.",
+      "editorialHeadline": "HIFU tipo lápiz CoolSoniq para contornos seleccionados de la mejilla en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Cuándo elige BOMÉ el aplicador tipo lápiz CoolSoniq?",
+        "answer": "CoolSoniq administra ultrasonido focalizado de alta intensidad (HIFU) mediante una pequeña punta redonda con refrigeración activa por contacto (ACC). BOMÉ lo valora en contornos estrechos de la mejilla, incluido el tejido sobre los surcos nasolabiales. La dermatóloga comprueba el grosor y el contacto antes de tratar. El enfriamiento puede mejorar el confort aunque se perciban pulsos profundos.",
+        "quickFacts": [
+          {
+            "label": "Aplicador",
+            "value": "Punta redonda de HIFU tipo lápiz"
+          },
+          {
+            "label": "Refrigeración",
+            "value": "ACC en la superficie de contacto cutáneo"
+          },
+          {
+            "label": "Área de evaluación",
+            "value": "Pequeñas zonas aisladas de la mejilla inferior"
+          },
+          {
+            "label": "Mapeo más amplio",
+            "value": "Ultherapy PRIME con imagen en directo"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras la valoración y el mapeo de la zona",
+      "downtime": "Puede aparecer enrojecimiento, sensibilidad o hinchazón temporal.",
+      "anesthesia": "Comentar cómo aliviar las molestias antes del tratamiento",
+      "recommendedCycle": "Revisar la respuesta y recuperación antes de repetir",
+      "overview": [
+        "El surco nasolabial va desde el lateral de la nariz hacia la boca. Una prominencia por encima puede acentuarlo con luz lateral. La dermatóloga examina tanto el tejido que forma ese relieve como la propia línea.",
+        "El volumen de la mejilla sostiene el tercio medio facial. Si un pliegue se acentúa tras perder peso, puede ser desaconsejable tratar más una mejilla fina. La dermatóloga comprueba la proyección desde una vista oblicua para decidir si conviene excluir la zona.",
+        "En una curva pronunciada, un borde del aplicador ancho puede despegarse. Una superficie menor facilita el contacto. También hay que determinar si el tejido subyacente admite con seguridad un foco a la profundidad prevista."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pequeñas zonas aisladas de la mejilla inferior",
+          "description": "Localizar una pequeña zona de tejido laxo dentro de un contorno por lo demás estable."
+        },
+        {
+          "title": "Tejido sobre la línea de expresión",
+          "description": "Explorar la prominencia sobre el surco nasolabial para localizar un objetivo adecuado."
+        },
+        {
+          "title": "Curvas estrechas de la mejilla",
+          "description": "Comprobar dónde deja de ajustarse una superficie de contacto más ancha."
+        },
+        {
+          "title": "Contornos desiguales de las mejillas",
+          "description": "Mapear cada lado por separado si cambia la posición de la zona laxa."
+        }
+      ],
+      "mechanismTitle": "Qué controla la punta refrigerada",
+      "mechanismSubtitle": "Contacto en la superficie cutánea y concentración del ultrasonido en profundidad",
+      "mechanismDescription": "El lápiz transmite ultrasonido mediante una superficie de contacto acoplada. La energía acústica converge en un plano focal seleccionado, donde su absorción genera calor localizado. El sistema ACC retira calor de la piel en contacto con la punta. La sensación superficial y la profunda pueden diferir, por lo que notar frío no confirma una colocación segura.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Punta de lápiz ACC",
+          "targetLayer": "Plano focal seleccionado",
+          "spec": "Punta HIFU redonda pequeña",
+          "purpose": "Aplicar ultrasonido focalizado en una zona delimitada."
+        },
+        {
+          "label": "Refrigeración por contacto",
+          "targetLayer": "Superficie cutánea",
+          "spec": "Enfriamiento activo en la interfaz",
+          "purpose": "Limitar el calor donde el lápiz toca la piel."
+        },
+        {
+          "label": "Selección del foco",
+          "targetLayer": "Tejido adecuado de la mejilla",
+          "spec": "Profundidad según la configuración",
+          "purpose": "Ajustar el foco previsto al grosor disponible."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Contacto en curvas",
+          "description": "La punta redonda puede adaptarse a un cambio estrecho del contorno de la mejilla."
+        },
+        {
+          "title": "Cobertura limitada",
+          "description": "El mapa permite preservar las zonas adyacentes cuyo volumen sostiene la mejilla."
+        },
+        {
+          "title": "Confort superficial",
+          "description": "La refrigeración por contacto puede reducir el calor al aplicar ultrasonido."
+        }
+      ],
+      "comparison": {
+        "title": "¿CoolSoniq o Ultherapy PRIME para la mejilla?",
+        "subtitle": "El ajuste del aplicador y la visualización tisular en directo resuelven cuestiones clínicas distintas.",
+        "headers": [
+          "Pregunta de planificación",
+          "CoolSoniq",
+          "Ultherapy PRIME"
+        ],
+        "rows": [
+          [
+            "¿Qué guía la colocación?",
+            "Ajuste de la punta redonda y mapa localizado",
+            "Vistas tisulares DeepSEE en directo"
+          ],
+          [
+            "¿Dónde lo valora BOMÉ?",
+            "Contornos estrechos seleccionados",
+            "Pasadas amplias guiadas por imagen"
+          ],
+          [
+            "¿Qué determina la profundidad?",
+            "Configuración disponible del lápiz y anatomía",
+            "Tejido visualizado y transductor de 1.5, 3.0 o 4.5 mm"
+          ],
+          [
+            "¿Qué puede sentirse?",
+            "Contacto frío con un pulso profundo",
+            "Calor, hormigueo o dolor profundo breves"
+          ]
+        ],
+        "bottomLine": "Una punta pequeña puede resolver un problema de contacto. Si es importante ubicar un plano tisular, puede ser más útil la ecografía en directo."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Zona aislada de la mejilla",
+            "detail": "El problema ocupa una región pequeña y claramente identificable."
+          },
+          {
+            "title": "Grosor tisular suficiente",
+            "detail": "El plano focal previsto se ajusta a la anatomía regional."
+          },
+          {
+            "title": "Curvatura superficial compleja",
+            "detail": "El lápiz redondo mantiene un contacto uniforme en el trayecto propuesto."
+          },
+          {
+            "title": "Objetivo limitado",
+            "detail": "Se busca un cambio sutil del contorno que conserve el pliegue natural de la sonrisa."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Mejillas finas o hundidas",
+            "detail": "Valorar si conviene preservar el tejido cuyo volumen restante sostiene la proyección."
+          },
+          {
+            "title": "Plano focal incierto",
+            "detail": "Reevaluar mediante imagen o excluir la zona si no se identifica un objetivo seguro."
+          },
+          {
+            "title": "Sensibilidad alterada",
+            "detail": "Revisar entumecimiento, síntomas nerviosos previos y cirugía facial reciente."
+          },
+          {
+            "title": "Zona de contacto irritada",
+            "detail": "Aplazar ante infección, heridas abiertas o sensibilidad persistente tras otro procedimiento."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Valoración",
+          "title": "Localizar la prominencia de la mejilla",
+          "description": "Comparar imágenes en reposo y sonriendo desde el mismo ángulo."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Comprobar el contacto del lápiz",
+          "description": "Puede notarse frío superficial con una breve molestia más profunda."
+        },
+        {
+          "phase": "Recuperación inicial",
+          "title": "Esperar a que baje la hinchazón",
+          "description": "Pequeñas variaciones de la hinchazón pueden alterar temporalmente el surco de la sonrisa."
+        },
+        {
+          "phase": "Revisión posterior",
+          "title": "Comparar la proyección de las mejillas",
+          "description": "Revisar la zona delimitada y el volumen circundante antes de valorar otra sesión."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar tratamientos previos",
+          "description": "Identificar rellenos, hilos y ultrasonidos previos a lo largo del pliegue."
+        },
+        {
+          "title": "Delimitar cada zona",
+          "description": "Comprobar anatomía, áreas autorizadas y ajustes focales disponibles."
+        },
+        {
+          "title": "Confirmar acoplamiento y refrigeración",
+          "description": "Revisar el ajuste al cambiar la curva y detenerse ante dolor inesperado."
+        },
+        {
+          "title": "Registrar las zonas tratadas",
+          "description": "Documentar la cobertura de ambos lados y comprobar la sensibilidad antes de salir."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon reserva CoolSoniq para curvas estrechas de la mejilla donde las sondas grandes pierden contacto.",
+      "postCare": [
+        {
+          "title": "No manipule las zonas sensibles",
+          "guidance": "Evite la presión repetida o el masaje fuerte mientras duela la mejilla."
+        },
+        {
+          "title": "Retome gradualmente los cuidados cutáneos",
+          "guidance": "Consulte cuándo volver a exfoliar, especialmente tras procedimientos combinados."
+        },
+        {
+          "title": "Proteja las zonas curvas",
+          "guidance": "Aplique la fotoprotección recomendada en toda la mejilla y junto a la nariz."
+        },
+        {
+          "title": "Comunique cambios de sensibilidad",
+          "guidance": "Solicite valoración inmediata ante entumecimiento nuevo, debilidad, ampollas o aumento del enrojecimiento, la hinchazón o el dolor."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "CoolSoniq puede causar enrojecimiento, sensibilidad e hinchazón. Se han descrito quemaduras y cambios sensitivos con ultrasonido focalizado. La refrigeración superficial no elimina los riesgos profundos.",
+        "limitationsNote": "Los ejemplos de mejillas ilustran la valoración de BOMÉ. Verifique en consulta la configuración e indicaciones locales. La evidencia de otros sistemas de ultrasonido no establece los resultados de CoolSoniq.",
+        "sources": [
+          {
+            "label": "Aplicador tipo lápiz CoolSoniq y tecnología ACC",
+            "publisher": "ASTERASYS",
+            "context": "Refrigeración por contacto y diseño del aplicador para superficies curvas."
+          },
+          {
+            "label": "Cómo guían las imágenes el ultrasonido focalizado",
+            "publisher": "Equipo clínico de BOMÉ",
+            "context": "Anatomía y profundidad focal en la planificación de ultrasonido guiado por imagen."
+          },
+          {
+            "label": "Revisión sistemática del ultrasonido microfocalizado para reafirmación facial, PMID 36674277",
+            "publisher": "PubMed",
+            "context": "Efectos adversos generales del ultrasonido en estudios de otros equipos."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿El enfriamiento de CoolSoniq elimina las molestias?",
+          "answer": "La refrigeración por contacto puede aliviar la piel. Un pulso profundo aún puede escocer o doler según la zona y los ajustes. Avise de inmediato si el dolor es agudo o persistente."
+        },
+        {
+          "question": "¿Tratar por encima del surco nasolabial borrará la línea de la sonrisa?",
+          "answer": "Una sonrisa natural forma un pliegue incluso con piel firme. La dermatóloga valora una pequeña zona sobre el surco y puede aconsejar dejarla intacta si el sostén de la mejilla o el movimiento facial explican la línea."
+        },
+        {
+          "question": "¿Una punta pequeña de HIFU puede afectar a una mejilla fina?",
+          "answer": "Sí. La anchura de la punta describe el área de contacto. El foco ultrasónico puede alcanzar tejido que aporta volumen a la mejilla. Comente cualquier pérdida de peso o hundimiento reciente antes de decidir."
+        },
+        {
+          "question": "¿Puede CoolSoniq sustituir una sesión completa de Ultherapy PRIME?",
+          "answer": "En BOMÉ responden a necesidades distintas. CoolSoniq puede adaptarse a una curva aislada. Ultherapy PRIME ofrece imagen en directo para pasadas más amplias. Algunos pacientes carecen de un objetivo adecuado para ambos equipos."
+        },
+        {
+          "question": "¿Cuándo puedo comparar las mejillas después del tratamiento?",
+          "answer": "Espere a que remitan la sensibilidad y la hinchazón. Repita las fotos con la misma expresión en la revisión acordada. Evite reservar otra pasada solo porque el primer día un lado parezca más voluminoso."
+        },
+        {
+          "question": "¿Qué margen debo dejar antes de viajar o hacerme fotos?",
+          "answer": "Aunque el área tratada sea pequeña, la hinchazón junto al surco de la sonrisa puede verse. Comente las fechas de salida y eventos antes del mapeo. Deje tiempo para una revisión local si persisten el dolor o la alteración sensitiva."
+        }
+      ]
+    },
+    {
+      "slug": "exion",
+      "name": "BTL EXION",
+      "shortTagline": "RF fraccionada o RF no invasiva con ultrasonido",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ la consulta de EXION comienza por la textura de la mejilla. Los poros dilatados con flacidez leve, los poros grasos y las cicatrices deprimidas de acné pueden requerir planes distintos.",
+      "editorialHeadline": "BTL EXION para poros dilatados, cicatrices de acné y flacidez leve en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Todos los tratamientos BTL EXION utilizan microagujas?",
+        "answer": "BOMÉ ofrece dos modalidades de BTL EXION. La RF fraccionada utiliza microagujas recubiertas de oro para transmitir radiofrecuencia monopolar al tejido. Otro aplicador no invasivo combina RF y ultrasonido dirigido a través de la piel intacta. La dermatóloga considera el aspecto de los poros, las cicatrices de acné, el grosor cutáneo y la flacidez del tercio inferior facial para elegir la opción adecuada.",
+        "quickFacts": [
+          {
+            "label": "Opción fraccionada",
+            "value": "Microagujas con RF monopolar controlada por IA"
+          },
+          {
+            "label": "Modo extendido",
+            "value": "Extensión opcional del efecto térmico"
+          },
+          {
+            "label": "Opción superficial",
+            "value": "RF con ultrasonido dirigido"
+          },
+          {
+            "label": "Recuperación tras RF fraccionada",
+            "value": "Posibles microcostras durante unos 7–14 días"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras la valoración y el mapeo de la zona",
+      "downtime": "La RF fraccionada puede producir microcostras durante unos 7–14 días. La recuperación varía según los ajustes y la zona.",
+      "anesthesia": "Medidas locales de alivio elegidas tras la valoración",
+      "recommendedCycle": "Revisar la respuesta y recuperación antes de repetir",
+      "overview": [
+        "Los poros pueden destacar si se acumula grasa en la abertura o si la piel circundante pierde sostén. La dermatóloga pregunta cómo varía su aspecto durante el día y examina la mejilla en busca de pliegues finos y pérdida de elasticidad.",
+        "La iluminación lateral puede revelar depresiones superficiales tras el acné. Pueden coexistir hoyuelos estrechos, depresiones amplias y cicatrices adheridas a planos profundos. Un plan para la textura difusa puede dejar casi intacta una cicatriz profunda aislada.",
+        "La mejilla cercana a la nariz puede tener un grosor distinto al del tejido sobre el pómulo. Antes de elegir aplicador se considera dónde la grasa sostiene la proyección y cuántos días de signos visibles de recuperación puede asumir el paciente."
+      ],
+      "targetIndications": [
+        {
+          "title": "Poros dilatados con flacidez",
+          "description": "Comprobar si los poros prominentes coinciden con menor sostén cutáneo."
+        },
+        {
+          "title": "Cicatrices deprimidas de acné",
+          "description": "Examinar forma, profundidad y adherencias una vez resuelta la inflamación activa."
+        },
+        {
+          "title": "Flacidez leve del tercio inferior facial",
+          "description": "Contrastar las zonas de menor elasticidad con el grosor cutáneo y la distribución de grasa."
+        },
+        {
+          "title": "Preferencia por evitar agujas",
+          "description": "Valorar si la RF superficial y el ultrasonido dirigido se ajustan al objetivo clínico."
+        }
+      ],
+      "mechanismTitle": "Profundidad de las agujas y alcance térmico",
+      "mechanismSubtitle": "RF monopolar fraccionada, modo extendido opcional y aplicador superficial independiente",
+      "mechanismDescription": "EXION RF fraccionada administra energía controlada por IA mediante una matriz de agujas recubiertas de oro. La resistencia tisular genera pequeñas zonas calientes alrededor de las agujas. El modo extendido permite llevar el efecto térmico más allá de la inserción para ciertos objetivos de reafirmación. Con el aplicador no invasivo, la RF y el ultrasonido dirigido transmiten energía desde la superficie sin crear canales de punción.",
+      "depthOrTipSpecs": [
+        {
+          "label": "RF fraccionada EXION",
+          "targetLayer": "Dermis",
+          "spec": "Microagujas recubiertas de oro",
+          "purpose": "Ajustar la profundidad de las agujas y la energía de RF monopolar por región."
+        },
+        {
+          "label": "Modo extendido",
+          "targetLayer": "Objetivos térmicos profundos seleccionados",
+          "spec": "Extensión térmica opcional",
+          "purpose": "Extender el calor más allá de las agujas donde lo permita la anatomía."
+        },
+        {
+          "label": "Aplicador no invasivo",
+          "targetLayer": "Objetivos cutáneos y subcutáneos",
+          "spec": "RF y ultrasonido dirigido",
+          "purpose": "Ofrecer una opción superficial cuando no convengan las microagujas."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Ajuste regional",
+          "description": "La especialista puede variar la profundidad y la energía entre una mejilla con cicatrices y la piel fina adyacente."
+        },
+        {
+          "title": "Extensión térmica selectiva",
+          "description": "Se puede omitir el modo extendido donde no convenga aplicar calor profundo."
+        },
+        {
+          "title": "Opción superficial independiente",
+          "description": "Quienes deseen evitar las punciones pueden valorar otro método en la misma plataforma."
+        }
+      ],
+      "comparison": {
+        "title": "¿Qué aplicador EXION elegir y cuándo considerar Thermage FLX?",
+        "subtitle": "Confirme el aplicador antes de comparar la recuperación o fijar fechas de viaje.",
+        "headers": [
+          "Característica clínica",
+          "RF fraccionada EXION",
+          "EXION no invasivo",
+          "Thermage FLX"
+        ],
+        "rows": [
+          [
+            "Contacto cutáneo",
+            "Agujas recubiertas de oro",
+            "Aplicador superficial",
+            "Cabezal de contacto refrigerado"
+          ],
+          [
+            "Aplicación de energía",
+            "RF monopolar fraccionada",
+            "RF y ultrasonido dirigido",
+            "RF monopolar volumétrica"
+          ],
+          [
+            "Motivo para considerarlo",
+            "Determinadas cicatrices o poros con flacidez leve",
+            "Objetivos adecuados cuando se desaconsejan las agujas",
+            "Pliegues difusos y pérdida de firmeza"
+          ],
+          [
+            "Aspectos de la recuperación",
+            "Posibles microcostras durante 7–14 días",
+            "Respuesta cutánea al calor superficial",
+            "Enrojecimiento, hinchazón o sensibilidad temporales"
+          ]
+        ],
+        "bottomLine": "El tratamiento fraccionado crea canales de punción y requiere un plan de cicatrización. La opción superficial actúa de otra manera y no permite garantizar el mismo cambio en la textura de las cicatrices."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Dilatación de poros con flacidez leve",
+            "detail": "Los poros visibles coinciden con cambios de firmeza en la parte inferior de la mejilla."
+          },
+          {
+            "title": "Cicatrices estables de acné",
+            "detail": "Es posible evaluar las cicatrices y la piel circundante sin un brote activo."
+          },
+          {
+            "title": "Grosor tisular adecuado",
+            "detail": "La anatomía regional permite planificar una profundidad y energía conservadoras."
+          },
+          {
+            "title": "Tiempo de cicatrización",
+            "detail": "El paciente puede cuidar las heridas y acudir a revisión si se elige RF fraccionada."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Piel fina o poca grasa subyacente",
+            "detail": "Evitar el calor profundo innecesario y reevaluar si procede el tratamiento fraccionado."
+          },
+          {
+            "title": "Poros predominantemente grasos",
+            "detail": "Valorar la producción de sebo y el acné activo antes de optar por la reafirmación."
+          },
+          {
+            "title": "Infección o cicatrización deficiente",
+            "detail": "Revisar lesiones abiertas, herpes labial, antecedentes de cicatrización y afecciones que retrasan la reparación."
+          },
+          {
+            "title": "Implantes o riesgo de sangrado",
+            "detail": "Comprobar restricciones de RF, dispositivos implantados y medicación relevante para la punción."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Referencia inicial",
+          "title": "Fotografiar la textura",
+          "description": "Usar luz uniforme para distinguir las aberturas de los poros de las cicatrices deprimidas."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Identificar el aplicador",
+          "description": "Confirmar la respuesta cutánea esperada y los cuidados posteriores a la aplicación elegida."
+        },
+        {
+          "phase": "Días 1–14",
+          "title": "Vigilar la cicatrización tras RF fraccionada",
+          "description": "Pueden quedar pequeñas costras durante unos 7–14 días. La evolución varía según la región y los ajustes."
+        },
+        {
+          "phase": "Tras la cicatrización",
+          "title": "Revisar textura y firmeza por separado",
+          "description": "Comparar el contorno de las cicatrices, la visibilidad de los poros y la elasticidad del tercio inferior antes de repetir."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Caracterizar el problema",
+          "description": "Revisar grasa, acné activo, tratamientos previos de cicatrices y cambios pigmentarios tras lesiones."
+        },
+        {
+          "title": "Mapear el grosor tisular",
+          "description": "Identificar la piel fina y las zonas donde la grasa contribuye a la forma facial."
+        },
+        {
+          "title": "Elegir el método de aplicación",
+          "description": "Acordar medidas de alivio. Para RF fraccionada, confirmar un cartucho de agujas nuevo y estéril y los ajustes regionales."
+        },
+        {
+          "title": "Documentar la aplicación",
+          "description": "Registrar el aplicador, las zonas y el uso del modo extendido. Revisar después el plan de cicatrización."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon selecciona el aplicador EXION según la laxitud alrededor de los poros, la profundidad de las cicatrices y el grosor cutáneo.",
+      "postCare": [
+        {
+          "title": "Proteja la superficie en recuperación",
+          "guidance": "Siga las instrucciones de limpieza específicas del aplicador. Deje que las costras puntiformes se desprendan solas."
+        },
+        {
+          "title": "Consulte cuándo usar productos",
+          "guidance": "Pregunte cuándo retomar el maquillaje, los retinoides, los ácidos y otros activos tras las microagujas."
+        },
+        {
+          "title": "Limite la exposición solar",
+          "guidance": "Busque sombra y siga las indicaciones de la clínica sobre cuándo aplicar protector solar en la piel en recuperación."
+        },
+        {
+          "title": "Identifique complicaciones",
+          "guidance": "Solicite valoración médica inmediata si aumentan el enrojecimiento, la hinchazón o el dolor o aparecen secreciones, ampollas, entumecimiento o una nueva depresión."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "La RF fraccionada puede causar enrojecimiento, hinchazón, costras puntiformes, infección o cambios pigmentarios. La FDA ha recibido informes de quemaduras, cicatrices, pérdida de grasa, desfiguración y lesiones nerviosas con ciertos usos de microagujas con RF. El tratamiento superficial también requiere precauciones térmicas.",
+        "limitationsNote": "La pequeña serie de la Dra. Kwon describe la satisfacción de pacientes de BOMÉ. No predice resultados individuales ni establece eficacia comparativa. El comunicado de seguridad de la FDA se refiere a una categoría de dispositivos y no ofrece una tasa de riesgo específica de EXION.",
+        "sources": [
+          {
+            "label": "Información sobre la plataforma EXION y sus aplicadores",
+            "publisher": "BTL Aesthetics",
+            "context": "RF fraccionada y opciones independientes de tratamiento superficial."
+          },
+          {
+            "label": "Riesgos potenciales de ciertos usos de las microagujas con radiofrecuencia (RF)",
+            "publisher": "FDA de EE. UU.",
+            "context": "Comunicado de seguridad sobre complicaciones graves notificadas con microagujas de RF."
+          },
+          {
+            "label": "Dispositivos de microagujas",
+            "publisher": "FDA de EE. UU.",
+            "context": "Selección de pacientes, cartuchos de agujas desechables y cuidados cutáneos posteriores."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Qué molestias causa la RF fraccionada EXION frente al aplicador superficial?",
+          "answer": "La RF fraccionada puede sentirse como pinchazos repetidos con calor. Las medidas locales de alivio dependen de la zona y la exploración. Con el aplicador superficial puede notar calor sin punciones. Avise si siente calor intenso o persistente con cualquiera de los dos."
+        },
+        {
+          "question": "¿El modo extendido implica que las agujas penetran más en la piel?",
+          "answer": "La profundidad de inserción y el alcance térmico son distintos. El modo extendido permite calentar más allá de las puntas. Pregunte por qué convendría calentar a mayor profundidad en la zona propuesta, especialmente si tiene mejillas finas."
+        },
+        {
+          "question": "¿Conviene EXION si mis poros parecen más grandes al mediodía?",
+          "answer": "Si el cambio coincide con la producción de grasa, conviene evaluar el sebo y el acné. En la experiencia de la Dra. Kwon, los poros asociados principalmente a grasa requieren un enfoque distinto de los dilatados con flacidez."
+        },
+        {
+          "question": "¿El aplicador EXION sin agujas puede tratar las mismas cicatrices?",
+          "answer": "El aplicador superficial combina RF y ultrasonido dirigido. Distribuye la energía de forma distinta a las microagujas fraccionadas. La profundidad y adherencia de cada cicatriz al tejido subyacente influyen en la idoneidad de ambas opciones para esa depresión."
+        },
+        {
+          "question": "¿Cuánto duran las pequeñas costras y cuándo puedo repetir EXION?",
+          "answer": "Tras la RF fraccionada, las microcostras pueden durar unos 7–14 días según los ajustes y la ubicación. Deje sanar la piel y revise cualquier enrojecimiento persistente o cambio pigmentario antes de programar otro procedimiento."
+        },
+        {
+          "question": "¿Conviene reservar EXION fraccionado justo antes de volver en avión desde Seúl?",
+          "answer": "Prevea acceso al seguimiento durante la cicatrización, especialmente si tiene actividades al aire libre o un evento. Si parte pronto, consulte la posibilidad de aplazar el tratamiento fraccionado y cómo obtener una revisión médica en su lugar de residencia."
+        }
+      ]
+    }
+  ]
+}

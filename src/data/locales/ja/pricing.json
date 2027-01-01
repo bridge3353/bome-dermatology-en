@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "2026年7月",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "ボトックス・フィラー",
+      "summary": "表情筋の動きと輪郭を対面診察で評価したうえで注入するボツリヌストキシンおよびヒアルロン酸フィラーです。",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "コアトックス（韓国製）フルフェイスボトックス",
+          "unit": "1回"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "コアトックス（韓国製）フルフェイスボトックス",
+          "unit": "2回"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "ゼオミン（ドイツ製）フルフェイスボトックス",
+          "unit": "1回"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "ゼオミン（ドイツ製）フルフェイスボトックス",
+          "unit": "2回"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "リップフィラー（ベロテロ）",
+          "unit": "1回"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "首の横ジワフィラー（ベロテロ）",
+          "unit": "1ラインあたり"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "プレミアムレーザーリフティング",
+      "summary": "解剖学的深度に合わせて計画するエネルギーリフティング、タイトニング、広帯域光治療、表情筋ケアです。",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "ウルセラプライム（Ultherapy PRIME）",
+          "unit": "100ショット"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "ウルセラプライム（Ultherapy PRIME）",
+          "unit": "600ショット"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "ウルセラプライム（Ultherapy PRIME）",
+          "unit": "1,000ショット"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "アイウルセラプライム（目元専用）",
+          "unit": "200ショット"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "サーマジFLX（Thermage FLX）",
+          "unit": "600ショット"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "アイサーマジFLX（目元専用）",
+          "unit": "450ショット"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "カスタム2フィルター"
+        },
+        {
+          "id": "alltite-200",
+          "name": "オールタイト（Alltite）",
+          "unit": "200ショット"
+        },
+        {
+          "id": "alltite-400",
+          "name": "オールタイト（Alltite）",
+          "unit": "400ショット"
+        },
+        {
+          "id": "emface-20min",
+          "name": "エムフェイス（EMFACE）",
+          "unit": "額および両頬（20分）"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "スキンブースター",
+      "summary": "真皮の肌質・小ジワ・弾力改善のためのコラーゲン、PN（ポリヌクレオチド）、PDLLA、ヒアルロン酸注入製剤です。",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "レティジェンアイ（Laetigen Eye）",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "リジュランヒーラー（Rejuran Healer）",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "リジュランHB（Rejuran HB）",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "リジュランHB（Rejuran HB）",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "ジュベルックスキン（Juvelook Skin）",
+          "unit": "1バイアル（インジェクター注入）"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "ジュベルックボリューム（Juvelook Volume）",
+          "unit": "1部位あたり"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "ハイロウェーブ（Hilowave）",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "ハイロウェーブ（Hilowave）",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "ジュビアセル（Juveacell）",
+          "unit": "1シリンジ"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "ベロテロリバイブ（Belotero Revive）",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "水光注射（Hydrating Injection）",
+          "unit": "1回"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "スペシャルセラピー",
+      "summary": "皮膚科専門医の診察を経て行う再生医療プロトコルおよびオーダーメイド抗酸化点滴ケアです。",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "幹細胞セラピー（Stem Cell Therapy）",
+          "unit": "頭皮・顔面または静脈点滴"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "オーダーメイド抗酸化点滴",
+          "unit": "1回"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "メディカルスキンケア",
+      "summary": "鎮静超音波、音響衝撃波、酸素ケア、コントロールピーリング、ニキビ集中管理です。",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "1回"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "アストロドーム酸素テラピー",
+          "unit": "1回"
+        },
+        {
+          "id": "ole-wave",
+          "name": "オレウェーブ（Ole Wave）",
+          "unit": "1回"
+        },
+        {
+          "id": "tiffany",
+          "name": "ティファニー（Tiffany）",
+          "unit": "1回"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "ベルベットセラピー",
+          "unit": "1回"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "オバジピール",
+          "unit": "1回"
+        },
+        {
+          "id": "pink-peel",
+          "name": "ピンクピール",
+          "unit": "1回"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "パンプキンピール",
+          "unit": "1回"
+        },
+        {
+          "id": "black-peel",
+          "name": "ブラックピール",
+          "unit": "1回"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "ニキビ集中治療",
+          "unit": "1回"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "ブライトニングセラピー",
+          "unit": "1回"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "クライオセラピー",
+          "unit": "1回"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "公開されている国際料金表の金額には韓国の付加価値税（10% VAT）が含まれていますか？",
+      "answer": "はい。本料金表に掲載されているすべての金額は韓国ウォン（KRW）建てであり、付加価値税（VAT 10%）があらかじめ含まれた税込価格です。標準掲載項目について、お会計時に想定外の税額が別途上乗せされることはありません。"
+    },
+    {
+      "question": "施術を始める前に書面で見積りをもらえますか？",
+      "answer": "はい。クォン・ヒョンジョン医師またはチェ・スイ医師による対面診察の後、推奨される機器・製剤、正確な単位数またはショット数、ならびに韓国ウォン建ての合計金額を書面でご提示し、ご同意いただいたうえで施術を行います。"
+    },
+    {
+      "question": "ウルセラプライムやサーマジFLXのショット数はどのように決まりますか？",
+      "answer": "ショット数は顔の面積、皮膚・皮下組織の厚み、また眉・下顔面・顎下・まぶたを照射範囲に含めるかどうかによって決まります。国際料金表ではウルセラプライム100・600・1,000ショット（および目元用200ショット）、サーマジFLX 600ショット（および目元用450ショット）を掲載しており、実際の適正ショット数は診察時のライブ評価後に専門医がご提案します。"
+    },
+    {
+      "question": "レティジェンアイ（Laetigen Eye）の料金と容量はどうなっていますか？",
+      "answer": "国際料金表におけるレティジェンアイ（Dmed社製 Type I アテロコラーゲン・1.0 mLシリンジ）の標準料金は、1 ccあたり250,000ウォン（10%税込）です。目の下や細かいシワへの適応は、皮膚の厚み、むくみやすさ、過去の注入歴を診察したうえで判断いたします。"
+    },
+    {
+      "question": "CO2レーザーやBTLエクシオン、ハイドラフェイシャルMDなど料金表にない施術はどうなりますか？",
+      "answer": "CO2レーザーによる病変除去、BTLエクシオン、クールソニック、エルラビエRe2O、Re2Oファイン、ハイドラフェイシャルMDなど、病変数・ステップ構成・施術範囲によって変動する施術は診察後に個別お見積りいたします。事前の目安についてはコンシェルジュまでお悩み部位をお知らせください。"
+    },
+    {
+      "question": "支払い通貨や領収書の発行はどうなっていますか？",
+      "answer": "院内でのお支払いは韓国ウォン（KRW）建てにて承っております。受付にて施術内容と付加価値税（VAT）が明記された明細領収書を発行いたします。海外決済カードをご利用の場合は、ご渡航前にカード会社の海外事務手数料等の条件をご確認ください。"
+    }
+  ]
+}

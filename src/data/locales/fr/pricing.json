@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "Juillet 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "Toxine botulique et acide hyaluronique",
+      "summary": "Neuromodulateurs et produits de comblement à l'acide hyaluronique administrés après examen en personne de la musculature et des contours.",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox (Corée), toxine botulique visage complet",
+          "unit": "1 séance"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox (Corée), toxine botulique visage complet",
+          "unit": "2 séances"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin (Allemagne), toxine botulique visage complet",
+          "unit": "1 séance"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin (Allemagne), toxine botulique visage complet",
+          "unit": "2 séances"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "Comblement des lèvres (Belotero)",
+          "unit": "1 séance"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "Comblement des plis du cou (Belotero)",
+          "unit": "Par pli"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "Lifting laser et énergie premium",
+      "summary": "Systèmes de lifting par énergie, raffermissement, lumière à large bande et stimulation musculaire faciale planifiés selon la profondeur anatomique.",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "Ultherapy PRIME",
+          "unit": "100 tirs"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "Ultherapy PRIME",
+          "unit": "600 tirs"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "Ultherapy PRIME",
+          "unit": "1,000 tirs"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "Ultherapy PRIME contour des yeux",
+          "unit": "200 tirs"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "Thermage FLX",
+          "unit": "600 tirs"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "Thermage FLX contour des yeux",
+          "unit": "450 tirs"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "2 filtres personnalisés"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 tirs"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 tirs"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "Front et deux joues (20 min)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "Skin boosters",
+      "summary": "Formulations injectables de collagène, polynucléotides, PDLLA et acide hyaluronique dédiées à la qualité dermique et aux ridules.",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin",
+          "unit": "1 flacon, injecteur multi-aiguilles"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume",
+          "unit": "Par zone"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 seringue"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "Injection hydratante",
+          "unit": "1 séance"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "Thérapies spécialisées",
+      "summary": "Protocoles régénératifs préparés au cabinet et perfusions antioxydantes personnalisées supervisées par une dermatologue.",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "Thérapie par cellules souches",
+          "unit": "Cuir chevelu, visage ou perfusion IV"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "Perfusion antioxydante IV personnalisée",
+          "unit": "1 perfusion"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "Soins cutanés médicaux",
+      "summary": "Ultrasons de récupération, ondes acoustiques, oxygénothérapie, peelings chimiques contrôlés et soins ciblés de l'acné.",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "1 séance"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "Oxygénothérapie faciale Astrodom",
+          "unit": "1 séance"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 séance"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "1 séance"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "Soin Velours",
+          "unit": "1 séance"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "Peeling Obagi",
+          "unit": "1 séance"
+        },
+        {
+          "id": "pink-peel",
+          "name": "Pink Peel",
+          "unit": "1 séance"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "Peeling à la citrouille",
+          "unit": "1 séance"
+        },
+        {
+          "id": "black-peel",
+          "name": "Black Peel",
+          "unit": "1 séance"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "Traitement de l'acné",
+          "unit": "1 séance"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "Soin éclaircissant",
+          "unit": "1 séance"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "Cryothérapie",
+          "unit": "1 séance"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "Ces tarifs internationaux incluent-ils la TVA coréenne de 10% ?",
+      "answer": "Oui. Chaque montant publié dans ce barème est indiqué en wons coréens (KRW) et comprend déjà la TVA de 10% (TTC). Aucun supplément imprévu n'est ajouté lors du règlement pour les actes standard listés."
+    },
+    {
+      "question": "Vais-je recevoir un devis écrit avant le début du traitement ?",
+      "answer": "Oui. Après votre consultation en personne avec Dr Hyun-jung Kwon ou Dr Soo-yi Choi, la clinique confirme par écrit le dispositif ou la formulation recommandée, le nombre exact d'unités ou de tirs et le montant total en KRW avant que vous ne décidiez de poursuivre."
+    },
+    {
+      "question": "Comment le nombre de tirs est-il déterminé pour Ultherapy PRIME ou Thermage FLX ?",
+      "answer": "Le nombre de tirs dépend de la surface du visage, de l'épaisseur tissulaire et de l'inclusion éventuelle du front, du tiers inférieur, de la zone sous-mentonnière ou des paupières. Ultherapy PRIME est proposé à 100, 600 et 1,000 tirs (plus 200 tirs pour le contour des yeux), et Thermage FLX à 600 tirs (plus 450 tirs avec l'embout yeux). Votre dermatologue ne recommande un volume qu'après examen clinique."
+    },
+    {
+      "question": "Comment Laetigen Eye est-il tarifé et dosé ?",
+      "answer": "Laetigen Eye (atélocollagène de type I Dmed, seringue de 1.0 mL) est affiché à KRW 250,000 par 1 cc, TTC 10% TVA incluse, dans les tarifs internationaux. L'indication pour le contour des yeux ou les ridules est confirmée après évaluation de l'épaisseur cutanée, de la tendance à l'œdème et des injections antérieures."
+    },
+    {
+      "question": "Que se passe-t-il si un acte comme le laser CO2, EXION ou HydraFacial MD ne figure pas dans ce tableau ?",
+      "answer": "Les procédures facturées au nombre de lésions, selon la séquence d'étapes ou la zone sur mesure — comme l'ablation au laser CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine ou HydraFacial MD — font l'objet d'un devis individuel après examen. Écrivez à notre conciergerie en précisant la zone concernée pour obtenir une estimation."
+    },
+    {
+      "question": "Quelle devise et quels justificatifs sont fournis pour le paiement ?",
+      "answer": "Le règlement à la clinique s'effectue en wons coréens (KRW). Un reçu détaillé mentionnant les actes réalisés et la TVA vous est remis à l'accueil pour vos archives personnelles. Vérifiez les conditions de frais internationaux auprès de votre banque avant votre voyage."
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "clinic": {
+    "tagline": "Beauty of Me — Menjaga keseimbangan, mengoptimalkan perawatan, memperhatikan kebutuhan pasien, dan merawat keanggunan alami.",
+    "acronymPillars": [
+      {
+        "letter": "B",
+        "word": "Keseimbangan",
+        "summary": "Mempertimbangkan kesehatan kulit dan proporsi wajah secara bersamaan."
+      },
+      {
+        "letter": "O",
+        "word": "Optimalisasi",
+        "summary": "Memilih perawatan berdasarkan temuan klinis."
+      },
+      {
+        "letter": "M",
+        "word": "Perhatian",
+        "summary": "Memperhitungkan sensitivitas kulit, prioritas pasien, dan waktu pemulihan."
+      },
+      {
+        "letter": "E",
+        "word": "Keanggunan",
+        "summary": "Mempertahankan ciri khas setiap wajah."
+      }
+    ],
+    "addressEnglish": "Lantai 5, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Seoul (Sinsa-dong)",
+    "subway": "Stasiun Apgujeong (Jalur 3), Pintu Keluar 4 — 1 menit berjalan kaki",
+    "parking": "Tersedia parkir valet (KRW 4,000, gratis bagi pasien yang menjalani tindakan).",
+    "hours": [
+      {
+        "days": "Sen / Kam / Jum",
+        "hours": "10:00 – 19:00"
+      },
+      {
+        "days": "Sel",
+        "hours": "10:00 – 20:00"
+      },
+      {
+        "days": "Sab",
+        "hours": "10:00 – 15:00"
+      },
+      {
+        "days": "Istirahat siang pada hari kerja",
+        "hours": "13:00 – 14:00"
+      },
+      {
+        "days": "Rab / Min / Hari libur nasional",
+        "hours": "Tutup"
+      }
+    ],
+    "hoursNotes": [
+      "Pendaftaran berakhir 30 menit sebelum klinik tutup."
+    ],
+    "specialistHighlight": {
+      "statLabel": "Sekitar 2% dokter di Korea merupakan dokter spesialis kulit dan kelamin bersertifikat",
+      "headline": "dr. Hyun-jung Kwon dan dr. Soo-yi Choi — Dua Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+      "description": "Dokter spesialis kulit dan kelamin bersertifikat memeriksa kulit Anda secara langsung, merencanakan dan melakukan tindakan medis, serta memandu pemulihan Anda.",
+      "guarantees": [
+        "Pemeriksaan oleh dokter spesialis",
+        "Rencana perawatan individual",
+        "Pemantauan setelah tindakan"
+      ]
+    },
+    "interiorSpaces": [
+      {
+        "image": "/images/clinic/entrance-signage.png",
+        "title": "Papan nama di pintu masuk",
+        "caption": "Huruf berwarna perunggu menandai pintu masuk klinik."
+      },
+      {
+        "image": "/images/clinic/reception-wide.png",
+        "title": "Resepsionis",
+        "caption": "Meja resepsionis berada di bawah lambang klinik."
+      },
+      {
+        "image": "/images/clinic/lounge-wide.png",
+        "title": "Ruang tunggu",
+        "caption": "Permukaan batu bernuansa netral mengelilingi area duduk."
+      },
+      {
+        "image": "/images/clinic/corridor.png",
+        "title": "Koridor",
+        "caption": "Cahaya lembut menerangi lorong antarruang."
+      },
+      {
+        "image": "/images/clinic/suite-detail.png",
+        "title": "Ruang perawatan",
+        "caption": "Tampak dekat bagian dalam ruang perawatan."
+      },
+      {
+        "image": "/images/clinic/wall-relief.png",
+        "title": "Relief dinding",
+        "caption": "Relief pahatan membingkai lambang BO/ME."
+      },
+      {
+        "image": "/images/clinic/terrazzo-emblem.png",
+        "title": "Lambang pada teraso",
+        "caption": "Lambang klinik tertanam pada permukaan batu berbintik."
+      },
+      {
+        "image": "/images/clinic/door-plaque.png",
+        "title": "Pelat nama pintu",
+        "caption": "Tampak dekat papan penanda ruangan klinik."
+      },
+      {
+        "image": "/images/clinic/ceiling-arch.png",
+        "title": "Lengkung langit-langit",
+        "caption": "Detail lengkung pada langit-langit membentuk karakter interior."
+      }
+    ],
+    "additionalMedicalCare": [
+      {
+        "id": "co2-laser",
+        "name": "Pengangkatan Lesi dengan Laser CO2",
+        "category": "Dermatologi Laser",
+        "summary": "Ablasi terarah dengan laser CO2 untuk lesi kulit superfisial tertentu.",
+        "clinicalScope": "Bila diperlukan, dokter memeriksa lesi dengan dermoskopi untuk menentukan apakah tahi lalat, kutil, milia, atau lesi jinak lainnya sesuai untuk diangkat dengan laser."
+      },
+      {
+        "id": "botox",
+        "name": "Injeksi Neuromodulator Presisi",
+        "category": "Perawatan Suntik",
+        "summary": "Terapi toksin botulinum yang disesuaikan untuk garis ekspresi, kontur rahang, atau keringat berlebih.",
+        "clinicalScope": "Dokter menilai gerakan wajah, anatomi otot rahang, atau area yang berkeringat berlebih untuk menentukan lokasi dan dosis suntikan."
+      },
+      {
+        "id": "inflammation-care",
+        "name": "Perawatan Terarah untuk Jerawat dan Peradangan",
+        "category": "Perawatan Jerawat",
+        "summary": "Suntikan intralesi setempat untuk nodul atau kista jerawat tertentu yang mengalami peradangan akut.",
+        "clinicalScope": "Dokter menilai apakah suntikan sesuai untuk meredakan peradangan setempat yang dapat memicu pembentukan jaringan parut."
+      },
+      {
+        "id": "hydrafacial",
+        "name": "HydraFacial MD",
+        "category": "Perawatan Kulit Medis Terbaru",
+        "summary": "Teknologi Vortex-Fusion untuk membersihkan pori dengan lembut, menghidrasi kulit, dan memberikan perawatan antioksidan.",
+        "clinicalScope": "Berdasarkan sensitivitas dan kondisi sawar kulit, dokter memilih rangkaian tiga tahap yang dapat dipadukan dengan tindakan lain yang sesuai atau protokol mandiri lima tahap."
+      },
+      {
+        "id": "medical-skincare",
+        "name": "Perawatan Medis Sawar Kulit",
+        "category": "Perawatan Sawar Kulit",
+        "summary": "Perawatan atas arahan dokter spesialis kulit untuk menjaga hidrasi, kenyamanan, dan pemulihan setelah tindakan.",
+        "clinicalScope": "Dokter menyesuaikan perawatan untuk menghidrasi dan menenangkan kulit berdasarkan sensitivitas, kondisi sawar kulit, serta tahap pemulihan."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Pintu keluar stasiun kereta bawah tanah mana yang terdekat?",
+        "answer": "Gunakan Pintu Keluar 4 di Stasiun Apgujeong, Jalur 3."
+      },
+      {
+        "question": "Bagaimana cara membuat janji?",
+        "answer": "Buat janji melalui Naver, hubungi klinik melalui KakaoTalk, atau telepon +82-2-514-1019."
+      },
+      {
+        "question": "Apakah tersedia parkir valet?",
+        "answer": "Biaya parkir valet sebesar KRW 4,000. Layanan ini gratis bagi pasien yang menjalani tindakan."
+      }
+    ]
+  },
+  "doctors": [
+    {
+      "name": "dr. Hyun-jung Kwon, M.D.",
+      "credentials": "Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+      "role": "Direktur Utama dan Pendiri",
+      "headline": "Dermatologi yang mempertimbangkan kesehatan kulit dan anatomi setiap pasien",
+      "philosophyLead": "Perawatan dimulai dengan mendengarkan pasien dan memahami perubahan kondisi kulitnya dari waktu ke waktu.",
+      "greetingParagraphs": [
+        "Dalam konsultasi, dokter membahas keluhan, karakteristik kulit, dan riwayat perawatan pasien sebelum menetapkan tujuan.",
+        "Klinik mengutamakan perubahan terukur dan perawatan berkelanjutan yang menjaga ciri khas wajah serta kesehatan kulit pasien."
+      ],
+      "highlights": [
+        "Saat ini menjabat sebagai peneliti utama di KC Skin Clinical Research Center",
+        "Pernah menjabat sebagai direktur di Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "societies": [
+        "Korean Dermatological Association",
+        "Association of Korean Dermatologists",
+        "Korean Society for Aesthetic & Laser Dermatology",
+        "Korean Society for Skin Barrier Research",
+        "Korean Society for Acne & Rosacea Research",
+        "Korean Society of Skin Phenotype Research",
+        "Korean Skin Anti-Aging Research Society"
+      ],
+      "formerRoles": [
+        "Pernah menjabat sebagai direktur di Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Menilai keluhan",
+          "description": "Meninjau kondisi kulit, riwayat kesehatan, dan anatomi sebelum memilih alat."
+        },
+        {
+          "title": "Menyesuaikan rencana",
+          "description": "Membahas area tindakan, perubahan yang diharapkan, dan pemulihan sebelum memulai perawatan."
+        },
+        {
+          "title": "Mengevaluasi pemulihan",
+          "description": "Temuan setelah tindakan menjadi dasar untuk menentukan kapan perawatan kulit dapat dilanjutkan atau sesi berikutnya dapat dipertimbangkan."
+        }
+      ]
+    },
+    {
+      "name": "dr. Soo-yi Choi, M.D.",
+      "credentials": "Dokter Spesialis Kulit dan Kelamin Bersertifikat",
+      "role": "Direktur",
+      "specialtyFocus": "Pengencangan Berbasis Anatomi, Laser Pigmen Presisi, dan Dermatologi Klinis Sawar Kulit",
+      "headline": "Perencanaan perawatan berdasarkan anatomi, pigmentasi, dan kesehatan sawar kulit",
+      "philosophyLead": "Saya mengawali pemeriksaan dengan mengidentifikasi lapisan jaringan atau kondisi kulit yang mendasari keluhan Anda. Diagnosis tersebut menentukan jenis, intensitas, dan waktu perawatan.",
+      "greetingParagraphs": [
+        "Saya Soo-yi Choi, dokter spesialis kulit dan kelamin bersertifikat di BOMÉ. Saya memeriksa anatomi wajah sebelum merencanakan pengencangan serta menilai kedalaman pigmen dan reaktivitas kulit sebelum memilih laser.",
+        "Saya sendiri yang melakukan pemeriksaan dan tindakan medis serta mengevaluasi respons kulit Anda. Jika peradangan atau sensitivitas mengubah rencana, saya akan menjelaskan perawatan yang perlu didahulukan dan kapan kita dapat melakukan evaluasi ulang."
+      ],
+      "highlights": [
+        "Direktur di BOMÉ Dermatologic Clinic",
+        "Dokter Spesialis Kulit dan Kelamin Bersertifikat"
+      ],
+      "societies": [
+        "Anggota penuh, The Korean Dermatological Association (대한피부과학회 정회원)",
+        "Anggota penuh, Association of Korean Dermatologists (대한피부과의사회 정회원)",
+        "Anggota penuh, Korean Association for Anti-Aging Dermatology (대한피부항노화학회 정회원)",
+        "Anggota penuh, Korean Society of Dermatologic Laser Surgery (대한피부레이저학회 정회원)",
+        "Anggota penuh, Korean Society for Clinical Therapeutic Dermatology (대한임상피부치료연구회 정회원)"
+      ],
+      "formerRoles": [
+        "Pernah menjabat sebagai direktur, Yonsei Bombit Dermatology Clinic (전) 연세봄빛피부과 원장)",
+        "Pernah menjabat sebagai direktur, Galleria Dermatology Clinic — Gangdong-Songpa (전) 갤러리아피부과 강동송파점 원장)"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Memetakan anatomi",
+          "description": "Menilai ketebalan jaringan, kontur, dan gerakan wajah sebelum menentukan sasaran pengencangan."
+        },
+        {
+          "title": "Mengidentifikasi sumber pigmentasi",
+          "description": "Meninjau pola pigmentasi dan reaktivitas kulit sebelum memilih panjang gelombang atau pengaturan alat."
+        },
+        {
+          "title": "Merencanakan pemulihan",
+          "description": "Menilai kondisi sawar kulit sebelum tindakan dan menggunakan hasil pemantauan untuk merencanakan kunjungan berikutnya."
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "slug": "bome-architecture-lift",
+      "name": "BOMÉ Architecture Lift",
+      "subtitle": "Perencanaan kontur berdasarkan pencitraan",
+      "focusArea": "Wajah bagian bawah dan leher",
+      "summary": "Pemeriksaan dan rencana perawatan bertahap untuk kulit yang tampak kendur.",
+      "duration": "Dikonfirmasi setelah pemeriksaan",
+      "downtime": "Bergantung pada komponen yang dipilih",
+      "idealFor": [
+        "Ketegasan garis rahang",
+        "Kekenduran wajah bagian bawah"
+      ],
+      "clinicalRationale": "Citra 3D merekam kontur, sedangkan ultrasonografi langsung membantu menentukan kedalaman fokus. Frekuensi radio (RF) dapat dipertimbangkan bila kekencangan kulit juga menjadi keluhan tersendiri."
+    },
+    {
+      "slug": "bome-needle-free-contour",
+      "name": "BOMÉ Needle-Free Contour",
+      "subtitle": "Pemeriksaan kulit dan otot",
+      "focusArea": "Wajah",
+      "summary": "Pilihan perawatan melalui permukaan kulit disesuaikan dengan keluhan utama.",
+      "duration": "Dikonfirmasi setelah pemeriksaan",
+      "downtime": "Bergantung pada komponen yang dipilih",
+      "idealFor": [
+        "Konsultasi perawatan tanpa jarum",
+        "Keluhan terkait kontur wajah"
+      ],
+      "clinicalRationale": "Gerakan wajah dan ketebalan jaringan membantu dokter menilai kesesuaian stimulasi otot, RF, atau terapi gelombang akustik."
+    },
+    {
+      "slug": "bome-barrier-tone-reset",
+      "name": "BOMÉ Barrier & Tone Reset",
+      "subtitle": "Perawatan bertahap untuk kulit sensitif dan perubahan warna kulit",
+      "focusArea": "Warna dan sawar kulit",
+      "summary": "Berdasarkan hasil pemeriksaan, dokter menangani iritasi terlebih dahulu sebelum mempertimbangkan terapi cahaya.",
+      "duration": "Dikonfirmasi setelah pemeriksaan",
+      "downtime": "Bergantung pada komponen yang dipilih",
+      "idealFor": [
+        "Warna kulit tidak merata",
+        "Kulit reaktif"
+      ],
+      "clinicalRationale": "Dokter menilai pigmentasi dan kemerahan secara terpisah. Iritasi aktif dapat memengaruhi kelayakan pasien untuk menjalani terapi cahaya."
+    },
+    {
+      "slug": "bome-autologous-cellular",
+      "name": "BOMÉ Autologous Cellular",
+      "subtitle": "Penyiapan trombosit autologus",
+      "focusArea": "Kualitas kulit",
+      "summary": "Konsultasi mengenai penyiapan konsentrat trombosit dari darah pasien sendiri.",
+      "duration": "Dikonfirmasi setelah pemeriksaan",
+      "downtime": "Bergantung pada komponen yang dipilih",
+      "idealFor": [
+        "Minat terhadap terapi autologus",
+        "Perencanaan pemulihan"
+      ],
+      "clinicalRationale": "Konsultasi membahas komposisi PRP, bukti ilmiah untuk penggunaan yang dituju, dan waktu pemberian perawatan pendukung bila diperlukan."
+    }
+  ],
+  "skinLayers": [
+    {
+      "id": "mapping",
+      "label": "Pemetaan 3D",
+      "depth": "Permukaan seluruh wajah",
+      "target": "Pemetaan permukaan wajah secara 3D",
+      "rationale": "Dokter spesialis kulit BOMÉ mengawali pemeriksaan dengan memetakan wajah. Pencitraan tiga dimensi membedakan pigmentasi dari kemerahan dan menunjukkan perubahan distribusi volume. Temuan ini menjadi dasar penentuan energi, kedalaman, dan jumlah lintasan alat.",
+      "question": "Apa yang sebenarnya dibutuhkan kulit saya?"
+    },
+    {
+      "id": "epidermis",
+      "label": "Epidermis dan Warna Kulit",
+      "depth": "Sekitar 0,05 hingga 0,2 mm",
+      "target": "Pigmen dan warna permukaan kulit",
+      "rationale": "Sebagian besar pigmentasi dan kemerahan yang terlihat tampak pada lapisan terluar kulit. Dokter menyesuaikan terapi cahaya dengan jenis kulit dan musim untuk membantu meratakan warna kulit sekaligus mengurangi risiko hiperpigmentasi pascainflamasi, terutama pada kulit orang Asia.",
+      "question": "Mengapa warna kulit saya tidak merata?"
+    },
+    {
+      "id": "dermis",
+      "label": "Matriks Dermis",
+      "depth": "Sekitar 1 hingga 3 mm",
+      "target": "Kolagen dan kehalusan tekstur",
+      "rationale": "Dermis berperan dalam kekencangan dan kehalusan kulit. Panas terkontrol atau penghantaran zat dalam dosis mikro secara presisi dapat merangsang fibroblas untuk membentuk kembali kolagen secara bertahap. Karena itu, perubahan dievaluasi dalam hitungan minggu hingga bulan.",
+      "question": "Mengapa kulit saya terasa semakin tipis?"
+    },
+    {
+      "id": "smas",
+      "label": "Fasia SMAS",
+      "depth": "Sekitar 3 hingga 4,5 mm",
+      "target": "Pengencangan struktur pada lapisan dalam SMAS",
+      "rationale": "Turunnya jaringan pipi dan garis rahang bermula di bawah dermis. Ultrasonografi terfokus menghasilkan titik panas pada kedalaman SMAS untuk mengencangkan lapisan penyangga tanpa sayatan. Pemetaan awal membantu menghindari saraf dan area dengan jaringan tipis.",
+      "question": "Mengapa garis rahang saya semakin samar?"
+    },
+    {
+      "id": "muscle",
+      "label": "Otot dan Pemulihan",
+      "depth": "Di bawah SMAS",
+      "target": "Tonus otot dan pemulihan",
+      "rationale": "Dukungan otot dan pemulihan yang nyaman melengkapi rencana perawatan. Stimulasi dapat memperkuat otot penopang kontur wajah. Terapi oksigen, ultrasonografi, dan pendinginan membantu menenangkan kulit selama pemulihan setelah tindakan pada lapisan yang lebih dalam.",
+      "question": "Bagaimana cara mendukung pemulihan saya?"
+    }
+  ]
+}

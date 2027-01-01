@@ -1,0 +1,1912 @@
+{
+  "treatments": [
+    {
+      "slug": "hilowave",
+      "name": "Hilowave",
+      "shortTagline": "Ácido hialurónico de dos pesos moleculares para un sostén suave de las mejillas",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave original cuando una depresión amplia y superficial interrumpe el contorno de la mejilla y la piel también se siente seca.",
+      "editorialHeadline": "Hilowave para depresiones de la zona media de la mejilla e hidratación en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿En qué se diferencia Hilowave original de Hilowave ID?",
+        "answer": "Hilowave original es un gel de ácido hialurónico ligeramente reticulado que la Dra. Kwon aplica con cánula para hidratar y aportar sostén sutil a una depresión superficial de la parte media de la mejilla. Hilowave ID utiliza moléculas de ácido hialurónico más pequeñas en depósitos intradérmicos superficiales. BOMÉ valora ID cuando predomina la sequedad y el contorno ya está equilibrado.",
+        "quickFacts": [
+          {
+            "label": "Formulación",
+            "value": "Ácido hialurónico (AH) de dos pesos moleculares"
+          },
+          {
+            "label": "Contenido de AH",
+            "value": "48 mg por 2 mL"
+          },
+          {
+            "label": "Reticulación",
+            "value": "Aproximadamente el 0.7%"
+          },
+          {
+            "label": "Duración observada",
+            "value": "Unos 3–4 meses según la experiencia de la Dra. Kwon"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras mapear la mejilla y las depresiones adyacentes",
+      "downtime": "Hinchazón, sensibilidad o hematomas temporales",
+      "anesthesia": "Plan de alivio local tras examinar los puntos de entrada",
+      "recommendedCycle": "Revisar hidratación y contorno a los 3–4 meses aproximadamente",
+      "overview": [
+        "Una depresión superficial en la parte anterior de la mejilla suele verse distinta bajo luz cenital y natural. Comparar el contorno en reposo y al sonreír ayuda a determinar si un sostén suave puede modificar la transición que percibe.",
+        "La Dra. Kwon prefiere distribuir el gel con cánula en un plano seleccionado de tejido blando. Se busca una transición suave en una zona amplia. Un surco estrecho, una pérdida marcada de proyección o la tendencia a retener líquidos pueden requerir otro enfoque.",
+        "La hidratación y la forma pueden cambiar a ritmos distintos. En la revisión, valore cómo siente la piel tras lavarla y cómo se ve la mejilla con la misma luz. Si solo persiste la sequedad, quizá no sea necesario añadir gel a la depresión."
+      ],
+      "targetIndications": [
+        {
+          "title": "Hundimiento anterior de la mejilla",
+          "description": "Examinar una depresión superficial en la parte anterior de la mejilla."
+        },
+        {
+          "title": "Transiciones irregulares",
+          "description": "Comprobar dónde destaca a la luz un cambio de contorno."
+        },
+        {
+          "title": "Sequedad con cambio de volumen",
+          "description": "Distinguir la necesidad de hidratación de la de sostén."
+        },
+        {
+          "title": "Asimetría leve",
+          "description": "Comparar ambas mejillas en reposo y al gesticular."
+        }
+      ],
+      "mechanismTitle": "Sostén suave con AH en una depresión",
+      "mechanismSubtitle": "Retención de agua y distribución en un plano tisular seleccionado",
+      "mechanismDescription": "El ácido hialurónico atrae agua. Los enlaces entre cadenas de AH ayudan a formar un gel. BOMÉ describe Hilowave como una mezcla de dos pesos moleculares con una reticulación aproximada del 0.7%. La cantidad aplicada, su distribución y el tejido que la recubre influyen en el contorno visible.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Mezcla de AH",
+          "targetLayer": "Zona de sostén prevista",
+          "spec": "48 mg de AH por 2 mL",
+          "purpose": "Describir la formulación independientemente de la cantidad necesaria."
+        },
+        {
+          "label": "Estructura del gel",
+          "targetLayer": "Transición de la mejilla",
+          "spec": "Reticulación aproximada del 0.7%",
+          "purpose": "Aportar sostén suave donde convenga un pequeño cambio de contorno."
+        },
+        {
+          "label": "Aplicación con cánula",
+          "targetLayer": "Plano seleccionado de tejido blando",
+          "spec": "Según la anatomía local",
+          "purpose": "Distribuir el gel por la depresión y sus bordes."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Planificación de cambios sutiles de contorno",
+          "description": "La zona tratada puede seguir los bordes de una depresión amplia."
+        },
+        {
+          "title": "Componente hidratante",
+          "description": "El gel que retiene agua también puede convenir a la piel seca de esa región."
+        },
+        {
+          "title": "Revisión programada",
+          "description": "Revisar más adelante el contorno ayuda a evitar añadir gel mientras hay hinchazón."
+        }
+      ],
+      "comparison": {
+        "title": "¿Hilowave, Hilowave ID o Emboless Rejuran?",
+        "subtitle": "Empiece por lo que más nota con la piel limpia y el rostro relajado.",
+        "headers": [
+          "Característica",
+          "Hilowave",
+          "Hilowave ID",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Material",
+            "AH suave de dos pesos moleculares",
+            "AH de menor peso molecular",
+            "Polinucleótidos"
+          ],
+          [
+            "Motivo principal",
+            "Depresión superficial con sequedad",
+            "Deshidratación difusa",
+            "Sequedad o sensibilidad recurrente"
+          ],
+          [
+            "Administración",
+            "Cánula en el tejido delimitado",
+            "Depósitos con inyector en la dermis superior",
+            "Microinyector de presión negativa"
+          ],
+          [
+            "Signos visibles de recuperación",
+            "Hinchazón o hematomas",
+            "Pequeñas marcas o enrojecimiento",
+            "Marcas de punción o bultitos"
+          ]
+        ],
+        "bottomLine": "Elija la fórmula original solo si desea un pequeño cambio de forma. Consulte sobre ID para hidratación superficial y Rejuran si la sensibilidad recurrente requiere valorar la barrera."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Depresión amplia y superficial",
+            "detail": "Un cambio suave en la parte anterior de la mejilla respondería a su preocupación."
+          },
+          {
+            "title": "Forma de la mejilla conservada",
+            "detail": "Desea suavizar un borde manteniendo sus proporciones actuales."
+          },
+          {
+            "title": "Dos problemas relacionados",
+            "detail": "A la zona seca también le falta algo de sostén."
+          },
+          {
+            "title": "Tiempo para reevaluar",
+            "detail": "Puede esperar a que baje la hinchazón antes de valorar la simetría."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Hinchazón recurrente",
+            "detail": "Revisar la hinchazón matutina o la retención de líquido junto a la mejilla antes de añadir AH."
+          },
+          {
+            "title": "Antecedentes inciertos de rellenos",
+            "detail": "Traiga los nombres, fechas y zonas de aplicación de productos anteriores, especialmente si persiste algún bulto."
+          },
+          {
+            "title": "Puntos de entrada inflamados",
+            "detail": "Esperar a que se resuelva la infección o erupción activa antes de aplicar."
+          },
+          {
+            "title": "Pérdida marcada de volumen",
+            "detail": "Un gel suave puede aportar menos proyección de la esperada."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Referencia inicial",
+          "title": "Identificar la depresión",
+          "description": "Comparar vistas en reposo y sonriendo con luz uniforme."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Prever volumen inicial",
+          "description": "Tanto el gel como la hinchazón local influyen en el aspecto inmediato."
+        },
+        {
+          "phase": "Al remitir la hinchazón",
+          "title": "Revisar la transición",
+          "description": "Comparar el borde tratado con la mejilla circundante antes de valorar más sostén."
+        },
+        {
+          "phase": "Hacia los meses 3–4",
+          "title": "Revisar la duración",
+          "description": "Comentar por separado hidratación y contorno. La duración varía según la persona."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar aplicaciones previas",
+          "description": "Comprobar rellenos anteriores, patrones de hinchazón y reacciones adversas."
+        },
+        {
+          "title": "Mapear la mejilla",
+          "description": "Acordar qué transiciones suavizar y dónde conservar la proyección."
+        },
+        {
+          "title": "Planificar el acceso con cánula",
+          "description": "Elegir el plano y las medidas locales de alivio según la anatomía."
+        },
+        {
+          "title": "Comprobar la piel y el contorno",
+          "description": "Valorar color, molestias y simetría y explicar las señales de urgencia."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon revisa la hidratación y el contorno de la mejilla unos tres o cuatro meses después.",
+      "postCare": [
+        {
+          "title": "Evite la presión",
+          "guidance": "Deje descansar la mejilla y evite masajes fuertes salvo indicación médica."
+        },
+        {
+          "title": "Retome los cuidados con suavidad",
+          "guidance": "Confirme cuándo reiniciar la exfoliación y use fotoprotección en la piel recuperada."
+        },
+        {
+          "title": "Comunique los bultos nuevos",
+          "guidance": "Contacte con BOMÉ ante asimetría persistente, calor, aumento de la hinchazón o un bulto doloroso."
+        },
+        {
+          "title": "Reconozca una emergencia",
+          "guidance": "Acuda de inmediato a urgencias ante dolor inusual, piel pálida o moteada, cambios visuales o debilidad repentina."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "La aplicación de AH puede provocar hinchazón, sensibilidad, hematomas, infección o nódulos. La cánula no elimina el riesgo de oclusión vascular, que puede lesionar la piel o provocar pérdida permanente de visión.",
+        "limitationsNote": "La formulación y la duración reflejan la descripción y experiencia clínica de BOMÉ. La investigación general sobre AH no permite establecer resultados individuales ni demostrar que Hilowave dure más que ID.",
+        "sources": [
+          {
+            "label": "Comparación de Hilowave, Hilowave ID y Rejuran",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Técnica elegida por la Dra. Kwon y duración observada."
+          },
+          {
+            "label": "Fundamentos y reología del ácido hialurónico, PMID 37169405",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Cómo retiene agua el AH y cómo influyen las propiedades del gel en su aplicación."
+          },
+          {
+            "label": "Rellenos dérmicos (rellenos de tejidos blandos)",
+            "publisher": "FDA de EE. UU.",
+            "context": "Riesgos generales de la inyección y síntomas de urgencia. Esta guía no acredita la aprobación del producto."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto volumen puedo esperar en las mejillas con Hilowave?",
+          "answer": "Se busca un cambio sutil. Una depresión superficial puede suavizarse manteniendo la forma habitual de la mejilla. La profundidad y el sostén circundante importan más que el volumen del envase."
+        },
+        {
+          "question": "¿48 mg por 2 mL significa que necesito 2 mL a cada lado?",
+          "answer": "No. La cifra describe el contenido de AH del gel. La especialista decide si aplicar producto y cuánto a cada lado tras examinar la asimetría y los tratamientos anteriores."
+        },
+        {
+          "question": "¿La cánula evita los hematomas?",
+          "answer": "Una cánula permite alcanzar una zona amplia desde pocos puntos de entrada. Aun así pueden lesionarse vasos pequeños y la hinchazón o los hematomas pueden verse en fotos."
+        },
+        {
+          "question": "¿Me conviene Hilowave ID si el maquillaje se acumula en zonas secas?",
+          "answer": "ID puede ser adecuado para la deshidratación superficial cuando el contorno ya resulta satisfactorio. La descamación con picor o ardor requiere exploración antes de cualquiera de los inyectables."
+        },
+        {
+          "question": "¿Debo repetir Hilowave original cada tres meses?",
+          "answer": "La revisión a los tres o cuatro meses permite comparar la mejilla con el estado inicial. Si la transición sigue equilibrada, repetir la inyección puede aportar volumen no deseado."
+        }
+      ]
+    },
+    {
+      "slug": "hilowave-id",
+      "name": "Hilowave ID",
+      "shortTagline": "AH intradérmico para hidratación superficial",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon considera Hilowave ID para piel seca con pliegues finos cuando las mejillas ya tienen suficiente proyección y se desea una recuperación visible breve.",
+      "editorialHeadline": "Bioestimulador Hilowave ID para piel deshidratada en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿En qué se diferencia Hilowave ID de Hilowave original?",
+        "answer": "Hilowave ID es un revitalizante cutáneo de ácido hialurónico (AH) de bajo peso molecular que se administra en pequeños depósitos en la dermis superior para una hidratación difusa. La Dra. Kwon considera ID cuando se priorizan la textura seca y la rápida vuelta a la rutina. Hilowave original puede aportar además sostén sutil a una depresión superficial de la mejilla.",
+        "quickFacts": [
+          {
+            "label": "Aplicación",
+            "value": "Pequeños depósitos intradérmicos"
+          },
+          {
+            "label": "Objetivo clínico",
+            "value": "Hidratación de una superficie seca y áspera"
+          },
+          {
+            "label": "Peso molecular",
+            "value": "Aproximadamente una décima parte del de Hilowave original según la Dra. Kwon"
+          },
+          {
+            "label": "Administración",
+            "value": "Inyector calibrado con ajustes regionales"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras la valoración y el mapeo de la zona",
+      "downtime": "Puede haber pequeñas marcas, enrojecimiento temporal o hematomas.",
+      "anesthesia": "Medidas locales de alivio elegidas tras la valoración",
+      "recommendedCycle": "Revisar respuesta y recuperación antes de repetir",
+      "overview": [
+        "La base de maquillaje que se acumula en mejillas ásperas puede acentuar los pliegues superficiales. En BOMÉ Apgujeong, Seúl, la dermatóloga pregunta si la aspereza cambia con la hidratante, aparece tras exfoliar o se acompaña de ardor que sugiera dermatitis.",
+        "La Dra. Kwon compara ID con dos productos. Describe su peso molecular de AH como una décima parte del de Hilowave original. Frente a las inyecciones hidratantes convencionales, señala mayor concentración y más del doble de contenido de AH.",
+        "Una depresión puede verse más oscura con luz cenital aunque la piel se note lisa. Si preocupa principalmente el hundimiento, la Dra. Kwon evalúa el sostén aparte y puede plantear Hilowave original. El volumen inicial tras ID puede reflejar hinchazón temporal."
+      ],
+      "targetIndications": [
+        {
+          "title": "Textura seca persistente",
+          "description": "Revisar la aspereza que persiste tras una rutina suave de hidratación."
+        },
+        {
+          "title": "Mejillas apagadas",
+          "description": "Comprobar si la textura superficial o el pigmento marrón modifica el reflejo de la luz."
+        },
+        {
+          "title": "Maquillaje irregular",
+          "description": "Localizar dónde se acumula la base en piel sin irritación aparente."
+        },
+        {
+          "title": "Líneas finas de deshidratación",
+          "description": "Valorar pliegues superficiales en reposo y movimiento."
+        }
+      ],
+      "mechanismTitle": "Hidratación con microdosis de AH",
+      "mechanismSubtitle": "Ácido hialurónico de bajo peso molecular en la dermis superior",
+      "mechanismDescription": "El ácido hialurónico retiene agua. En Hilowave ID, un inyector calibrado distribuye pequeñas cantidades en la dermis superior para que el material se extienda en el plano previsto. La especialista adapta la aplicación por región para limitar los depósitos prominentes. El peso molecular indica el tamaño de las cadenas de AH y la concentración, la cantidad de AH en un volumen dado.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Formulación",
+          "targetLayer": "Dermis superficial",
+          "spec": "AH de bajo peso molecular",
+          "purpose": "Favorecer la hidratación de una zona de piel seca."
+        },
+        {
+          "label": "Inyector calibrado",
+          "targetLayer": "Dermis superior",
+          "spec": "Pequeños depósitos dosificados",
+          "purpose": "Distribuir uniformemente el AH y limitar los bultitos visibles persistentes."
+        },
+        {
+          "label": "Mapeo regional",
+          "targetLayer": "Zonas de pliegues finos",
+          "spec": "Aplicación según la zona",
+          "purpose": "Tener en cuenta las diferencias de grosor de la mejilla."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Hidratación con contornos estables",
+          "description": "El tratamiento puede centrarse en la textura cuando no se desea mayor proyección de la mejilla."
+        },
+        {
+          "title": "Aplicación distribuida",
+          "description": "Pequeñas aplicaciones reparten la cantidad prevista por la región afectada."
+        },
+        {
+          "title": "La recuperación como criterio de selección",
+          "description": "La especialista puede valorar la probabilidad de marcas visibles ante un evento cercano."
+        }
+      ],
+      "comparison": {
+        "title": "Hilowave ID, Hilowave original y Emboless Rejuran",
+        "subtitle": "La elección depende de si preocupa más la sequedad, el hundimiento o la reactividad cutánea.",
+        "headers": [
+          "Característica",
+          "Hilowave ID",
+          "Hilowave",
+          "Emboless Rejuran"
+        ],
+        "rows": [
+          [
+            "Material",
+            "AH de bajo peso molecular",
+            "AH de dos pesos moleculares mínimamente reticulado",
+            "Polinucleótido (PN) derivado del salmón"
+          ],
+          [
+            "Método de BOMÉ",
+            "Depósitos intradérmicos calibrados",
+            "Cánula a lo largo de transiciones seleccionadas",
+            "Microinyector de presión negativa"
+          ],
+          [
+            "Tema principal",
+            "Hidratación superficial difusa",
+            "Sostén suave e hidratación",
+            "Reactividad y apoyo a la barrera"
+          ],
+          [
+            "Qué reevaluar",
+            "Textura tras desaparecer las marcas",
+            "Proyección en la depresión",
+            "Molestias y duración de los bultitos"
+          ]
+        ],
+        "bottomLine": "Defina el objetivo antes de elegir la formulación. Una depresión de la mejilla puede seguir visible aunque la piel se sienta más hidratada."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Aspereza pese a la hidratante",
+            "detail": "La superficie sigue seca tras controlar los irritantes."
+          },
+          {
+            "title": "Proyección estable de la mejilla",
+            "detail": "Desea conservar la forma facial en reposo."
+          },
+          {
+            "title": "Textura fina irregular difusa",
+            "detail": "Conviene comentar la aplicación superficial en varias zonas."
+          },
+          {
+            "title": "Preferencia por recuperación breve",
+            "detail": "Importa volver pronto a la rutina con cierto margen para marcas de agujas o hematomas."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Escozor o descamación",
+            "detail": "Evaluar una posible dermatitis antes de tratar la sequedad con inyecciones."
+          },
+          {
+            "title": "Heridas o zonas infectadas",
+            "detail": "Esperar a que sanen heridas e infecciones activas antes de considerar AH."
+          },
+          {
+            "title": "Reacciones o bultos previos",
+            "detail": "Revisar productos de AH anteriores, hinchazón tardía y alergias a ingredientes."
+          },
+          {
+            "title": "Déficit profundo de contorno",
+            "detail": "Si preocupa una depresión definida, procede una valoración estructural."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes de la aplicación",
+          "title": "Distinguir textura y contorno",
+          "description": "Examinar la mejilla con distintas luces y comentar cómo se siente tras la limpieza."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Prever pequeñas marcas de entrada",
+          "description": "Al principio, los bultitos o el enrojecimiento temporal pueden dar un aspecto irregular."
+        },
+        {
+          "phase": "Al remitir la hinchazón",
+          "title": "Comprobar molestias y color",
+          "description": "Los hematomas pueden durar más que las marcas superficiales. Comunique pronto cualquier empeoramiento."
+        },
+        {
+          "phase": "Seguimiento",
+          "title": "Revisar la sequedad cotidiana",
+          "description": "Compare cómo se asientan la hidratante y el maquillaje en las mismas zonas antes de decidir otra visita."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar la barrera cutánea",
+          "description": "Comentar la limpieza, los irritantes tópicos y el patrón de sequedad."
+        },
+        {
+          "title": "Confirmar la elección de AH",
+          "description": "Comparar ID con Hilowave original y revisar los riesgos de inyección y el consentimiento."
+        },
+        {
+          "title": "Planificar la distribución superficial",
+          "description": "Delimitar zonas aptas, preparar la piel y ajustar el inyector para depósitos pequeños."
+        },
+        {
+          "title": "Comprobar la respuesta inmediata",
+          "description": "Examinar los puntos de entrada, el color cutáneo y las molestias antes del alta."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon elige ID para hidratar la dermis superior cuando el contorno de la mejilla no requiere volumen.",
+      "postCare": [
+        {
+          "title": "No manipule los depósitos",
+          "guidance": "Evite presionar o masajear los puntos elevados salvo indicación de la dermatóloga."
+        },
+        {
+          "title": "Use productos suaves",
+          "guidance": "Siga el plan de limpieza y fotoprotección. Consulte cuándo retomar el maquillaje y la exfoliación."
+        },
+        {
+          "title": "Vigile reacciones tardías",
+          "guidance": "Contacte con BOMÉ si aumentan el enrojecimiento, la hinchazón o la sensibilidad o persisten bultos."
+        },
+        {
+          "title": "Actúe ante cambios de color o visión",
+          "guidance": "Acuda a urgencias ante dolor inusual, manchas blancas o violáceas, síntomas visuales repentinos o debilidad nueva."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Las inyecciones de AH pueden causar enrojecimiento, marcas elevadas, hinchazón y hematomas transitorios. Puede haber infección y nódulos inflamatorios tardíos. El compromiso vascular exige valoración inmediata.",
+        "limitationsNote": "Las comparaciones de la Dra. Kwon entre formulaciones no predicen una mejora proporcional de la hidratación ni un tiempo fijo de recuperación. Los estudios generales sobre AH no establecen cuánto dura Hilowave ID.",
+        "sources": [
+          {
+            "label": "Información sobre Hilowave ID e Hilowave",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Comparación de peso molecular y contenido de AH, técnica y selección clínica de la Dra. Kwon."
+          },
+          {
+            "label": "Ácido hialurónico inyectable y calidad de la piel facial, PMID 37038447",
+            "publisher": "PubMed",
+            "context": "Revisión sistemática de varias formulaciones de AH sin estimación específica para ID."
+          },
+          {
+            "label": "Rellenos dérmicos (rellenos de tejidos blandos)",
+            "publisher": "FDA de EE. UU.",
+            "context": "Señales generales de alarma vascular tras inyectar rellenos faciales. La referencia no acredita la aprobación de Hilowave ID."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Hilowave ID dará volumen a mis mejillas?",
+          "answer": "Se busca hidratación intradérmica difusa. La hinchazón inicial puede cambiar temporalmente el contorno. Si le preocupa un hundimiento, pregunte si conviene Hilowave original o una valoración aparte del contorno."
+        },
+        {
+          "question": "¿Cómo pueden ser más pequeñas las moléculas de AH si el contenido es mayor?",
+          "answer": "El tamaño de las cadenas y la cantidad de AH en una jeringa son medidas distintas. La Dra. Kwon compara el peso molecular con Hilowave original y el contenido de AH con inyecciones hidratantes convencionales. Ninguna cifra indica cuánta agua retendrá su piel."
+        },
+        {
+          "question": "¿Puedo reservar Hilowave ID el día antes de hacerme fotos?",
+          "answer": "Deje margen para el enrojecimiento, los bultitos y los hematomas. Aunque se priorice una recuperación breve, no se puede garantizar una piel sin marcas a la mañana siguiente. Indique la fecha antes de decidir."
+        },
+        {
+          "question": "¿Me conviene Hilowave ID si me escuece la hidratante?",
+          "answer": "El escozor con la hidratante habitual puede indicar una barrera irritada. Traiga sus productos a consulta. Tratar una erupción o ajustar la exfoliación podría resolver la sequedad sin inyecciones."
+        },
+        {
+          "question": "¿Hilowave ID sigue el mismo calendario que Hilowave original?",
+          "answer": "BOMÉ revisa ID según el confort, la textura y la recuperación cutánea. El intervalo de tres a cuatro meses que comenta la Dra. Kwon para Hilowave original refleja su experiencia con esa formulación y no se extrapola directamente a ID."
+        }
+      ]
+    },
+    {
+      "slug": "re2o",
+      "name": "Elravie Re2O",
+      "shortTagline": "Matriz dérmica de donante para la textura cutánea",
+      "headlineSummary": "La Clínica Dermatológica BOMÉ estudia si la pérdida de sostén dérmico contribuye a los poros visibles o las líneas finas antes de plantear Re2O, una matriz de piel humana donada.",
+      "editorialHeadline": "Elravie Re2O para piel fina de las mejillas y pliegues finos en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Qué es Elravie Re2O y aporta volumen facial?",
+        "answer": "Elravie Re2O es una matriz dérmica acelular humana (hADM) preparada con piel donada. BOMÉ la valora para la calidad y densidad dérmicas cuando preocupan la piel fina de las mejillas, las líneas finas o los poros dilatados. La Dra. Kwon suele utilizar cánula para áreas amplias. Reponer el volumen perdido requiere una valoración aparte.",
+        "quickFacts": [
+          {
+            "label": "Origen",
+            "value": "Dermis humana de donante descelularizada"
+          },
+          {
+            "label": "Procesamiento",
+            "value": "AlloClean®"
+          },
+          {
+            "label": "Matriz",
+            "value": "Colágeno de tipos I y III, elastina, GAG y proteoglucanos"
+          },
+          {
+            "label": "Consentimiento",
+            "value": "Comentar el origen del tejido y posibles reacciones inmunitarias"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras delimitar áreas difusas y focales",
+      "downtime": "Los hematomas, la hinchazón o los depósitos elevados varían según la aplicación",
+      "anesthesia": "Medidas locales de alivio según la técnica de administración",
+      "recommendedCycle": "Revisar textura y recuperación antes de otra aplicación",
+      "overview": [
+        "La mejilla puede conservar su forma mientras aparecen pliegues finos y poros más visibles. La Dra. Kwon examina la piel en movimiento y reposo para valorar si influye el escaso grosor dérmico. El exceso de grasa, el acné activo y las cicatrices profundas requieren evaluación propia.",
+        "Re2O aporta material de la matriz extracelular, la red que rodea las células cutáneas. El procesamiento elimina las células del donante y deja un preparado de origen tisular. Quienes prefieran evitar material humano donado pueden consultar alternativas antes de programar la inyección.",
+        "La forma de la zona influye en la técnica. Una mejilla amplia puede admitir cánula con menos puntos de entrada. Un pequeño grupo de cicatrices o poros dilatados puede requerir inyección manual localizada, con otro patrón de marcas visibles posteriores."
+      ],
+      "targetIndications": [
+        {
+          "title": "Piel fina del tercio medio facial",
+          "description": "Evaluar el sostén superficial por separado del volumen profundo de la mejilla."
+        },
+        {
+          "title": "Líneas finas en las mejillas",
+          "description": "Comparar los pliegues al sonreír y en reposo."
+        },
+        {
+          "title": "Poros prominentes",
+          "description": "Buscar flacidez, exceso de grasa o inflamación alrededor."
+        },
+        {
+          "title": "Depresiones focales",
+          "description": "Determinar si una cicatriz necesita su propio plan."
+        }
+      ],
+      "mechanismTitle": "Matriz dérmica descelularizada",
+      "mechanismSubtitle": "Proteínas extracelulares y componentes que retienen agua",
+      "mechanismDescription": "El proceso AlloClean® elimina las células de la dermis donada. La hADM resultante contiene colágeno de tipos I y III, elastina, glucosaminoglucanos (GAG) y proteoglucanos. Estos componentes contribuyen a la estructura y el equilibrio hídrico cutáneo. El efecto visible de la matriz hidratada sobre la textura varía según la zona y el paciente.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Preparación de la matriz",
+          "targetLayer": "Plano de sostén dérmico previsto",
+          "spec": "hADM hidratada",
+          "purpose": "Preparar la matriz para la distribución elegida."
+        },
+        {
+          "label": "Cánula",
+          "targetLayer": "Región amplia de la mejilla",
+          "spec": "Menos puntos de entrada",
+          "purpose": "Distribuir el material procurando limitar depósitos elevados y hematomas."
+        },
+        {
+          "label": "Inyección manual",
+          "targetLayer": "Puntos focales seleccionados",
+          "spec": "Aplicación individual",
+          "purpose": "Tratar una cicatriz aislada o un grupo de poros visibles cuando proceda."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Objetivo específico de textura",
+          "description": "Es posible evaluar pliegues finos sin fijar una meta de proyección de las mejillas."
+        },
+        {
+          "title": "Distribución amplia",
+          "description": "Una cánula permite cubrir más superficie de la mejilla desde pocos accesos."
+        },
+        {
+          "title": "Alternativas focales",
+          "description": "Un plan local independiente puede preservar la piel sana alrededor de una cicatriz pequeña."
+        }
+      ],
+      "comparison": {
+        "title": "¿Cómo se compara Re2O con Re2O Fine y Juvelook?",
+        "subtitle": "El origen del material y el grosor de la zona orientan la consulta.",
+        "headers": [
+          "Característica",
+          "Re2O",
+          "Re2O Fine",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Matriz dérmica humana",
+            "Matriz dérmica humana micronizada",
+            "PDLLA poroso en AH"
+          ],
+          [
+            "Objetivo habitual",
+            "Textura difusa de las mejillas",
+            "Piel periocular fina",
+            "Cicatrices atróficas y textura"
+          ],
+          [
+            "Prioridad al planificar",
+            "Aplicación amplia o focal",
+            "Anatomía ocular e hinchazón",
+            "Tipo de cicatriz y tiempo de remodelación"
+          ],
+          [
+            "Consideración específica",
+            "Respuesta al tejido donado",
+            "Respuesta al tejido donado y edema visible",
+            "Nódulos tardíos"
+          ]
+        ],
+        "bottomLine": "Re2O y Fine proceden de donantes. Juvelook ofrece otro material y una respuesta gradual del colágeno para determinados problemas de textura."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Piel fina de las mejillas",
+            "detail": "Los pliegues finos persisten incluso con la mejilla relajada."
+          },
+          {
+            "title": "Cambios alrededor de los poros",
+            "detail": "La exploración sugiere que el menor sostén influye en su aspecto."
+          },
+          {
+            "title": "Cambio extenso de textura",
+            "detail": "Prefiere menos puntos de entrada donde lo permita la anatomía."
+          },
+          {
+            "title": "Elección informada del tejido",
+            "detail": "Conoce el origen donado y acepta la incertidumbre restante."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Reacción previa a tejidos",
+            "detail": "Comente reacciones a injertos, trastornos inmunitarios y medicamentos relevantes."
+          },
+          {
+            "title": "Acné activo o infección",
+            "detail": "Tratar las zonas inflamadas antes de considerar la matriz."
+          },
+          {
+            "title": "Bultos persistentes",
+            "detail": "Solicite primero una valoración del material palpable de inyecciones anteriores."
+          },
+          {
+            "title": "Preferencia por evitar tejido donado",
+            "detail": "Pregunte por alternativas sintéticas o con dispositivos para el mismo problema."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consulta",
+          "title": "Definir un área de comparación",
+          "description": "Elegir una zona de líneas finas o poros visibles para seguirla con iluminación uniforme."
+        },
+        {
+          "phase": "Día de aplicación",
+          "title": "Prever volumen temporal",
+          "description": "El material hidratado y la hinchazón pueden modificar la superficie de inmediato."
+        },
+        {
+          "phase": "Recuperación inicial",
+          "title": "Revisar los puntos de entrada",
+          "description": "Los hematomas y relieves varían según la vía. Contacte con la clínica si empeoran."
+        },
+        {
+          "phase": "Tras estabilizarse",
+          "title": "Comparar la textura",
+          "description": "Revisar la misma zona cuando la hinchazón residual ya no oculte detalles finos."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Evaluar el sostén dérmico",
+          "description": "Distinguir pliegues superficiales de pérdida de grasa o cicatrices adheridas."
+        },
+        {
+          "title": "Comentar el tejido donado",
+          "description": "Revisar procesamiento, controles, riesgos inmunitarios y alternativas antes del consentimiento."
+        },
+        {
+          "title": "Elegir la vía por región",
+          "description": "Sopesar la precisión focal, el número de punciones y los signos visibles de recuperación previstos."
+        },
+        {
+          "title": "Revisar el campo tratado",
+          "description": "Comprobar color cutáneo, entradas y depósitos elevados antes del alta."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon prefiere la cánula para sostén dérmico amplio y pasadas focales para cicatrices.",
+      "postCare": [
+        {
+          "title": "No manipule los depósitos",
+          "guidance": "Evite apretar o masajear zonas elevadas sin indicación."
+        },
+        {
+          "title": "Proteja los puntos de entrada",
+          "guidance": "Limpie suavemente, suspenda productos irritantes y siga las indicaciones de fotoprotección mientras sana la piel."
+        },
+        {
+          "title": "Vigile las reacciones tardías",
+          "guidance": "Comunique pronto cualquier endurecimiento persistente, mayor enrojecimiento, calor, hinchazón o fiebre."
+        },
+        {
+          "title": "Busque atención urgente",
+          "guidance": "Acuda a urgencias ante dolor intenso, blanqueamiento cutáneo, cambios visuales o dificultad respiratoria."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Puede haber hematomas, hinchazón, depósitos elevados, infección y reacciones inflamatorias o inmunitarias. La descelularización no elimina todos los riesgos del tejido donado. Pregunte por los controles de los donantes y el riesgo residual de transmisión.",
+        "limitationsNote": "Un pequeño estudio de cara dividida con hADM particulada examinó la aspereza de las mejillas. Sus hallazgos no predicen resultados individuales, demuestran reposición duradera de volumen ni determinan la técnica preferible.",
+        "sources": [
+          {
+            "label": "Cómo elige BOMÉ la técnica de aplicación de Re2O",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Preferencia por la cánula y motivos para valorar la inyección manual focal."
+          },
+          {
+            "label": "Re2O y Gouri para distintas necesidades faciales",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Densidad dérmica, origen humano del tejido y consideraciones inmunitarias."
+          },
+          {
+            "label": "Estudio de cara dividida con hADM particulada, PMID 41828422",
+            "publisher": "PubMed",
+            "context": "Comparación con AH en 20 adultos con aspereza en las mejillas."
+          },
+          {
+            "label": "Preguntas y respuestas sobre tejidos y productos tisulares",
+            "publisher": "FDA de EE. UU.",
+            "context": "Principios generales de selección de donantes y riesgo infeccioso, independientes de la situación regulatoria del producto en Corea."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Re2O contiene células vivas del donante?",
+          "answer": "Re2O utiliza matriz dérmica acelular procesada. Incluso tras retirar las células, procede de tejido humano donado. Si el origen influye en su decisión, coméntelo antes de elegir la técnica."
+        },
+        {
+          "question": "¿Re2O rellenará un tercio medio facial hundido?",
+          "answer": "El objetivo principal es la calidad dérmica. Un hundimiento por pérdida de volumen profundo requiere valorar el contorno. La hinchazón inicial tras Re2O puede disimular temporalmente una depresión."
+        },
+        {
+          "question": "¿Por qué podría elegir la Dra. Kwon la inyección manual en vez de cánula?",
+          "answer": "Un grupo pequeño de poros o una cicatriz aislada puede requerir aplicación individual. Para cubrir una mejilla amplia suele preferir cánula para limitar entradas, bultitos visibles y hematomas."
+        },
+        {
+          "question": "¿Puede Re2O cerrar los poros permanentemente?",
+          "answer": "Los poros son aberturas normales de la piel. Su visibilidad varía con el sebo, las cicatrices, la luz y el sostén circundante. El objetivo realista es un posible cambio de aspecto en condiciones comparables."
+        },
+        {
+          "question": "¿Un punto duro tras Re2O indica una reacción inmunitaria?",
+          "answer": "Un depósito elevado, la hinchazón local, una infección y la inflamación pueden sentirse de manera similar. Contacte con la clínica si persiste, crece o duele. Una fotografía por sí sola no permite establecer la causa."
+        }
+      ]
+    },
+    {
+      "slug": "re2o-fine",
+      "name": "Elravie Re2O Fine",
+      "shortTagline": "Matriz dérmica micronizada para piel periocular fina",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, la consulta sobre ojeras comienza por identificar cuánto contribuyen el contorno, la piel fina, el pigmento o los vasos visibles al oscurecimiento.",
+      "editorialHeadline": "Re2O Fine para líneas perioculares y sombras bajo los ojos en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Elravie Re2O Fine trata todos los tipos de ojeras?",
+        "answer": "No. Re2O Fine es una matriz dérmica acelular humana micronizada con partículas de unos 50 μm. La Dra. Kwon la considera para líneas finas y piel periocular delgada que pueden contribuir a una sombra estructural. La pigmentación marrón, los vasos visibles y la pérdida profunda de volumen requieren valoraciones independientes.",
+        "quickFacts": [
+          {
+            "label": "Material",
+            "value": "Matriz dérmica acelular humana (hADM) de donante"
+          },
+          {
+            "label": "Tamaño de partícula",
+            "value": "Aproximadamente 50 μm"
+          },
+          {
+            "label": "Zona",
+            "value": "Áreas seleccionadas de piel fina alrededor de los ojos"
+          },
+          {
+            "label": "Evidencia",
+            "value": "Observaciones clínicas iniciales sobre líneas finas"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras mapear la región periocular",
+      "downtime": "Puede haber hinchazón o hematomas temporales visibles alrededor de los ojos",
+      "anesthesia": "Medidas locales de alivio elegidas tras la exploración periocular",
+      "recommendedCycle": "Reevaluar líneas perioculares e hinchazón antes de otra sesión",
+      "overview": [
+        "Si la ojera se atenúa con luz frontal y reaparece con luz cenital, puede deberse a la sombra de un cambio de contorno. Es una pista útil. Pueden coexistir pigmento, vasos visibles y hundimiento.",
+        "La dermatóloga revisa la transición entre párpado y mejilla, las líneas finas en reposo y los cambios al sonreír. La hinchazón matutina, los rellenos previos y la cirugía palpebral pueden modificar el aspecto de esta pequeña zona y aconsejar aplazar el tratamiento.",
+        "Re2O Fine es la preparación de matriz donada más fina de la familia Re2O. La Dra. Kwon ha descrito observaciones iniciales alentadoras en piel periocular delgada. Aunque cambie la textura, pueden seguir visibles un surco lagrimal profundo o un tono azulado vascular."
+      ],
+      "targetIndications": [
+        {
+          "title": "Líneas finas en reposo",
+          "description": "Distinguir pliegues delicados de los que solo aparecen al sonreír."
+        },
+        {
+          "title": "Piel fina del párpado inferior",
+          "description": "Examinar la translucidez y el tejido subyacente."
+        },
+        {
+          "title": "Sombras estructurales",
+          "description": "Valorar cómo influye el contorno entre párpado y mejilla en luces y sombras."
+        },
+        {
+          "title": "Ojeras mixtas",
+          "description": "Estimar qué rasgos persistirían tras modificar la textura."
+        }
+      ],
+      "mechanismTitle": "Qué significa un tamaño de partícula de 50 μm",
+      "mechanismSubtitle": "Tamaño de partícula y anatomía del párpado inferior",
+      "mechanismDescription": "La micronización divide la matriz procesada de donante en partículas finas. Re2O Fine utiliza partículas de unos 50 micrómetros para tejidos delicados. La medida describe el material. La profundidad depende de la anatomía individual y un menor tamaño por sí solo no garantiza seguridad ni predice cambios de color bajo los ojos.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Preparación fina",
+          "targetLayer": "Tejido periocular seleccionado",
+          "spec": "hADM de unos 50 μm",
+          "purpose": "Valorar material más fino para piel delgada."
+        },
+        {
+          "label": "Evaluación de líneas",
+          "targetLayer": "Superficie del párpado inferior",
+          "spec": "Vistas en reposo y sonriendo",
+          "purpose": "Identificar pliegues finos persistentes en reposo."
+        },
+        {
+          "label": "Evaluación del contorno",
+          "targetLayer": "Unión entre párpado y mejilla",
+          "spec": "Luz frontal y oblicua",
+          "purpose": "Distinguir sombras proyectadas de cambios persistentes de color."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Una matriz más fina",
+          "description": "La especialista puede valorar la delicada región ocular por separado de la piel más gruesa de la mejilla."
+        },
+        {
+          "title": "Planificación según la causa",
+          "description": "Los problemas pigmentarios o vasculares pueden derivarse a una evaluación específica."
+        },
+        {
+          "title": "Campo de tratamiento limitado",
+          "description": "Tratar un pliegue fino no exige incluir todo el párpado inferior."
+        }
+      ],
+      "comparison": {
+        "title": "¿Re2O Fine, Re2O original o Hilowave?",
+        "subtitle": "El párpado inferior y la mejilla subyacente pueden contribuir de forma distinta a una misma sombra.",
+        "headers": [
+          "Pregunta",
+          "Re2O Fine",
+          "Re2O",
+          "Hilowave"
+        ],
+        "rows": [
+          [
+            "¿Qué se aplica?",
+            "hADM micronizada",
+            "hADM hidratada",
+            "Gel suave de AH"
+          ],
+          [
+            "¿Dónde se considera?",
+            "Piel periocular fina",
+            "Zonas más amplias de la mejilla",
+            "Depresiones superficiales en la zona media de la mejilla"
+          ],
+          [
+            "¿Qué se evalúa?",
+            "Líneas finas perioculares",
+            "Calidad dérmica y poros",
+            "Sostén suave del contorno"
+          ],
+          [
+            "¿Qué podría limitar su uso?",
+            "Hinchazón palpebral",
+            "Dudas sobre el tejido donado",
+            "Volumen o edema preexistente"
+          ]
+        ],
+        "bottomLine": "Una depresión en la parte alta de la mejilla y un pliegue fino del párpado pueden requerir abordajes distintos. Ninguno de estos materiales actúa directamente sobre el pigmento o los vasos visibles."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Pliegues delicados",
+            "detail": "Las líneas finas permanecen visibles con la musculatura ocular relajada."
+          },
+          {
+            "title": "Piel fina con sombras",
+            "detail": "La exploración sugiere que la calidad cutánea contribuye al problema."
+          },
+          {
+            "title": "Expectativas realistas sobre el color",
+            "detail": "Comprende que puede persistir cierto tono marrón o azulado."
+          },
+          {
+            "title": "Margen para signos visibles de recuperación",
+            "detail": "Su agenda admite hinchazón periocular y una visita de revisión."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Edema palpebral recurrente",
+            "detail": "Investigar bolsas fluctuantes o hinchazón prolongada tras procedimientos anteriores."
+          },
+          {
+            "title": "Síntomas oculares o cutáneos activos",
+            "detail": "El enrojecimiento reciente, el dolor, la secreción o una erupción palpebral requieren valoración previa."
+          },
+          {
+            "title": "Cirugía o rellenos previos",
+            "detail": "Revisar alteraciones anatómicas, material residual y complicaciones anteriores."
+          },
+          {
+            "title": "Dudas sobre el material donado",
+            "detail": "Comente reacciones inmunitarias previas o su preferencia por evitar tejido humano."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes del tratamiento",
+          "title": "Distinguir color y contorno",
+          "description": "Comparar ambos ojos con luz similar y anotar la asimetría inicial."
+        },
+        {
+          "phase": "El mismo día",
+          "title": "Comprobar visión y molestias",
+          "description": "Comunique inmediatamente cualquier cambio visual, aunque sea breve."
+        },
+        {
+          "phase": "Recuperación inicial",
+          "title": "Prever hinchazón visible",
+          "description": "Los hematomas y el líquido pueden acentuar temporalmente las ojeras."
+        },
+        {
+          "phase": "Tras la estabilización",
+          "title": "Revisar líneas y color por separado",
+          "description": "Repetir las vistas originales antes de valorar la oscuridad residual."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Recoger antecedentes perioculares",
+          "description": "Revisar hinchazón, irritación, cirugía e inyecciones anteriores."
+        },
+        {
+          "title": "Examinar el párpado inferior",
+          "description": "Valorar líneas en reposo, vasos, pigmento y profundidad del surco."
+        },
+        {
+          "title": "Decidir si proceder",
+          "description": "Explicar el origen donado, los riesgos perioculares y las limitaciones de las observaciones iniciales."
+        },
+        {
+          "title": "Confirmar el plan de seguridad",
+          "description": "Si se trata, revisar la zona y explicar dónde acudir en caso de urgencia."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon distingue los pliegues finos del párpado inferior del pigmento marrón y los surcos lagrimales profundos.",
+      "postCare": [
+        {
+          "title": "Evite frotarse los párpados",
+          "guidance": "Trate la zona con suavidad y deje que la especialista revise cualquier material palpable."
+        },
+        {
+          "title": "Consulte antes de usar productos oculares",
+          "guidance": "Pregunte cuándo retomar con seguridad el maquillaje, las cremas perioculares con activos y el protector solar."
+        },
+        {
+          "title": "Vigile la hinchazón",
+          "guidance": "Contacte pronto con la clínica si la hinchazón aumenta, se vuelve unilateral o aparece calor y dolor al tacto."
+        },
+        {
+          "title": "Considere los síntomas visuales una urgencia",
+          "guidance": "Acuda de inmediato a urgencias ante cualquier cambio visual, dolor ocular intenso o piel pálida o moteada."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Son posibles los hematomas visibles, la hinchazón prolongada, las irregularidades, la infección y las reacciones inmunitarias al material donado. Las inyecciones cerca del ojo conllevan un riesgo infrecuente de lesión vascular y pérdida de visión.",
+        "limitationsNote": "La experiencia inicial de BOMÉ con Re2O Fine no demuestra una corrección duradera de las ojeras. Los estudios de textura de mejillas o causas de alteraciones del color no demuestran eficacia periocular.",
+        "sources": [
+          {
+            "label": "Por qué BOMÉ incorporó Re2O y Re2O Fine",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Experiencia inicial de la Dra. Kwon con piel periocular delgada y líneas finas."
+          },
+          {
+            "label": "Revisión de alteraciones del color periocular, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Causas pigmentarias, vasculares, estructurales y mixtas de las ojeras."
+          },
+          {
+            "label": "Rellenos dérmicos (rellenos de tejidos blandos)",
+            "publisher": "FDA de EE. UU.",
+            "context": "Señales generales de alarma vascular tras inyecciones faciales. No se infiere una frecuencia específica del producto."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Cómo saber si mis ojeras son estructurales?",
+          "answer": "Las sombras estructurales suelen cambiar con la dirección de la luz. El pigmento y los vasos visibles suelen apreciarse en varias posiciones. La dermatóloga examina juntos el contorno y el color porque las causas mixtas son frecuentes."
+        },
+        {
+          "question": "¿Es Re2O Fine un relleno del surco lagrimal?",
+          "answer": "BOMÉ considera Fine para piel delicada y líneas finas. Un surco pronunciado puede deberse a la anatomía profunda o al sostén de la mejilla. La consulta debe aclarar si un cambio de textura abordaría lo que observa."
+        },
+        {
+          "question": "¿Una partícula de 50 μm significa una inyección a 50 μm de profundidad?",
+          "answer": "No. La cifra indica el tamaño aproximado de las partículas de matriz. No fija la profundidad ni determina si el tejido bajo sus ojos es adecuado."
+        },
+        {
+          "question": "¿Puedo recibir Re2O Fine si amanezco con los ojos hinchados?",
+          "answer": "Traiga fotos de la mañana y de más tarde. La hinchazón fluctuante puede alterar la profundidad aparente del surco. Su dermatóloga podría recomendar estudiarla antes de inyectar."
+        },
+        {
+          "question": "¿Una fotografía 3D identificará la causa de mis ojeras?",
+          "answer": "Vectra H2 puede registrar el contorno externo para compararlo. No determina qué pigmento o vasos explican un cambio de color. Esa distinción requiere exploración clínica."
+        }
+      ]
+    },
+    {
+      "slug": "laetigen-eye",
+      "name": "Laetigen Eye",
+      "shortTagline": "Atelocolágeno tipo I (1 cc) para piel periocular fina",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ se distinguen los pliegues finos del párpado inferior del pigmento y los surcos lagrimales profundos. Laetigen Eye aporta 1.0 mL de atelocolágeno tipo I purificado directamente en zonas seleccionadas de piel delicada.",
+      "editorialHeadline": "Laetigen Eye, tratamiento de colágeno para líneas finas bajo los ojos en Gangnam, Seúl",
+      "directAnswer": {
+        "question": "¿Qué es Laetigen Eye y cuánto cuesta?",
+        "answer": "Laetigen Eye (1.0 mL / 1 cc) es un revitalizante inyectable de atelocolágeno tipo I fabricado por Dmed para la piel fina periocular, autorizado por el MFDS coreano como dispositivo de clase 4. A diferencia de los bioestimuladores que dependen exclusivamente de la neocolagénesis tardía, aporta directamente a la dermis colágeno purificado de triple hélice. En BOMÉ la tarifa internacional estándar es de KRW 250,000 por 1 cc (IVA del 10% incluido).",
+        "quickFacts": [
+          {
+            "label": "Material activo",
+            "value": "Atelocolágeno tipo I purificado de origen porcino"
+          },
+          {
+            "label": "Volumen",
+            "value": "Jeringa periocular específica de 1.0 mL (1 cc)"
+          },
+          {
+            "label": "Tarifa publicada",
+            "value": "KRW 250,000 por 1 cc (IVA del 10% incluido)"
+          },
+          {
+            "label": "Situación regulatoria",
+            "value": "Dispositivo médico de clase 4 del MFDS coreano"
+          }
+        ]
+      },
+      "sessionTime": "15–30 min tras valoración regional",
+      "downtime": "Puede haber enrojecimiento temporal, marcas finas de aguja o hematomas leves",
+      "anesthesia": "Crema anestésica tópica elegida para la región periocular",
+      "recommendedCycle": "Suele revisarse a intervalos de 4 semanas antes de repetir",
+      "overview": [
+        "Las líneas finas bajo el párpado inferior se comportan de forma distinta a la pérdida de volumen de las mejillas o la pigmentación marrón. Estirar suavemente la piel y comparar la luz frontal y oblicua ayuda a la Dra. Kwon a distinguir los pliegues dérmicos finos de las sombras del surco lagrimal o los vasos visibles.",
+        "Laetigen Eye contiene atelocolágeno porcino tipo I purificado al que se eliminan las regiones telopeptídicas inmunógenas durante el procesamiento. Su jeringa de 1.0 mL se adapta a zonas estrechas y delicadas como el párpado inferior o los pliegues periorales finos, a diferencia de la jeringa estándar Laetigen de 2.0 mL.",
+        "La reposición de colágeno se dirige a la calidad dérmica y no actúa sobre la melanina ni los compartimentos grasos, por lo que no elimina ojeras pigmentadas ni bolsas prominentes por herniación. La exploración confirma si el aporte dérmico por sí solo responde a su objetivo."
+      ],
+      "targetIndications": [
+        {
+          "title": "Pliegues finos bajo los ojos",
+          "description": "Buscar líneas superficiales en reposo donde suele acumularse el maquillaje."
+        },
+        {
+          "title": "Dermis fina del párpado inferior",
+          "description": "Evaluar la translucidez y la textura por separado de las depresiones profundas."
+        },
+        {
+          "title": "Líneas finas periorales",
+          "description": "Valorar un volumen pequeño de 1 cc en piel delicada con pliegues incipientes."
+        },
+        {
+          "title": "Opción de colágeno directo",
+          "description": "Comparar el aporte inmediato de colágeno tipo I con los bioestimuladores de acción tardía."
+        }
+      ],
+      "mechanismTitle": "Colágeno tipo I directo",
+      "mechanismSubtitle": "Diferencias entre el colágeno directo y la estimulación con partículas",
+      "mechanismDescription": "La dermis se compone en gran parte de colágeno tipo I organizado en una red de triple hélice. Dmed purifica el colágeno porcino y elimina los telopéptidos terminales para reducir la inmunogenicidad conservando la triple hélice a pH casi neutro (alrededor de 7.2). En pequeñas cantidades en la dermis superior, complementa directamente la matriz existente sin esperar meses a una respuesta inflamatoria inducida por partículas.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Jeringa Laetigen Eye",
+          "targetLayer": "Dermis superficial a media",
+          "spec": "Precargada con 1.0 mL (1 cc)",
+          "purpose": "Aplicación de poco volumen ajustada a la piel fina periocular."
+        },
+        {
+          "label": "Eliminación de telopéptidos",
+          "targetLayer": "Purificación del biomaterial",
+          "spec": "Atelocolágeno (tipo I)",
+          "purpose": "Reducir la reactividad inmunitaria frente al colágeno nativo sin procesar."
+        },
+        {
+          "label": "Formulación de pH neutro",
+          "targetLayer": "Interfaz de inyección",
+          "spec": "Solución tampón fisiológica de pH aproximado de 7.2",
+          "purpose": "Favorecer una aplicación confortable en el delicado tejido periocular."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Volumen periocular específico de 1 cc",
+          "description": "Adaptado a zonas estrechas del párpado inferior y alrededor de la boca sin abrir una jeringa facial mayor."
+        },
+        {
+          "title": "Aporte directo de colágeno",
+          "description": "Aporta colágeno tipo I purificado directamente sin depender de la degradación gradual de polímeros."
+        },
+        {
+          "title": "Consistencia flexible",
+          "description": "Formulado para tejidos finos donde los rellenos reticulados más densos podrían producir bultos visibles o cambios de color."
+        }
+      ],
+      "comparison": {
+        "title": "¿Laetigen Eye, Re2O Fine o Juvelook?",
+        "subtitle": "El origen, el mecanismo y el comportamiento periocular varían entre los revitalizantes dérmicos.",
+        "headers": [
+          "Pregunta",
+          "Laetigen Eye",
+          "Elravie Re2O Fine",
+          "Juvelook"
+        ],
+        "rows": [
+          [
+            "Material",
+            "Atelocolágeno tipo I (porcino)",
+            "Matriz dérmica acelular humana micronizada (unos 50 μm)",
+            "PDLLA poroso con vehículo de AH"
+          ],
+          [
+            "Mecanismo",
+            "Reposición directa de colágeno",
+            "Soporte de matriz dérmica donada",
+            "Estimulación gradual del colágeno"
+          ],
+          [
+            "Volumen habitual",
+            "Jeringa periocular de 1.0 mL (1 cc)",
+            "Pequeña porción periocular",
+            "Área de textura dérmica delimitada"
+          ],
+          [
+            "Aspecto clave de la consulta",
+            "Origen porcino y comprobación de alergias",
+            "Preferencias sobre el origen humano donado",
+            "Riesgo de nódulos tardíos"
+          ]
+        ],
+        "bottomLine": "Quienes priorizan el colágeno directo sin partículas de polímeros suelen comparar Laetigen Eye con Re2O Fine de donante. Un surco lagrimal profundo o una bolsa prominente pueden requerir otro plan clínico."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Líneas superficiales del párpado inferior",
+            "detail": "Los pliegues finos persisten incluso con el rostro relajado."
+          },
+          {
+            "title": "Piel fina y frágil",
+            "detail": "Prefiere un aporte dérmico suave a un relleno que dé volumen."
+          },
+          {
+            "title": "Preferencia por evaluar la tolerancia por etapas",
+            "detail": "Desea valorar la respuesta tras una sesión de 1 cc antes de planificar más."
+          },
+          {
+            "title": "Margen en la agenda",
+            "detail": "Puede esperar unos días a que remitan la hinchazón leve o las pequeñas marcas de aguja."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Alergia o preferencias sobre productos porcinos",
+            "detail": "Antes del tratamiento, comunique alergias conocidas a derivados porcinos u objeciones religiosas o personales."
+          },
+          {
+            "title": "Inflamación ocular o palpebral activa",
+            "detail": "Aplazar las inyecciones ante conjuntivitis, orzuelos, brotes de eccema o infección cutánea."
+          },
+          {
+            "title": "Hinchazón matutina persistente",
+            "detail": "Evaluar el edema palpebral fluctuante o la grasa orbitaria prominente antes de añadir producto."
+          },
+          {
+            "title": "Complicaciones o rellenos previos",
+            "detail": "Revisar en consulta rellenos anteriores del surco lagrimal, cirugía o bultitos persistentes."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Consulta",
+          "title": "Mapear textura y contorno",
+          "description": "Comparar el párpado inferior en reposo y al sonreír con luz uniforme."
+        },
+        {
+          "phase": "Día del tratamiento",
+          "title": "Aplicación dosificada de 1 cc",
+          "description": "La anestesia tópica precede a los pequeños depósitos superficiales en las zonas elegidas."
+        },
+        {
+          "phase": "Primeros 2 a 5 días",
+          "title": "Esperar a que remitan las marcas",
+          "description": "El enrojecimiento leve, la hinchazón puntiforme o los pequeños hematomas pueden acentuar brevemente los pliegues bajo los ojos."
+        },
+        {
+          "phase": "Alrededor de 4 semanas",
+          "title": "Revisar la densidad dérmica",
+          "description": "Evaluar líneas en reposo y elasticidad antes de decidir si conviene otra sesión."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Revisar el origen y las alergias",
+          "description": "Confirmar la aceptación del colágeno porcino tipo I y revisar reacciones previas y antecedentes oculares."
+        },
+        {
+          "title": "Distinguir la causa del oscurecimiento",
+          "description": "Evaluar líneas finas, pigmentación, vasos visibles y contorno entre párpado y mejilla."
+        },
+        {
+          "title": "Administrar 1 cc con prudencia",
+          "description": "Distribuir pequeñas cantidades uniformes vigilando la respuesta tisular y la simetría."
+        },
+        {
+          "title": "Confirmar cuidados y señales de alarma",
+          "description": "Repasar la limpieza suave y los síntomas visuales que requieren urgencias."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon revisa el grosor cutáneo, el edema y las alergias a derivados porcinos antes de aplicar 1 cc.",
+      "postCare": [
+        {
+          "title": "Evite presionar el contorno ocular",
+          "guidance": "Tras el tratamiento, no frote, masajee ni presione con fuerza los párpados inferiores."
+        },
+        {
+          "title": "Cuide la piel con suavidad",
+          "guidance": "Use una limpieza suave y confirme cuándo retomar el maquillaje ocular, los retinoides y el protector solar."
+        },
+        {
+          "title": "Evite brevemente el calor intenso",
+          "guidance": "Pregunte cuándo es seguro volver a la sauna, al ejercicio intenso y al consumo de alcohol."
+        },
+        {
+          "title": "Comunique síntomas visuales o que se extiendan",
+          "guidance": "Acuda de inmediato a urgencias ante cambios visuales, dolor ocular intenso o piel pálida o moteada."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "En los puntos de inyección pueden aparecer enrojecimiento, hinchazón, hematomas, picor o pequeños bultos temporales. Son posibles las reacciones alérgicas al colágeno porcino y la infección. Las inyecciones próximas a la órbita conllevan un riesgo infrecuente de lesión vascular y pérdida de visión.",
+        "limitationsNote": "El aporte directo de colágeno puede suavizar gradualmente los pliegues superficiales finos según el grosor cutáneo y el envejecimiento previo. Laetigen Eye no elimina las bolsas por herniación, el pigmento oscuro ni las depresiones óseas profundas.",
+        "sources": [
+          {
+            "label": "Información del producto Laetigen (atelocolágeno tipo I)",
+            "publisher": "Dmed",
+            "context": "Composición, purificación de la triple hélice y clasificación como dispositivo médico de clase 4 del MFDS."
+          },
+          {
+            "label": "Revisión de alteraciones del color periocular, PMID 37169406",
+            "publisher": "Clinics in Plastic Surgery",
+            "context": "Causas pigmentarias, vasculares, estructurales y mixtas de las sombras bajo los ojos."
+          },
+          {
+            "label": "Rellenos dérmicos (rellenos de tejidos blandos)",
+            "publisher": "FDA de EE. UU.",
+            "context": "Señales generales de alarma vascular aplicables a inyecciones perioculares."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Cuánto cuesta Laetigen Eye en BOMÉ para pacientes internacionales?",
+          "answer": "La tarifa internacional publicada de Laetigen Eye es de KRW 250,000 por 1 cc (jeringa de 1.0 mL), con IVA del 10% incluido. El plan definitivo y las sesiones combinadas se confirman por escrito tras la exploración."
+        },
+        {
+          "question": "¿En qué se diferencia Laetigen Eye de Laetigen convencional?",
+          "answer": "Laetigen estándar viene en jeringa de 2.0 mL para zonas faciales extensas. Laetigen Eye se formula y presenta en jeringa de 1.0 mL (1 cc) para zonas finas y delicadas como el párpado inferior y las líneas finas periorales."
+        },
+        {
+          "question": "¿Laetigen Eye es vegano o de origen humano?",
+          "answer": "No. Contiene atelocolágeno tipo I porcino purificado sin telopéptidos para reducir las reacciones inmunitarias. Quienes deseen evitar productos de origen animal deben indicarlo en consulta."
+        },
+        {
+          "question": "¿Laetigen Eye eliminará ojeras o bolsas?",
+          "answer": "No. Actúa sobre la textura de la piel delgada y los pliegues finos. La pigmentación marrón, el tono azulado vascular y la protrusión de grasa orbitaria requieren valoración aparte y no se corrigen solo con colágeno."
+        },
+        {
+          "question": "¿Cuántas sesiones suelen plantearse?",
+          "answer": "Suele revisarse la zona unas 4 semanas después de la primera sesión de 1 cc. A veces se plantean tres visitas para pliegues persistentes, pero repetir depende de la respuesta visible y la tolerancia."
+        }
+      ]
+    },
+    {
+      "slug": "emboless-rejuran",
+      "name": "Emboless Rejuran",
+      "shortTagline": "Microinyección regional de polinucleótidos Rejuran",
+      "headlineSummary": "La Dra. Kwon desarrolló la técnica Emboless Rejuran de BOMÉ para quienes aplazaban nuevas sesiones de PN por dolor o marcas elevadas persistentes.",
+      "editorialHeadline": "Emboless Rejuran y bultitos visibles tras inyecciones en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Cómo busca Emboless Rejuran reducir los bultitos visibles?",
+        "answer": "Emboless Rejuran es la técnica de la Dra. Kwon para distribuir unos 2 mL de polinucleótidos (PN) por el rostro en pequeños depósitos en la dermis superior. Los PN proceden del ADN de salmón. Un microinyector de presión negativa permite ajustar profundidad, presión y velocidad por región. Se busca reducir las molestias y la duración de los relieves. Aun así pueden aparecer bultitos y enrojecimiento temporales.",
+        "quickFacts": [
+          {
+            "label": "Producto",
+            "value": "Polinucleótidos Rejuran (PN)"
+          },
+          {
+            "label": "Protocolo de la clínica",
+            "value": "Aproximadamente 2 mL distribuidos por el rostro"
+          },
+          {
+            "label": "Administración",
+            "value": "Microinyector de presión negativa"
+          },
+          {
+            "label": "Regiones evaluadas",
+            "value": "Frente, mejillas, mentón y contorno ocular"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras elegir las zonas faciales",
+      "downtime": "Pueden quedar enrojecimiento temporal, bultitos o marcas de punción",
+      "anesthesia": "Medidas locales de alivio tras revisar la sensibilidad",
+      "recommendedCycle": "Revisar la respuesta y la idoneidad de un intervalo de 1–2 meses",
+      "overview": [
+        "Los relieves son pequeñas marcas elevadas donde el inyectable queda bajo la superficie. Algunos pacientes explicaron a la Dra. Kwon que habían aplazado otra visita porque estas marcas duraron dos o tres días tras inyecciones anteriores. A otros les costaba tolerar las inyecciones.",
+        "El nombre Emboless describe cómo administra BOMÉ Rejuran. La dermatóloga divide la cantidad prevista entre numerosos puntos pequeños y revisa los ajustes según el grosor cutáneo. Puede excluir zonas irritadas o especialmente sensibles.",
+        "La sequedad, el escozor o el enrojecimiento recurrentes pueden motivar una consulta sobre la barrera. También pueden deberse a dermatitis o a una rutina irritante. El diagnóstico y simplificar los cuidados en casa pueden tener prioridad sobre las inyecciones."
+      ],
+      "targetIndications": [
+        {
+          "title": "Sequedad recurrente",
+          "description": "Revisar la tirantez tras la limpieza y la respuesta a la hidratante."
+        },
+        {
+          "title": "Piel reactiva",
+          "description": "Identificar los desencadenantes del escozor y el enrojecimiento antes de valorar PN."
+        },
+        {
+          "title": "Marcas visibles prolongadas",
+          "description": "Comentar dónde se notaron más los depósitos elevados anteriores."
+        },
+        {
+          "title": "Molestias de la inyección",
+          "description": "Prever zonas sensibles y pausas durante la aplicación."
+        }
+      ],
+      "mechanismTitle": "Microdosificación regional de PN",
+      "mechanismSubtitle": "Pequeños depósitos en la dermis superior de zonas de distinto grosor",
+      "mechanismDescription": "El inyector utiliza presión negativa para acercar la piel a la punta. La especialista ajusta profundidad, presión y velocidad para distribuir pequeñas cantidades de PN. Reducir cada depósito puede hacer menos visibles los bultitos. El patrón de inyección y los efectos biológicos de los PN son cuestiones distintas.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Frente",
+          "targetLayer": "Dermis superior",
+          "spec": "Control de profundidad local",
+          "purpose": "Tener en cuenta la piel más fina sobre el hueso."
+        },
+        {
+          "label": "Mejillas",
+          "targetLayer": "Dermis superior",
+          "spec": "Cobertura y separación",
+          "purpose": "Repartir depósitos pequeños en una superficie mayor."
+        },
+        {
+          "label": "Mentón",
+          "targetLayer": "Piel seleccionada del mentón",
+          "spec": "Revisión de presión y velocidad",
+          "purpose": "Adaptarse al contorno y al contacto de la punta."
+        },
+        {
+          "label": "Contorno ocular",
+          "targetLayer": "Piel periocular apta",
+          "spec": "Evaluación regional independiente",
+          "purpose": "Ajustar para piel delicada o excluir zonas inadecuadas."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Depósitos individuales menores",
+          "description": "Fraccionar la cantidad total busca limitar la altura de los bultitos visibles."
+        },
+        {
+          "title": "Control regional",
+          "description": "La especialista puede cambiar los ajustes al pasar de la mejilla a la frente."
+        },
+        {
+          "title": "Atención a la tolerancia",
+          "description": "El dolor previo y los signos visibles de recuperación ayudan a planificar la próxima visita."
+        }
+      ],
+      "comparison": {
+        "title": "¿Emboless Rejuran, inyección manual o Hilowave ID?",
+        "subtitle": "Cambiar la técnica de administración y cambiar el material inyectado responden a cuestiones distintas.",
+        "headers": [
+          "Característica",
+          "Emboless Rejuran",
+          "Rejuran por inyección manual",
+          "Hilowave ID"
+        ],
+        "rows": [
+          [
+            "Material",
+            "PN",
+            "PN",
+            "AH"
+          ],
+          [
+            "Administración",
+            "Microinyector de presión negativa",
+            "Aplicación individual con aguja",
+            "Inyector calibrado"
+          ],
+          [
+            "Distribución",
+            "Muchos depósitos pequeños dosificados",
+            "La cantidad y la separación varían con la técnica manual",
+            "Depósitos difusos en la dermis superior"
+          ],
+          [
+            "Prioridad",
+            "Tolerancia y signos visibles de recuperación",
+            "Control punto por punto",
+            "Hidratación superficial"
+          ]
+        ],
+        "bottomLine": "Si toleró los PN pero le molestaron los bultitos, consulte sobre la técnica. Si le preocupa sobre todo la sequedad, compare el motivo para elegir PN con el objetivo hidratante de Hilowave ID."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Experiencia previa con PN",
+            "detail": "Recuerda un beneficio, pero le costó organizar la recuperación."
+          },
+          {
+            "title": "Relieves visibles",
+            "detail": "Los depósitos individuales más grandes destacaron tras visitas previas."
+          },
+          {
+            "title": "Piel seca estable",
+            "detail": "Su dermatóloga ha evaluado la sequedad persistente y descartado un brote activo."
+          },
+          {
+            "title": "Sensibilidad regional",
+            "detail": "Puede identificar las zonas donde las molestias limitaron el tratamiento previo."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Alergia al pescado o al producto",
+            "detail": "Comente reacciones al salmón, inyectables previos o anestésicos antes de la exposición."
+          },
+          {
+            "title": "Brote activo o infección",
+            "detail": "Aplazar las punciones en piel lesionada, inflamada o infectada."
+          },
+          {
+            "title": "Bultitos persistentes sin explicación",
+            "detail": "Solicite examinar los depósitos antiguos antes de otra inyección."
+          },
+          {
+            "title": "Sin margen para marcas visibles",
+            "detail": "Cambie la fecha si incluso un enrojecimiento breve o un pequeño hematoma afectaría a un evento."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Antes de inyectar",
+          "title": "Revisar la última sesión",
+          "description": "Describa el dolor por regiones y cuánto duraron las marcas visibles."
+        },
+        {
+          "phase": "Durante la aplicación",
+          "title": "Comprobar la tolerancia entre regiones",
+          "description": "Avise si le cuesta tolerar la succión o las punciones."
+        },
+        {
+          "phase": "Recuperación inicial",
+          "title": "Observar el patrón de punciones",
+          "description": "Incluso con administración dosificada pueden verse pequeños relieves y enrojecimiento."
+        },
+        {
+          "phase": "A los 1–2 meses",
+          "title": "Comentar si conviene repetir",
+          "description": "Compare la sequedad, la tolerancia y la recuperación con su experiencia previa."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Confirmar la formulación",
+          "description": "Revisar el origen en salmón, las alergias y la justificación de los PN."
+        },
+        {
+          "title": "Mapear el grosor regional",
+          "description": "Evaluar por separado frente, mejillas, mentón y contorno ocular."
+        },
+        {
+          "title": "Distribuir la cantidad prevista",
+          "description": "Ajustar presión, profundidad y velocidad en los puntos seleccionados de la dermis superior."
+        },
+        {
+          "title": "Inspeccionar la respuesta",
+          "description": "Revisar enrojecimiento y relieves y acordar seguimiento si persisten."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon ajusta la profundidad y succión por región para aliviar el dolor y acortar la duración de los bultitos visibles.",
+      "postCare": [
+        {
+          "title": "No manipule los bultitos",
+          "guidance": "Evite presionar o rascar los depósitos."
+        },
+        {
+          "title": "Simplifique la rutina cutánea",
+          "guidance": "Limpie suavemente según las indicaciones y pregunte cuándo retomar exfoliantes, maquillaje y protector solar."
+        },
+        {
+          "title": "Documente las marcas persistentes",
+          "guidance": "Anote cuándo y dónde persisten los bultitos. Contacte con la clínica si aumenta el dolor, el enrojecimiento o el calor o hay secreción."
+        },
+        {
+          "title": "Reconozca una reacción urgente",
+          "guidance": "Acuda a urgencias si tiene dificultad respiratoria, hinchazón de garganta, cambios visuales repentinos o dolor intenso inusual."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "La succión y las múltiples punciones pueden dejar enrojecimiento, hematomas, hinchazón y sensibilidad temporales. Puede haber infección o reacción al producto. Comente las alergias y cualquier reacción prolongada previa.",
+        "limitationsNote": "Los estudios de PN varían en técnica y calidad. La evidencia general sobre PN no demuestra que este protocolo reduzca el dolor o la recuperación frente a la inyección manual en todos los pacientes.",
+        "sources": [
+          {
+            "label": "Cómo reduce BOMÉ los bultitos visibles tras Rejuran",
+            "publisher": "Clínica Dermatológica BOMÉ",
+            "context": "Fundamento de la Dra. Kwon, ajustes regionales y cantidad facial total aproximada."
+          },
+          {
+            "label": "Anuncio del lanzamiento de REJURAN HB Plus en Singapur",
+            "publisher": "PharmaResearch",
+            "context": "Identifica los PN de Rejuran original y explica su origen en el ADN de salmón. HB Plus es otra formulación."
+          },
+          {
+            "label": "Polinucleótidos en medicina estética, PMID 39645667",
+            "publisher": "PubMed",
+            "context": "Revisión sistemática de nueve estudios de calidad baja a moderada."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿Emboless significa que no tendré bultitos?",
+          "answer": "No. El nombre alude a la reducción de los relieves visibles. Un pequeño depósito puede elevarse y una punción dejar una marca roja o un hematoma. Reserve tiempo de recuperación antes de hacerse fotos."
+        },
+        {
+          "question": "¿Es igual que Rejuran inyectado a mano?",
+          "answer": "Los PN pueden ser los mismos. Aquí un microinyector divide la cantidad entre muchos puntos equidistantes. La aplicación manual puede concentrar cantidades mayores en menos puntos según la técnica."
+        },
+        {
+          "question": "¿El microinyector funciona sin agujas o sin dolor?",
+          "answer": "Utiliza agujas. La presión negativa ayuda a posicionar la piel y puede notar succión, escozor o pinchazos repetidos. Indique qué zonas le dolieron en tratamientos anteriores."
+        },
+        {
+          "question": "¿Se usan 2 mL en cada región facial?",
+          "answer": "En el protocolo de la Dra. Kwon, unos 2 mL corresponden al total del rostro. La especialista planifica la distribución tras examinar el grosor cutáneo y elegir las regiones."
+        },
+        {
+          "question": "¿Debo volver cada mes para cuidar la barrera?",
+          "answer": "Se puede plantear un intervalo de uno a dos meses. Revise si cambiaron la sequedad o las molestias y si la recuperación fue cómoda. El ardor o enrojecimiento persistente requiere reevaluación antes de otra sesión."
+        }
+      ]
+    },
+    {
+      "slug": "juvelook",
+      "name": "Juvelook",
+      "shortTagline": "Estimulación del colágeno con PDLLA para textura cutánea irregular",
+      "headlineSummary": "En la Clínica Dermatológica BOMÉ, la Dra. Kwon examina la forma, profundidad y movilidad de las cicatrices de acné antes de hablar de Juvelook, la remodelación gradual del colágeno y la posibilidad de nódulos tardíos.",
+      "editorialHeadline": "Juvelook para cicatrices atróficas de acné y poros visibles en Apgujeong, Seúl",
+      "directAnswer": {
+        "question": "¿Cómo trata Juvelook las cicatrices y los poros?",
+        "answer": "Juvelook combina micropartículas porosas de ácido poli-D,L-láctico (PDLLA) con un vehículo de ácido hialurónico no reticulado. Las partículas estimulan la formación gradual de colágeno propio. BOMÉ considera Juvelook para ciertas cicatrices atróficas de acné, poros prominentes y líneas finas. La forma y adherencia de las cicatrices influyen en la respuesta y pueden aparecer nódulos tardíos.",
+        "quickFacts": [
+          {
+            "label": "Bioestimulador",
+            "value": "Micropartículas porosas de PDLLA"
+          },
+          {
+            "label": "Vehículo",
+            "value": "Ácido hialurónico (AH) no reticulado"
+          },
+          {
+            "label": "Objetivo terapéutico",
+            "value": "Cambio gradual de la textura dérmica"
+          },
+          {
+            "label": "Seguimiento",
+            "value": "Comunique bultos nuevos incluso tras la cicatrización inicial"
+          }
+        ]
+      },
+      "sessionTime": "Se confirma tras mapear cicatrices y textura",
+      "downtime": "Pueden verse marcas de inyección, hinchazón o hematomas",
+      "anesthesia": "Medidas locales de alivio elegidas para las zonas delimitadas",
+      "recommendedCycle": "Revisar la recuperación y el cambio gradual de textura antes de repetir",
+      "overview": [
+        "El acné puede dejar una marca roja plana, una depresión superficial o un hoyuelo estrecho. Se considera Juvelook en depresiones donde la remodelación dérmica podría ayudar. Un cambio de color plano y una cicatriz anclada por una banda fibrosa requieren planes distintos.",
+        "La Dra. Kwon examina cómo cambia la superficie al mover o estirar suavemente la piel. También comprueba el grosor alrededor de la cicatriz y si el acné activo sigue generando lesiones. Controlar la inflamación puede ser prioritario.",
+        "La formulación estándar de Juvelook descrita aquí se centra en la textura. Juvelook Volume es otra formulación para sostener el contorno y el volumen. Confirme el nombre y el cambio buscado antes de consentir, especialmente si ya ha recibido un bioestimulador."
+      ],
+      "targetIndications": [
+        {
+          "title": "Cicatrices atróficas de acné",
+          "description": "Mapear las cicatrices deprimidas y comprobar adherencias."
+        },
+        {
+          "title": "Poros dilatados",
+          "description": "Distinguir aberturas foliculares visibles de pequeños hoyuelos de acné."
+        },
+        {
+          "title": "Líneas finas en reposo",
+          "description": "Evaluar el grosor dérmico local donde persisten pliegues finos."
+        },
+        {
+          "title": "Textura irregular de las mejillas",
+          "description": "Identificar irregularidades superficiales con luz oblicua."
+        }
+      ],
+      "mechanismTitle": "Por qué lleva tiempo remodelar el colágeno",
+      "mechanismSubtitle": "El vehículo de AH y la respuesta tisular al PDLLA poroso",
+      "mechanismDescription": "El AH no reticulado transporta las partículas porosas de PDLLA por el tejido seleccionado. Al responder el organismo a las partículas biodegradables, los fibroblastos pueden depositar colágeno nuevo alrededor. El volumen inicial refleja el preparado inyectado y la hinchazón local. El cambio superficial posterior depende de la cicatrización y la estructura de la cicatriz.",
+      "depthOrTipSpecs": [
+        {
+          "label": "Partículas de PDLLA",
+          "targetLayer": "Objetivos dérmicos seleccionados",
+          "spec": "Ácido poli-D,L-láctico poroso",
+          "purpose": "Estimular la formación gradual de colágeno propio."
+        },
+        {
+          "label": "Vehículo de AH",
+          "targetLayer": "Campo de tratamiento delimitado",
+          "spec": "AH no reticulado",
+          "purpose": "Distribuir las partículas en la preparación."
+        },
+        {
+          "label": "Evaluación de cicatrices",
+          "targetLayer": "Base de la cicatriz y dermis adyacente",
+          "spec": "Profundidad y movilidad por zona",
+          "purpose": "Identificar adherencias y áreas que requieren otro método."
+        }
+      ],
+      "advantages": [
+        {
+          "title": "Planificación por cicatriz",
+          "description": "Una depresión superficial puede valorarse por separado de un hoyuelo profundo cercano."
+        },
+        {
+          "title": "Objetivo de textura",
+          "description": "El plan puede centrarse en la irregularidad superficial preservando el contorno general de la mejilla."
+        },
+        {
+          "title": "Evaluación por etapas",
+          "description": "Las fotografías posteriores dan tiempo para valorar la respuesta antes de añadir otro procedimiento."
+        }
+      ],
+      "comparison": {
+        "title": "¿Juvelook, RF fraccionada EXION o Re2O para la textura de las mejillas?",
+        "subtitle": "La movilidad de las cicatrices, el grosor cutáneo y sus preferencias sobre el material implantado orientan la elección.",
+        "headers": [
+          "Característica",
+          "Juvelook",
+          "RF fraccionada EXION",
+          "Elravie Re2O"
+        ],
+        "rows": [
+          [
+            "Método",
+            "PDLLA en vehículo de AH",
+            "Energía de RF mediante microagujas",
+            "Matriz dérmica de donante"
+          ],
+          [
+            "Objetivo clínico",
+            "Ciertas cicatrices atróficas y líneas finas",
+            "Poros o cicatrices con flacidez",
+            "Piel fina y pliegues delicados"
+          ],
+          [
+            "Variable de planificación",
+            "Estructura de la cicatriz",
+            "Profundidad de aguja y energía",
+            "Distribución de la matriz"
+          ],
+          [
+            "Consideración durante la recuperación",
+            "Hematomas y bultos tardíos",
+            "Posibles microcostras durante 7–14 días",
+            "Hinchazón o depósitos elevados"
+          ]
+        ],
+        "bottomLine": "Una cicatriz adherida puede requerir tratar aparte el anclaje fibroso. Comente qué podría modificar cada opción antes de combinar procedimientos."
+      },
+      "candidacy": {
+        "idealFor": [
+          {
+            "title": "Cicatrices deprimidas estables",
+            "detail": "Los brotes están controlados y se pueden delimitar las depresiones restantes."
+          },
+          {
+            "title": "Poros con textura irregular",
+            "detail": "La exploración sugiere que la dermis contribuye a la visibilidad de las aberturas."
+          },
+          {
+            "title": "Pliegues finos estáticos",
+            "detail": "Desea un cambio superficial gradual con poco énfasis en la proyección."
+          },
+          {
+            "title": "Seguimiento prolongado",
+            "detail": "Puede volver para evaluar la remodelación y comunicar bultos tardíos."
+          }
+        ],
+        "cautionOrDefer": [
+          {
+            "title": "Acné inflamatorio o infección",
+            "detail": "Tratar las lesiones activas antes de depositar partículas en la zona."
+          },
+          {
+            "title": "Nódulos previos o cicatrización anómala",
+            "detail": "Revisar reacciones tardías, queloides y uso previo de bioestimuladores."
+          },
+          {
+            "title": "Hoyuelos profundos o cicatrices adheridas",
+            "detail": "La inyección sola puede dejar intacta la causa principal de la depresión."
+          },
+          {
+            "title": "Corrección inmediata del contorno",
+            "detail": "Aclarar si preocupa más la pérdida de volumen o la textura superficial."
+          }
+        ]
+      },
+      "timelineStages": [
+        {
+          "phase": "Referencia inicial",
+          "title": "Registrar el patrón de cicatrices",
+          "description": "Documentar con luz oblicua las depresiones por separado de las marcas rojas o marrones."
+        },
+        {
+          "phase": "Primeros días",
+          "title": "Prever cambios superficiales",
+          "description": "La hinchazón puede disimular temporalmente la profundidad de las cicatrices. Pueden verse punciones o hematomas."
+        },
+        {
+          "phase": "Semanas siguientes",
+          "title": "Dar tiempo a la remodelación",
+          "description": "Observe los cambios graduales al remitir el volumen inicial. La respuesta visible varía."
+        },
+        {
+          "phase": "Revisión posterior",
+          "title": "Examinar textura y firmeza",
+          "description": "Comparar vistas equivalentes y comprobar si hay bultos nuevos antes de decidir otra sesión."
+        }
+      ],
+      "protocolSteps": [
+        {
+          "title": "Clasificar las cicatrices",
+          "description": "Comprobar forma, profundidad, adherencias e inflamación activa."
+        },
+        {
+          "title": "Verificar la formulación",
+          "description": "Comentar Juvelook estándar y Juvelook Volume según el objetivo."
+        },
+        {
+          "title": "Planificar la aplicación local",
+          "description": "Seleccionar zonas dérmicas según el grosor y los tratamientos previos."
+        },
+        {
+          "title": "Organizar el seguimiento",
+          "description": "Explicar cómo comunicar un nódulo tardío y cuándo comparar fotografías."
+        }
+      ],
+      "specialistNote": "La Dra. Kwon distingue la textura de las cicatrices de la pérdida de contorno antes de elegir un plan con PDLLA.",
+      "postCare": [
+        {
+          "title": "Proteja las punciones",
+          "guidance": "Limpie con suavidad y pregunte cuándo retomar activos y protector solar."
+        },
+        {
+          "title": "Siga las indicaciones del producto",
+          "guidance": "Evite masajes fuertes, apretar la zona y usar dispositivos térmicos domésticos salvo indicación médica."
+        },
+        {
+          "title": "Comunique bultos tardíos",
+          "guidance": "Contacte con BOMÉ ante cualquier zona dura nueva o persistente. El aumento de dolor, calor, enrojecimiento o secreción requiere valoración pronta."
+        },
+        {
+          "title": "Actúe ante síntomas vasculares",
+          "guidance": "Acuda de inmediato a urgencias ante dolor intenso inusual, blanqueamiento o moteado cutáneo o cualquier cambio visual."
+        }
+      ],
+      "clinicalEvidence": {
+        "reviewedBy": "Dra. Hyun-jung Kwon, M.D. y Dra. Soo-yi Choi, M.D.",
+        "safetySummary": "Puede haber marcas de inyección, hematomas, hinchazón y sensibilidad. Son posibles la infección, la lesión vascular y los nódulos inflamatorios tardíos. Todo bulto nuevo requiere examen aunque la piel haya sanado bien al principio.",
+        "limitationsNote": "Los estudios pequeños que combinan Juvelook con liberación de cicatrices no aíslan el efecto del PDLLA. Un caso de nódulos tras inyectar PDLLA no permite estimar el riesgo para una formulación o zona concreta. Es improbable eliminar por completo las cicatrices.",
+        "sources": [
+          {
+            "label": "Folleto de JUVELOOK",
+            "publisher": "VAIM Global",
+            "context": "Estructura de las partículas de PDLLA, vehículo de AH y diferencias entre Juvelook y Juvelook Volume."
+          },
+          {
+            "label": "Subcisión con gas y PDLLA para cicatrices atróficas, PMID 42389218",
+            "publisher": "PubMed",
+            "context": "Serie piloto de cinco pacientes con seguimiento breve e intervención combinada."
+          },
+          {
+            "label": "Reacción nodular tras inyección de PDLLA, PMC11743236",
+            "publisher": "PubMed Central",
+            "context": "Caso del surco lagrimal que ilustra una posible complicación en otra zona."
+          }
+        ]
+      },
+      "faqs": [
+        {
+          "question": "¿En qué se diferencia Juvelook de Juvelook Volume?",
+          "answer": "Aquí se describe Juvelook estándar para textura dérmica, líneas finas y ciertas cicatrices. Juvelook Volume se valora para sostener el contorno. Confirme con su especialista la formulación exacta, la zona y el cambio esperado."
+        },
+        {
+          "question": "¿Puede Juvelook liberar una cicatriz de acné adherida?",
+          "answer": "La estimulación del colágeno no corta mecánicamente la banda fibrosa que ancla la cicatriz. Si la adherencia es importante, la dermatóloga puede plantear tratarla aparte antes de valorar la depresión restante."
+        },
+        {
+          "question": "¿Cuándo puedo valorar cambios en los poros o las cicatrices?",
+          "answer": "Espere a que remita la hinchazón inicial y compare fotos durante las semanas siguientes y en la revisión acordada. Mantenga la misma luz, ángulo y expresión. El momento de repetir depende del problema y la respuesta."
+        },
+        {
+          "question": "¿Qué hago si aparece un bulto duro semanas después?",
+          "answer": "Contacte con la clínica aunque no duela. Indique producto, fecha y ubicación. No lo apriete ni intente disolverlo en casa. El dolor, enrojecimiento, secreción o fiebre requieren revisión médica pronta."
+        },
+        {
+          "question": "¿Puedo combinar Juvelook y EXION para cicatrices de acné?",
+          "answer": "Depende de las cicatrices, de cómo cicatriza la piel y del aplicador EXION propuesto. La RF fraccionada puede dejar costras temporales. Revise la recuperación y la finalidad de cada paso antes de programar ambos."
+        }
+      ]
+    }
+  ]
+}

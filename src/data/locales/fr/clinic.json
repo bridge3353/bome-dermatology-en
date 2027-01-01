@@ -1,0 +1,347 @@
+{
+  "clinic": {
+    "tagline": "Beauty of Me — Guidée par l'équilibre (Balance), portée par l'optimisation (Optimize), fidèle à une approche attentive (Mindful) et dédiée à l'élégance (Elegance).",
+    "acronymPillars": [
+      {
+        "letter": "B",
+        "word": "Équilibre",
+        "summary": "Évaluer ensemble la santé cutanée et les proportions du visage."
+      },
+      {
+        "letter": "O",
+        "word": "Optimisation",
+        "summary": "Choisir le traitement en fonction de l'observation clinique."
+      },
+      {
+        "letter": "M",
+        "word": "Attention",
+        "summary": "Tenir compte de la sensibilité, des priorités et du temps de récupération."
+      },
+      {
+        "letter": "E",
+        "word": "Élégance",
+        "summary": "Préserver les traits qui signent la singularité de chaque visage."
+      }
+    ],
+    "addressEnglish": "5F, A857 Tower, 857 Nonhyeon-ro, Gangnam-gu, Séoul (Sinsa-dong)",
+    "subway": "Station Apgujeong (ligne 3), sortie 4 — à 1 minute à pied",
+    "parking": "Service voiturier disponible (KRW 4,000, offert aux patients bénéficiant d'une procédure).",
+    "hours": [
+      {
+        "days": "Lun / Jeu / Ven",
+        "hours": "10:00 – 19:00"
+      },
+      {
+        "days": "Mar",
+        "hours": "10:00 – 20:00"
+      },
+      {
+        "days": "Sam",
+        "hours": "10:00 – 15:00"
+      },
+      {
+        "days": "Pause déjeuner en semaine",
+        "hours": "13:00 – 14:00"
+      },
+      {
+        "days": "Mer / Dim / Jours fériés",
+        "hours": "Fermé"
+      }
+    ],
+    "hoursNotes": [
+      "L'accueil ferme 30 minutes avant l'horaire de fermeture."
+    ],
+    "specialistHighlight": {
+      "statLabel": "Environ 2% des médecins en Corée sont dermatologues certifiés",
+      "headline": "Dr Hyun-jung Kwon et Dr Soo-yi Choi — Deux dermatologues certifiées",
+      "description": "Une dermatologue certifiée examine personnellement votre peau, conçoit et réalise les actes médicaux et encadre votre récupération.",
+      "guarantees": [
+        "Évaluation par une spécialiste",
+        "Plan de traitement individualisé",
+        "Suivi post-traitement"
+      ]
+    },
+    "interiorSpaces": [
+      {
+        "image": "/images/clinic/entrance-signage.png",
+        "title": "Signalétique d'entrée",
+        "caption": "Des lettres en bronze signalent l'entrée de la clinique."
+      },
+      {
+        "image": "/images/clinic/reception-wide.png",
+        "title": "Réception",
+        "caption": "Le comptoir d'accueil se situe sous l'emblème de la clinique."
+      },
+      {
+        "image": "/images/clinic/lounge-wide.png",
+        "title": "Salon d'attente",
+        "caption": "Des surfaces minérales neutres encadrent l'espace de repos."
+      },
+      {
+        "image": "/images/clinic/corridor.png",
+        "title": "Couloir",
+        "caption": "Un éclairage doux accompagne le passage entre les salles."
+      },
+      {
+        "image": "/images/clinic/suite-detail.png",
+        "title": "Salle de soin",
+        "caption": "Vue intérieure d'une salle de traitement."
+      },
+      {
+        "image": "/images/clinic/wall-relief.png",
+        "title": "Bas-relief mural",
+        "caption": "Un relief sculptural encadre l'emblème BO/ME."
+      },
+      {
+        "image": "/images/clinic/terrazzo-emblem.png",
+        "title": "Emblème en terrazzo",
+        "caption": "L'emblème est incrusté dans un sol minéral moucheté."
+      },
+      {
+        "image": "/images/clinic/door-plaque.png",
+        "title": "Plaque de porte",
+        "caption": "Gros plan sur la signalétique des salles de la clinique."
+      },
+      {
+        "image": "/images/clinic/ceiling-arch.png",
+        "title": "Voûte du plafond",
+        "caption": "Une arche architecturale structure le plafond de l'espace."
+      }
+    ],
+    "additionalMedicalCare": [
+      {
+        "id": "co2-laser",
+        "name": "Exérèse de lésions au laser CO2",
+        "category": "Dermatologie laser",
+        "summary": "Ablation ciblée au laser CO2 pour certaines lésions cutanées superficielles.",
+        "clinicalScope": "Une dermatologue examine les lésions par dermatoscopie lorsque cela est indiqué et détermine si le laser convient pour certains nævus, verrues, grains de milium ou autres lésions bénignes."
+      },
+      {
+        "id": "botox",
+        "name": "Neuromodulateur de précision",
+        "category": "Traitement injectable",
+        "summary": "Injection individualisée de toxine botulique pour les rides d'expression, l'ovale mandibulaire ou l'hyperhidrose.",
+        "clinicalScope": "Votre dermatologue évalue la dynamique faciale, l'anatomie des muscles masticateurs ou la zone d'hypersudation afin de choisir les points d'injection et la dose adaptés."
+      },
+      {
+        "id": "inflammation-care",
+        "name": "Soin ciblé acné et inflammation",
+        "category": "Prise en charge de l'acné",
+        "summary": "Injection intralésionnelle localisée pour certains nodules ou kystes acnéiques en phase inflammatoire aiguë.",
+        "clinicalScope": "La dermatologue évalue la pertinence d'une injection destinée à réduire l'inflammation locale, facteur pouvant favoriser les cicatrices."
+      },
+      {
+        "id": "hydrafacial",
+        "name": "HydraFacial MD",
+        "category": "Soin dermatologique médical récemment introduit",
+        "summary": "Soin Vortex-Fusion assurant un nettoyage doux des pores, une hydratation et un apport antioxydant.",
+        "clinicalScope": "La dermatologue choisit une séquence en trois étapes associée à un acte compatible ou un protocole autonome en cinq étapes selon la sensibilité cutanée et l'état de la barrière."
+      },
+      {
+        "id": "medical-skincare",
+        "name": "Soins médicaux de la barrière cutanée",
+        "category": "Soin de la barrière cutanée",
+        "summary": "Soins prescrits par le dermatologue pour favoriser l'hydratation, le confort et la récupération après un acte.",
+        "clinicalScope": "La dermatologue adapte l'hydratation et les soins apaisants à la réactivité cutanée, à l'état de la barrière et au stade de récupération."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Quelle sortie de métro est la plus proche ?",
+        "answer": "Prenez la sortie 4 de la station Apgujeong sur la ligne 3."
+      },
+      {
+        "question": "Comment prendre rendez-vous ?",
+        "answer": "Réservez via Naver, contactez la clinique sur KakaoTalk ou appelez le +82-2-514-1019."
+      },
+      {
+        "question": "Un service voiturier est-il disponible ?",
+        "answer": "Le voiturier coûte KRW 4,000 et est offert aux patients recevant un traitement."
+      }
+    ]
+  },
+  "doctors": [
+    {
+      "name": "Dr Hyun-jung Kwon, M.D.",
+      "credentials": "Dermatologue certifiée",
+      "role": "Directrice médicale en chef et fondatrice",
+      "headline": "Une dermatologie guidée par la santé cutanée et l'anatomie individuelle",
+      "philosophyLead": "La prise en charge commence par l'écoute du patient et la compréhension de l'évolution de sa peau dans le temps.",
+      "greetingParagraphs": [
+        "La consultation prend en compte les préoccupations du patient, les caractéristiques de sa peau et ses traitements antérieurs avant de fixer un objectif.",
+        "La clinique privilégie des évolutions mesurées et un suivi attentif respectant les traits naturels et la santé cutanée."
+      ],
+      "highlights": [
+        "Investigateur principal actuel au KC Skin Clinical Research Center",
+        "Ancienne directrice à Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "societies": [
+        "Association Coréenne de Dermatologie (KDA)",
+        "Association des Dermatologues Coréens (AKD)",
+        "Société Coréenne de Dermatologie Esthétique et Laser",
+        "Société Coréenne de Recherche sur la Barrière Cutanée",
+        "Société Coréenne de Recherche sur l'Acné et la Rosacée",
+        "Société Coréenne de Recherche sur le Phénotype Cutané",
+        "Société Coréenne de Recherche Anti-Âge Cutané"
+      ],
+      "formerRoles": [
+        "Ancienne directrice à Lim Ee-seok Thema Dermatology Sinsa"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Évaluer la demande",
+          "description": "Examiner l'état cutané, les antécédents médicaux et l'anatomie avant de choisir un dispositif."
+        },
+        {
+          "title": "Calibrer le protocole",
+          "description": "Définir la zone traitée, les changements attendus et la récupération avant d'intervenir."
+        },
+        {
+          "title": "Contrôler la récupération",
+          "description": "S'appuyer sur l'examen post-acte pour décider de la reprise des soins ou d'une éventuelle séance ultérieure."
+        }
+      ]
+    },
+    {
+      "name": "Dr Soo-yi Choi, M.D.",
+      "credentials": "Dermatologue certifiée",
+      "role": "Directrice",
+      "specialtyFocus": "Lifting anatomique, précision des lasers pigmentaires et dermatologie clinique de la barrière",
+      "headline": "Une planification thérapeutique fondée sur l'anatomie, la pigmentation et la barrière cutanée",
+      "philosophyLead": "Je commence par identifier la couche tissulaire ou l'affection cutanée qui explique votre gêne. Ce diagnostic oriente le soin, son intensité et son calendrier.",
+      "greetingParagraphs": [
+        "Je suis Soo-yi Choi, dermatologue certifiée chez BOMÉ. J'analyse l'anatomie faciale avant de planifier un lifting et j'évalue la profondeur pigmentaire ainsi que la réactivité cutanée avant de sélectionner un laser.",
+        "J'assure personnellement l'évaluation, la réalisation des actes médicaux et le suivi de la réponse cutanée. Si une inflammation ou une sensibilité modifie le plan initial, j'explique les soins à prioriser et le moment opportun pour réévaluer."
+      ],
+      "highlights": [
+        "Directrice à la Clinique Dermatologique BOMÉ",
+        "Dermatologue certifiée"
+      ],
+      "societies": [
+        "Membre titulaire, The Korean Dermatological Association (대한피부과학회 정회원)",
+        "Membre titulaire, Association of Korean Dermatologists (대한피부과의사회 정회원)",
+        "Membre titulaire, Korean Association for Anti-Aging Dermatology (대한피부항노화학회 정회원)",
+        "Membre titulaire, Korean Society of Dermatologic Laser Surgery (대한피부레이저학회 정회원)",
+        "Membre titulaire, Korean Society for Clinical Therapeutic Dermatology (대한임상피부치료연구회 정회원)"
+      ],
+      "formerRoles": [
+        "Ancienne directrice, Yonsei Bombit Dermatology Clinic (전) 연세봄빛피부과 원장)",
+        "Ancienne directrice, Galleria Dermatology Clinic — Gangdong-Songpa (전) 갤러리아피부과 강동송파점 원장)"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "Cartographier l'anatomie",
+          "description": "Évaluer l'épaisseur tissulaire, les contours et la dynamique faciale avant de choisir une cible de lifting."
+        },
+        {
+          "title": "Identifier l'origine du pigment",
+          "description": "Analyser la distribution pigmentaire et la réactivité cutanée avant de régler une longueur d'onde."
+        },
+        {
+          "title": "Anticiper la récupération",
+          "description": "Contrôler l'état de la barrière avant l'acte et adapter la visite suivante aux constatations du suivi."
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "slug": "bome-architecture-lift",
+      "name": "BOMÉ Architecture Lift",
+      "subtitle": "Planification du contour guidée par imagerie",
+      "focusArea": "Tiers inférieur du visage et cou",
+      "summary": "Une évaluation et un protocole par étapes pour le relâchement visible.",
+      "duration": "Confirmé après évaluation",
+      "downtime": "Selon les modalités retenues",
+      "idealFor": [
+        "Définition de la ligne mandibulaire",
+        "Relâchement du bas du visage"
+      ],
+      "clinicalRationale": "L'imagerie 3D documente le contour tandis que l'échographie en direct guide le choix de la profondeur focale. La radiofréquence peut répondre à une perte de fermeté cutanée distincte."
+    },
+    {
+      "slug": "bome-needle-free-contour",
+      "name": "BOMÉ Needle-Free Contour",
+      "subtitle": "Évaluation cutanée et musculaire",
+      "focusArea": "Visage",
+      "summary": "Options appliquées en surface, sélectionnées selon la préoccupation dominante.",
+      "duration": "Confirmé après évaluation",
+      "downtime": "Selon les modalités retenues",
+      "idealFor": [
+        "Consultation sans aiguille",
+        "Préoccupations de contour facial"
+      ],
+      "clinicalRationale": "La dynamique faciale et l'épaisseur des tissus déterminent si une stimulation musculaire, une radiofréquence ou une approche acoustique mérite d'être envisagée."
+    },
+    {
+      "slug": "bome-barrier-tone-reset",
+      "name": "BOMÉ Barrier & Tone Reset",
+      "subtitle": "Prise en charge graduée de la sensibilité et des dyschromies",
+      "focusArea": "Teint et barrière cutanée",
+      "summary": "Un plan guidé par l'examen qui traite l'irritation avant d'envisager la lumière.",
+      "duration": "Confirmé après évaluation",
+      "downtime": "Selon les modalités retenues",
+      "idealFor": [
+        "Teint irrégulier",
+        "Peau réactive"
+      ],
+      "clinicalRationale": "Pigmentation et rougeurs sont évaluées séparément. Une irritation active peut modifier l'éligibilité à un soin par lumière."
+    },
+    {
+      "slug": "bome-autologous-cellular",
+      "name": "BOMÉ Autologous Cellular",
+      "subtitle": "Préparation plaquettaire autologue",
+      "focusArea": "Qualité de la peau",
+      "summary": "Une consultation portant sur la préparation d'un concentré plaquettaire issu du propre sang du patient.",
+      "duration": "Confirmé après évaluation",
+      "downtime": "Selon les modalités retenues",
+      "idealFor": [
+        "Intérêt pour une approche autologue",
+        "Planification de la récupération"
+      ],
+      "clinicalRationale": "L'échange porte sur la composition du PRP, le niveau de preuve pour l'indication envisagée et le calendrier de tout soin de soutien."
+    }
+  ],
+  "skinLayers": [
+    {
+      "id": "mapping",
+      "label": "Cartographie 3D",
+      "depth": "Surface, visage entier",
+      "target": "Cartographie 3D de la surface faciale",
+      "rationale": "Les dermatologues BOMÉ lisent d'abord le visage comme une carte. L'imagerie tridimensionnelle sépare le pigment de la rougeur et révèle les déplacements de volume, afin que l'énergie, la profondeur et le nombre de passages découlent de faits cliniques plutôt que d'automatismes.",
+      "question": "De quoi la peau a-t-elle réellement besoin ?"
+    },
+    {
+      "id": "epidermis",
+      "label": "Épiderme et teint",
+      "depth": "Environ 0.05 à 0.2 mm",
+      "target": "Pigment et homogénéité de surface",
+      "rationale": "La couche la plus superficielle concentre la majorité des pigments visibles et des rougeurs de surface. Les soins lumineux sont calibrés selon le phototype et la saison pour clarifier le teint sans déclencher d'hyperpigmentation post-inflammatoire, point particulièrement crucial sur les peaux asiatiques.",
+      "question": "Pourquoi mon teint est-il irrégulier ?"
+    },
+    {
+      "id": "dermis",
+      "label": "Matrice dermique",
+      "depth": "Environ 1 à 3 mm",
+      "target": "Collagène et texture fine",
+      "rationale": "La fermeté et la finesse du grain résident dans le derme. Une chaleur contrôlée ou une micro-délivrance précise stimule la synthèse progressive de collagène par les fibroblastes, raison pour laquelle les résultats se mesurent en semaines et en mois plutôt qu'en jours.",
+      "question": "Pourquoi ma peau paraît-elle plus fine ?"
+    },
+    {
+      "id": "smas",
+      "label": "Fascia SMAS",
+      "depth": "Environ 3 à 4.5 mm",
+      "target": "Soutien structurel profond du SMAS",
+      "rationale": "Le relâchement de l'ovale et des joues prend naissance sous le derme. Les ultrasons focalisés déposent des points thermiques précis au niveau du SMAS, retendant ce plan de soutien sans incision ; la cartographie préalable maintient ces points à distance des nerfs et des zones fines.",
+      "question": "Pourquoi ma ligne mandibulaire s'estompe-t-elle ?"
+    },
+    {
+      "id": "muscle",
+      "label": "Muscle et récupération",
+      "depth": "Sous le SMAS",
+      "target": "Tonus musculaire et récupération",
+      "rationale": "Le soutien musculaire et une récupération apaisée complètent le protocole. La stimulation peut renforcer les muscles qui soutiennent les traits, tandis que l'oxygène, les ultrasons et le refroidissement calment la barrière afin que le travail en profondeur s'installe sereinement.",
+      "question": "Comment récupérer dans les meilleures conditions ?"
+    }
+  ]
+}

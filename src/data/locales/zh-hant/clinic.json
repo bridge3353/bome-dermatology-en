@@ -1,0 +1,347 @@
+{
+  "clinic": {
+    "tagline": "Beauty of Me — 以平衡（Balance）為引導、追求醫療優化（Optimize）、實踐細膩照護（Mindful），呈現自然優雅（Elegance）。",
+    "acronymPillars": [
+      {
+        "letter": "B",
+        "word": "Balance 平衡",
+        "summary": "將肌膚健康狀態與整體臉部比例納入同步考量。"
+      },
+      {
+        "letter": "O",
+        "word": "Optimize 優化",
+        "summary": "完全依據實際臨床診斷發現來挑選最適合的治療。"
+      },
+      {
+        "letter": "M",
+        "word": "Mindful 細膩",
+        "summary": "尊重肌膚敏弱度、患者優先需求以及可配合的恢復時間。"
+      },
+      {
+        "letter": "E",
+        "word": "Elegance 優雅",
+        "summary": "保留並襯托每張臉孔獨有的自然神韻與結構特色。"
+      }
+    ],
+    "addressEnglish": "韓國首爾特別市江南區論峴路 857 A857 大樓 5 樓（新沙洞）",
+    "subway": "韓國首爾江南區狎鷗亭站（地鐵 3 號線）4 號出口 — 步行約 1 分鐘",
+    "parking": "提供代客泊車服務（停車費 4,000 韓元，接受療程之貴賓享免費優惠）。",
+    "hours": [
+      {
+        "days": "週一／週四／週五",
+        "hours": "10:00 – 19:00"
+      },
+      {
+        "days": "週二",
+        "hours": "10:00 – 20:00"
+      },
+      {
+        "days": "週六",
+        "hours": "10:00 – 15:00"
+      },
+      {
+        "days": "平日午休時段",
+        "hours": "13:00 – 14:00"
+      },
+      {
+        "days": "週三／週日／國定假日",
+        "hours": "休診"
+      }
+    ],
+    "hoursNotes": [
+      "掛號接待於結束診療前 30 分鐘截止。"
+    ],
+    "specialistHighlight": {
+      "statLabel": "全韓國僅約 2% 的醫師具備皮膚科專科醫師資格",
+      "headline": "權賢貞醫師＆崔秀伊醫師 — 兩位皮膚科專科醫師親診",
+      "description": "由皮膚科專科醫師親自進行皮膚診斷、規劃治療方案並親自執行醫師操作療程，全程守護術後恢復。",
+      "guarantees": [
+        "皮膚科專科醫師親自評估",
+        "客製化個人治療規劃",
+        "完整術後追蹤與回診照護"
+      ]
+    },
+    "interiorSpaces": [
+      {
+        "image": "/images/clinic/entrance-signage.png",
+        "title": "入口門牌標誌",
+        "caption": "溫潤的青銅字體標示著診所入口。"
+      },
+      {
+        "image": "/images/clinic/reception-wide.png",
+        "title": "接待大廳",
+        "caption": "接待櫃台安靜地坐落於診所徽章浮雕下方。"
+      },
+      {
+        "image": "/images/clinic/lounge-wide.png",
+        "title": "候診休憩區",
+        "caption": "柔和中性色調石材襯托出沉靜的等候空間。"
+      },
+      {
+        "image": "/images/clinic/corridor.png",
+        "title": "診療廊道",
+        "caption": "柔和光線沿著各治療室之間的通道延伸。"
+      },
+      {
+        "image": "/images/clinic/suite-detail.png",
+        "title": "獨立治療室",
+        "caption": "獨立私密治療空間的細部一隅。"
+      },
+      {
+        "image": "/images/clinic/wall-relief.png",
+        "title": "主牆石膏浮雕",
+        "caption": "立體雕塑浮雕優雅框出 BO/ME 品牌徽章。"
+      },
+      {
+        "image": "/images/clinic/terrazzo-emblem.png",
+        "title": "水磨石地坪徽章",
+        "caption": "細緻鑲嵌於斑駁石材地坪中的品牌識別標誌。"
+      },
+      {
+        "image": "/images/clinic/door-plaque.png",
+        "title": "診間金屬門牌",
+        "caption": "診療空間門牌的細緻工藝特寫。"
+      },
+      {
+        "image": "/images/clinic/ceiling-arch.png",
+        "title": "弧形拱頂設計",
+        "caption": "流暢的弧形天花線條勾勒出柔潤的室內建築韻律。"
+      }
+    ],
+    "additionalMedicalCare": [
+      {
+        "id": "co2-laser",
+        "name": "CO2 二氧化碳雷射病灶氣化治療",
+        "category": "雷射皮膚醫療",
+        "summary": "針對經醫師篩選評估之表淺良性皮膚病灶，進行精準二氧化碳雷射氣化除斑／除痣。",
+        "clinicalScope": "皮膚科專科醫師於必要時使用皮膚鏡檢查病灶性質，評估色素痣、扁平疣、粟粒腫或其他良性皮膚突起是否適合以雷射移除。"
+      },
+      {
+        "id": "botox",
+        "name": "肉毒桿菌素精準注射",
+        "category": "微整注射療程",
+        "summary": "針對動態表情紋、下顎線條輪廓或局部多汗症所規劃的個人化肉毒桿菌素注射。",
+        "clinicalScope": "皮膚科專科醫師親自評估表情肌肉牽動方式、咀嚼肌發達程度或出汗區域，據此精確選擇注射點位與劑量。"
+      },
+      {
+        "id": "inflammation-care",
+        "name": "急性發炎痘痘局部消炎護理",
+        "category": "青春痘照護",
+        "summary": "針對特定急性紅腫發炎之囊腫或結節型痘痘施予局部病灶內注射。",
+        "clinicalScope": "皮膚科專科醫師評估發炎結節是否適合接受局部消炎注射，以協助緩解急性發炎並降低後續留疤風險。"
+      },
+      {
+        "id": "hydrafacial",
+        "name": "HydraFacial MD 海菲秀",
+        "category": "新引進醫學護膚",
+        "summary": "運用專利 Vortex-Fusion 渦漩技術進行溫和毛孔淨化、深層保濕與抗氧化導入。",
+        "clinicalScope": "皮膚科專科醫師依肌膚敏弱度與屏障狀態，選擇搭配其他相容療程的三步驟管理，或完整獨立的五步驟深層修護流程。"
+      },
+      {
+        "id": "medical-skincare",
+        "name": "醫學級肌膚屏障修護管理",
+        "category": "肌膚屏障照護",
+        "summary": "由皮膚科醫師依術後狀況指導之補水、舒緩與屏障修復管理。",
+        "clinicalScope": "專科醫師根據患者肌膚敏弱程度、表皮屏障受損狀態及目前所處恢復階段，量身調配保濕與鎮靜護理。"
+      }
+    ],
+    "faqs": [
+      {
+        "question": "距離診所最近的地鐵站與出口是哪一個？",
+        "answer": "請搭乘首爾地鐵 3 號線至狎鷗亭站，從 4 號出口出站步行約 1 分鐘即可抵達。"
+      },
+      {
+        "question": "可以透過哪些管道預約看診？",
+        "answer": "您可透過 Naver 線上預約、加入診所 KakaoTalk 官方頻道聯繫客服，或撥打診所電話 +82-2-514-1019 預約。"
+      },
+      {
+        "question": "診所有提供代客泊車服務嗎？",
+        "answer": "有的。代客泊車費用為 4,000 韓元，凡接受本院療程之患者皆可享免費停車優惠。"
+      }
+    ]
+  },
+  "doctors": [
+    {
+      "name": "權賢貞 醫師（Dr. Hyun-jung Kwon, M.D.）",
+      "credentials": "皮膚科專科醫師",
+      "role": "代表院長＆創辦人",
+      "headline": "以皮膚健康與個人解剖結構為本的專科皮膚醫學",
+      "philosophyLead": "真正的醫療照護，始於用心傾聽患者的需求，並理解其肌膚隨時間推移的變化規律。",
+      "greetingParagraphs": [
+        "在正式訂立治療目標前，我們會全面評估患者的肌膚困擾、膚質特性以及過往所有治療經歷。",
+        "本院秉持節制且循序漸進的改善節奏，提供尊重患者原生神韻與長期皮膚健康的持續性醫療照護。"
+      ],
+      "highlights": [
+        "現任 KC 皮膚臨床研究中心（KC Skin Clinical Research Center）研究主持人",
+        "前任 林二石主題皮膚科新沙店 院長"
+      ],
+      "societies": [
+        "大韓皮膚科學會（Korean Dermatological Association）",
+        "大韓皮膚科醫師會（Association of Korean Dermatologists）",
+        "大韓美容雷射皮膚科學會（Korean Society for Aesthetic & Laser Dermatology）",
+        "韓國肌膚屏障學會（Korean Society for Skin Barrier Research）",
+        "大韓青春痘與酒糟肌學會（Korean Society for Acne & Rosacea Research）",
+        "韓國皮膚表型研究學會（Korean Society of Skin Phenotype Research）",
+        "韓國皮膚抗老化研究會（Korean Skin Anti-Aging Research Society）"
+      ],
+      "formerRoles": [
+        "前任 林二石主題皮膚科新沙店 院長"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "全面評估主訴問題",
+          "description": "在挑選任何醫療儀器前，先行檢視肌膚現況、過往病史與臉部解剖構造。"
+        },
+        {
+          "title": "精準校準治療計畫",
+          "description": "在執行療程前，與患者充分溝通施作部位、預期漸進變化與所需恢復期。"
+        },
+        {
+          "title": "追蹤術後恢復反應",
+          "description": "依據術後的實際臨床反應，評估何時恢復日常保養或規劃下一階段療程。"
+        }
+      ]
+    },
+    {
+      "name": "崔秀伊 醫師（Dr. Soo-yi Choi, M.D.）",
+      "credentials": "皮膚科專科醫師",
+      "role": "院長",
+      "specialtyFocus": "臉部解剖分層拉提、精準色素雷射及臨床肌膚屏障皮膚醫學",
+      "headline": "立足於解剖構造、色素成因與肌膚屏障健康的治療規劃",
+      "philosophyLead": "我會先找出造成您困擾的具體組織層次或皮膚病灶，再以此診斷為依據，決定療程種類、能量強度與施作時機。",
+      "greetingParagraphs": [
+        "我是 BOMÉ 皮膚科診所的皮膚科專科醫師崔秀伊。在規劃拉提療程前，我會先仔細檢查臉部解剖層次；在選擇雷射波長前，則先精確判讀色素深度與肌膚反應度。",
+        "我親自執行臨床評估、進行醫師操作療程並追蹤您肌膚的後續反應。若期間出現發炎或敏弱變化而需調整計畫，我會向您清楚說明應優先處理的照護步驟，以及適合重新評估的時機。"
+      ],
+      "highlights": [
+        "現任 BOMÉ 皮膚科診所 院長",
+        "韓國國家認證皮膚科專科醫師"
+      ],
+      "societies": [
+        "大韓皮膚科學會 正式會員（대한피부과학회 정회원）",
+        "大韓皮膚科醫師會 正式會員（대한피부과의사회 정회원）",
+        "大韓皮膚抗老化學會 正式會員（대한피부항노화학회 정회원）",
+        "大韓皮膚雷射學會 正式會員（대한피부레이저학회 정회원）",
+        "大韓臨床皮膚治療研究會 正式會員（대한임상피부치료연구회 정회원）"
+      ],
+      "formerRoles": [
+        "前任 延世春光皮膚科診所 院長（전) 연세봄빛피부과 원장）",
+        "前任 Galleria 皮膚科診所 江東松坡分院 院長（전) 갤러리아피부과 강동송파점 원장）"
+      ],
+      "consultationPrinciples": [
+        {
+          "title": "繪製臉部解剖地圖",
+          "description": "在決定拉提目標深度前，先評估組織厚度、輪廓起伏與臉部肌肉動態。"
+        },
+        {
+          "title": "鎖定色素與泛紅根源",
+          "description": "在設定波長或濾片參數前，先行檢視色素型態與肌膚敏弱反應史。"
+        },
+        {
+          "title": "周延規劃術後恢復",
+          "description": "術前評估肌膚屏障耐受力，並以術後追蹤結果作為下次調整治療的依據。"
+        }
+      ]
+    }
+  ],
+  "protocols": [
+    {
+      "slug": "bome-architecture-lift",
+      "name": "BOMÉ 結構分層拉提",
+      "subtitle": "影像導引之輪廓規劃",
+      "focusArea": "下半臉與頸部",
+      "summary": "針對明顯鬆弛問題進行分階段影像評估與分層拉提治療規劃。",
+      "duration": "經醫師親診評估後確認",
+      "downtime": "視實際搭配之療程項目而定",
+      "idealFor": [
+        "下顎線條清晰度提升",
+        "下半臉輪廓鬆弛改善"
+      ],
+      "clinicalRationale": "以 3D 影像記錄外部輪廓基準，搭配即時超音波引導聚焦深度選擇；單極電波則可用於同步改善真皮層緊實度。"
+    },
+    {
+      "slug": "bome-needle-free-contour",
+      "name": "BOMÉ 無針輪廓塑形",
+      "subtitle": "肌膚緊緻與表情肌張力評估",
+      "focusArea": "全臉輪廓",
+      "summary": "針對主要老化表徵選擇完全非侵入式表皮接觸療程。",
+      "duration": "經醫師親診評估後確認",
+      "downtime": "視實際搭配之療程項目而定",
+      "idealFor": [
+        "偏好無針療程諮詢",
+        "全臉輪廓線條鬆緩困擾"
+      ],
+      "clinicalRationale": "依據臉部肌肉動態與組織厚度，評估是否適合採用同步肌肉電刺激、接觸式電波或非熱能聲波震盪技術。"
+    },
+    {
+      "slug": "bome-barrier-tone-reset",
+      "name": "BOMÉ 屏障修護與膚色重啟",
+      "subtitle": "針對敏弱泛紅與膚色不均的分階照護",
+      "focusArea": "膚色均勻度與肌膚屏障",
+      "summary": "以診斷為主導的分階計畫，先穩定發炎與刺激反應，再審慎評估光電治療。",
+      "duration": "經醫師親診評估後確認",
+      "downtime": "視實際搭配之療程項目而定",
+      "idealFor": [
+        "膚色不均與色斑困擾",
+        "易泛紅敏弱型肌膚"
+      ],
+      "clinicalRationale": "黑色素與微血管泛紅須分開評估。處於急性刺激或屏障受損期的肌膚，可能需暫緩光熱類療程。"
+    },
+    {
+      "slug": "bome-autologous-cellular",
+      "name": "BOMÉ 自體細胞賦活修護",
+      "subtitle": "自體血小板濃縮液製備評估",
+      "focusArea": "整體膚質與修復",
+      "summary": "針對自體血液分離製備高濃度血小板血漿（PRP）之專科諮詢與適用評估。",
+      "duration": "經醫師親診評估後確認",
+      "downtime": "視實際搭配之療程項目而定",
+      "idealFor": [
+        "對自體來源修護療程感興趣者",
+        "術後組織修復規劃"
+      ],
+      "clinicalRationale": "諮詢重點在於確認 PRP 濃縮液組成、預期應用部位的醫學實證基礎，以及輔助修護的合適時機。"
+    }
+  ],
+  "skinLayers": [
+    {
+      "id": "mapping",
+      "label": "3D 立體測繪",
+      "depth": "表皮表面（全臉範圍）",
+      "target": "全臉 3D 立體表面測繪",
+      "rationale": "BOMÉ 皮膚科專科醫師將臉部視為立體地圖進行判讀。3D 影像能精確分離色素與微血管泛紅並標示體積位移區域，使能量、深度與發數完全奠基於實證數據而非慣性操作。",
+      "question": "我的肌膚真正需要什麼？"
+    },
+    {
+      "id": "epidermis",
+      "label": "表皮與膚色",
+      "depth": "約 0.05 至 0.2 mm",
+      "target": "淺層色素與表皮膚色",
+      "rationale": "最外層表皮承載大多數可見斑點與淺層泛紅。光學治療須依膚色型態與季節日照精細校準，方能在淡化色素的同時避免誘發發炎後反黑（特別對亞洲膚質尤為重要）。",
+      "question": "為何我的膚色看起來不均勻？"
+    },
+    {
+      "id": "dermis",
+      "label": "真皮膠原基質",
+      "depth": "約 1 至 3 mm",
+      "target": "膠原蛋白與細緻膚觸",
+      "rationale": "肌膚彈性與細緻質感源自真皮層。受控熱能或精密微點注入能促使纖維母細胞逐步新生膠原蛋白，因此此層次的改善效果往往以數週至數月為單位漸進顯現。",
+      "question": "為何皮膚摸起來變薄、缺乏彈性？"
+    },
+    {
+      "id": "smas",
+      "label": "SMAS 筋膜層",
+      "depth": "約 3 至 4.5 mm",
+      "target": "深層 SMAS 筋膜結構拉提",
+      "rationale": "下顎線與臉頰下垂始於真皮層下方的支撐結構。聚焦超音波能於 SMAS 深度形成精密熱凝結點，免開刀即可緊縮支撐筋膜；治療前影像定位更能精準避開神經與組織較薄區域。",
+      "question": "為何我的下顎線條漸漸變得模糊？"
+    },
+    {
+      "id": "muscle",
+      "label": "肌肉與修復層",
+      "depth": "SMAS 筋膜層以下",
+      "target": "肌肉張力支撐與術後修護",
+      "rationale": "健康的肌肉支撐與平穩的術後修復共同構成完整療程。特定刺激可強化支撐輪廓的表情肌群，而活氧、雙頻超音波與舒緩降溫管理則能安撫屏障，讓深層療程穩妥發揮效用。",
+      "question": "如何讓肌膚在療程後平穩修復？"
+    }
+  ]
+}

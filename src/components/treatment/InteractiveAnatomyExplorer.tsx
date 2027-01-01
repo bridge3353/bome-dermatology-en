@@ -1,6 +1,7 @@
 'use client';
 
 import { useEffect, useId, useRef, useState, type KeyboardEvent } from 'react';
+import { useI18n } from '@/i18n/I18nProvider';
 import type { TreatmentDevice } from '@/types/clinic';
 import { withBasePath } from '@/lib/assetPath';
 import { toneClass, raisedClass, type Tone } from './tone';
@@ -11,7 +12,6 @@ import { useInView } from './useInView';
 type Layer = NonNullable<TreatmentDevice['interactiveLayers']>[number];
 type Illustrations = NonNullable<TreatmentDevice['clinicalIllustrations']>;
 
-/** Focal points along the active plane, as percentages of its width. */
 const FOCAL_POINTS = [4, 15, 26, 37, 48, 59, 70, 81, 92];
 const TOUR_MS = 3800;
 const BRONZE = '#8C7261';
@@ -22,13 +22,9 @@ type Props = {
   tone: Tone;
 };
 
-/**
- * Depth explorer: a WAI-ARIA tablist of focal depths drives a focal plane drawn over the
- * anatomical cross-section and the matching echogram on a DeepSEE readout. The depths step through on their
- * own while the figure is on screen, until the reader picks one. The clinic wants this demonstration to run
- * for every visitor, including under reduced motion, so the pause control is always visible.
- */
 export default function InteractiveAnatomyExplorer({ layers, illustrations, tone }: Props) {
+  const { ui } = useI18n();
+  const aUi = ui.treatmentDetail.anatomy;
   const [active, setActive] = useState(0);
   const [paused, setPaused] = useState(false);
   const [autoTour, setAutoTour] = useState(true);
@@ -39,7 +35,6 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
   const baseId = useId();
 
   useEffect(() => {
-    // Stepping would move the selected tab away from a keyboard user, so the tour waits while a tab has focus.
     if (paused || !autoTour || !inView || tabFocused || layers.length < 2) return;
     const timer = window.setTimeout(() => setActive((a) => (a + 1) % layers.length), TOUR_MS);
     return () => window.clearTimeout(timer);
@@ -49,7 +44,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
 
   const layer = layers[Math.min(active, layers.length - 1)];
   const color = layer.indicatorColor ?? BRONZE;
-  const imagingOnly = layer.id === 'depth-deepsee'; // a scan places no thermal points
+  const imagingOnly = layer.id === 'depth-deepsee';
   const hasConsole = layers.every((l) => l.depthMm !== undefined);
   const tabId = (i: number) => `${baseId}-tab-${i}`;
   const panelId = (i: number) => `${baseId}-panel-${i}`;
@@ -81,22 +76,23 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
   };
 
   const rowsFor = (l: Layer) => [
-    { label: 'Transducer', value: l.transducer },
-    { label: 'Target', value: l.targetSummary },
-    { label: 'Why depth matters', value: l.clinicalRationale },
-    { label: 'Typical zone', value: l.typicalZone },
-    { label: 'What you may feel', value: l.sensationNote },
+    { label: aUi.rows.transducer, value: l.transducer },
+    { label: aUi.rows.target, value: l.targetSummary },
+    { label: aUi.rows.rationale, value: l.clinicalRationale },
+    { label: aUi.rows.typicalZone, value: l.typicalZone },
+    { label: aUi.rows.sensation, value: l.sensationNote },
   ];
+
+  const statusMode = paused ? aUi.statusPaused : autoTour ? aUi.statusAutoTour : aUi.statusSelected;
 
   return (
     <section className={`${toneClass[tone]} py-section`} aria-labelledby="depth-explorer-title">
       <div className="page-grid items-start gap-y-10">
         <h2 id="depth-explorer-title" className="col-span-4 text-h2 md:col-span-12 lg:col-span-7">
-          How ultrasound depths map facial layers
+          {aUi.title}
         </h2>
         <p className="col-span-4 max-w-prose text-body text-muted md:col-span-12 lg:col-span-4 lg:col-start-9 lg:self-end">
-          Choose a depth to place its focal plane on the cross-section. The dermatologist confirms the real depth on live imaging
-          before each pass.
+          {aUi.lead}
         </p>
 
         <figure
@@ -121,7 +117,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
               className="absolute left-[8%] right-[8%] -translate-y-1/2 transition-[top] duration-700 ease-quiet"
               style={{ top: `${layer.topPercent}%` }}
             >
-              <span className="absolute bottom-full right-0 mb-2 max-w-[92%] bg-field px-3 py-1.5 text-right text-label text-field-ink">
+              <span className="absolute bottom-full end-0 mb-2 max-w-[92%] bg-field px-3 py-1.5 text-end text-label text-field-ink">
                 {layer.depthLabel} · {layer.transducer}
               </span>
               <svg className="block h-3 w-full overflow-visible" role="presentation">
@@ -148,13 +144,11 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
               active={active}
               color={color}
               running={!paused && inView}
-              status={`${paused ? 'Paused' : autoTour ? 'Auto-tour' : 'Selected depth'} · ${active + 1} of ${layers.length}`}
+              status={`${statusMode} · ${active + 1} / ${layers.length}`}
             />
           ) : null}
           <figcaption className="mt-3 flex flex-wrap items-start justify-between gap-x-6 text-label text-muted">
-            <span className="max-w-[44ch]">
-              Illustrative cross-section and echogram. Tissue thickness, energy and line count vary by person and facial zone.
-            </span>
+            <span className="max-w-[44ch]">{aUi.caption}</span>
             <span className="flex gap-5">
               {!autoTour ? (
                 <button
@@ -163,26 +157,26 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
                     setAutoTour(true);
                     setPaused(false);
                   }}
-                  className="link-quiet min-h-[2.75rem] text-label sm:-mt-3 text-ink"
+                  className="link-quiet min-h-[2.75rem] text-label text-ink sm:-mt-3"
                 >
-                  Resume auto-tour
+                  {aUi.resumeTour}
                 </button>
               ) : null}
               <button
                 type="button"
                 onClick={() => setPaused((p) => !p)}
-                className="link-quiet min-h-[2.75rem] text-label sm:-mt-3 text-ink"
+                className="link-quiet min-h-[2.75rem] text-label text-ink sm:-mt-3"
               >
-                {paused ? 'Play motion' : 'Pause motion'}
+                {paused ? aUi.playMotion : aUi.pauseMotion}
               </button>
             </span>
           </figcaption>
         </figure>
 
-        <div className="col-span-4 md:col-span-12 lg:col-span-5 lg:col-start-8 lg:pl-4">
+        <div className="col-span-4 md:col-span-12 lg:col-span-5 lg:col-start-8 lg:ps-4">
           <div
             role="tablist"
-            aria-label="Focal depths"
+            aria-label={aUi.tablistAria}
             aria-orientation="vertical"
             className="flex flex-col gap-2"
             onKeyDown={onKeyDown}
@@ -204,7 +198,7 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
                   aria-controls={panelId(i)}
                   tabIndex={on ? 0 : -1}
                   onClick={() => choose(i)}
-                  className={`flex min-h-[3.25rem] w-full items-center justify-between gap-4 px-5 py-3.5 text-left transition-colors duration-200 ease-quiet motion-reduce:transition-none ${
+                  className={`flex min-h-[3.25rem] w-full items-center justify-between gap-4 px-5 py-3.5 text-start transition-colors duration-200 ease-quiet motion-reduce:transition-none ${
                     on ? 'bg-field text-field-ink' : `${raisedClass(tone)} text-ink hover:bg-surface/80`
                   }`}
                 >
@@ -224,7 +218,6 @@ export default function InteractiveAnatomyExplorer({ layers, illustrations, tone
             })}
           </div>
 
-          {/* All panels share one cell, so the page never shifts while the tour steps through them. */}
           <div className={`${raisedClass(tone)} mt-4 grid`}>
             {layers.map((l, i) => (
               <div

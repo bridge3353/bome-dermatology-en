@@ -2,7 +2,7 @@
 
 import { useEffect, useId, useRef, useState, type FormEvent, type ReactNode } from 'react';
 import { X } from 'lucide-react';
-import { CLINIC_PROFILE } from '@/data/clinic';
+import { useI18n } from '@/i18n/I18nProvider';
 import type { TreatmentNavItem } from '@/types/clinic';
 import { useSmoothScroll } from './SmoothScrollProvider';
 
@@ -13,10 +13,12 @@ type Props = {
   devices: TreatmentNavItem[];
 };
 
+type ChannelKey = 'KakaoTalk' | 'WhatsApp' | 'Email' | 'Phone';
+
 type Fields = {
   name: string;
   contact: string;
-  channel: 'KakaoTalk' | 'WhatsApp' | 'Email' | 'Phone';
+  channel: ChannelKey;
   treatment: string;
   dates: string;
   note: string;
@@ -31,6 +33,8 @@ const EMPTY: Fields = { name: '', contact: '', channel: 'KakaoTalk', treatment: 
  * claimed as "booked": the note is composed here and handed to a real channel the visitor picks.
  */
 export default function BookingDrawer({ open, presetSlug, onClose, devices }: Props) {
+  const { ui, clinic, t } = useI18n();
+  const b = ui.booking;
   const [fields, setFields] = useState<Fields>(EMPTY);
   const [errors, setErrors] = useState<Errors>({});
   const [composed, setComposed] = useState<string | null>(null);
@@ -41,7 +45,6 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
   const lenis = useSmoothScroll();
   const titleId = useId();
 
-  // Preset treatment when opened from a detail page.
   useEffect(() => {
     if (!open) return;
     setFields((f) => ({ ...f, treatment: presetSlug ?? f.treatment }));
@@ -49,14 +52,13 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
     setCopied(false);
   }, [open, presetSlug]);
 
-  // Scroll lock, focus management, Escape and a simple focus trap.
   useEffect(() => {
     if (!open) return;
     returnFocusRef.current = document.activeElement as HTMLElement | null;
     lenis.stop();
     const prevOverflow = document.body.style.overflow;
     document.body.style.overflow = 'hidden';
-    const t = window.setTimeout(() => firstFieldRef.current?.focus(), 60);
+    const timer = window.setTimeout(() => firstFieldRef.current?.focus(), 60);
 
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose();
@@ -78,7 +80,7 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
     document.addEventListener('keydown', onKey);
 
     return () => {
-      window.clearTimeout(t);
+      window.clearTimeout(timer);
       document.removeEventListener('keydown', onKey);
       document.body.style.overflow = prevOverflow;
       lenis.start();
@@ -93,10 +95,10 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
 
   const validate = (): Errors => {
     const next: Errors = {};
-    if (fields.name.trim().length < 2) next.name = 'Please add the name we should use.';
-    if (fields.contact.trim().length < 5) next.contact = 'Add a KakaoTalk ID, WhatsApp number, email or phone.';
+    if (fields.name.trim().length < 2) next.name = b.errors.name;
+    if (fields.contact.trim().length < 5) next.contact = b.errors.contactMissing;
     else if (fields.channel === 'Email' && !/^\S+@\S+\.\S+$/.test(fields.contact.trim()))
-      next.contact = 'That email address looks incomplete.';
+      next.contact = b.errors.contactEmail;
     return next;
   };
 
@@ -110,13 +112,14 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
       return;
     }
     const device = devices.find((d) => d.slug === fields.treatment);
+    const channelLabel = b.channels[fields.channel];
     const lines = [
-      `Consultation inquiry for ${CLINIC_PROFILE.brandName}`,
-      `Name: ${fields.name.trim()}`,
-      `Reply via ${fields.channel}: ${fields.contact.trim()}`,
-      `Interest: ${device ? device.name : 'Not sure yet, please advise after diagnosis'}`,
-      fields.dates.trim() ? `Preferred dates: ${fields.dates.trim()}` : '',
-      fields.note.trim() ? `Note: ${fields.note.trim()}` : '',
+      t(b.noteTemplate.header, { brand: clinic.brandName }),
+      t(b.noteTemplate.name, { value: fields.name.trim() }),
+      t(b.noteTemplate.replyVia, { channel: channelLabel, contact: fields.contact.trim() }),
+      t(b.noteTemplate.interest, { value: device ? device.name : b.noteTemplate.interestFallback }),
+      fields.dates.trim() ? t(b.noteTemplate.dates, { value: fields.dates.trim() }) : '',
+      fields.note.trim() ? t(b.noteTemplate.note, { value: fields.note.trim() }) : '',
     ].filter(Boolean);
     setComposed(lines.join('\n'));
   };
@@ -137,7 +140,7 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
     <div className="fixed inset-0 z-[80]" role="presentation">
       <button
         type="button"
-        aria-label="Close consultation inquiry"
+        aria-label={b.closeAria}
         className="absolute inset-0 h-full w-full cursor-default bg-ink/45"
         onClick={onClose}
       />
@@ -147,52 +150,46 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
         aria-modal="true"
         aria-labelledby={titleId}
         data-lenis-prevent
-        className="absolute inset-y-0 right-0 flex w-full max-w-[36rem] flex-col overflow-y-auto bg-bg"
+        className="absolute inset-y-0 end-0 flex w-full max-w-[36rem] flex-col overflow-y-auto bg-bg"
       >
         <div className="flex items-start justify-between gap-6 px-6 pb-2 pt-7 md:px-10 md:pt-10">
           <h2 id={titleId} className="text-h3 leading-tight">
-            Request a consultation
+            {b.title}
           </h2>
-          <button type="button" onClick={onClose} className="-mr-2 -mt-1 p-2 text-ink hover:text-bronze" aria-label="Close">
+          <button type="button" onClick={onClose} className="-me-2 -mt-1 p-2 text-ink hover:text-bronze" aria-label={b.closeIconAria}>
             <X size={22} strokeWidth={1.5} />
           </button>
         </div>
 
         {composed ? (
           <div className="flex flex-1 flex-col gap-6 px-6 pb-10 pt-4 md:px-10" aria-live="polite">
-            <p className="text-body text-muted">
-              Your note is ready. Nothing has been sent yet: choose how you would like to reach the concierge, and paste
-              the note if the channel asks for it. Appointments are confirmed only by the clinic.
-            </p>
+            <p className="text-body text-muted">{b.readyNotice}</p>
             <pre className="whitespace-pre-wrap font-sans rounded-[2px] bg-porcelain p-5 text-[15px] leading-relaxed text-ink">
               {composed}
             </pre>
             <div className="flex flex-col gap-3">
               <button type="button" onClick={copy} className="btn-ink">
-                {copied ? 'Copied to clipboard' : 'Copy note'}
+                {copied ? b.copiedButton : b.copyButton}
               </button>
-              <a href={CLINIC_PROFILE.kakaoUrl} target="_blank" rel="noopener noreferrer" className="btn-paper bg-surface">
-                Open KakaoTalk channel
+              <a href={clinic.kakaoUrl} target="_blank" rel="noopener noreferrer" className="btn-paper bg-surface">
+                {b.kakaoCta}
               </a>
-              <a href={CLINIC_PROFILE.naverBookingUrl} target="_blank" rel="noopener noreferrer" className="btn-paper bg-surface">
-                Book on Naver Reservation
+              <a href={clinic.naverBookingUrl} target="_blank" rel="noopener noreferrer" className="btn-paper bg-surface">
+                {b.naverCta}
               </a>
-              <a href={CLINIC_PROFILE.phoneHref} className="link-quiet mt-2 self-start text-body">
-                Or call {CLINIC_PROFILE.phoneDisplay}
+              <a href={clinic.phoneHref} className="link-quiet mt-2 self-start text-body">
+                {b.callPrefix} {clinic.phoneDisplay}
               </a>
             </div>
             <button type="button" onClick={() => setComposed(null)} className="link-quiet self-start text-small text-muted">
-              Edit the note
+              {b.editNote}
             </button>
           </div>
         ) : (
           <form noValidate onSubmit={onSubmit} className="flex flex-1 flex-col gap-6 px-6 pb-10 pt-4 md:px-10">
-            <p className="text-body text-muted">
-              Every plan begins with an in-person diagnosis by a board-certified dermatologist. Tell us a little, and we
-              will prepare your visit.
-            </p>
+            <p className="text-body text-muted">{b.formIntro}</p>
 
-            <Field label="Your name" error={errors.name} htmlFor="bk-name">
+            <Field label={b.nameLabel} error={errors.name} htmlFor="bk-name">
               <input
                 ref={firstFieldRef}
                 id="bk-name"
@@ -207,7 +204,7 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
             </Field>
 
             <fieldset>
-              <legend className="mb-3 text-label font-medium text-ink">Preferred reply channel</legend>
+              <legend className="mb-3 text-label font-medium text-ink">{b.channelLegend}</legend>
               <div className="flex flex-wrap gap-2">
                 {(['KakaoTalk', 'WhatsApp', 'Email', 'Phone'] as const).map((c) => (
                   <label
@@ -224,13 +221,13 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
                       checked={fields.channel === c}
                       onChange={() => update('channel', c)}
                     />
-                    {c}
+                    {b.channels[c]}
                   </label>
                 ))}
               </div>
             </fieldset>
 
-            <Field label={`${fields.channel} contact`} error={errors.contact} htmlFor="bk-contact">
+            <Field label={t(b.contactLabel, { channel: b.channels[fields.channel] })} error={errors.contact} htmlFor="bk-contact">
               <input
                 id="bk-contact"
                 name="contact"
@@ -243,7 +240,7 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
               />
             </Field>
 
-            <Field label="Treatment of interest" htmlFor="bk-treatment">
+            <Field label={b.treatmentLabel} htmlFor="bk-treatment">
               <select
                 id="bk-treatment"
                 name="treatment"
@@ -251,7 +248,7 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
                 value={fields.treatment}
                 onChange={(e) => update('treatment', e.target.value)}
               >
-                <option value="">Not sure yet, advise after diagnosis</option>
+                <option value="">{b.treatmentPlaceholder}</option>
                 {devices.map((d) => (
                   <option key={d.slug} value={d.slug}>
                     {d.name}
@@ -260,18 +257,18 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
               </select>
             </Field>
 
-            <Field label="Dates you are in Seoul (optional)" htmlFor="bk-dates">
+            <Field label={b.datesLabel} htmlFor="bk-dates">
               <input
                 id="bk-dates"
                 name="dates"
-                placeholder="e.g. 12 to 18 March"
+                placeholder={b.datesPlaceholder}
                 className="field-input"
                 value={fields.dates}
                 onChange={(e) => update('dates', e.target.value)}
               />
             </Field>
 
-            <Field label="Anything we should know (optional)" htmlFor="bk-note">
+            <Field label={b.noteLabel} htmlFor="bk-note">
               <textarea
                 id="bk-note"
                 name="note"
@@ -283,10 +280,10 @@ export default function BookingDrawer({ open, presetSlug, onClose, devices }: Pr
             </Field>
 
             <button type="submit" className="btn-ink mt-2">
-              Prepare my inquiry
+              {b.submitButton}
             </button>
             <p className="text-label text-muted">
-              Your details stay in this browser until you choose a channel. {CLINIC_PROFILE.addressEnglish}
+              {b.privacyNote} {clinic.addressEnglish}
             </p>
           </form>
         )}

@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "2026年7月",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "肉毒素与玻尿酸填充",
+      "summary": "所有神经调节剂及透明质酸填充均经专科医生面诊评估肌肉动态与面部轮廓后施打。",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox（韩国产），全脸除皱/轮廓肉毒素",
+          "unit": "1 次"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox（韩国产），全脸除皱/轮廓肉毒素",
+          "unit": "2 次"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin 西马（德国产），全脸除皱/轮廓肉毒素",
+          "unit": "1 次"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin 西马（德国产），全脸除皱/轮廓肉毒素",
+          "unit": "2 次"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "唇部玻尿酸填充（保柔缇 Belotero）",
+          "unit": "1 次"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "颈纹玻尿酸填充（保柔缇 Belotero）",
+          "unit": "单条"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "高端光电提拉紧致",
+      "summary": "依据面部解剖深度定制的能量提拉、紧致射频、宽谱光及肌肉电刺激系统。",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "美版超声刀二代 Ultherapy PRIME",
+          "unit": "100 发"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "美版超声刀二代 Ultherapy PRIME",
+          "unit": "600 发"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "美版超声刀二代 Ultherapy PRIME",
+          "unit": "1,000 发"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "眼周美版超声刀二代 Eye Ultherapy PRIME",
+          "unit": "200 发"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "热玛吉 Thermage FLX",
+          "unit": "600 发"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "眼部热玛吉 Eye Thermage FLX",
+          "unit": "450 发"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "定制双滤光片"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 发"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 发"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "额头及双侧苹果肌（20 分钟）"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "皮肤营养剂（Skin Booster）",
+      "summary": "用于提升真皮质地与淡化细纹的胶原蛋白、多核苷酸、PDLLA 及透明质酸制剂。",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye 眼周胶原",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "丽珠兰黑盒 Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "丽珠兰红盒 Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "丽珠兰红盒 Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "乔雅露黑盒 Juvelook Skin",
+          "unit": "1 瓶，多针水光仪注射"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "乔雅露蓝盒 Juvelook Volume",
+          "unit": "单部位"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 支"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "保柔缇水光 Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "基础水光补水注射",
+          "unit": "1 次"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "特色再生与静脉营养管理",
+      "summary": "经皮肤科专科医生评估后开展的床旁再生方案及定制化静脉抗氧化输液。",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "干细胞再生疗法",
+          "unit": "头皮、面部或静脉途径"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "定制化静脉抗氧化营养输液",
+          "unit": "1 次输注"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "医学皮肤护理",
+      "summary": "术后超声修护、体外声波、面部注氧、受控化学焕肤及痤疮专项护理。",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM 水滴超声管理",
+          "unit": "1 次"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "Astrodom 面部注氧护理",
+          "unit": "1 次"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 次"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "1 次"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "丝绒修护护理（Velvet Therapy）",
+          "unit": "1 次"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "欧邦琪焕肤（Obagi Peel）",
+          "unit": "1 次"
+        },
+        {
+          "id": "pink-peel",
+          "name": "粉红焕肤（Pink Peel）",
+          "unit": "1 次"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "南瓜焕肤（Pumpkin Peel）",
+          "unit": "1 次"
+        },
+        {
+          "id": "black-peel",
+          "name": "黑醋焕肤（Black Peel）",
+          "unit": "1 次"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "痤疮综合护理",
+          "unit": "1 次"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "净白提亮护理",
+          "unit": "1 次"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "冰导镇静护理（Cryo Therapy）",
+          "unit": "1 次"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "国际患者公开价格表是否已包含 10% 韩国增值税？",
+      "answer": "是的。本价格表公示的所有金额均以韩元（KRW）计价，且已包含 10% 增值税（VAT）。标准公示项目在结账时不会额外加收隐性附加税费。"
+    },
+    {
+      "question": "在开始治疗前，我会收到书面报价单吗？",
+      "answer": "会的。在权贤贞医生或崔秀伊医生完成面对面皮肤诊断后，医院会以书面形式确认推荐的设备或注射产品、精确单位或发数以及韩元总费用，待您确认后再决定是否实施治疗。"
+    },
+    {
+      "question": "美版超声刀二代 Ultherapy PRIME 或热玛吉 Thermage FLX 的发数如何确定？",
+      "answer": "所需发数取决于面部面积、组织厚度以及是否涵盖眉部、下面部、下颌缘下方或眼周区域。Ultherapy PRIME 公示规格为 100 发、600 发和 1,000 发（另设眼周 200 发）；Thermage FLX 为 600 发（另设眼部专用头 450 发）。具体推荐发数仅在专科医生现场评估后确定。"
+    },
+    {
+      "question": "Laetigen Eye 眼周胶原如何计价与评估剂量？",
+      "answer": "Laetigen Eye（Dmed I 型去端肽胶原蛋白，1.0 mL 预充支装）在国际价格表中的标准定价为每 1 cc KRW 250,000（已含 10% 增值税）。是否适合用于眼下或细纹部位，需在评估皮肤厚度、水肿倾向及既往注射史后确认。"
+    },
+    {
+      "question": "如果 CO2 激光、BTL EXION 或海菲秀 HydraFacial MD 未列在本表中，该如何了解费用？",
+      "answer": "按皮损颗数、护理步骤数或定制治疗范围计价的项目（如 CO2 激光祛除、BTL EXION、CoolSoniq、Elravie Re2O、Re2O Fine 及海菲秀 HydraFacial MD），均在面诊检查后单独报价。您也可提前向国际客服发送关注部位以获取大致预算范围。"
+    },
+    {
+      "question": "院内结算使用什么货币？是否提供明细收据？",
+      "answer": "院内账单均以韩元（KRW）结算，前台可为您提供列明已执行诊疗项目及增值税的明细收据供个人留存。赴韩前请先向发卡行确认境外刷卡手续费及交易条款。"
+    }
+  ]
+}

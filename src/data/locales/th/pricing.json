@@ -1,0 +1,272 @@
+{
+  "effectiveLabel": "กรกฎาคม 2026",
+  "updatedLabel": "2026-12-30",
+  "categories": [
+    {
+      "id": "botox-filler",
+      "title": "โบท็อกซ์และฟิลเลอร์",
+      "summary": "สารปรับกล้ามเนื้อและฟิลเลอร์กรดไฮยาลูรอนิก ฉีดหลังการประเมินกล้ามเนื้อและรูปหน้าแบบพบแพทย์",
+      "items": [
+        {
+          "id": "coretox-ff-1",
+          "name": "Coretox (เกาหลี) โบท็อกซ์ทั่วใบหน้า",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "coretox-ff-2",
+          "name": "Coretox (เกาหลี) โบท็อกซ์ทั่วใบหน้า",
+          "unit": "2 ครั้ง"
+        },
+        {
+          "id": "xeomin-ff-1",
+          "name": "Xeomin (เยอรมนี) โบท็อกซ์ทั่วใบหน้า",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "xeomin-ff-2",
+          "name": "Xeomin (เยอรมนี) โบท็อกซ์ทั่วใบหน้า",
+          "unit": "2 ครั้ง"
+        },
+        {
+          "id": "belotero-lip",
+          "name": "ฟิลเลอร์ริมฝีปาก (Belotero)",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "belotero-neck",
+          "name": "ฟิลเลอร์ริ้วรอยคอ (Belotero)",
+          "unit": "ต่อเส้น"
+        }
+      ]
+    },
+    {
+      "id": "laser-lifting",
+      "title": "เลเซอร์ยกกระชับระดับพรีเมียม",
+      "summary": "ระบบยกกระชับด้วยพลังงาน ความตึงกระชับ แสงบรอดแบนด์ และกล้ามเนื้อใบหน้า วางแผนตามความลึกของกายวิภาค",
+      "items": [
+        {
+          "id": "ultherapy-prime-100",
+          "name": "Ultherapy PRIME",
+          "unit": "100 ช็อต"
+        },
+        {
+          "id": "ultherapy-prime-600",
+          "name": "Ultherapy PRIME",
+          "unit": "600 ช็อต"
+        },
+        {
+          "id": "ultherapy-prime-1000",
+          "name": "Ultherapy PRIME",
+          "unit": "1,000 ช็อต"
+        },
+        {
+          "id": "eye-ultherapy-prime-200",
+          "name": "Eye Ultherapy PRIME",
+          "unit": "200 ช็อต"
+        },
+        {
+          "id": "thermage-flx-600",
+          "name": "Thermage FLX",
+          "unit": "600 ช็อต"
+        },
+        {
+          "id": "eye-thermage-flx-450",
+          "name": "Eye Thermage FLX",
+          "unit": "450 ช็อต"
+        },
+        {
+          "id": "bbl-hero-2filters",
+          "name": "BBL HERO",
+          "unit": "ปรับฟิลเตอร์ 2 ตัว"
+        },
+        {
+          "id": "alltite-200",
+          "name": "Alltite",
+          "unit": "200 ช็อต"
+        },
+        {
+          "id": "alltite-400",
+          "name": "Alltite",
+          "unit": "400 ช็อต"
+        },
+        {
+          "id": "emface-20min",
+          "name": "EMFACE",
+          "unit": "หน้าผากและแก้มสองข้าง (20 นาที)"
+        }
+      ]
+    },
+    {
+      "id": "skin-booster",
+      "title": "สกินบูสเตอร์",
+      "summary": "สูตรคอลลาเจน โพลีนิวคลีโอไทด์ PDLLA และกรดไฮยาลูรอนิกแบบฉีด เพื่อคุณภาพชั้นหนังแท้และริ้วรอยเล็ก",
+      "items": [
+        {
+          "id": "laetigen-eye-1cc",
+          "name": "Laetigen Eye",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-healer-2cc",
+          "name": "Rejuran Healer",
+          "unit": "2 cc"
+        },
+        {
+          "id": "rejuran-hb-1cc",
+          "name": "Rejuran HB",
+          "unit": "1 cc"
+        },
+        {
+          "id": "rejuran-hb-3cc",
+          "name": "Rejuran HB",
+          "unit": "3 cc"
+        },
+        {
+          "id": "juvelook-skin-1vial",
+          "name": "Juvelook Skin",
+          "unit": "1 vial ด้วยหัวฉีดหลายเข็ม"
+        },
+        {
+          "id": "juvelook-volume-area",
+          "name": "Juvelook Volume",
+          "unit": "ต่อบริเวณ"
+        },
+        {
+          "id": "hilowave-2cc",
+          "name": "Hilowave",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hilowave-4cc",
+          "name": "Hilowave",
+          "unit": "4 cc"
+        },
+        {
+          "id": "juveacell-1syr",
+          "name": "Juveacell",
+          "unit": "1 หลอด"
+        },
+        {
+          "id": "belotero-revive-2cc",
+          "name": "Belotero Revive",
+          "unit": "2 cc"
+        },
+        {
+          "id": "hydrating-injection",
+          "name": "การฉีดเติมความชุ่มชื้น",
+          "unit": "1 ครั้ง"
+        }
+      ]
+    },
+    {
+      "id": "specialized-therapy",
+      "title": "การรักษาเฉพาะทาง",
+      "summary": "โปรโตคอลฟื้นฟู ณ จุดบริการ และการให้สารต้านอนุมูลอิสระทางหลอดเลือดดำเฉพาะบุคคล ตรวจทานโดยแพทย์ผิวหนัง",
+      "items": [
+        {
+          "id": "stem-cell-therapy",
+          "name": "สเต็มเซลล์เทอราพี",
+          "unit": "หนังศีรษะ ใบหน้า หรือให้ทางหลอดเลือดดำ"
+        },
+        {
+          "id": "iv-antioxidant",
+          "name": "การให้สารต้านอนุมูลอิสระทาง IV เฉพาะบุคคล",
+          "unit": "1 ครั้งการให้"
+        }
+      ]
+    },
+    {
+      "id": "medical-skincare",
+      "title": "เวชสำอางและการดูแลผิวทางการแพทย์",
+      "summary": "อัลตราซาวนด์ฟื้นฟู คลื่นเสียง ออกซิเจนบำบัด พีลลิ่งเคมีแบบควบคุม และการดูแลสิวเฉพาะจุด",
+      "items": [
+        {
+          "id": "ldm",
+          "name": "LDM",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "astrodom-oxygen",
+          "name": "ออกซิเจนบำบัดใบหน้า Astrodom",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "ole-wave",
+          "name": "Ole Wave",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "tiffany",
+          "name": "Tiffany",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "velvet-therapy",
+          "name": "Velvet Therapy",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "obagi-peel",
+          "name": "Obagi Peel",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "pink-peel",
+          "name": "Pink Peel",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "pumpkin-peel",
+          "name": "Pumpkin Peel",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "black-peel",
+          "name": "Black Peel",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "acne-treatment",
+          "name": "การรักษาสิว",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "brightening-therapy",
+          "name": "การดูแลเพื่อความกระจ่างใส",
+          "unit": "1 ครั้ง"
+        },
+        {
+          "id": "cryo-therapy",
+          "name": "การบำบัดด้วยความเย็น",
+          "unit": "1 ครั้ง"
+        }
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "question": "ราคาสำหรับชาวต่างชาติรวม VAT เกาหลี 10% แล้วหรือไม่?",
+      "answer": "ใช่ ราคาทุกรายการในตารางนี้เป็นเงินวอนเกาหลี (KRW) และรวมภาษีมูลค่าเพิ่ม (VAT) 10% แล้ว ไม่มีค่าใช้จ่ายเพิ่มเติมแอบแฝงตอนชำระเงินสำหรับรายการมาตรฐานที่แสดงไว้"
+    },
+    {
+      "question": "ฉันจะได้รับใบเสนอราคาเป็นลายลักษณ์อักษรก่อนเริ่มรักษาหรือไม่?",
+      "answer": "ได้ หลังจากปรึกษาแบบพบแพทย์กับ พญ. Hyun-jung Kwon หรือ พญ. Soo-yi Choi คลินิกจะยืนยันเครื่องมือหรือสูตรที่แนะนำ จำนวนหน่วยหรือช็อตที่แน่นอน และค่าบริการ KRW ทั้งหมดเป็นลายลักษณ์อักษรก่อนที่คุณจะตัดสินใจ"
+    },
+    {
+      "question": "เลือกจำนวนช็อตของ Ultherapy PRIME หรือ Thermage FLX อย่างไร?",
+      "answer": "จำนวนช็อตขึ้นอยู่กับพื้นที่ผิวใบหน้า ความหนาของเนื้อเยื่อ และรวมบริเวณคิ้ว ใบหน้าส่วนล่าง ใต้คาง หรือเปลือกตาหรือไม่ Ultherapy PRIME มีในราคาสำหรับ 100, 600 และ 1,000 ช็อต (และ 200 ช็อตสำหรับรอบดวงตา) และ Thermage FLX 600 ช็อต (และ 450 ช็อตสำหรับหัวรอบดวงตา) แพทย์ผิวหนังจะแนะนำจำนวนหลังจากประเมินจริงเท่านั้น"
+    },
+    {
+      "question": "Laetigen Eye คิดราคาและปริมาณอย่างไร?",
+      "answer": "Laetigen Eye (อะเทโลคอลลาเจน Type I ของ Dmed หลอดฉีด 1.0 mL) ราคา KRW 250,000 ต่อ 1 cc รวม VAT 10% ในตารางราคาสำหรับชาวต่างชาติ ความเหมาะสมสำหรับใต้ตาหรือบริเวณริ้วรอยเล็กยืนยันหลังประเมินความหนาของผิว แนวโน้มการบวมน้ำ และการฉีดที่ผ่านมา"
+    },
+    {
+      "question": "หากการรักษาอย่างเลเซอร์ CO2, EXION หรือ HydraFacial MD ไม่อยู่ในตารางนี้ต้องทำอย่างไร?",
+      "answer": "หัตถการที่คิดราคาตามจำนวนรอยโรค ลำดับขั้นตอน หรือบริเวณรักษาเฉพาะ เช่น การกำจัดด้วยเลเซอร์ CO2, BTL EXION, CoolSoniq, Elravie Re2O, Re2O Fine หรือ HydraFacial MD จะเสนอราคาเป็นรายบุคคลหลังการตรวจ ส่งข้อความถึงผู้ประสานงานพร้อมบริเวณที่กังวลเพื่อรับช่วงราคาโดยประมาณ"
+    },
+    {
+      "question": "ใช้สกุลเงินใดและได้รับเอกสารอะไรในการชำระเงิน?",
+      "answer": "คลินิกเรียกเก็บเงินเป็นเงินวอนเกาหลี (KRW) ใบเสร็จแสดงรายการหัตถการและ VAT ออกที่เคาน์เตอร์เพื่อเก็บเป็นหลักฐานส่วนตัว กรุณาตรวจสอบเงื่อนไขค่าธรรมเนียมการใช้บัตรต่างประเทศกับผู้ออกบัตรก่อนเดินทาง"
+    }
+  ]
+}
